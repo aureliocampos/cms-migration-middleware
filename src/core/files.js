@@ -1,10 +1,13 @@
-// Escrita atômica de JSON: grava num temporário na mesma pasta e faz rename,
+// Escrita atômica: grava num temporário na mesma pasta e faz rename,
 // para nunca deixar arquivo pela metade.
 import { mkdir, rename, writeFile } from 'node:fs/promises';
 import { basename, dirname, join } from 'node:path';
 
 export async function writeJsonAtomic(caminho, dados) {
-  const conteudo = JSON.stringify(dados, null, 2) + '\n';
+  return writeFileAtomic(caminho, JSON.stringify(dados, null, 2) + '\n');
+}
+
+export async function writeFileAtomic(caminho, conteudo) {
   const pasta = dirname(caminho);
   await mkdir(pasta, { recursive: true });
   const temporario = join(pasta, `.${basename(caminho)}.tmp-${process.pid}`);

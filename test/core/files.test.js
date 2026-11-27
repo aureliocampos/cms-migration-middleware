@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { writeJsonAtomic, sanitizeFileName } from '../../src/core/files.js';
+import { writeFileAtomic, writeJsonAtomic, sanitizeFileName } from '../../src/core/files.js';
 
 let dir;
 beforeEach(() => { dir = mkdtempSync(join(tmpdir(), 'files-')); });
@@ -16,6 +16,15 @@ test('AMO-02: grava JSON indentado com 2 espaços, \\n final, e devolve o tamanh
   const esperado = JSON.stringify(dados, null, 2) + '\n';
   assert.equal(readFileSync(caminho, 'utf8'), esperado);
   assert.equal(bytes, Buffer.byteLength(esperado));
+});
+
+test('REL-01: grava texto sem alteração, sem temporário sobrando, e devolve o tamanho em bytes', async () => {
+  const caminho = join(dir, 'raw', 'relatorio.md');
+  const texto = '# Relatório\n\nAção | página\n';
+  const bytes = await writeFileAtomic(caminho, texto);
+  assert.equal(readFileSync(caminho, 'utf8'), texto);
+  assert.equal(bytes, Buffer.byteLength(texto));
+  assert.deepEqual(readdirSync(join(dir, 'raw')), ['relatorio.md']);
 });
 
 test('borda: cria as subpastas que não existem', async () => {

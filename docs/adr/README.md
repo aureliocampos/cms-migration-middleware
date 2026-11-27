@@ -12,4 +12,4 @@ Formato: [MADR](https://adr.github.io/madr/), em português. Nome dos arquivos: 
 | [004](004-segredos-em-env-mascarados-nos-logs.md) | Segredos só em `.env` e mascarados nos logs | Aceito |
 | [005](005-versionar-data-no-repositorio-privado.md) | Versionar `data/` no repositório privado durante a migração | Aceito |
 | [006](006-inventario-e-relatorios-deterministicos.md) | Inventário e relatórios determinísticos, sem LLM lendo JSON bruto | Aceito |
-| [007](007-api-hubspot-versao-2026-09.md) | Usar a versão datada 2026-09 da API do HubSpot | Proposto |
+| [007](007-api-hubspot-versao-2026-09.md) | Usar a versão datada 2026-09 da API do HubSpot | Aceito |

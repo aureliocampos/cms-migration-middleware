@@ -58,7 +58,7 @@ As decisões de nível de projeto estão detalhadas nos ADRs em [docs/adr/](../d
 - **Trade-off**: menos exemplos, e detalhes da Source Code API ainda não confirmados
 - **Scope**: `config/`, `src/extract/` e o schema das fases seguintes
 - **Date**: 2026-11-27
-- **Status**: proposed (aguardando a Parada 2)
+- **Status**: active
 
 ## Handoff
 

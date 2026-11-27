@@ -1,7 +1,7 @@
 # ADR-007: Usar a versão datada 2026-09 da API do HubSpot
 
 - **Data:** 2026-11-27
-- **Status:** Proposto
+- **Status:** Aceito
 - **Decisores:** aureliocampos (desenvolvedor responsável)
 - **Tags:** integração, manutenção
 
@@ -23,7 +23,7 @@ Desde 30/03/2026, o HubSpot versiona as APIs por data (`2026-03`, `2026-09`), co
 
 ## Resultado
 
-Proposta: **"2026-09, com os caminhos na config"**. Os caminhos ficam em `config/content-types.json` (`basePath`) e `config/hubspot.json` (`sourceCode.metadataPath`). Assim, voltar para a `v3` ou subir para uma versão futura é uma mudança de config, sem mudar código.
+Escolhida: **"2026-09, com os caminhos na config"**. Os caminhos ficam em `config/content-types.json` (`basePath`) e `config/hubspot.json` (`sourceCode.metadataPath`). Assim, voltar para a `v3` ou subir para uma versão futura é uma mudança de config, sem mudar código.
 
 ### Consequências positivas
 
@@ -39,7 +39,7 @@ Proposta: **"2026-09, com os caminhos na config"**. Os caminhos ficam em `config
 
 ## Prós e contras das opções
 
-### 2026-09 na config ✅ Proposta
+### 2026-09 na config ✅ Escolhida
 
 - ✅ Suporte longo e recomendado
 - ❌ Detalhes da Source Code API ainda não confirmados

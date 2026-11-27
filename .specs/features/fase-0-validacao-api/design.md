@@ -1,7 +1,7 @@
 # Fase 0 — Validação da API: design
 
 **Spec:** [spec.md](spec.md) · **Contexto:** [context.md](context.md)
-**Status:** Rascunho, aguardando a Parada 2
+**Status:** Aprovado em 2026-11-27 (Parada 2). Emendas aplicadas na spec
 
 ---
 
@@ -66,7 +66,7 @@ O Context7 não está autenticado, então a verificação foi feita na documenta
 
 ---
 
-## Emendas propostas à spec (aplico depois da sua aprovação)
+## Emendas à spec (aprovadas e aplicadas)
 
 | Requisito | Hoje | Proposta | Motivo |
 | --- | --- | --- | --- |

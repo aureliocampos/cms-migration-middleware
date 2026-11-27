@@ -55,10 +55,12 @@ A revisão compara as diretrizes com o pedido da Fase 0 e as respostas do usuár
 | Quando o Claude lê dados | Só o relatório final | Decisão do usuário | s |
 | Retry | Só em 429. Erros 5xx, de rede e timeout falham na hora, com mensagem clara | Foi o que o pedido especificou. Repetir erros de servidor pode esconder problemas na sandbox | s |
 | Limite de tentativas no 429 | 5 tentativas no total. Sem `Retry-After`, a espera é `min(30 s, 1 s × 2^(n−1))` mais um jitter de 0 a 250 ms | Padrão comum, com tempo total de espera abaixo de 1 min | s |
-| `Retry-After` muito longo | Acima de 60 s, falha na hora e informa a espera pedida | Esperas longas indicam o limite diário. Não vale travar o terminal | s |
+| `Retry-After` muito longo | Acima de 60 s, o header é ignorado, o cliente usa o backoff do HSC-06 e registra o valor bruto. Um 429 com `policyName: "DAILY"` falha na hora | A unidade do `Retry-After` não é confiável na doc do HubSpot (emenda E4) | s |
 | Timeout por requisição | 30 s | Evita que o comando fique pendurado | s |
 | Pausa entre chamadas | Pelo menos 300 ms entre o fim de uma resposta e o envio da próxima, com uma requisição por vez | É a leitura mais conservadora de "~300 ms entre chamadas" | s |
-| Ambiente da Source Code API | `published` por padrão, `--env draft` como opção | O que importa para as páginas é a versão publicada do tema | s |
+| Ambiente da Source Code API | Valores em `config/hubspot.json` (`published`, `draft`), com o primeiro como padrão | O que importa para as páginas é a versão publicada do tema. Os valores aceitos na 2026-09 não estão confirmados (emenda E2) | s |
+| Versão da API | 2026-09, com os caminhos na config | ADR-007 (emenda E1) | s |
+| Campo `password` no JSON bruto | Mantido sem alteração (AMO-02). Mascarado só no relatório (REL-13) | Decisão do usuário. Ver ADR-005 | s |
 | `pagina <id>` sem `--tipo` | Tenta os tipos na ordem de `content-types.json` e para no primeiro 200 | O usuário pode não saber se o ID é site ou landing | s |
 | Amostras | Salva a resposta da listagem (`limit=1`) e a resposta da busca pelo ID do primeiro item | A listagem pode omitir campos que a busca por ID traz. Custa 2 chamadas por tipo | s |
 | Arquivo já existente | Sobrescreve, com escrita atômica (arquivo temporário + rename) | O git guarda o histórico, e a escrita atômica evita arquivo pela metade | s |
@@ -90,10 +92,10 @@ A revisão compara as diretrizes com o pedido da Fase 0 e as respostas do usuár
 5. **HSC-05:** WHEN a resposta é 429 com `Retry-After` em data HTTP THEN o cliente SHALL esperar até essa data (ou 0 ms, se ela já passou) antes de repetir.
 6. **HSC-06:** WHEN a resposta é 429 sem `Retry-After` THEN o cliente SHALL esperar `min(30000, 1000 × 2^(n−1))` ms mais um jitter entre 0 e 250 ms, onde `n` é o número da tentativa que falhou (1, 2, 3…).
 7. **HSC-07:** WHEN o 429 continua depois da 5ª tentativa THEN o cliente SHALL lançar um erro com status 429 e o número de tentativas (5), sem fazer uma 6ª.
-8. **HSC-08:** WHEN o `Retry-After` pede mais de 60 s THEN o cliente SHALL lançar na hora um erro que informa a espera pedida, sem repetir.
+8. **HSC-08:** WHEN o corpo do 429 traz `policyName: "DAILY"` THEN o cliente SHALL lançar na hora um erro de limite diário, sem repetir. WHEN o `Retry-After` pede mais de 60 s (ou não pode ser interpretado) THEN o cliente SHALL ignorá-lo e esperar o backoff do HSC-06.
 9. **HSC-09:** WHEN a resposta é um status fora da faixa 2xx e diferente de 429 (incluindo 401, 403, 404 e 5xx) THEN o cliente SHALL lançar, sem repetir, um erro `HubSpotError` com `status`, `message`, `category` e `correlationId` do corpo (quando existirem) e o corpo completo em `body`.
 10. **HSC-10:** WHEN ocorre erro de rede ou a requisição passa de 30 s THEN o cliente SHALL lançar, sem repetir, um erro que identifica a causa (rede ou timeout) e o caminho chamado.
-11. **HSC-11:** WHEN o cliente registra uma requisição THEN o log SHALL ter uma única linha no stderr com método, caminho (com a query string), status, duração em ms e número da tentativa.
+11. **HSC-11:** WHEN o cliente registra uma requisição THEN o log SHALL ter uma única linha no stderr com método, caminho (com a query string), status, duração em ms e número da tentativa. WHEN o status é 429 THEN a linha SHALL incluir também o valor bruto do `Retry-After` (ou `ausente`) e os headers `X-HubSpot-RateLimit-*` recebidos.
 12. **HSC-12:** WHEN qualquer linha de log, mensagem de erro ou stack contém o valor do token THEN esse valor SHALL ser substituído por `***`.
 13. **HSC-13:** WHEN `inspectToken()` é chamado THEN o cliente SHALL fazer `POST /oauth/v2/private-apps/get/access-token-info` com o corpo `{"tokenKey": <token>}`, registrar só o método, o caminho e o status, e nunca registrar o corpo.
 
@@ -122,8 +124,8 @@ A revisão compara as diretrizes com o pedido da Fase 0 e as respostas do usuár
 
 **Critérios de aceite:**
 
-1. **TIP-01:** O `config/content-types.json` SHALL registrar `site-page` e `landing-page`, cada um com `id`, `label`, `adapter` (nome do módulo) e `enabled`.
-2. **TIP-02:** WHEN o registro é carregado THEN ele SHALL devolver, na ordem do arquivo, só os tipos com `enabled: true`, cada um com `id`, `label`, `listPath` e `byIdPath(id)`.
+1. **TIP-01:** O `config/content-types.json` SHALL registrar `site-page` e `landing-page`, cada um com `id`, `label`, `adapter` (nome do módulo), `enabled` e `basePath` (padrão: `/cms/pages/2026-09/site-pages` e `/cms/pages/2026-09/landing-pages`).
+2. **TIP-02:** WHEN o registro é carregado THEN ele SHALL devolver, na ordem do arquivo, só os tipos com `enabled: true`, cada um com `id`, `label`, `listPath` (igual ao `basePath`) e `byIdPath(id)` (`<basePath>/<id>`).
 3. **TIP-03:** WHEN a config aponta para um adaptador inexistente THEN o registro SHALL lançar um erro com o `id` do tipo e o nome do módulo ausente.
 4. **TIP-04:** WHEN um comando recebe `--tipo` com valor não registrado ou desabilitado THEN ele SHALL sair com código 1 e listar os tipos válidos, sem chamar a API.
 5. **TIP-05:** WHEN um terceiro tipo é adicionado só com um arquivo de adaptador novo e uma entrada na config THEN o registro SHALL carregá-lo sem nenhuma mudança em `src/core/` nem no registro.
@@ -139,10 +141,10 @@ A revisão compara as diretrizes com o pedido da Fase 0 e as respostas do usuár
 **Critérios de aceite:**
 
 1. **TOK-01:** WHEN `npm run fase0:check-token` roda e `inspectToken` responde 2xx THEN o comando SHALL imprimir o ID do portal (hub), o ID do app (se vier) e a lista de escopos em ordem alfabética, sem o token.
-2. **TOK-02:** WHEN o comando roda THEN ele SHALL também fazer um GET de sondagem para cada tipo habilitado (`listPath` com `limit=1`) e um para a Source Code API, imprimindo para cada um `OK (status)` ou `FALHOU (status): <message>`, mais os escopos exigidos quando o corpo do erro os informar.
+2. **TOK-02:** WHEN o comando roda THEN ele SHALL também fazer um GET de sondagem para cada tipo habilitado (`listPath` com `limit=1`) e um para a Source Code API (metadados de `sourceCode.probePath`, padrão `@hubspot`, no ambiente padrão), imprimindo para cada um `OK (status)` ou `FALHOU (status): <message>`, mais os escopos exigidos quando o corpo do erro os informar. Na sondagem da Source Code API, 200 e 404 SHALL contar como OK, porque provam a autorização.
 3. **TOK-03:** WHEN `inspectToken` falha THEN o comando SHALL imprimir o status e a mensagem do HubSpot e continuar com as sondagens do TOK-02.
 4. **TOK-04:** WHEN qualquer chamada responde 401 THEN o comando SHALL imprimir `Token inválido ou expirado (401)` com a mensagem do HubSpot.
-5. **TOK-05:** O comando SHALL sair com código 0 se todas as sondagens do TOK-02 tiverem 2xx, e com código 1 caso contrário. O resultado do `inspectToken` não altera o código de saída.
+5. **TOK-05:** O comando SHALL sair com código 0 se todas as sondagens do TOK-02 derem OK, e com código 1 caso contrário. O resultado do `inspectToken` não altera o código de saída.
 
 **Teste independente:** com o token real, o comando mostra os escopos e as sondagens dão OK. Com um token inválido, mostra a mensagem do TOK-04.
 
@@ -187,12 +189,12 @@ A revisão compara as diretrizes com o pedido da Fase 0 e as respostas do usuár
 
 **Critérios de aceite:**
 
-1. **SRC-01:** WHEN `npm run fase0:source-code -- <caminho>` roda THEN o comando SHALL chamar `GET /cms/v3/source-code/<env>/metadata/<caminho>`, com cada segmento do caminho codificado (`encodeURIComponent`), as barras preservadas e a barra inicial removida.
+1. **SRC-01:** WHEN `npm run fase0:source-code -- <caminho>` roda THEN o comando SHALL chamar `GET` no template `sourceCode.metadataPath` de `config/hubspot.json` (padrão: `/cms/source-code/2026-09/{environment}/metadata/{path}`), com cada segmento do caminho codificado (`encodeURIComponent`), as barras preservadas e a barra inicial removida.
 2. **SRC-02:** WHEN a resposta é 200 THEN o comando SHALL imprimir `EXISTE: <caminho>` e, quando vierem na resposta, o tipo (arquivo ou pasta) e a data de atualização.
 3. **SRC-03:** WHEN a resposta é 404 THEN o comando SHALL imprimir `NÃO EXISTE (404): <caminho>`.
 4. **SRC-04:** WHEN a resposta é qualquer outro erro THEN o comando SHALL imprimir `INDETERMINADO (<status>): <caminho> — <message>` e nunca tratar o caso como inexistente.
-5. **SRC-05:** Cada checagem SHALL ser salva em `data/raw/source-code/<caminho-sanitizado>.json` com `caminho`, `environment`, `status`, `existe` (`true`, `false` ou `null` para indeterminado) e `resposta` (corpo bruto).
-6. **SRC-06:** WHEN `--env` é passado com valor diferente de `published` ou `draft` THEN o comando SHALL sair com código 1, sem chamar a API. Sem `--env`, o ambiente SHALL ser `published`.
+5. **SRC-05:** Cada checagem SHALL ser salva em `data/raw/source-code/<env>--<caminho-sanitizado>.json` com `caminho`, `environment`, `status`, `existe` (`true`, `false` ou `null` para indeterminado) e `resposta` (corpo bruto).
+6. **SRC-06:** WHEN `--env` é passado com valor fora de `sourceCode.environments` (padrão: `published`, `draft`) THEN o comando SHALL sair com código 1 e listar os valores válidos, sem chamar a API. Sem `--env`, o ambiente SHALL ser o primeiro da lista.
 7. **SRC-07:** WHEN o mesmo caminho e ambiente são checados duas vezes no mesmo processo THEN o módulo de checagem SHALL fazer só 1 chamada HTTP.
 8. **SRC-08:** O comando SHALL aceitar vários caminhos e terminar com código 1 se algum resultado for INDETERMINADO, ou 0 caso contrário. Um 404 não é falha do comando.
 
@@ -218,6 +220,8 @@ A revisão compara as diretrizes com o pedido da Fase 0 e as respostas do usuár
 10. **REL-10:** WHEN não há nenhuma página nas pastas THEN o comando SHALL sair com código 1 e a mensagem `Nenhuma página em data/raw/. Rode fase0:amostras ou fase0:pagina antes.`
 11. **REL-11:** WHEN o comando roda duas vezes sobre os mesmos arquivos THEN o relatório SHALL sair idêntico byte a byte (ordem estável e sem data de geração).
 12. **REL-12:** O stdout SHALL ter só o caminho do relatório e as contagens (páginas, checagens e arquivos ignorados).
+13. **REL-13:** WHEN o nome de um campo contém `password`, `token` ou `secret` (sem diferenciar maiúsculas) THEN o relatório SHALL mostrar só `*** (preenchido)` ou `(vazio)` no lugar do valor, em todas as seções.
+14. **REL-14 (P2):** **Onde está o conteúdo** SHALL ter uma subseção **Módulos referenciados**, com os valores distintos (strings) das chaves `path`, `module_id` e `type` encontradas dentro das três estruturas, cada um com o número de ocorrências, em ordem decrescente de ocorrências e, no empate, alfabética.
 
 **Teste independente:** com fixtures sintéticas (uma página drag and drop, uma estática, uma traduzida e um arquivo inválido), o relatório tem as 7 seções com os valores esperados.
 
@@ -240,7 +244,7 @@ A revisão compara as diretrizes com o pedido da Fase 0 e as respostas do usuár
 | Autenticação e limite de taxa | HSC-01, HSC-02, HSC-03, HSC-13, TOK-01 a TOK-05 |
 | Concorrência e ordem | HSC-03 (uma requisição por vez), PAG-05 (sequencial) |
 | Ciclo de vida dos dados | `data/` versionado e sobrescrito. A exclusão é decisão futura do usuário. Sem TTL: N/A, porque os dados são de análise pontual |
-| Observabilidade | HSC-11, HSC-12, AMO-05, REL-12 |
+| Observabilidade | HSC-11, HSC-12, AMO-05, REL-12, REL-13 |
 | Falha de dependência externa | HSC-07 a HSC-10, TOK-03 |
 | Integridade de transições de estado | N/A, porque a Fase 0 não tem estado persistente (o SQLite fica para a fase seguinte) |
 
@@ -257,9 +261,9 @@ A revisão compara as diretrizes com o pedido da Fase 0 e as respostas do usuár
 | AMO-01 a AMO-05 | Amostras | Design | Pendente |
 | PAG-01 a PAG-06 | Busca por ID | Design | Pendente |
 | SRC-01 a SRC-08 | Source Code API | Design | Pendente |
-| REL-01 a REL-12 | Relatório de campos | Design | Pendente |
+| REL-01 a REL-14 | Relatório de campos | Design | Pendente |
 
-**Cobertura:** 58 requisitos no total, 0 mapeados para tarefas (a Etapa de tarefas faz o mapeamento).
+**Cobertura:** 60 requisitos no total, 0 mapeados para tarefas (a Etapa de tarefas faz o mapeamento).
 
 ## Critérios de sucesso
 
@@ -269,3 +273,19 @@ A revisão compara as diretrizes com o pedido da Fase 0 e as respostas do usuár
 - [ ] `data/raw/relatorio-campos.md` tem as 7 seções preenchidas a partir dos dados reais.
 - [ ] Nenhuma ocorrência do token no repositório nem nas saídas dos comandos.
 - [ ] Nenhuma chamada de escrita ao HubSpot além do `inspectToken`.
+
+---
+
+## Histórico de emendas
+
+Emendas aprovadas na Parada 2 (2026-11-27), a partir da pesquisa do [design](design.md):
+
+| # | Requisitos | Mudança |
+| --- | --- | --- |
+| E1 | TIP-01, TIP-02, SRC-01 | Caminhos de API vêm da config, com a versão 2026-09 como padrão (ADR-007) |
+| E2 | SRC-06 | Ambientes da Source Code API vêm da config |
+| E3 | SRC-05 | O nome do arquivo inclui o ambiente |
+| E4 | HSC-08, HSC-11 | Limite diário falha na hora. `Retry-After` acima de 60 s é ignorado. O log do 429 traz o valor bruto e os headers de limite |
+| E5 | TOK-02, TOK-05 | A sondagem da Source Code API usa `@hubspot`, e 200 ou 404 contam como OK |
+| E6 | REL-13 (novo) | Campos sensíveis mascarados no relatório |
+| E7 | REL-14 (novo, P2) | Subseção de módulos referenciados |

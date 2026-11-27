@@ -226,10 +226,16 @@ test('REL-11: duas execuções sobre os mesmos arquivos geram saída idêntica, 
 });
 
 test('borda: página sem as três estruturas aparece como "nenhuma estrutura de conteúdo"', () => {
-  const md = buildFieldReport(soPaginas([fonteMemoria({ id: '1', name: 'x' }), fonteMemoria({ widgets: {} }, { id: '2' })]));
+  const nulas = { layoutSections: null, widgets: null, widgetContainers: null };
+  const md = buildFieldReport(soPaginas([
+    fonteMemoria({ id: '1', name: 'x' }),
+    fonteMemoria({ widgets: {} }, { id: '2' }),
+    fonteMemoria(nulas, { id: '3' }),
+  ]));
   const porPagina = secao(md, '### Por página');
   assert.match(porPagina, /Nenhuma estrutura de conteúdo em: `t 1`\.\n/);
-  assert.doesNotMatch(porPagina, /`t 2`/);
+  // REL-05: null é "vazio", não ausente, então a página 3 fica fora da nota.
+  assert.ok(linhasTabela(porPagina).includes('| t | 3 | vazio | vazio | vazio |'));
 });
 
 test('borda: arquivo de página cujo JSON não é um objeto vai para Arquivos ignorados, sem derrubar o relatório', async () => {
@@ -241,10 +247,14 @@ test('borda: arquivo de página cujo JSON não é um objeto vai para Arquivos ig
     mkdirSync(join(raw, 'paginas'));
     writeFileSync(join(raw, 'paginas', 'site-page-1.json'), 'null\n');
     writeFileSync(join(raw, 'paginas', 'site-page-2.json'), '{"id":"2","name":"ok"}\n');
+    writeFileSync(join(raw, 'paginas', 'site-page-4.json'), '[{"id":"4"}]\n');
     writeFileSync(join(raw, 'paginas', 'site-page-lista.json'), '{"results":[null,{"id":"3"}]}\n');
     const fontes = collectSources(raw);
     assert.deepEqual(fontes.pages.map((p) => p.id), ['2', '3']);
-    assert.deepEqual(fontes.ignored, [{ file: 'paginas/site-page-1.json', motivo: 'conteúdo não é um objeto JSON' }]);
+    assert.deepEqual(fontes.ignored, [
+      { file: 'paginas/site-page-1.json', motivo: 'conteúdo não é um objeto JSON' },
+      { file: 'paginas/site-page-4.json', motivo: 'conteúdo não é um objeto JSON' },
+    ]);
     assert.doesNotThrow(() => buildFieldReport(fontes));
   } finally {
     rmSync(raw, { recursive: true, force: true });

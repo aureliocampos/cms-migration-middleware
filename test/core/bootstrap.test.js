@@ -1,0 +1,70 @@
+import { test, beforeEach, afterEach } from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtempSync, mkdirSync, copyFileSync, writeFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { runCommand } from '../../src/core/bootstrap.js';
+
+const MENSAGEM_CFG02 = 'HUBSPOT_TOKEN_SANDBOX não definido. Copie .env.example para .env e preencha o token.';
+const TOKEN = 'pat-na1-token-de-teste-0002';
+const CONFIG_REAL = fileURLToPath(new URL('../../config/', import.meta.url));
+let root;
+
+beforeEach(() => {
+  root = mkdtempSync(join(tmpdir(), 'boot-'));
+  mkdirSync(join(root, 'config'));
+  for (const arquivo of ['hubspot.json', 'content-types.json']) {
+    copyFileSync(join(CONFIG_REAL, arquivo), join(root, 'config', arquivo));
+  }
+});
+afterEach(() => {
+  rmSync(root, { recursive: true, force: true });
+  process.exitCode = undefined;
+});
+
+for (const [caso, env] of [['sem .env', null], ['com a variável vazia', 'HUBSPOT_TOKEN_SANDBOX=\n']]) {
+  test(`CFG-02: ${caso}, imprime a mensagem, sai com 1 e não chama a rede nem o comando`, async (t) => {
+    if (env !== null) writeFileSync(join(root, '.env'), env);
+    const fetch = t.mock.method(globalThis, 'fetch', async () => { throw new Error('rede não deveria ser chamada'); });
+    const stderr = t.mock.method(process.stderr, 'write', () => true);
+    const run = t.mock.fn(async () => 0);
+
+    const codigo = await runCommand(run, { argv: [], root });
+
+    assert.equal(codigo, 1);
+    assert.equal(process.exitCode, 1);
+    assert.deepEqual(stderr.mock.calls.map((c) => c.arguments[0]), [`${MENSAGEM_CFG02}\n`]);
+    assert.equal(run.mock.callCount(), 0);
+    assert.equal(fetch.mock.callCount(), 0);
+  });
+}
+
+test('com token, o run recebe argv e um ctx completo, e o código devolvido vira o código de saída', async (t) => {
+  writeFileSync(join(root, '.env'), `HUBSPOT_TOKEN_SANDBOX=${TOKEN}\n`);
+  const fetch = t.mock.method(globalThis, 'fetch', async () => new Response('{}', {
+    status: 200, headers: { 'content-type': 'application/json' },
+  }));
+  t.mock.method(process.stderr, 'write', () => true);
+  let recebido;
+  const run = async (argv, ctx) => {
+    recebido = { argv, ctx };
+    await ctx.client.get('/cms/pages/2026-09/site-pages');
+    return 3;
+  };
+
+  const codigo = await runCommand(run, { argv: ['123', '--tipo', 'site-page'], root });
+
+  assert.equal(codigo, 3);
+  assert.equal(process.exitCode, 3);
+  const { argv, ctx } = recebido;
+  assert.deepEqual(argv, ['123', '--tipo', 'site-page']);
+  assert.equal(ctx.config.token, TOKEN);
+  assert.equal(ctx.dataDir, join(root, 'data'));
+  assert.deepEqual(ctx.contentTypes.map((tipo) => tipo.id), ['site-page', 'landing-page']);
+  assert.equal(ctx.logger.mask(`token ${TOKEN}`), 'token ***');
+  // O cliente usa a baseUrl da config e o token do .env.
+  const [url, opcoes] = fetch.mock.calls[0].arguments;
+  assert.equal(String(url), 'https://api.hubapi.com/cms/pages/2026-09/site-pages');
+  assert.equal(opcoes.headers.Authorization, `Bearer ${TOKEN}`);
+});

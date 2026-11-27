@@ -1,0 +1,12 @@
+{
+  "id": "103",
+  "name": "Página com flex column",
+  "language": "pt-br",
+  "templatePath": "Cortex/templates/legado.html",
+  "pageTemplateLayout": "duas-colunas",
+  "layoutSections": {},
+  "widgets": {},
+  "widgetContainers": {
+    "coluna_principal": { "widgets": [ { "type": "module", "path": "@hubspot/rich_text", "body": { "html": "<p>Texto</p>" } } ] }
+  }
+}

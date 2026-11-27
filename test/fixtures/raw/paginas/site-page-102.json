@@ -1,0 +1,19 @@
+{
+  "id": "102",
+  "name": "Home EN",
+  "language": "en",
+  "translatedFromId": "101",
+  "translations": {},
+  "templatePath": "/Cortex/templates/home.html",
+  "localeFallback": "pt-br",
+  "password": null,
+  "layoutSections": {
+    "dnd_area": {
+      "name": "dnd_area",
+      "type": "cell",
+      "rows": [ { "0": { "type": "custom_widget", "params": { "path": "@hubspot/rich_text", "module_id": 1155639 } } } ]
+    }
+  },
+  "widgets": {},
+  "widgetContainers": {}
+}

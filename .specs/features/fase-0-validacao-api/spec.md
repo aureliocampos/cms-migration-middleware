@@ -252,18 +252,18 @@ A revisão compara as diretrizes com o pedido da Fase 0 e as respostas do usuár
 
 ## Rastreabilidade dos requisitos
 
-| ID | História | Fase | Status |
+| ID | História | Tarefas | Status |
 | --- | --- | --- | --- |
-| HSC-01 a HSC-13 | Cliente HubSpot somente leitura | Design | Pendente |
-| CFG-01 a CFG-04 | Configuração e segredo | Design | Pendente |
-| TIP-01 a TIP-05 | Tipos de conteúdo por adaptador | Design | Pendente |
-| TOK-01 a TOK-05 | Checagem do token | Design | Pendente |
-| AMO-01 a AMO-05 | Amostras | Design | Pendente |
-| PAG-01 a PAG-06 | Busca por ID | Design | Pendente |
-| SRC-01 a SRC-08 | Source Code API | Design | Pendente |
-| REL-01 a REL-14 | Relatório de campos | Design | Pendente |
+| HSC-01 a HSC-13 | Cliente HubSpot somente leitura | T5 | In Tasks |
+| CFG-01 a CFG-04 | Configuração e segredo | T1 (CFG-03/04), T3, T7 (CFG-02) | In Tasks |
+| TIP-01 a TIP-05 | Tipos de conteúdo por adaptador | T1 (TIP-01), T6, T12 (TIP-04) | In Tasks |
+| TOK-01 a TOK-05 | Checagem do token | T11 | In Tasks |
+| AMO-01 a AMO-05 | Amostras | T8, T12 (AMO-04) | In Tasks |
+| PAG-01 a PAG-06 | Busca por ID | T8, T12 (PAG-04/05) | In Tasks |
+| SRC-01 a SRC-08 | Source Code API | T9, T13 (SRC-06/08) | In Tasks |
+| REL-01 a REL-14 | Relatório de campos | T10, T13 (REL-10/12) | In Tasks |
 
-**Cobertura:** 60 requisitos no total, 0 mapeados para tarefas (a Etapa de tarefas faz o mapeamento).
+**Cobertura:** 60 requisitos no total, 60 mapeados para tarefas, 0 sem mapeamento.
 
 ## Critérios de sucesso
 

@@ -63,10 +63,10 @@ As decisões de nível de projeto estão detalhadas nos ADRs em [docs/adr/](../d
 ## Handoff
 
 - **Feature**: `.specs/features/fase-0-validacao-api`
-- **Phase / Task**: Tasks — Parada 3 (aguardando aprovação do `tasks.md`)
-- **Completed**: Etapa 0, spec (com emendas E1 a E7), design e ADRs 001 a 007 aprovados
+- **Phase / Task**: Execute — fim do Lote 1 (T1 a T5 concluídas + revisão de segurança)
+- **Completed**: T1, T2, T3, T4, T5
 - **In-progress** (file:line): nenhum
-- **Next step**: depois da aprovação, executar o T1 (base do projeto e configs)
-- **Blockers**: aprovação das tarefas, decisão sobre sub-agentes e skills por tarefa
+- **Next step**: aplicar as correções S1, S2 e S4 da revisão (se aprovadas) e começar o Lote 2 pelo T6. O S3 entra no T8
+- **Blockers**: aprovação das correções de segurança
 - **Uncommitted files**: nenhum
-- **Branch**: fase-0/validacao-api
+- **Branch**: fase-0/validacao-api (commits só locais, sem push)

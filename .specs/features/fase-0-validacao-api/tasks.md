@@ -9,7 +9,7 @@ Implemente estas tarefas com a skill `tlc-spec-driven`: **ative-a pelo nome e si
 ---
 
 **Spec:** [spec.md](spec.md) · **Design:** [design.md](design.md)
-**Status:** Rascunho, aguardando a Parada 3
+**Status:** Em execução (aprovado na Parada 3, em 2026-11-27). Lote 1 (T1 a T5) concluído
 
 ---
 
@@ -74,6 +74,8 @@ T11 → T12 → T13 → T14
 
 ### T1: Base do projeto e configuração
 
+**Status:** ✅ Concluída (`8245728`)
+
 **O quê:** criar `package.json` (`"type": "module"`, `engines.node >= 24`, sem dependências, scripts `test` e `fase0:*`), `.gitignore` (`.env`, `node_modules/`), `.env.example` (`HUBSPOT_TOKEN_SANDBOX=` com um comentário sobre os escopos necessários), `config/hubspot.json` e `config/content-types.json`, com o conteúdo definido no design.
 **Onde:** `package.json`, `.gitignore`, `.env.example`, `config/hubspot.json`, `config/content-types.json`
 **Depende de:** nenhuma
@@ -96,6 +98,8 @@ T11 → T12 → T13 → T14
 
 ### T2: Logger com mascaramento
 
+**Status:** ✅ Concluída (`c00a10d`)
+
 **O quê:** `maskSecrets(texto, segredos)` e `createLogger({ secrets, stream })`, com `info`, `warn`, `error` e `mask`, numa linha por chamada, no stderr.
 **Onde:** `src/core/logger.js`, `test/core/logger.test.js`
 **Depende de:** T1
@@ -116,6 +120,8 @@ T11 → T12 → T13 → T14
 ---
 
 ### T3: Carregamento da configuração
+
+**Status:** ✅ Concluída (`752a16d`)
 
 **O quê:** `loadConfig({ envPath, env, configDir })` → `{ token, hubspot }` e a classe `ConfigError`, com a mensagem exata do CFG-02.
 **Onde:** `src/core/config.js`, `test/core/config.test.js`
@@ -138,6 +144,8 @@ T11 → T12 → T13 → T14
 
 ### T4: Escrita atômica de arquivos
 
+**Status:** ✅ Concluída (`7d0f723`)
+
 **O quê:** `writeJsonAtomic(caminho, dados)` → bytes (cria a pasta, grava um arquivo temporário e faz o rename, com JSON indentado em 2 espaços e `\n` no fim) e `sanitizeFileName(texto)`.
 **Onde:** `src/core/files.js`, `test/core/files.test.js`
 **Depende de:** T1
@@ -159,6 +167,8 @@ T11 → T12 → T13 → T14
 ---
 
 ### T5: Cliente HubSpot somente leitura
+
+**Status:** ✅ Concluída (`106c853`)
 
 **O quê:** `createHubSpotClient(opções)`, com `request`, `get` e `inspectToken`, a política de métodos, a fila de 300 ms, o retry no 429 (com as emendas E4), as classes de erro e o log por chamada. Inclui o teste estático de auditoria de escrita.
 **Onde:** `src/core/hubspot-client.js`, `test/core/hubspot-client.test.js`, `test/seguranca/sem-escrita.test.js`, `test/helpers/fake-fetch.js`

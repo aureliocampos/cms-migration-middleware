@@ -63,10 +63,10 @@ As decisões de nível de projeto estão detalhadas nos ADRs em [docs/adr/](../d
 ## Handoff
 
 - **Feature**: `.specs/features/fase-0-validacao-api`
-- **Phase / Task**: Execute — fim do Lote 2 (T6 a T10 concluídas)
-- **Completed**: T1 a T10, correções de segurança S1, S2, S3 e S4
+- **Phase / Task**: Execute concluído — T1 a T14, Verifier PASS na iteração 2 ([validation.md](features/fase-0-validacao-api/validation.md))
+- **Completed**: T1 a T14; segurança S1 a S7 corrigidos ou aplicados; correções do Verifier em `5b76053`, `a789661` e `224f989`
 - **In-progress** (file:line): nenhum
-- **Next step**: Lote 3, começando pelo T11 (`scripts/fase0/check-token.js`). Os comandos imprimem só status, mensagem e escopos, nunca o `body` inteiro (S5). O T14 inclui `chmod 600 .env` no README (S6). Depois do T14, rodar o Verifier
-- **Blockers**: decisão sobre o S7 (segmentos `.`/`..` no caminho da Source Code API)
+- **Next step**: decisões do usuário sobre F5 (HSC-08, `Date.parse` aceita `-1`/`1.5` em `src/core/hubspot-client.js:81-82`) e F6 (texto da spec em HSC-09, HSC-13 e REL-14). Depois, Etapa 5: o usuário cola o token no `.env`, roda `check-token` e `amostras`, informa 4 IDs e 2 caminhos; gerar o relatório e ler só `data/raw/relatorio-campos.md`
+- **Blockers**: token da sandbox e IDs/caminhos reais (usuário)
 - **Uncommitted files**: nenhum
-- **Branch**: fase-0/validacao-api (push do Lote 1 feito pelo usuário; Lote 2 ainda local)
+- **Branch**: fase-0/validacao-api (push até `e30b8f8` feito pelo usuário; correções do Verifier e este registro ainda locais)

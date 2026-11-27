@@ -9,7 +9,7 @@ Implemente estas tarefas com a skill `tlc-spec-driven`: **ative-a pelo nome e si
 ---
 
 **Spec:** [spec.md](spec.md) · **Design:** [design.md](design.md)
-**Status:** Em execução (aprovado na Parada 3, em 2026-11-27). Lotes 1 e 2 (T1 a T10) concluídos
+**Status:** Em execução (aprovado na Parada 3, em 2026-11-27). Concluído: T1 a T14, Verifier PASS na iteração 2 ([validation.md](validation.md))
 
 ---
 
@@ -325,6 +325,7 @@ T11 → T12 → T13 → T14
 ---
 
 ### T11: Comando `fase0:check-token`
+**Status:** ✅ Concluída (`d3054ce`). Teste extra do 404 em tipo no `a789661`.
 
 **O quê:** `scripts/fase0/check-token.js`, com `run(argv, ctx)`: chama o `inspectToken`, faz as sondagens por tipo e a de Source Code (`probePath`), interpreta 401/403 (escopos em `errors[].context`) e define o código de saída.
 **Onde:** `scripts/fase0/check-token.js`, `test/scripts/check-token.test.js`
@@ -349,6 +350,7 @@ T11 → T12 → T13 → T14
 ---
 
 ### T12: Comandos `fase0:amostras` e `fase0:pagina`
+**Status:** ✅ Concluída (`3213e0f`). Execução direta sem `.env` coberta no `a789661`.
 
 **O quê:** `scripts/fase0/amostras.js` e `scripts/fase0/pagina.js`, com `parseArgs`, validação do ID e do `--tipo`, vários IDs e códigos de saída.
 **Onde:** `scripts/fase0/amostras.js`, `scripts/fase0/pagina.js`, `test/scripts/amostras-pagina.test.js`
@@ -372,6 +374,7 @@ T11 → T12 → T13 → T14
 ---
 
 ### T13: Comandos `fase0:source-code` e `fase0:relatorio`
+**Status:** ✅ Concluída (`b3b34c8`). Antes, o S7 virou o SRC-09 (`485989c`).
 
 **O quê:** `scripts/fase0/source-code.js` (vários caminhos e `--env` validado contra a config) e `scripts/fase0/relatorio.js` (sem token, grava o relatório e imprime as contagens).
 **Onde:** `scripts/fase0/source-code.js`, `scripts/fase0/relatorio.js`, `test/scripts/source-code-relatorio.test.js`
@@ -394,6 +397,7 @@ T11 → T12 → T13 → T14
 ---
 
 ### T14: README com o uso da Fase 0
+**Status:** ✅ Concluída (`e30b8f8`).
 
 **O quê:** atualizar o `README.md`:
 - **Status:** passa a dizer que a Fase 0 tem código.
@@ -506,6 +510,8 @@ Nenhuma dependência aponta para uma fase posterior.
 ---
 
 ## Depois da última tarefa
+
+**Resultado:** o Verifier deu FAIL na 1ª rodada (caso de borda e testes faltando), FAIL leve na iteração 1 e PASS na iteração 2. Correções: `5b76053`, `a789661` e `224f989`.
 
 1. O **Verifier** roda automaticamente, num sub-agente independente: checagem ancorada na spec + sensor de discriminação. O resultado vai para `validation.md`.
 2. A **Etapa 5** (execução real na sandbox) não faz parte do gate. Ela depende do token e dos IDs informados pelo usuário e termina no relatório.

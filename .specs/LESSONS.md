@@ -1,0 +1,87 @@
+# LESSONS — auto-maintained by scripts/lessons.py
+
+> Machine-owned. Do NOT hand-edit. Changes are overwritten on the next `lessons.py` write.
+> Canonical state lives in `.specs/lessons.json`. Edit lessons only via the script.
+> promote_threshold=2 distinct features · window_days=45 · quarantine_threshold=2
+
+## Confirmed (load these at Specify/Design)
+
+Corroborated across multiple features. Safe to apply as guidance.
+
+_none_
+
+## Candidates (under observation — do NOT load as guidance yet)
+
+Seen once or not yet corroborated. Tracked, not trusted.
+
+### L-001 — Teste o valor exato de cada fronteira numérica da spec (o último aceito e o primeiro rejeitado), não só valores bem acima ou abaixo.
+- signal: `surviving_mutant` · recurrence: 1 feature(s) · scope: `core/hubspot-client` · harmful: 0
+- features: fase-0-validacao-api
+- evidence: M14 src/core/hubspot-client.js:87 (HSC-08) (core/hubspot-client)
+- last seen: 2026-11-27T20:35:26Z
+
+### L-002 — Quando a spec abre uma exceção de status para um único alvo, teste que os demais alvos não herdam a exceção.
+- signal: `surviving_mutant` · recurrence: 1 feature(s) · scope: `scripts` · harmful: 0
+- features: fase-0-validacao-api
+- evidence: M30 scripts/fase0/check-token.js:18 (TOK-02) (scripts)
+- last seen: 2026-11-27T20:35:26Z
+
+### L-003 — Quando a spec exige um comportamento de todos os comandos, teste a execução direta de cada comando, não só a função compartilhada.
+- signal: `surviving_mutant` · recurrence: 1 feature(s) · scope: `scripts` · harmful: 0
+- features: fase-0-validacao-api
+- evidence: M48 scripts/fase0/amostras.js:17 (CFG-02) (scripts)
+- last seen: 2026-11-27T20:35:26Z
+
+### L-004 — Todo caso de borda da spec que define um texto de saída precisa de um teste que procure esse texto literal.
+- signal: `ac_gap` · recurrence: 1 feature(s) · scope: `report` · harmful: 0
+- features: fase-0-validacao-api
+- evidence: Caso de borda 'nenhuma estrutura de conteúdo' — src/report/field-report.js:189 (report)
+- last seen: 2026-11-27T20:35:26Z
+
+### L-005 — Valide headers HTTP pelo formato estrito da RFC antes de usar Date.parse, que aceita valores como -1 e 1.5.
+- signal: `spec_precision_gap` · recurrence: 1 feature(s) · scope: `core/hubspot-client` · harmful: 0
+- features: fase-0-validacao-api
+- evidence: HSC-08 src/core/hubspot-client.js:81 (core/hubspot-client)
+- last seen: 2026-11-27T20:35:26Z
+
+### L-006 — Guarde a mensagem original da API num campo próprio do erro, além da mensagem composta, e teste o valor literal.
+- signal: `spec_precision_gap` · recurrence: 1 feature(s) · scope: `core/hubspot-client` · harmful: 0
+- features: fase-0-validacao-api
+- evidence: HSC-09 src/core/hubspot-client.js:172 (core/hubspot-client)
+- last seen: 2026-11-27T20:35:26Z
+
+### L-007 — Quando dois critérios definem a mesma linha de log, documente qual prevalece e teste a linha exata.
+- signal: `spec_precision_gap` · recurrence: 1 feature(s) · scope: `core/logging` · harmful: 0
+- features: fase-0-validacao-api
+- evidence: HSC-13 test/core/hubspot-client.test.js:250 (core/logging)
+- last seen: 2026-11-27T20:35:26Z
+
+### L-008 — Em tabelas agrupadas, documente no código e fixe no teste se a ordenação é global ou por grupo.
+- signal: `spec_precision_gap` · recurrence: 1 feature(s) · scope: `report` · harmful: 0
+- features: fase-0-validacao-api
+- evidence: REL-14 src/report/field-report.js:271 (report)
+- last seen: 2026-11-27T20:35:26Z
+
+### L-009 — Leia o .env com util.parseEnv em vez de process.loadEnvFile, para não alterar process.env nem aceitar token vindo do shell.
+- signal: `spec_deviation` · recurrence: 1 feature(s) · scope: `core/config` · harmful: 0
+- features: fase-0-validacao-api
+- evidence: SPEC_DEVIATION src/core/config.js:15 (core/config)
+- last seen: 2026-11-27T20:35:26Z
+
+### L-010 — Quando um guarda de tipo rejeita várias formas de entrada, teste cada forma rejeitada (null, array, escalar), não só uma.
+- signal: `surviving_mutant` · recurrence: 1 feature(s) · scope: `report` · harmful: 0
+- features: fase-0-validacao-api
+- evidence: N2 src/report/field-report.js:43 (report)
+- last seen: 2026-11-27T20:39:02Z
+
+### L-011 — Quando a spec distingue ausente de vazio, teste o caso vazio ou nulo junto com o ausente.
+- signal: `surviving_mutant` · recurrence: 1 feature(s) · scope: `report` · harmful: 0
+- features: fase-0-validacao-api
+- evidence: N8 src/report/field-report.js:260 (report)
+- last seen: 2026-11-27T20:39:02Z
+
+## Quarantined (failed when applied — ignore)
+
+A confirmed lesson that recurred alongside failure. Kept for the maintainer to review.
+
+_none_

@@ -63,6 +63,10 @@ test('com token, o run recebe argv e um ctx completo, e o código devolvido vira
   assert.equal(ctx.dataDir, join(root, 'data'));
   assert.deepEqual(ctx.contentTypes.map((tipo) => tipo.id), ['site-page', 'landing-page']);
   assert.equal(ctx.logger.mask(`token ${TOKEN}`), 'token ***');
+  const stdout = t.mock.method(process.stdout, 'write', () => true);
+  ctx.out('resultado');
+  stdout.mock.restore();
+  assert.deepEqual(stdout.mock.calls.map((c) => c.arguments[0]), ['resultado\n']);
   // O cliente usa a baseUrl da config e o token do .env.
   const [url, opcoes] = fetch.mock.calls[0].arguments;
   assert.equal(String(url), 'https://api.hubapi.com/cms/pages/2026-09/site-pages');

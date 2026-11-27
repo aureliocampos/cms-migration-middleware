@@ -197,6 +197,7 @@ A revisão compara as diretrizes com o pedido da Fase 0 e as respostas do usuár
 6. **SRC-06:** WHEN `--env` é passado com valor fora de `sourceCode.environments` (padrão: `published`, `draft`) THEN o comando SHALL sair com código 1 e listar os valores válidos, sem chamar a API. Sem `--env`, o ambiente SHALL ser o primeiro da lista.
 7. **SRC-07:** WHEN o mesmo caminho e ambiente são checados duas vezes no mesmo processo THEN o módulo de checagem SHALL fazer só 1 chamada HTTP.
 8. **SRC-08:** O comando SHALL aceitar vários caminhos e terminar com código 1 se algum resultado for INDETERMINADO, ou 0 caso contrário. Um 404 não é falha do comando.
+9. **SRC-09:** WHEN o caminho tem um segmento `.` ou `..` THEN o módulo de checagem SHALL devolver INDETERMINADO (`status` e `existe` nulos) com uma mensagem `Caminho inválido`, sem chamar a API. Pontos dentro de um nome (`.config`, `home.html`) continuam válidos.
 
 **Teste independente:** com os 2 caminhos do usuário, um resulta em EXISTE e o outro em NÃO EXISTE.
 
@@ -238,7 +239,7 @@ A revisão compara as diretrizes com o pedido da Fase 0 e as respostas do usuár
 
 | Dimensão | Cobertura |
 | --- | --- |
-| Validação de entrada | PAG-04, SRC-06, TIP-04, CFG-02 |
+| Validação de entrada | PAG-04, SRC-06, SRC-09, TIP-04, CFG-02 |
 | Falha e falha parcial | HSC-09, HSC-10, AMO-04, PAG-05, SRC-04, SRC-08, REL-09, escrita atômica |
 | Idempotência, retry e duplicidade | HSC-04 a HSC-08, sobrescrita atômica, deduplicação de páginas no REL-01, REL-11 |
 | Autenticação e limite de taxa | HSC-01, HSC-02, HSC-03, HSC-13, TOK-01 a TOK-05 |
@@ -260,10 +261,10 @@ A revisão compara as diretrizes com o pedido da Fase 0 e as respostas do usuár
 | TOK-01 a TOK-05 | Checagem do token | T11 | In Tasks |
 | AMO-01 a AMO-05 | Amostras | T8, T12 (AMO-04) | In Tasks |
 | PAG-01 a PAG-06 | Busca por ID | T8, T12 (PAG-04/05) | In Tasks |
-| SRC-01 a SRC-08 | Source Code API | T9, T13 (SRC-06/08) | In Tasks |
+| SRC-01 a SRC-09 | Source Code API | T9 (SRC-09 na correção do S7), T13 (SRC-06/08) | In Tasks |
 | REL-01 a REL-14 | Relatório de campos | T10, T13 (REL-10/12) | In Tasks |
 
-**Cobertura:** 60 requisitos no total, 60 mapeados para tarefas, 0 sem mapeamento.
+**Cobertura:** 61 requisitos no total, 61 mapeados para tarefas, 0 sem mapeamento.
 
 ## Critérios de sucesso
 
@@ -289,3 +290,9 @@ Emendas aprovadas na Parada 2 (2026-11-27), a partir da pesquisa do [design](des
 | E5 | TOK-02, TOK-05 | A sondagem da Source Code API usa `@hubspot`, e 200 ou 404 contam como OK |
 | E6 | REL-13 (novo) | Campos sensíveis mascarados no relatório |
 | E7 | REL-14 (novo, P2) | Subseção de módulos referenciados |
+
+Emenda aprovada pelo usuário durante o Execute (2026-11-27), a partir da revisão de segurança:
+
+| # | Requisitos | Mudança |
+| --- | --- | --- |
+| E8 | SRC-09 (novo) | Caminho de Source Code com segmento `.` ou `..` é recusado sem chamada, como INDETERMINADO ([S7](../../../docs/seguranca/2026-11-27-revisao-core.md)) |

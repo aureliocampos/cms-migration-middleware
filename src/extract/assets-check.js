@@ -4,8 +4,25 @@ import { join } from 'node:path';
 import { sanitizeFileName, writeJsonAtomic } from '../core/files.js';
 import { HubSpotError, NetworkError } from '../core/hubspot-client.js';
 
+export class InvalidSourcePathError extends Error {
+  constructor(caminho) {
+    super(`Caminho inválido: ${JSON.stringify(caminho)} (segmentos "." e ".." não são aceitos)`);
+    this.name = 'InvalidSourcePathError';
+  }
+}
+
 export function encodeSourcePath(caminho) {
-  return String(caminho).replace(/^\/+/, '').split('/').map(encodeURIComponent).join('/');
+  const segmentos = String(caminho).replace(/^\/+/, '').split('/');
+  // Segurança (S7): o encodeURIComponent não codifica "." e o new URL resolve ".." como
+  // diretório, então "../../x" consultaria outro endpoint em vez do arquivo pedido.
+  if (segmentos.some((segmento) => segmento === '.' || segmento === '..')) throw new InvalidSourcePathError(caminho);
+  return segmentos.map(encodeURIComponent).join('/');
+}
+
+export function buildMetadataPath(metadataPath, caminho, environment) {
+  return metadataPath
+    .replace('{environment}', encodeURIComponent(environment))
+    .replace('{path}', encodeSourcePath(caminho));
 }
 
 export function createAssetsChecker({ client, metadataPath }) {
@@ -13,9 +30,13 @@ export function createAssetsChecker({ client, metadataPath }) {
   const cache = new Map();
 
   async function consultar(caminho, environment) {
-    const path = metadataPath
-      .replace('{environment}', encodeURIComponent(environment))
-      .replace('{path}', encodeSourcePath(caminho));
+    let path;
+    try {
+      path = buildMetadataPath(metadataPath, caminho, environment);
+    } catch (erro) {
+      if (!(erro instanceof InvalidSourcePathError)) throw erro;
+      return { caminho, environment, status: null, existe: null, resposta: null, mensagem: erro.message };
+    }
     try {
       const resposta = await client.get(path);
       return { caminho, environment, status: resposta.status, existe: true, resposta: resposta.body };

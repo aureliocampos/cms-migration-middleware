@@ -77,6 +77,25 @@ test('SRC-04: erro de rede ou timeout devolve existe null e status null', async 
   assert.equal(resultado.mensagem, falha.message);
 });
 
+test('SRC-09 (S7): segmento . ou .. vira INDETERMINADO sem chamar a API', async () => {
+  for (const caminho of ['../../oauth/v1/x', 'Cortex/./templates/home.html', 'Cortex/templates/..', '/..']) {
+    const client = clienteFalso({ name: 'nao-deveria-chegar' });
+    const resultado = await createAssetsChecker({ client, metadataPath: METADATA }).check(caminho, 'published');
+    assert.deepEqual(client.chamadas, [], caminho);
+    assert.equal(resultado.caminho, caminho);
+    assert.equal(resultado.status, null);
+    assert.equal(resultado.existe, null);
+    assert.equal(resultado.resposta, null);
+    assert.match(resultado.mensagem, /^Caminho inválido/);
+  }
+});
+
+test('SRC-09 (S7): pontos dentro do nome continuam válidos', async () => {
+  const client = clienteFalso({ name: 'x' });
+  await createAssetsChecker({ client, metadataPath: METADATA }).check('Cortex/.config/..parcial.html', 'published');
+  assert.deepEqual(client.chamadas, ['/cms/source-code/2026-09/published/metadata/Cortex/.config/..parcial.html']);
+});
+
 test('SRC-07: o mesmo ambiente e caminho geram 1 chamada só, inclusive em chamadas simultâneas', async () => {
   const client = clienteFalso({ name: 'home.html' });
   const checker = createAssetsChecker({ client, metadataPath: METADATA });

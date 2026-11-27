@@ -102,6 +102,13 @@ test('TOK-02 (E5): um 404 na sondagem da Source Code API conta como OK', async (
   assert.equal(codigo, 0);
 });
 
+test('TOK-02: um 404 na sondagem de um tipo de página é falha (só a Source Code aceita 404)', async () => {
+  const falha = erroHubSpot(404, { message: 'not found' });
+  const { codigo, saida } = await executar(clienteFalso({ rotas: { [LISTA_SITE]: falha } }));
+  assert.equal(linhaDe(saida, '  site-page:'), `  site-page: FALHOU (404): ${falha.message}`);
+  assert.equal(codigo, 1);
+});
+
 test('TOK-03 e TOK-05: se o inspectToken falha, imprime status e mensagem, segue com as sondagens e o código depende só delas', async () => {
   const falha = erroHubSpot(400, { message: 'token de outro tipo' });
   const client = clienteFalso({ inspect: falha });

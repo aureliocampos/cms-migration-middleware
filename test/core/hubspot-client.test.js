@@ -163,6 +163,12 @@ test('HSC-08: Retry-After acima de 60 s é ignorado e o backoff é usado', async
   assert.deepEqual(clock.sleeps, [1000]);
 });
 
+test('HSC-08: Retry-After de exatamente 60 s ainda é respeitado', async () => {
+  const { client, clock } = montar([r429({ 'retry-after': '60' }), ok()]);
+  await client.get('/x');
+  assert.deepEqual(clock.sleeps, [60000]);
+});
+
 test('HSC-08: Retry-After que não pode ser interpretado é ignorado e o backoff é usado', async () => {
   const { client, clock } = montar([r429({ 'retry-after': 'logo' }), ok()]);
   await client.get('/x');

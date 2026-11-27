@@ -63,10 +63,10 @@ As decisões de nível de projeto estão detalhadas nos ADRs em [docs/adr/](../d
 ## Handoff
 
 - **Feature**: `.specs/features/fase-0-validacao-api`
-- **Phase / Task**: Execute — fim do Lote 1 (T1 a T5 concluídas + revisão de segurança)
-- **Completed**: T1, T2, T3, T4, T5
+- **Phase / Task**: Execute — fim do Lote 2 (T6 a T10 concluídas)
+- **Completed**: T1 a T10, correções de segurança S1, S2, S3 e S4
 - **In-progress** (file:line): nenhum
-- **Next step**: aplicar as correções S1, S2 e S4 da revisão (se aprovadas) e começar o Lote 2 pelo T6. O S3 entra no T8
-- **Blockers**: aprovação das correções de segurança
+- **Next step**: Lote 3, começando pelo T11 (`scripts/fase0/check-token.js`). Os comandos imprimem só status, mensagem e escopos, nunca o `body` inteiro (S5). O T14 inclui `chmod 600 .env` no README (S6). Depois do T14, rodar o Verifier
+- **Blockers**: decisão sobre o S7 (segmentos `.`/`..` no caminho da Source Code API)
 - **Uncommitted files**: nenhum
-- **Branch**: fase-0/validacao-api (commits só locais, sem push)
+- **Branch**: fase-0/validacao-api (push do Lote 1 feito pelo usuário; Lote 2 ainda local)

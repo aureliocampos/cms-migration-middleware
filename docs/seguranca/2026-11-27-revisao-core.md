@@ -15,7 +15,8 @@ O achado mais relevante (**S1**) é de defesa em profundidade. O cliente não fi
 | --- | --- | --- | --- |
 | S1 | Média | O cliente aceita `path` absoluto e envia o token para outro host | Corrigido (`9373b7f`) |
 | S2 | Baixa | O `fetch` segue redirecionamentos por padrão | Corrigido (`69086d8`) |
-| S3 | Baixa | IDs vindos da API viram caminho de URL e nome de arquivo sem validação | A tratar no T8 |
+| S3 | Baixa | IDs vindos da API viram caminho de URL e nome de arquivo sem validação | Corrigido (`6ffc605`) |
+| S7 | Informativo | Segmentos `.` e `..` no caminho da Source Code API mudam o endpoint consultado | A decidir |
 | S4 | Baixa | O `.gitignore` não cobre variantes do `.env` (`.env.local`, `.env.production`) | Corrigido (`cd93756`) |
 | S5 | Informativo | `HubSpotError.body` guarda o corpo bruto | Orientação para os comandos |
 | S6 | Informativo | Permissões do arquivo `.env` | Orientação para o README |
@@ -62,6 +63,13 @@ O achado mais relevante (**S1**) é de defesa em profundidade. O cliente não fi
 ### S6: permissões do arquivo `.env`
 
 - Recomendar no README (T14) `chmod 600 .env`, para que outros usuários da máquina não leiam o token.
+
+### S7: segmentos `.` e `..` no caminho da Source Code API
+
+- **Local:** `src/extract/assets-check.js` (`encodeSourcePath`), achado durante o T9.
+- O `encodeURIComponent` não codifica `.`, e o `new URL` resolve `..` como segmento de diretório. Um caminho como `../../oauth/v1/x` consultaria outro endpoint, e não o arquivo pedido.
+- **Exposição:** baixa. O caminho é digitado pelo operador, o S1 mantém a chamada no `api.hubapi.com` e a política continua sendo só GET. O efeito prático é um resultado enganoso, não vazamento.
+- **Correção possível:** rejeitar caminhos com segmento `.` ou `..`, com resultado INDETERMINADO e mensagem clara. Fica fora da spec atual e depende de aprovação.
 
 ---
 

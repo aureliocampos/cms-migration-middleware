@@ -9,7 +9,7 @@ Implemente estas tarefas com a skill `tlc-spec-driven`: **ative-a pelo nome e si
 ---
 
 **Spec:** [spec.md](spec.md) · **Design:** [design.md](design.md)
-**Status:** Em execução (aprovado na Parada 3, em 2026-11-27). Lote 1 (T1 a T5) concluído
+**Status:** Em execução (aprovado na Parada 3, em 2026-11-27). Lotes 1 e 2 (T1 a T10) concluídos
 
 ---
 
@@ -197,6 +197,8 @@ T11 → T12 → T13 → T14
 
 ### T6: Registro de tipos de conteúdo e adaptador `cms-page`
 
+**Status:** ✅ Concluída (`1e21280`).
+
 **O quê:** `loadContentTypes({ configPath, adaptersDir })`, `getContentType(tipos, id)`, a classe `UnknownContentTypeError` e `src/extract/adapters/cms-page.js` (`createAdapter(entrada)`).
 **Onde:** `src/extract/content-types.js`, `src/extract/adapters/cms-page.js`, `test/extract/content-types.test.js`
 **Depende de:** T1
@@ -220,6 +222,8 @@ T11 → T12 → T13 → T14
 
 ### T7: Bootstrap dos comandos
 
+**Status:** ✅ Concluída (`1fd46a1`).
+
 **O quê:** `createContext({ root })` (configuração, logger, cliente, tipos e `dataDir`) e `runCommand(run, { argv, root })`, que trata `ConfigError` e define o código de saída.
 **Onde:** `src/core/bootstrap.js`, `test/core/bootstrap.test.js`
 **Depende de:** T3, T5, T6
@@ -239,6 +243,8 @@ T11 → T12 → T13 → T14
 ---
 
 ### T8: Amostras e busca de página por ID
+
+**Status:** ✅ Concluída (`6ffc605`). Inclui a correção S3.
 
 **O quê:** `fetchSamples`, `fetchPageById`, `PageNotFoundError` e `formatSavedLine`.
 **Onde:** `src/extract/pages.js`, `test/extract/pages.test.js`
@@ -264,6 +270,8 @@ T11 → T12 → T13 → T14
 
 ### T9: Checagem de existência na Source Code API
 
+**Status:** ✅ Concluída (`095f072`).
+
 **O quê:** `createAssetsChecker({ client, metadataPath })` com `check(caminho, env)`, `encodeSourcePath(caminho)` e cache em memória.
 **Onde:** `src/extract/assets-check.js`, `test/extract/assets-check.test.js`
 **Depende de:** T4, T5
@@ -285,6 +293,8 @@ T11 → T12 → T13 → T14
 ---
 
 ### T10: Gerador do relatório de campos
+
+**Status:** ✅ Concluída (`b377e5c`). Lacunas de precisão da spec resolvidas por interpretação: `module_id` numérico entra no REL-14 convertido em texto; a tabela de módulos é agrupada por chave; o corte de 200 caminhos mantém os primeiros em ordem alfabética; arquivo com nome fora do padrão também vai para "Arquivos ignorados".
 
 **O quê:** `collectSources(rawDir)` e `buildFieldReport(fontes)`, com as 7 seções, a subseção de módulos, o mascaramento, os limites e a ordenação estável.
 **Onde:** `src/report/field-report.js`, `test/report/field-report.test.js`, `test/fixtures/raw/**`

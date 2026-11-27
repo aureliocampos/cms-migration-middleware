@@ -1,0 +1,18 @@
+{
+  "types": [
+    {
+      "id": "site-page",
+      "label": "Site page",
+      "adapter": "cms-page",
+      "enabled": true,
+      "basePath": "/cms/pages/2026-09/site-pages"
+    },
+    {
+      "id": "landing-page",
+      "label": "Landing page",
+      "adapter": "cms-page",
+      "enabled": true,
+      "basePath": "/cms/pages/2026-09/landing-pages"
+    }
+  ]
+}

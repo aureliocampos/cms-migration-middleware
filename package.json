@@ -1,0 +1,18 @@
+{
+  "name": "cms-migration-middleware",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Inventário, extração e migração das páginas do HubSpot CMS da Cortex para um tema único",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test",
+    "fase0:check-token": "node scripts/fase0/check-token.js",
+    "fase0:amostras": "node scripts/fase0/amostras.js",
+    "fase0:pagina": "node scripts/fase0/pagina.js",
+    "fase0:source-code": "node scripts/fase0/source-code.js",
+    "fase0:relatorio": "node scripts/fase0/relatorio.js"
+  }
+}

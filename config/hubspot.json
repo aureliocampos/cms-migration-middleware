@@ -1,0 +1,15 @@
+{
+  "baseUrl": "https://api.hubapi.com",
+  "sourceCode": {
+    "metadataPath": "/cms/source-code/2026-09/{environment}/metadata/{path}",
+    "environments": ["published", "draft"],
+    "probePath": "@hubspot"
+  },
+  "client": {
+    "minIntervalMs": 300,
+    "maxAttempts": 5,
+    "maxBackoffMs": 30000,
+    "maxRetryAfterMs": 60000,
+    "timeoutMs": 30000
+  }
+}

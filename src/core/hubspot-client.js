@@ -11,6 +11,13 @@ export class MethodNotAllowedError extends Error {
   }
 }
 
+export class OriginNotAllowedError extends Error {
+  constructor(path, origem) {
+    super(`Destino não permitido (${path}): o cliente só chama ${origem}`);
+    this.name = 'OriginNotAllowedError';
+  }
+}
+
 export class HubSpotError extends Error {
   constructor(message, { status, category, correlationId, body, path }) {
     super(message);
@@ -128,11 +135,21 @@ export function createHubSpotClient({
     return { status: resposta.status, headers: resposta.headers, body };
   }
 
-  async function executar(method, path, { query, body } = {}) {
+  // Segurança (S1): o token só pode ir para a origem configurada. Um path absoluto ou
+  // iniciado por // (ou \, que o WHATWG URL trata como /) trocaria o host no new URL
+  // e enviaria o header Authorization para outro servidor.
+  const origem = new URL(baseUrl).origin;
+  function montarUrl(path, query) {
+    if (typeof path !== 'string' || !path.startsWith('/')) throw new OriginNotAllowedError(path, origem);
     const url = new URL(path, baseUrl);
+    if (url.origin !== origem) throw new OriginNotAllowedError(path, origem);
     for (const [chave, valor] of Object.entries(query ?? {})) {
       if (valor !== undefined) url.searchParams.set(chave, String(valor));
     }
+    return url;
+  }
+
+  async function executar(method, url, { body } = {}) {
     const rotulo = url.pathname + url.search;
 
     for (let tentativa = 1; ; tentativa++) {
@@ -164,14 +181,16 @@ export function createHubSpotClient({
     }
   }
 
-  function request(method, path, opcoes) {
+  function request(method, path, opcoes = {}) {
     const metodo = String(method).toUpperCase();
+    let url;
     try {
       verificarPolitica(metodo, path);
+      url = montarUrl(path, opcoes.query);
     } catch (erro) {
       return Promise.reject(erro);
     }
-    const tarefa = fila.then(() => executar(metodo, path, opcoes));
+    const tarefa = fila.then(() => executar(metodo, url, opcoes));
     fila = tarefa.catch(() => {});
     return tarefa;
   }

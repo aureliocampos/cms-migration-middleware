@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { createLogger } from '../../src/core/logger.js';
 import {
   createHubSpotClient, TOKEN_INFO_PATH,
-  MethodNotAllowedError, HubSpotError, RateLimitError, NetworkError,
+  MethodNotAllowedError, OriginNotAllowedError, HubSpotError, RateLimitError, NetworkError,
 } from '../../src/core/hubspot-client.js';
 import { createFakeClock, createFakeFetch, fakeResponse, fakeStream } from '../helpers/fake-fetch.js';
 
@@ -34,6 +34,16 @@ test('HSC-01: PUT, PATCH e DELETE são recusados sem chamar o fetch, em qualquer
   for (const metodo of ['PUT', 'PATCH', 'DELETE', 'patch']) {
     await assert.rejects(client.request(metodo, TOKEN_INFO_PATH), MethodNotAllowedError);
     await assert.rejects(client.request(metodo, '/cms/pages/2026-09/site-pages/1'), MethodNotAllowedError);
+  }
+  assert.equal(calls.length, 0);
+});
+
+// Revisão de segurança S1 (docs/seguranca/2026-11-27-revisao-core.md)
+test('S1: path absoluto, com // ou \\ inicial, ou sem / inicial é recusado sem chamar o fetch', async () => {
+  const { client, calls } = montar([ok()]);
+  for (const path of ['https://evil.example/x', '//evil.example/x', '/\\evil.example/x', 'cms/pages']) {
+    await assert.rejects(client.get(path), (e) => e instanceof OriginNotAllowedError && e.message.includes('api.hubapi.com'),
+      `deveria recusar ${path}`);
   }
   assert.equal(calls.length, 0);
 });

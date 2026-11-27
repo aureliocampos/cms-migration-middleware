@@ -224,3 +224,29 @@ test('REL-11: duas execuções sobre os mesmos arquivos geram saída idêntica, 
   assert.equal(invertido, primeira);
   assert.ok(!/\d{4}-\d{2}-\d{2}/.test(primeira));
 });
+
+test('borda: página sem as três estruturas aparece como "nenhuma estrutura de conteúdo"', () => {
+  const md = buildFieldReport(soPaginas([fonteMemoria({ id: '1', name: 'x' }), fonteMemoria({ widgets: {} }, { id: '2' })]));
+  const porPagina = secao(md, '### Por página');
+  assert.match(porPagina, /Nenhuma estrutura de conteúdo em: `t 1`\.\n/);
+  assert.doesNotMatch(porPagina, /`t 2`/);
+});
+
+test('borda: arquivo de página cujo JSON não é um objeto vai para Arquivos ignorados, sem derrubar o relatório', async () => {
+  const { mkdtempSync, mkdirSync, writeFileSync, rmSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const { join } = await import('node:path');
+  const raw = mkdtempSync(join(tmpdir(), 'rel-null-'));
+  try {
+    mkdirSync(join(raw, 'paginas'));
+    writeFileSync(join(raw, 'paginas', 'site-page-1.json'), 'null\n');
+    writeFileSync(join(raw, 'paginas', 'site-page-2.json'), '{"id":"2","name":"ok"}\n');
+    writeFileSync(join(raw, 'paginas', 'site-page-lista.json'), '{"results":[null,{"id":"3"}]}\n');
+    const fontes = collectSources(raw);
+    assert.deepEqual(fontes.pages.map((p) => p.id), ['2', '3']);
+    assert.deepEqual(fontes.ignored, [{ file: 'paginas/site-page-1.json', motivo: 'conteúdo não é um objeto JSON' }]);
+    assert.doesNotThrow(() => buildFieldReport(fontes));
+  } finally {
+    rmSync(raw, { recursive: true, force: true });
+  }
+});

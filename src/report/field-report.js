@@ -40,6 +40,8 @@ function lerJson(caminho) {
   }
 }
 
+const objeto = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
+
 export function collectSources(rawDir) {
   const paginas = new Map();
   const checks = [];
@@ -66,10 +68,13 @@ export function collectSources(rawDir) {
       }
       const [, type, id] = partes;
       if (id === 'lista') {
-        const itens = Array.isArray(lido.dados?.results) ? lido.dados.results : [];
+        const itens = Array.isArray(lido.dados?.results) ? lido.dados.results.filter(objeto) : [];
         for (const item of itens) adicionar({ file, type, id: String(item.id), name: item.name, page: item, daLista: true });
+      } else if (!objeto(lido.dados)) {
+        // Uma resposta 200 com corpo vazio é gravada como null e derrubaria as seções do relatório.
+        ignored.push({ file, motivo: 'conteúdo não é um objeto JSON' });
       } else {
-        adicionar({ file, type, id, name: lido.dados?.name, page: lido.dados, daLista: false });
+        adicionar({ file, type, id, name: lido.dados.name, page: lido.dados, daLista: false });
       }
     }
   }
@@ -252,6 +257,10 @@ function secaoConteudo(pages) {
   const porPagina = pages.map((p) => [celula(p.type), celula(p.id), ...ESTRUTURAS.map((e) => estadoEstrutura(p.page[e]))]);
   const linhas = ['## Onde está o conteúdo', '', '### Por página', '',
     ...tabela(['Tipo', 'ID', ...ESTRUTURAS], porPagina, 'Nenhuma página.')];
+  const semEstrutura = pages.filter((p) => ESTRUTURAS.every((e) => p.page[e] === undefined));
+  if (semEstrutura.length) {
+    linhas.push('', `Nenhuma estrutura de conteúdo em: ${semEstrutura.map((p) => codigo(`${p.type} ${p.id}`)).join(', ')}.`);
+  }
 
   const modulos = new Map(CHAVES_MODULO.map((chave) => [chave, new Map()]));
   for (const nome of ESTRUTURAS) {

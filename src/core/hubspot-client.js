@@ -117,6 +117,9 @@ export function createHubSpotClient({
         method,
         headers,
         body: corpo === undefined ? undefined : JSON.stringify(corpo),
+        // Segurança (S2): a API do HubSpot não redireciona; seguir um redirect levaria
+        // a requisição (e possivelmente o token) a um destino não verificado.
+        redirect: 'error',
         signal: AbortSignal.timeout(timeoutMs),
       });
     } catch (erro) {

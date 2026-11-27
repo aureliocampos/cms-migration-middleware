@@ -48,6 +48,15 @@ test('S1: path absoluto, com // ou \\ inicial, ou sem / inicial é recusado sem 
   assert.equal(calls.length, 0);
 });
 
+test('S2: o fetch é chamado com redirect "error", e um redirecionamento vira NetworkError', async () => {
+  const { client, calls } = montar([(url, options) => {
+    if (options.redirect === 'error') throw new TypeError('fetch failed: unexpected redirect');
+    return fakeResponse(200, {});
+  }]);
+  await assert.rejects(client.get('/cms/x'), (e) => e instanceof NetworkError && e.kind === 'network');
+  assert.equal(calls[0].options.redirect, 'error');
+});
+
 // HSC-02
 test('HSC-02: GET envia Authorization Bearer, usa https://api.hubapi.com e monta a query', async () => {
   const { client, calls } = montar([ok({ results: [] })]);

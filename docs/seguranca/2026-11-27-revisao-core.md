@@ -13,10 +13,10 @@ O achado mais relevante (**S1**) é de defesa em profundidade. O cliente não fi
 
 | ID | Severidade | Achado | Status |
 | --- | --- | --- | --- |
-| S1 | Média | O cliente aceita `path` absoluto e envia o token para outro host | Aberto |
-| S2 | Baixa | O `fetch` segue redirecionamentos por padrão | Aberto |
+| S1 | Média | O cliente aceita `path` absoluto e envia o token para outro host | Corrigido (`9373b7f`) |
+| S2 | Baixa | O `fetch` segue redirecionamentos por padrão | Corrigido (`69086d8`) |
 | S3 | Baixa | IDs vindos da API viram caminho de URL e nome de arquivo sem validação | A tratar no T8 |
-| S4 | Baixa | O `.gitignore` não cobre variantes do `.env` (`.env.local`, `.env.production`) | Aberto |
+| S4 | Baixa | O `.gitignore` não cobre variantes do `.env` (`.env.local`, `.env.production`) | Corrigido (`cd93756`) |
 | S5 | Informativo | `HubSpotError.body` guarda o corpo bruto | Orientação para os comandos |
 | S6 | Informativo | Permissões do arquivo `.env` | Orientação para o README |
 

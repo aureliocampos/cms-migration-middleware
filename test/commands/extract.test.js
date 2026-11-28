@@ -354,3 +354,58 @@ test('OBS-01: com o cliente real, o token não aparece na saída, nos erros nem 
   assert.ok(saida.some((linha) => linha.includes('***')), saida.join('\n'));
   assert.equal(tudo.includes(TOKEN), false);
 });
+
+// DEP-11, DEP-09 e OBS-01 (E5 e E6): folhas de estilo no fluxo completo do extract.
+const estilosGravados = (store) => linhas(store, 'SELECT pagina_id, ordem, referencia, caminho, tema, existe, motivo FROM pagina_estilos ORDER BY pagina_id, ordem');
+
+test('DEP-11 e OBS-01: a mesma folha em duas páginas gera uma checagem; URL absoluta e caminho inválido não chamam a API', async () => {
+  const store = novoStore();
+  const listagem = [[
+    pagina(1, { attachedStylesheets: ['/cortex/css/main.css', 'https://cdn.test/x.css'] }),
+    pagina(2, { attachedStylesheets: [{ path: 'cortex/css/main.css' }, '../fora.css'] }),
+  ]];
+  const client = clienteFalso({ listagens: { [SITE]: listagem, [LANDING]: [[]] }, existentes: [TEMPLATE_OK, 'cortex/css/main.css'] });
+  const { codigo, saida } = await executar(client, { store });
+
+  assert.equal(codigo, 0);
+  assert.deepEqual(metadataChamadas(client), [TEMPLATE_OK, 'cortex/css/main.css']);
+  assert.ok(saida.includes('folhas de estilo checadas: 1 (1 existem, 0 não existem, 0 indeterminadas)'), saida.join('\n'));
+  assert.deepEqual(estilosGravados(store), [
+    { pagina_id: '1', ordem: 1, referencia: '"/cortex/css/main.css"', caminho: 'cortex/css/main.css', tema: 'cortex', existe: 'sim', motivo: null },
+    { pagina_id: '1', ordem: 2, referencia: '"https://cdn.test/x.css"', caminho: null, tema: null, existe: 'indeterminado', motivo: 'URL absoluta: origem não verificável' },
+    { pagina_id: '2', ordem: 1, referencia: '{"path":"cortex/css/main.css"}', caminho: 'cortex/css/main.css', tema: 'cortex', existe: 'sim', motivo: null },
+    { pagina_id: '2', ordem: 2, referencia: '"../fora.css"', caminho: null, tema: null, existe: 'indeterminado', motivo: 'caminho inválido' },
+  ]);
+});
+
+test('DEP-09 (E6): uma página só com uma folha legada fica com depende_de_legado = 1; a página sem folha, 0', async () => {
+  const store = novoStore();
+  const listagem = [[pagina(1, { attachedStylesheets: ['antigo/css/velho.css'] }), pagina(2)]];
+  const client = clienteFalso({ listagens: { [SITE]: listagem, [LANDING]: [[]] }, existentes: [TEMPLATE_OK, 'antigo/css/velho.css'] });
+  const { codigo, saida } = await executar(client, { store });
+
+  assert.equal(codigo, 0);
+  assert.deepEqual(linhas(store, 'SELECT id, depende_de_legado FROM paginas ORDER BY id'), [{ id: '1', depende_de_legado: 1 }, { id: '2', depende_de_legado: 0 }]);
+  assert.deepEqual(estilosGravados(store), [
+    { pagina_id: '1', ordem: 1, referencia: '"antigo/css/velho.css"', caminho: 'antigo/css/velho.css', tema: 'antigo', existe: 'sim', motivo: null },
+  ]);
+  assert.ok(saida.includes('páginas que dependem de legado: 1'), saida.join('\n'));
+});
+
+test('DEP-11 e OBS-01: folha inexistente dá nao; erro 5xx da Source Code dá indeterminado com a mensagem e sai com 1', async () => {
+  const store = novoStore();
+  const listagem = [[pagina(1, { attachedStylesheets: ['cortex/css/sumiu.css', 'cortex/css/instavel.css'] })]];
+  const client = clienteFalso({
+    listagens: { [SITE]: listagem, [LANDING]: [[]] }, existentes: [TEMPLATE_OK],
+    erros: { 'cortex/css/instavel.css': erroHubSpot(503, 'instavel') },
+  });
+  const { codigo, saida } = await executar(client, { store });
+
+  assert.equal(codigo, 1);
+  assert.ok(saida.includes('folhas de estilo checadas: 2 (0 existem, 1 não existem, 1 indeterminadas)'), saida.join('\n'));
+  assert.deepEqual(linhas(store, 'SELECT caminho, existe, motivo FROM pagina_estilos ORDER BY ordem'), [
+    { caminho: 'cortex/css/sumiu.css', existe: 'nao', motivo: null },
+    { caminho: 'cortex/css/instavel.css', existe: 'indeterminado', motivo: 'HubSpot respondeu 503 em instavel' },
+  ]);
+  assert.equal(linhas(store, 'SELECT depende_de_legado AS d FROM paginas')[0].d, 1);
+});

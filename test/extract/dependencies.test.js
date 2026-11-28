@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  temaDe, resolverReferencia, dependeDeLegado, normalizarCaminho, normalizarCaminhoModulo, caminhoSourceModulo,
+  temaDe, resolverReferencia, dependeDeLegado, normalizarCaminho, normalizarCaminhoModulo, caminhoSourceModulo, extrairEstilos,
 } from '../../src/extract/dependencies.js';
 import { openStore } from '../../src/store/inventory-store.js';
 
@@ -172,4 +172,53 @@ test('DEP-09 e E6: dependeDeLegado e recalcularLegado concordam nos casos com fo
     assert.equal(pura, esperado, `função pura: ${nome}`);
     assert.equal(legadoPeloStore(EM_ORDEM, modulos, estilos), esperado, `store: ${nome}`);
   }
+});
+
+// DEP-11 (E6) e E5: um resultado exato por formato de item de attachedStylesheets.
+const folhas = (...itens) => extrairEstilos({ attachedStylesheets: itens });
+const indeterminada = (ordem, item, motivo) => ({
+  ordem, referencia: JSON.stringify(item), caminho: null, tema: null, existe: 'indeterminado', motivo,
+});
+
+test('DEP-11: item string é o caminho do Design Manager, na forma canônica, com o tema e sem existe (vai para a checagem)', () => {
+  assert.deepEqual(folhas('/cortex/css/main.css', 'antigo/css/a.css'), [
+    { ordem: 1, referencia: '"/cortex/css/main.css"', caminho: 'cortex/css/main.css', tema: 'cortex' },
+    { ordem: 2, referencia: '"antigo/css/a.css"', caminho: 'antigo/css/a.css', tema: 'antigo' },
+  ]);
+});
+
+test('DEP-11: objeto com path, com url só do Design Manager ou com href dá o caminho, nessa ordem de preferência', () => {
+  const comPath = { path: '/cortex/css/a.css', id: 9 };
+  const comUrl = { url: 'cortex/css/b.css' };
+  const comHref = { href: 'velho/css/c.css' };
+  const comTodos = { href: 'x/c.css', url: 'y/b.css', path: 'z/a.css' };
+  const pathVazio = { path: '', url: 'y/b.css' };
+  assert.deepEqual(folhas(comPath, comUrl, comHref, comTodos, pathVazio), [
+    { ordem: 1, referencia: JSON.stringify(comPath), caminho: 'cortex/css/a.css', tema: 'cortex' },
+    { ordem: 2, referencia: JSON.stringify(comUrl), caminho: 'cortex/css/b.css', tema: 'cortex' },
+    { ordem: 3, referencia: JSON.stringify(comHref), caminho: 'velho/css/c.css', tema: 'velho' },
+    { ordem: 4, referencia: JSON.stringify(comTodos), caminho: 'z/a.css', tema: 'z' },
+    { ordem: 5, referencia: JSON.stringify(pathVazio), caminho: 'y/b.css', tema: 'y' },
+  ]);
+});
+
+test('DEP-11: URL absoluta (http, https, //cdn, também num objeto) dá indeterminado, sem caminho para a API', () => {
+  const itens = ['http://cdn.test/a.css', 'https://cdn.test/b.css', '//cdn.test/c.css', 'HTTPS://cdn.test/d.css', { url: 'https://cdn.test/e.css' }];
+  assert.deepEqual(folhas(...itens), itens.map((item, i) => indeterminada(i + 1, item, 'URL absoluta: origem não verificável')));
+});
+
+test('DEP-11: objeto sem caminho e outros formatos dão indeterminado, folha de estilo sem caminho', () => {
+  const itens = [{ id: 5, name: 'x' }, { path: '' }, { path: 7 }, '', '/', 42, null, ['a.css']];
+  assert.deepEqual(folhas(...itens), itens.map((item, i) => indeterminada(i + 1, item, 'folha de estilo sem caminho')));
+});
+
+test('DEP-11 e E5: caminho com segmento . ou .. dá indeterminado, caminho inválido, sem chamar a API', () => {
+  const itens = ['../outro/css/a.css', 'cortex/../segredo.css', './cortex/a.css', { path: 'cortex/./a.css' }];
+  assert.deepEqual(folhas(...itens), itens.map((item, i) => indeterminada(i + 1, item, 'caminho inválido')));
+});
+
+test('DEP-11: attachedStylesheets ausente, null ou vazio não dá nenhuma folha', () => {
+  assert.deepEqual(extrairEstilos({}), []);
+  assert.deepEqual(extrairEstilos({ attachedStylesheets: null }), []);
+  assert.deepEqual(extrairEstilos({ attachedStylesheets: [] }), []);
 });

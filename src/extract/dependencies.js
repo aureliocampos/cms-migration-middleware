@@ -10,6 +10,8 @@ export const MOTIVOS = Object.freeze({
   RELATIVO_INVALIDO: 'caminho relativo inválido',
   CAMINHO_INVALIDO: 'caminho inválido',
   SEM_LISTAGEM: 'listagem de módulos indisponível',
+  URL_ABSOLUTA: 'URL absoluta: origem não verificável',
+  SEM_CAMINHO: 'folha de estilo sem caminho',
 });
 
 const SUFIXO_MODULO = '.module';
@@ -72,6 +74,38 @@ export function resolverReferencia(bloco, templatePath, mapaModulos) {
   const caminho = normalizarCaminhoModulo(mapaModulos.get(moduleId));
   if (!valido(caminho)) return { ...porId, caminhoResolvido: null, existe: 'nao_encontrado', motivo: MOTIVOS.FORA_DA_LISTAGEM };
   return { ...porId, caminhoResolvido: caminho };
+}
+
+// DEP-11 (E6): http://, https:// e // apontam para fora do Design Manager (o esquema não diferencia caixa).
+const URL_ABSOLUTA = /^(?:https?:)?\/\//i;
+const CAMPOS_DO_CAMINHO = ['path', 'url', 'href'];
+
+// O texto do caminho de um item de attachedStylesheets: a própria string, ou o primeiro texto não vazio
+// em path, url ou href, nessa ordem. Qualquer outro formato dá null.
+function textoDaFolha(item) {
+  if (typeof item === 'string') return item === '' ? null : item;
+  if (typeof item !== 'object' || item === null || Array.isArray(item)) return null;
+  const campo = CAMPOS_DO_CAMINHO.find((chave) => typeof item[chave] === 'string' && item[chave] !== '');
+  return campo === undefined ? null : item[campo];
+}
+
+// DEP-11 e E5. Uma entrada por item de attachedStylesheets, na ordem do array (ordem a partir de 1).
+// Sem existe, a folha ainda precisa da checagem na Source Code (caminho canônico, sem a "/" inicial);
+// com existe, ela já está decidida e não chama a API. caminho e tema só existem para um caminho válido
+// do Design Manager.
+export function extrairEstilos(pagina) {
+  const itens = Array.isArray(pagina?.attachedStylesheets) ? pagina.attachedStylesheets : [];
+  return itens.map((item, i) => {
+    const base = { ordem: i + 1, referencia: JSON.stringify(item) };
+    const decidida = (motivo) => ({ ...base, caminho: null, tema: null, existe: 'indeterminado', motivo });
+    const bruto = textoDaFolha(item);
+    if (bruto === null) return decidida(MOTIVOS.SEM_CAMINHO);
+    if (URL_ABSOLUTA.test(bruto)) return decidida(MOTIVOS.URL_ABSOLUTA);
+    const caminho = normalizarCaminho(bruto);
+    if (caminho === null) return decidida(MOTIVOS.SEM_CAMINHO);
+    if (!valido(caminho)) return decidida(MOTIVOS.CAMINHO_INVALIDO);
+    return { ...base, caminho, tema: temaDe(caminho) };
+  });
 }
 
 // DEP-09 com a E2 e a E6: false só se o template está em temaNovo com existe = sim e todo módulo e toda

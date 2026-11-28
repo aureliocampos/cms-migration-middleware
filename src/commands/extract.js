@@ -1,4 +1,4 @@
-// Comando extract: a única etapa que usa a rede (INV-01 a INV-08, DEP-01 a DEP-10, OBS-01).
+// Comando extract: a única etapa que usa a rede (INV-01 a INV-08, DEP-01 a DEP-11, OBS-01).
 // Ordem: índices de módulos e templates → listagem das páginas (JSON bruto e linha no banco) →
 // checagens únicas na Source Code → dependências → ausentes → legado → resumo.
 import { createHash } from 'node:crypto';
@@ -9,7 +9,7 @@ import { HubSpotError, NetworkError } from '../core/hubspot-client.js';
 import { createAssetsChecker } from '../extract/assets-check.js';
 import { parseContent } from '../extract/content-parser.js';
 import {
-  caminhoSourceModulo, normalizarCaminho, normalizarCaminhoModulo, resolverReferencia, temaDe,
+  caminhoSourceModulo, extrairEstilos, normalizarCaminho, normalizarCaminhoModulo, resolverReferencia, temaDe,
 } from '../extract/dependencies.js';
 import { listModules } from '../extract/modules-index.js';
 import { ListagemError, listAllPages } from '../extract/pages.js';
@@ -119,7 +119,7 @@ async function listarTipo({ tipo, ctx, store, execucaoId, mapa, vistas }) {
       contagem.listadas++;
       contagem[resultado]++;
       const refs = parseContent(pagina).map((bloco) => resolverReferencia(bloco, templatePath, mapa)).filter(Boolean);
-      vistas.push({ tipo: tipo.id, id, templatePath, refs });
+      vistas.push({ tipo: tipo.id, id, templatePath, refs, estilos: extrairEstilos(pagina) });
     }
   } catch (erro) {
     if (!(erro instanceof ListagemError)) throw erro;
@@ -129,22 +129,23 @@ async function listarTipo({ tipo, ctx, store, execucaoId, mapa, vistas }) {
   return contagem;
 }
 
-// DEP-02 e DEP-07: uma consulta por caminho único, gravada antes das referências que dependem dela.
+// DEP-02, DEP-07 e DEP-11: uma consulta por caminho único, gravada antes das referências que dependem dela.
+// As folhas de estilo (tipoAtivo null) não têm tabela própria: o resultado vai para pagina_estilos.
 async function checar({ checker, ambiente, store, tipoAtivo, caminhos, paraSourceCode }) {
-  const existePorCaminho = new Map();
+  const resultadoPorCaminho = new Map();
   const contagem = { sim: 0, nao: 0, indeterminado: 0 };
   for (const caminho of [...caminhos].sort()) {
     const { existe: bruto, status, mensagem } = await checker.check(paraSourceCode(caminho), ambiente);
     const existe = EXISTE.get(bruto);
-    store.gravarChecagem(tipoAtivo, caminho, { existe, status, mensagem: mensagem ?? null, tema: temaDe(caminho) });
-    existePorCaminho.set(caminho, existe);
+    if (tipoAtivo !== null) store.gravarChecagem(tipoAtivo, caminho, { existe, status, mensagem: mensagem ?? null, tema: temaDe(caminho) });
+    resultadoPorCaminho.set(caminho, { existe, mensagem: mensagem ?? null });
     contagem[existe]++;
   }
-  return { existePorCaminho, contagem };
+  return { resultadoPorCaminho, contagem };
 }
 
-const linhaChecagem = (rotulo, { sim, nao, indeterminado }) =>
-  `${rotulo} checados: ${sim + nao + indeterminado} (${sim} existem, ${nao} não existem, ${indeterminado} indeterminados)`;
+const linhaChecagem = (rotulo, { sim, nao, indeterminado }, { checados = 'checados', indeterminados = 'indeterminados' } = {}) =>
+  `${rotulo} ${checados}: ${sim + nao + indeterminado} (${sim} existem, ${nao} não existem, ${indeterminado} ${indeterminados})`;
 
 function linhaTipo(tipo, { listadas, nova, alterada, inalterada, ignoradas, completa }, ausentes) {
   const fimAusentes = completa ? `${ausentes} ausentes` : 'ausentes não marcados (listagem incompleta)';
@@ -177,12 +178,23 @@ async function extrair(ctx, store) {
     checker, ambiente, store, tipoAtivo: 'modulo', paraSourceCode: caminhoSourceModulo,
     caminhos: new Set(pendentes.map((ref) => ref.caminhoResolvido)),
   });
+  // DEP-11: as folhas já decididas (URL absoluta, sem caminho, caminho inválido) não chamam a API.
+  const estilos = await checar({
+    checker, ambiente, store, tipoAtivo: null, paraSourceCode: (caminho) => caminho,
+    caminhos: new Set(vistas.flatMap((pagina) => pagina.estilos).filter((folha) => folha.existe === undefined).map((folha) => folha.caminho)),
+  });
 
   store.transacao(() => {
-    for (const { tipo, id, refs } of vistas) {
+    for (const { tipo, id, refs, estilos: folhas } of vistas) {
       store.substituirDependencias(tipo, id, refs.map((ref) => (ref.existe === undefined
-        ? { ...ref, existe: modulos.existePorCaminho.get(ref.caminhoResolvido), motivo: null }
+        ? { ...ref, existe: modulos.resultadoPorCaminho.get(ref.caminhoResolvido).existe, motivo: null }
         : ref)));
+      // Como na DEP-02, um indeterminado da Source Code guarda a mensagem (no motivo).
+      store.substituirEstilos(tipo, id, folhas.map((folha) => {
+        if (folha.existe !== undefined) return folha;
+        const { existe, mensagem } = estilos.resultadoPorCaminho.get(folha.caminho);
+        return { ...folha, existe, motivo: existe === 'indeterminado' ? mensagem : null };
+      }));
     }
   });
 
@@ -192,10 +204,11 @@ async function extrair(ctx, store) {
   for (const { tipo, contagem, ausentes } of porTipo) out(linhaTipo(tipo, contagem, ausentes));
   out(linhaChecagem('templates', templates.contagem));
   out(linhaChecagem('módulos', modulos.contagem));
+  out(linhaChecagem('folhas de estilo', estilos.contagem, { checados: 'checadas', indeterminados: 'indeterminadas' }));
   out(`páginas que dependem de legado: ${dependentes}`);
 
   const incompletos = porTipo.filter((item) => !item.contagem.completa).map((item) => item.tipo);
-  const indeterminados = templates.contagem.indeterminado + modulos.contagem.indeterminado;
+  const indeterminados = templates.contagem.indeterminado + modulos.contagem.indeterminado + estilos.contagem.indeterminado;
   const codigo = incompletos.length || mapa === null || indeterminados ? 1 : 0;
   store.finalizarExecucao(execucaoId, JSON.stringify({
     codigo, tiposIncompletos: incompletos, listagemModulos: mapa !== null, listagemTemplates: templatesOk,

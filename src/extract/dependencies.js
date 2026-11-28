@@ -78,6 +78,8 @@ export function resolverReferencia(bloco, templatePath, mapaModulos) {
 
 // DEP-11 (E6): http://, https:// e // apontam para fora do Design Manager (o esquema não diferencia caixa).
 const URL_ABSOLUTA = /^(?:https?:)?\/\//i;
+// Qualquer outro esquema (ftp:, data:, file:, javascript:…) não é caminho do Design Manager (DEP-11: outro formato).
+const OUTRO_ESQUEMA = /^[a-z][a-z0-9+.-]*:/i;
 const CAMPOS_DO_CAMINHO = ['path', 'url', 'href'];
 
 // O texto do caminho de um item de attachedStylesheets: a própria string, ou o primeiro texto não vazio
@@ -101,6 +103,7 @@ export function extrairEstilos(pagina) {
     const bruto = textoDaFolha(item);
     if (bruto === null) return decidida(MOTIVOS.SEM_CAMINHO);
     if (URL_ABSOLUTA.test(bruto)) return decidida(MOTIVOS.URL_ABSOLUTA);
+    if (OUTRO_ESQUEMA.test(bruto)) return decidida(MOTIVOS.SEM_CAMINHO);
     const caminho = normalizarCaminho(bruto);
     if (caminho === null) return decidida(MOTIVOS.SEM_CAMINHO);
     if (!valido(caminho)) return decidida(MOTIVOS.CAMINHO_INVALIDO);

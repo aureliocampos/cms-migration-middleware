@@ -212,6 +212,11 @@ test('DEP-11: objeto sem caminho e outros formatos dão indeterminado, folha de 
   assert.deepEqual(folhas(...itens), itens.map((item, i) => indeterminada(i + 1, item, 'folha de estilo sem caminho')));
 });
 
+test('DEP-11: caminho com outro esquema (ftp:, data:, file:, javascript:) dá indeterminado, folha de estilo sem caminho', () => {
+  const itens = ['ftp://x.test/a.css', 'data:text/css,body{}', 'file:///etc/a.css', { href: 'javascript:alert(1)' }];
+  assert.deepEqual(folhas(...itens), itens.map((item, i) => indeterminada(i + 1, item, 'folha de estilo sem caminho')));
+});
+
 test('DEP-11 e E5: caminho com segmento . ou .. dá indeterminado, caminho inválido, sem chamar a API', () => {
   const itens = ['../outro/css/a.css', 'cortex/../segredo.css', './cortex/a.css', { path: 'cortex/./a.css' }];
   assert.deepEqual(folhas(...itens), itens.map((item, i) => indeterminada(i + 1, item, 'caminho inválido')));

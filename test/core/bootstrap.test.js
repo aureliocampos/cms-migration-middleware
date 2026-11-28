@@ -72,3 +72,34 @@ test('com token, o run recebe argv e um ctx completo, e o código devolvido vira
   assert.equal(String(url), 'https://api.hubapi.com/cms/pages/2026-09/site-pages');
   assert.equal(opcoes.headers.Authorization, `Bearer ${TOKEN}`);
 });
+
+// Fase 1 (CLI-02): transform e report usam requireToken false e não cobram o token.
+test('CLI-02: com requireToken false e sem .env, o run roda, o ctx traz a migracao e não tem cliente', async (t) => {
+  copyFileSync(join(CONFIG_REAL, 'migracao.json'), join(root, 'config', 'migracao.json'));
+  const fetch = t.mock.method(globalThis, 'fetch', async () => { throw new Error('rede não deveria ser chamada'); });
+  const stderr = t.mock.method(process.stderr, 'write', () => true);
+  let recebido;
+  const run = async (_argv, ctx) => { recebido = ctx; return 0; };
+
+  const codigo = await runCommand(run, { argv: [], root, requireToken: false });
+
+  assert.equal(codigo, 0);
+  assert.equal(recebido.config.token, undefined);
+  assert.equal(recebido.client, null);
+  assert.equal(recebido.migracao.temaNovo, 'cortex');
+  assert.deepEqual(recebido.migracao.temasNativos, ['@hubspot']);
+  assert.equal(stderr.mock.callCount(), 0);
+  assert.equal(fetch.mock.callCount(), 0);
+});
+
+test('A1: migracao.json inválido vira mensagem de ConfigError e código 1 quando o comando lê a migracao', async (t) => {
+  writeFileSync(join(root, 'config', 'migracao.json'), JSON.stringify({ temasNativos: ['@hubspot'] }));
+  const stderr = t.mock.method(process.stderr, 'write', () => true);
+  const run = t.mock.fn(async (_argv, ctx) => ctx.migracao.temaNovo.length);
+
+  const codigo = await runCommand(run, { argv: [], root, requireToken: false });
+
+  assert.equal(codigo, 1);
+  assert.equal(run.mock.callCount(), 1);
+  assert.deepEqual(stderr.mock.calls.map((c) => c.arguments[0]), ['config/migracao.json: "temaNovo" deve ser um texto não vazio.\n']);
+});

@@ -8,7 +8,7 @@
     "node": ">=24"
   },
   "scripts": {
-    "test": "node --test",
+    "test": "node --disable-warning=ExperimentalWarning --test",
     "fase0:check-token": "node scripts/fase0/check-token.js",
     "fase0:amostras": "node scripts/fase0/amostras.js",
     "fase0:pagina": "node scripts/fase0/pagina.js",

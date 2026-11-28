@@ -9,7 +9,7 @@ import { ESTADOS, assertTransicao } from './estados.js';
 const EM_MEMORIA = ':memory:';
 
 // Colunas de paginas que vêm do JSON da página no HubSpot. Os nomes created, updated, slug, url,
-// domain, state, currentlyPublished e publishDate seguem a API CMS Pages; os outros foram vistos na Fase 0.
+// Os nomes seguem o relatório de campos da Fase 0 (API 2026-09): published, não currentlyPublished.
 const CAMPOS_HUBSPOT = [
   ['nome', 'name'], ['slug', 'slug'], ['url', 'url'], ['dominio', 'domain'], ['idioma', 'language'],
   ['id_original', 'translatedFromId'], ['template_path', 'templatePath'], ['estado_hubspot', 'state'],
@@ -41,7 +41,7 @@ function colunasDaPagina(meta) {
   return [
     ...CAMPOS_HUBSPOT.map(([, campo]) => texto(meta[campo])),
     String(meta.tema), Number(meta.temaLegado === true),
-    flag(meta.currentlyPublished), Number(meta.archivedInDashboard === true), // INV-03
+    flag(meta.published), Number(meta.archivedInDashboard === true), // INV-03
   ];
 }
 

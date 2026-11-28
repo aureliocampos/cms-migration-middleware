@@ -31,17 +31,22 @@ export function verificarCobertura(pagina, blocos) {
 
   // Chaves de coleção (nome da seção, do widget, do contêiner e dos itens de <contêiner>.widgets) são
   // nomes dados pelo usuário: um widget chamado "type" não está "sob a chave type".
-  function percorrer(valor, caminho, { estrutura, profundidade, colecao }) {
-    if (typeof valor === 'string') return valor === '' ? null : caminho;
+  // E8: num widget com body e params, os params espelham o body (que é o campos do bloco). Uma string
+  // dos params com o mesmo valor no mesmo caminho relativo do body já está no MD; uma diferente, não.
+  function percorrer(valor, caminho, { estrutura, profundidade, colecao, espelho }) {
+    if (typeof valor === 'string') return valor === '' || valor === espelho ? null : caminho;
     const entradas = Array.isArray(valor) ? valor.map((item, i) => [i, item])
       : ehObjeto(valor) ? Object.entries(valor) : [];
     for (const [chave, filho] of entradas) {
       const caminhoFilho = caminho + segmento(chave);
       if (!colecao && CHAVES_PERMITIDAS.has(chave)) continue;
       if (ehCampos(filho, caminhoFilho) || (CHAVES_DE_CAMPOS.has(chave) && ehCampos(filho, caminho))) continue;
+      const espelhoFilho = espelho !== undefined ? (espelho === null || typeof espelho !== 'object' ? undefined : espelho[chave])
+        : chave === 'params' && !colecao && ehObjeto(valor.body) && ehCampos(valor.body, caminho) ? valor.body : undefined;
       const descoberta = percorrer(filho, caminhoFilho, {
         estrutura, profundidade: profundidade + 1,
         colecao: estrutura === 'widgetContainers' && profundidade === 1 && chave === 'widgets',
+        espelho: espelhoFilho,
       });
       if (descoberta !== null) return descoberta;
     }

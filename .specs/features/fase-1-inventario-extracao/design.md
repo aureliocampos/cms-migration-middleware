@@ -311,3 +311,32 @@ CREATE INDEX idx_paginas_template ON paginas(template_path);
 | Ordem dos `widgets` sem `order` | Nome da chave em ordem alfabética, depois dos que têm `order` | Determinística. Decisão minha, como prevê o contexto |
 | Checagem de módulo resolvido pelo mapa | Também passa pela Source Code API (DEP-07) | A mesma fonte de verdade de existência para todos os caminhos |
 | Recalcular dependências | Em toda execução do `extract`, para todas as páginas | É barato (sem rede além das checagens em cache) e reflete módulos e templates que mudaram desde a última execução |
+
+---
+
+## Adendo: emendas E4 a E6 (rodada 1 do Verifier, 2026-11-28)
+
+- **E4. Front matter esperado independente.** Um módulo novo, `src/transform/front-matter-esperado.js`, exporta `frontMatterEsperado({ paginaRaw, linha, store })`.
+  - Ele lê os campos da página do JSON bruto com o seu próprio mapeamento.
+  - Ele lê os campos derivados direto do SQLite (`paginas`, `templates`, `pagina_modulos` e `pagina_estilos`).
+  - Ele **não** importa nada de `to-markdown.js`.
+  - O `transform` passa esse resultado como `frontMatterEsperado` para a `verifyMarkdown`, no lugar de `montarFrontMatter`.
+- **E6. Folhas de estilo.**
+  - **Schema v2:** uma migração `user_version` 1 → 2 cria a tabela abaixo.
+
+    ```sql
+    CREATE TABLE pagina_estilos (
+      tipo TEXT NOT NULL, pagina_id TEXT NOT NULL, ordem INTEGER NOT NULL,
+      referencia TEXT NOT NULL, caminho TEXT, tema TEXT,
+      existe TEXT NOT NULL CHECK (existe IN ('sim','nao','indeterminado')), motivo TEXT,
+      PRIMARY KEY (tipo, pagina_id, ordem),
+      FOREIGN KEY (tipo, pagina_id) REFERENCES paginas (tipo, id)
+    );
+    ```
+
+    `referencia` é o item original em JSON.
+  - **Store:** ganha `substituirEstilos(tipo, id, estilos[])`. O `recalcularLegado` e o `dependeDeLegado`, que é puro e recebe `estilos: [{ tema, existe }]`, passam a considerar as folhas de estilo, e o teste de consistência entre os dois cobre os casos novos.
+  - **Extração:** `extrairEstilos(pagina) → [{ ordem, referencia, caminho | null, tema | null, existe?, motivo? }]` em `src/extract/dependencies.js`, com as regras da DEP-11.
+    - O `extract` checa cada caminho único com o mesmo `createAssetsChecker`, sem acrescentar nenhum sufixo.
+    - O resumo do `extract` ganha a linha `folhas de estilo checadas: N (…)`.
+  - **Saídas:** `folhas_estilo` no front matter, logo depois de `template_existe`; a coluna "folhas de estilo com problema" no CSV, que passa a ter 23 colunas; e `paginasEstilo` no `usoPorTema`, mostrado no painel.

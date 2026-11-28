@@ -1,7 +1,7 @@
 # Fase 1 — Inventário, extração e Markdown: especificação
 
 **Tamanho:** Complex. Introduz SQLite e estado retomável, mais duas APIs: a listagem paginada e a API legada de módulos. Também gera o MD que substitui a revisão humana do conteúdo.
-**Status:** Aprovada em 2026-11-28, com as emendas E1 a E3 do design aprovadas no mesmo dia · **Contexto:** [context.md](context.md) · **Diretrizes:** [docs/diretrizes-iniciais.md](../../../docs/diretrizes-iniciais.md) (revisadas em 2026-11-28) · **Revisão:** [revisao-diretrizes.md](revisao-diretrizes.md)
+**Status:** Aprovada em 2026-11-28, com as emendas E1 a E3 do design aprovadas no mesmo dia, e as emendas E4 a E6 da rodada 1 do Verifier aprovadas no mesmo dia (ver [Emendas da rodada 1 do Verifier](#emendas-da-rodada-1-do-verifier)) · **Contexto:** [context.md](context.md) · **Diretrizes:** [docs/diretrizes-iniciais.md](../../../docs/diretrizes-iniciais.md) (revisadas em 2026-11-28) · **Revisão:** [revisao-diretrizes.md](revisao-diretrizes.md)
 
 ## Problema
 
@@ -88,8 +88,13 @@ A Fase 0 confirmou como a API entrega essas informações. Falta percorrer todas
 6. **DEP-06:** WHEN a referência tem `path` e `module_id` THEN o sistema SHALL usar o `path` para resolver e SHALL gravar também o `module_id`.
 7. **DEP-07:** WHEN um caminho de módulo resolvido ainda não foi checado THEN o sistema SHALL consultar a Source Code API (`<caminho>.module`, ambiente `published`) uma única vez por execução e SHALL gravar o resultado `existe` com os mesmos valores da DEP-02.
 8. **DEP-08:** WHEN um `module_id` não está no mapa, ou um caminho relativo é inválido THEN o sistema SHALL gravar a referência com `existe = nao_encontrado` e o motivo (`module_id fora da listagem` ou `caminho relativo inválido`), sem chamar a API.
-9. **DEP-09:** WHEN a página tem template ou algum módulo com tema diferente de `temaNovo`, ou com `existe` diferente de `sim` THEN o sistema SHALL gravar `depende_de_legado = 1`, e SHALL gravar `0` só se o template e todos os módulos estiverem em `temaNovo` com `existe = sim`. *(Emenda E2)* Módulos cujo tema está em `temasNativos` (padrão `["@hubspot"]`, em `config/migracao.json`) SHALL não contar para essa regra, nem pelo tema nem pela existência. A existência deles continua sendo checada e gravada.
+9. **DEP-09:** WHEN a página tem template ou algum módulo com tema diferente de `temaNovo`, ou com `existe` diferente de `sim` THEN o sistema SHALL gravar `depende_de_legado = 1`, e SHALL gravar `0` só se o template e todos os módulos estiverem em `temaNovo` com `existe = sim`. *(Emenda E2)* Módulos cujo tema está em `temasNativos` (padrão `["@hubspot"]`, em `config/migracao.json`) SHALL não contar para essa regra, nem pelo tema nem pela existência. A existência deles continua sendo checada e gravada. *(Emenda E6)* As folhas de estilo da DEP-11 SHALL entrar na mesma regra: uma folha com tema diferente de `temaNovo` (fora de `temasNativos`) ou com `existe` diferente de `sim` SHALL dar `depende_de_legado = 1`.
 10. **DEP-10:** WHEN uma referência a módulo não traz `path` nem `module_id` (ex.: `type: cell`) THEN o sistema SHALL ignorá-la como dependência, sem gravar linha em `pagina_modulos`.
+11. **DEP-11** *(Emenda E6)***:** WHEN uma página tem itens em `attachedStylesheets` THEN o sistema SHALL gravar uma linha por item em `pagina_estilos`, na ordem do array, com a referência original e o resultado:
+    - item string, ou objeto com um texto em `path`, `url` ou `href` (nessa ordem de preferência): esse texto é o caminho;
+    - caminho do Design Manager (sem esquema): normalizar para a forma canônica (sem `/` inicial), gravar o tema (regra A3) e consultar a Source Code API (`published`) uma única vez por execução, com `existe` igual a `sim`, `nao` ou `indeterminado`, como na DEP-02. Um caminho com segmento `.` ou `..` SHALL dar `indeterminado`, com o motivo `caminho inválido`, sem chamar a API (E5);
+    - caminho com `http://`, `https://` ou `//`: SHALL dar `indeterminado`, com o motivo `URL absoluta: origem não verificável`, sem chamar a API;
+    - qualquer outro formato: SHALL dar `indeterminado`, com o motivo `folha de estilo sem caminho`.
 
 **Teste independente:** com fixtures de páginas que usam um caminho absoluto, um relativo, um `module_id` presente no mapa e outro ausente, as tabelas `pagina_modulos` e `paginas` ficam com os valores de `existe` e `depende_de_legado` esperados.
 
@@ -109,6 +114,7 @@ A Fase 0 confirmou como a API entrega essas informações. Falta percorrer todas
 6. **MD-02:** O MD SHALL começar com front matter YAML com:
    - os metadados da página: `id`, `tipo`, `nome`, `url`, `slug`, `dominio`, `idioma`, `id_original` (`translatedFromId`) e `traducoes` (chaves de `translations`);
    - tema e template: `tema`, `tema_legado`, `template`, `template_existe`;
+   - *(Emenda E6)* as folhas de estilo: `folhas_estilo`, uma lista com `referencia`, `caminho`, `tema`, `existe` e `motivo`, na ordem de `attachedStylesheets`;
    - os módulos: `modulos`, uma lista com `module_id`, `caminho` e `existe`, e `modulos_ausentes`;
    - as datas e o estado: `criada_em`, `atualizada_em`, `publicada_em`, `estado_hubspot`, `arquivada`;
    - os campos de página `htmlTitle`, `metaDescription`, `featuredImage` e `featuredImageAltText`, quando existirem.
@@ -123,7 +129,11 @@ A Fase 0 confirmou como a API entrega essas informações. Falta percorrer todas
 8. **MD-04:** WHEN o mesmo JSON bruto é transformado duas vezes THEN o MD SHALL ser idêntico byte a byte (determinismo, ADR-006).
 9. **VER-01:** WHEN o MD é gerado THEN o sistema SHALL lê-lo de volta e SHALL conferir duas coisas:
    - cada bloco ` ```json bloco `, interpretado, é igual em profundidade (deep-equal) ao bloco correspondente do parser;
-   - o front matter interpretado contém os mesmos valores do JSON bruto para os campos da MD-02.
+   - o front matter interpretado contém os mesmos valores das fontes de cada campo da MD-02. *(Emenda E4)* O valor esperado SHALL ser montado por um caminho independente do que gera o MD:
+     - os campos da página (`id`, `nome`, `url`, `slug`, `dominio`, `idioma`, `id_original`, `traducoes`, `template`, as datas, `estado_hubspot`, `arquivada` e os campos opcionais) vêm do JSON bruto lido do disco;
+     - os campos derivados (`tipo`, `tema`, `tema_legado`, `template_existe`, `modulos`, `modulos_ausentes` e `folhas_estilo`) vêm do SQLite, lidos de `paginas`, `templates`, `pagina_modulos` e `pagina_estilos`.
+
+     Um erro no mapeamento do gerador do MD SHALL reprovar a página na VER-01, e não só nos testes.
 10. **VER-02:** WHEN a VER-01 passa THEN o estado da página SHALL ir para `md_gerado`, com o caminho do MD gravado. WHEN falha THEN o estado SHALL continuar `extraida`, o campo `erro` SHALL descrever o primeiro bloco ou campo divergente, e o MD gerado SHALL ser apagado ou não promovido.
 11. **VER-03:** WHEN `transform` roda THEN o sistema SHALL processar só páginas em `extraida`. Páginas já em `md_gerado` com o mesmo SHA-256 SHALL ficar como estão.
 12. **VER-04** *(Emenda E1)***:** WHEN `transform` gera um MD THEN o sistema SHALL conferir que toda string não vazia de `layoutSections`, `widgets` e `widgetContainers` está dentro do `campos` de algum bloco ou sob uma chave de layout permitida (`cssClass`, `cssId`, `cssStyle`, `styles`, `name`, `label`, `type`, `w`, `x`, `rowMetaData`). WHEN alguma string fica fora dos dois THEN a página SHALL ser reprovada como na VER-02, com o `erro` indicando o caminho no JSON da primeira string descoberta.
@@ -138,11 +148,11 @@ A Fase 0 confirmou como a API entrega essas informações. Falta percorrer todas
 
 **Critérios de aceite:**
 
-1. **REP-01:** WHEN `report` roda THEN o sistema SHALL gerar `data/relatorios/inventario.csv` em UTF-8 com BOM, com uma linha por página e as colunas: ID, tipo, nome, URL, slug, idioma, ID da página original, tema, tema legado, template, template existe, depende de legado, quantidade de módulos, módulos não encontrados, estado HubSpot, arquivada, criada em, atualizada em, publicada em, estado da migração, caminho do MD, erro.
+1. **REP-01:** WHEN `report` roda THEN o sistema SHALL gerar `data/relatorios/inventario.csv` em UTF-8 com BOM, com uma linha por página e as colunas: ID, tipo, nome, URL, slug, idioma, ID da página original, tema, tema legado, template, template existe, depende de legado, quantidade de módulos, módulos não encontrados, estado HubSpot, arquivada, criada em, atualizada em, publicada em, estado da migração, caminho do MD, erro. *(Emenda E6)* Depois de "módulos não encontrados", SHALL entrar a coluna "folhas de estilo com problema": quantas folhas da página têm tema legado ou `existe` diferente de `sim`. O total passa a ser de 23 colunas.
 2. **REP-02:** WHEN um valor de célula começa com `=`, `+`, `-`, `@`, tab ou CR THEN o CSV SHALL prefixá-lo com `'` (proteção contra injeção de fórmula). Todo valor SHALL ir entre aspas, com as aspas internas duplicadas.
 3. **REP-03:** WHEN `report` roda THEN o sistema SHALL gerar `data/relatorios/painel.html`, autocontido (CSS e JS inline, sem recursos externos), com:
    - **totais:** páginas, páginas que dependem de legado, templates inexistentes e módulos não encontrados;
-   - **uso por tema:** para cada tema, quantas páginas usam o template e quantas usam algum módulo dele;
+   - **uso por tema:** para cada tema, quantas páginas usam o template, quantas usam algum módulo dele e *(Emenda E6)* quantas usam alguma folha de estilo dele;
    - **páginas:** uma tabela filtrável por tema, legado e estado;
    - **candidatos à exclusão:** a seção da REP-04.
 4. **REP-04:** A seção **Candidatos à exclusão** SHALL listar os módulos da tabela `modulos` que nenhuma página referencia e, *(Emenda E3)* os templates da listagem `GET /content/api/v2/templates` com `deleted=false` que nenhuma página usa, agrupados por tema. Módulos de `temasNativos` ficam fora da lista. Ela SHALL abrir com o aviso fixo: "Nenhuma página usa estes itens, mas blog, emails, partials globais e outros templates não foram verificados. Confira antes de excluir."
@@ -171,6 +181,24 @@ A Fase 0 confirmou como a API entrega essas informações. Falta percorrer todas
 5. **EST-03:** WHEN um comando é interrompido (Ctrl+C ou erro) no meio THEN a próxima execução SHALL continuar a partir dos estados gravados. Nenhuma página SHALL ficar com o estado de um passo cujo arquivo não foi escrito: o arquivo é escrito antes e o estado é gravado depois, em transação.
 6. **EST-04:** O banco SHALL ficar em `data/migracao.db`, e o schema SHALL ser criado ou migrado automaticamente na primeira execução, com a versão gravada no próprio banco.
 7. **OBS-01:** Cada comando SHALL imprimir um resumo final (contagens por resultado) e SHALL manter o log por requisição da Fase 0 (HSC-11), com o token mascarado.
+
+---
+
+## Emendas da rodada 1 do Verifier
+
+Aprovadas em 2026-11-28, a partir do [validation.md](validation.md) (rodada 1).
+
+- **E4 (VER-01, SPG-2):** o front matter esperado é montado por um caminho independente do gerador do MD, com cada campo vindo da sua fonte (JSON bruto ou SQLite). O texto está na VER-01.
+- **E5 (SPG-1, SPG-3, SPG-4 e SPG-5):** fixa o que a implementação já fazia:
+  - **caminho inválido:** um `templatePath`, módulo ou folha de estilo com segmento `.` ou `..` depois de resolvido SHALL ser gravado com `existe = indeterminado` e o motivo `caminho inválido`, sem chamar a API. Para um módulo, o motivo `caminho inválido` se soma aos dois da DEP-08;
+  - **`modulos_ausentes` (MD-02):** os módulos da página com `existe` igual a `nao` ou `nao_encontrado`. O `indeterminado` não entra;
+  - **totais do painel (REP-03):** "templates inexistentes" conta os caminhos distintos usados por páginas com `existe = nao`. "Módulos não encontrados" conta as referências distintas, pelo caminho ou, sem ele, pela referência, com `existe` igual a `nao` ou `nao_encontrado`. No CSV, a contagem é por página;
+  - **parte legível (MD-03):** ficam fora dela as chaves técnicas `css`, `css_class`, `schema_version`, `path`, `module_id`, `id`, `type`, `styles`, `child_css`, `order` e `id_secao`. Elas continuam no bloco JSON;
+  - **resumos (OBS-01):**
+    - `extract` imprime, por tipo, as páginas listadas, novas, alteradas, inalteradas, ausentes e ignoradas. Depois imprime as checagens de templates, de módulos e (E6) de folhas de estilo, cada uma com quantas existem, quantas não existem e quantas ficaram indeterminadas, e por fim as páginas que dependem de legado;
+    - `transform` imprime quantas estavam em `extraida`, quantas foram para `md_gerado` e quantas tiveram erro, e lista as 10 primeiras falhas;
+    - `report` imprime os totais da REP-03.
+- **E6 (`attachedStylesheets`):** as folhas de estilo anexadas à página passam a ser uma dependência, com a DEP-11 nova e acréscimos na DEP-09, na MD-02, na REP-01 e na REP-03. Uma folha num tema legado quebraria a página quando a pasta fosse apagada do Design Manager. Ela não aparecia nas 7 amostras da Fase 0, então o formato dos itens não é conhecido. Por isso, qualquer item que não dá para interpretar fica `indeterminado` e conta como legado, que é o lado seguro.
 
 ---
 
@@ -208,12 +236,12 @@ A Fase 0 confirmou como a API entrega essas informações. Falta percorrer todas
 | IDs | História | Fase | Status |
 | --- | --- | --- | --- |
 | INV-01 a INV-08 | Inventário completo | Design | Pending |
-| DEP-01 a DEP-10 | Dependências | Design | Pending |
+| DEP-01 a DEP-11 (DEP-11 da E6) | Dependências | Design | Pending |
 | PAR-01 a PAR-04, MD-01 a MD-04, VER-01 a VER-04 | Conteúdo e Markdown | Design | Pending |
 | REP-01 a REP-06 | Planilha e painel | Design | Pending |
 | CLI-01, CLI-02, EST-01 a EST-04, OBS-01 | Comandos e estado | Design | Pending |
 
-**Cobertura:** 43 critérios (42 + VER-04), todos mapeados para tarefas em [tasks.md](tasks.md).
+**Cobertura:** 44 critérios (42 + VER-04 da E1 + DEP-11 da E6), todos mapeados para tarefas em [tasks.md](tasks.md).
 
 ---
 

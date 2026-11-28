@@ -9,7 +9,7 @@ Implemente estas tarefas com a skill `tlc-spec-driven`: **ative-a pelo nome e si
 ---
 
 **Spec:** [spec.md](spec.md) · **Design:** [design.md](design.md) · **Contexto:** [context.md](context.md)
-**Status:** T1 a T20 concluídas (2026-11-28), com as quatro bordas validadas. Execução com um sub-agente por fase (A, B, C e D), em sequência. Correção de borda A → B: `edaaf58` (`createdAt`/`updatedAt`). Próximo: Verifier.
+**Status:** T1 a T20 concluídas (2026-11-28), com as quatro bordas validadas. Execução com um sub-agente por fase (A, B, C e D), em sequência. Correção de borda A → B: `edaaf58` (`createdAt`/`updatedAt`). Verifier rodada 1: FAIL (`4664eaa`). Correções: testes F1 a F3, `published`, emendas E4 a E6 e a Fase E (T21 a T24).
 
 ---
 
@@ -382,6 +382,68 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Testes:** none · **Gate:** build
 - **Commit:** `docs: documenta comandos e saídas da Fase 1 no README`
 
+### Fase E: correções da rodada 1 do Verifier (E4 e E6)
+
+> As emendas E4 a E6 foram aprovadas em 2026-11-28. A E5 só muda o texto da spec. Os testes das lacunas M11, M38 e M40 já entraram em `d26b9da`, `f994a83` e `bb6891a`, e a correção de `published` em `357ed6b`.
+
+### T21: Front matter esperado independente (E4)
+
+- **O quê:** `frontMatterEsperado({ paginaRaw, linha, store })` em `src/transform/front-matter-esperado.js`, conforme o adendo do design. O `transform` passa a usá-la na VER-01.
+- **Onde:** `src/transform/front-matter-esperado.js` e `src/commands/transform.js`
+- **Depende de:** T20
+- **Requisitos:** VER-01 (E4) e VER-02
+- **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
+- **Pronto quando:**
+  - [ ] O módulo não importa nada de `to-markdown.js`, e um teste estático confere isso
+  - [ ] Um erro de mapeamento injetado no gerador (por exemplo, `idioma` lido de outro campo) faz o `transform` deixar a página em `extraida`, com o `erro` `front matter: chave idioma diferente`
+  - [ ] Um `template_existe` errado no front matter, com o valor certo no SQLite, também reprova a página
+  - [ ] As páginas válidas continuam indo para `md_gerado`
+- **Testes:** unit · **Gate:** quick
+- **Commit:** `fix(transform): monta o front matter esperado da VER-01 por caminho independente`
+
+### T22: Schema v2 e folhas de estilo no store (E6)
+
+- **O quê:** a migração para `user_version = 2`, com a tabela `pagina_estilos`, a função `substituirEstilos` e o `recalcularLegado` e o `dependeDeLegado` passando a considerar as folhas de estilo.
+- **Onde:** `src/store/schema.js`, `src/store/inventory-store.js` e `src/extract/dependencies.js` (só o `dependeDeLegado`)
+- **Depende de:** T21
+- **Requisitos:** DEP-09 (E6), DEP-11 (gravação) e EST-04
+- **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`, `security-best-practices` (SQL só com parâmetros)
+- **Pronto quando:**
+  - [ ] Um banco novo fica em `user_version = 2`, e um banco v1 com dados migra para v2 sem perder linhas
+  - [ ] Uma folha legada, uma com `existe = nao` e uma `indeterminado` dão `depende_de_legado = 1`, cada uma num teste. Uma folha em `cortex` com `existe = sim` não muda o resultado, e uma folha de `temasNativos` não conta
+  - [ ] O teste de consistência entre `dependeDeLegado` e `recalcularLegado` inclui os casos com folhas de estilo
+  - [ ] `substituirEstilos` troca todas as linhas da página de uma vez
+- **Testes:** unit · **Gate:** quick
+- **Commit:** `feat(store): adiciona folhas de estilo da página ao inventário e ao cálculo de legado`
+
+### T23: Extração das folhas de estilo (E6)
+
+- **O quê:** `extrairEstilos(pagina)` em `dependencies.js`, e o `extract` passa a gravar e checar as folhas de estilo e a imprimir a linha delas no resumo.
+- **Onde:** `src/extract/dependencies.js` e `src/commands/extract.js`
+- **Depende de:** T22
+- **Requisitos:** DEP-11, DEP-09 (E6), OBS-01 (E5) e E5 (caminho inválido)
+- **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`, `security-best-practices` (normalização de caminho)
+- **Pronto quando:**
+  - [ ] Cada formato da DEP-11 tem um teste com o resultado exato: string, objeto com `path`, objeto com `url` só do Design Manager, URL absoluta, `//cdn`, objeto sem caminho, caminho com `..` e `attachedStylesheets` ausente ou vazio
+  - [ ] A mesma folha usada por duas páginas gera **uma** chamada à Source Code API, e o resumo traz `folhas de estilo checadas: 1 (…)`
+  - [ ] Uma página só com uma folha legada fica com `depende_de_legado = 1` no fluxo completo do `extract`
+- **Testes:** unit · **Gate:** quick
+- **Commit:** `feat(extract): extrai e checa as folhas de estilo anexadas às páginas`
+
+### T24: Folhas de estilo no MD, no CSV e no painel (E6)
+
+- **O quê:** `folhas_estilo` no front matter (no gerador e no esperado da T21), a coluna nova no CSV e o `paginasEstilo` no uso por tema e no painel.
+- **Onde:** `src/transform/to-markdown.js`, `src/transform/front-matter-esperado.js`, `src/store/inventory-store.js` (consultas), `src/report/export-csv.js` e `src/report/dashboard-html.js`
+- **Depende de:** T23
+- **Requisitos:** MD-02 (E6), VER-01 (E4), REP-01 (E6) e REP-03 (E6)
+- **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`, `security-best-practices` (escape no CSV e no HTML)
+- **Pronto quando:**
+  - [ ] O front matter traz `folhas_estilo` logo depois de `template_existe`, e a VER-01 reprova uma folha alterada no MD
+  - [ ] O CSV tem as 23 colunas, com "folhas de estilo com problema" logo depois de "módulos não encontrados", e a contagem certa numa fixture
+  - [ ] O uso por tema conta as páginas por folha de estilo, separado de template e de módulo, e o painel mostra essa contagem escapada
+- **Testes:** unit · **Gate:** build (fim da Fase E)
+- **Commit:** `feat(report): mostra as folhas de estilo no MD, no CSV e no painel`
+
 ---
 
 ## Etapa final: execução real na sandbox (depois do Verifier)
@@ -414,6 +476,7 @@ A execução é estritamente sequencial.
 | Lote 2 | Fase B | T6 a T10 | 5 |
 | Lote 3 | Fase C | T11 a T14 | 4 |
 | Lote 4 | Fase D | T15 a T20 | 6 |
+| Lote 5 | Fase E (rodada 1 do Verifier) | T21 a T24 | 4 |
 
 Juntar duas fases passaria de 7 tarefas.
 
@@ -427,6 +490,7 @@ Antes de disparar o lote seguinte, o orquestrador confere sozinho (sem confiar s
 | A → B | `openStore(':memory:')` cria `user_version = 1` e as 6 tabelas; o `store` expõe `transacao`, `iniciarExecucao`, `finalizarExecucao`, `registrarPagina`, `mudarEstado`, `paginasEm`, `marcarAusentes`, `upsertModulo`, `upsertTemplateListado`, `substituirDependencias`, `gravarChecagem` e `recalcularLegado`; `estados.js` exporta `assertTransicao` e `TransicaoInvalidaError`; `loadConfig({ requireToken: false })` funciona sem `.env`; `config/migracao.json` tem `temaNovo = "cortex"` |
 | B → C | `listAllPages`, `listModules`, `listTemplates`, `parseContent`, `temaDe`, `resolverReferencia` e `dependeDeLegado` exportados; `parseContent` de uma página sintética devolve blocos com `campos` e `caminho_no_json`; `src/commands/extract.js` exporta `run`; os scripts da Fase 0 importam de `src/commands/comum.js` |
 | C → D | `renderMarkdown`, `verifyMarkdown`, `verificarCobertura` e o `run` do `transform` exportados; um MD sintético gerado por `renderMarkdown` passa em `verifyMarkdown`, e o mesmo MD com um campo alterado é reprovado |
+| E → Verifier (rodada 2) | `user_version = 2` com a tabela `pagina_estilos`; `frontMatterEsperado` exportado, sem importar `to-markdown.js`; um MD sintético passa na VER-01, e o mesmo MD com `idioma` trocado no gerador é reprovado; o `extract` com cliente falso grava e checa uma folha de estilo legada e marca a página como dependente; o CSV tem 23 colunas |
 | D → Verifier | `exportCsv`, `renderDashboard` e o `run` do `report` exportados; `node cli.js foo` sai com 1 e mostra o uso; `npm run report` numa pasta sem `.env` e sem banco sai com a mensagem da REP-06, sem cobrar o token |
 
 ---
@@ -503,6 +567,9 @@ Nenhuma tarefa depende de uma fase posterior.
 | Requisito | Tarefas |
 | --- | --- |
 | INV-01 a INV-08 | T4, T6, T10 |
+| DEP-11 e DEP-09 (E6) | T22, T23 |
+| VER-01 (E4) | T21, T24 |
+| MD-02, REP-01 e REP-03 (E6) | T24 |
 | DEP-01 a DEP-10 (com a E2) | T5, T7, T9, T10 |
 | PAR-01 a PAR-04 | T8 |
 | MD-01 a MD-04 | T11, T14 |
@@ -512,4 +579,4 @@ Nenhuma tarefa depende de uma fase posterior.
 | EST-01 a EST-04 | T2, T3, T4, T14 |
 | OBS-01 | T10, T14, T18 |
 
-**Cobertura:** 43 de 43 critérios mapeados.
+**Cobertura:** 44 de 44 critérios mapeados (DEP-11 da E6 incluída).

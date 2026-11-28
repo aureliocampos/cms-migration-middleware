@@ -1,6 +1,10 @@
 # Proposta de revisão das diretrizes depois da Fase 0
 
-**Status:** aguardando aprovação. Nada aqui foi aplicado em [docs/diretrizes-iniciais.md](../../../docs/diretrizes-iniciais.md).
+**Status:** aprovada em 2026-11-28 e aplicada em [docs/diretrizes-iniciais.md](../../../docs/diretrizes-iniciais.md), com dois ajustes do usuário:
+- **D1:** o projeto inteiro roda primeiro na sandbox. Depois de validado e aprovado, a mesma lógica vale para produção. O casamento por URL/slug e o token de produção ficam para essa etapa final.
+- **D7:** módulo não encontrado é só sinalizado. A causa (excluído ou nativo) fica para depois.
+
+Prioridade declarada: o conteúdo, e saber quais páginas usam temas descontinuados, para limpar o Design Manager sem prejudicar páginas.
 **Data:** 2026-11-28
 **Base:** [relatório de campos](../../../data/raw/relatorio-campos.md), [validação da Fase 0](../fase-0-validacao-api/validation.md), ADRs 001 a 007 e as sondas de módulos de 2026-11-28 (só GET).
 

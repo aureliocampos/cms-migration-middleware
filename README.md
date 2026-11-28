@@ -4,7 +4,7 @@ Ferramenta de linha de comando para inventariar, extrair e migrar as páginas do
 
 A conta tem cerca de seis temas (Academy, Cortex Intelligence e variações). Parte dos temas, templates e módulos já foi excluída, e as páginas que dependiam deles aparecem em branco no editor, embora o conteúdo continue acessível pela API. Esta ferramenta lê esse conteúdo direto da API, normaliza, reorganiza no tema novo e carrega de volta com backup e revisão humana.
 
-> **Status: Fase 0 (validação da API na sandbox).** O código da Fase 0 está pronto: cinco comandos que confirmam o token, salvam o JSON bruto de páginas, checam templates e módulos na Source Code API e geram um relatório dos campos encontrados (veja [Uso](#uso)). O pipeline de migração (`extract`, `transform`, `load` e os demais) ainda é plano e pode mudar depois que a Fase 0 confirmar os campos reais da API. O plano completo está em [docs/diretrizes-iniciais.md](docs/diretrizes-iniciais.md), e a especificação da Fase 0, em [.specs/features/fase-0-validacao-api/spec.md](.specs/features/fase-0-validacao-api/spec.md).
+> **Status: Fase 1 (inventário, extração e Markdown), com o código pronto e coberto por testes.** Os comandos `extract`, `transform` e `report` inventariam todas as site pages e landing pages da sandbox no SQLite, registram o tema, o template e os módulos de cada página, geram um Markdown verificável por página e entregam o inventário em CSV e num painel HTML (veja [Fase 1](#fase-1-inventário-extração-e-markdown)). Falta a execução real na sandbox. As etapas de backup, carga e publicação ainda são plano. A Fase 0 (validação da API) terminou, e os comandos dela continuam disponíveis. O plano completo está em [docs/diretrizes-iniciais.md](docs/diretrizes-iniciais.md). As especificações estão em [.specs/features/fase-0-validacao-api/spec.md](.specs/features/fase-0-validacao-api/spec.md) e [.specs/features/fase-1-inventario-extracao/spec.md](.specs/features/fase-1-inventario-extracao/spec.md).
 
 ## Regras de segurança
 
@@ -62,13 +62,13 @@ extraída → transformada → validada → backup feito → carregada → publi
 
 ### Limites da API
 
-O cliente HubSpot faz uma requisição por vez e espera pelo menos 300 ms entre o fim de uma resposta e a próxima chamada. Ao receber 429, repete respeitando o `Retry-After` (ou com backoff exponencial, quando o header falta ou pede mais de 60 s), até 5 tentativas no total. O limite diário falha na hora. Erros 5xx, de rede e timeout (30 s) não são repetidos. A checagem de templates e módulos fica em cache na memória durante cada comando. O cache persistente vem com o SQLite, na fase de extract.
+O cliente HubSpot faz uma requisição por vez e espera pelo menos 300 ms entre o fim de uma resposta e a próxima chamada. Ao receber 429, repete respeitando o `Retry-After` (ou com backoff exponencial, quando o header falta ou pede mais de 60 s), até 5 tentativas no total. O limite diário falha na hora. Erros 5xx, de rede e timeout (30 s) não são repetidos. Cada `extract` consulta a Source Code API uma única vez por template ou módulo e grava o resultado no SQLite.
 
 ## Stack
 
 - Node.js 24 em ESM, sem dependências externas ([ADR-001](docs/adr/001-node-24-esm-sem-dependencias.md)), organizado como monólito modular
 - Testes com `node --test`
-- SQLite para inventário e controle de estado
+- SQLite embutido do Node (`node:sqlite`) para inventário e controle de estado ([ADR-008](docs/adr/008-sqlite-embutido-node.md))
 - Arquivos em disco para JSONs brutos, Markdown e backups
 
 ## Estrutura
@@ -77,26 +77,30 @@ Os itens marcados com *(planejado)* ainda não existem.
 
 ```text
 .env                      token da sandbox (não versionado, veja Configuração)
-cli.js                    (planejado) comandos extract, transform, backup, load e report
+cli.js                    comandos extract, transform e report (planejado: backup e load)
 config/
-  hubspot.json            URL base, caminhos da API 2026-09, ambientes da Source Code API e limites do cliente
+  hubspot.json            URL base, caminhos da API 2026-09 e das APIs legadas, tamanho de página, ambientes da Source Code API e limites do cliente
   content-types.json      tipos de conteúdo e seus adaptadores
+  migracao.json           tema novo, temas nativos do HubSpot e ambiente da Source Code API
   module-map.json         (planejado) módulo antigo → módulo do tema novo
 scripts/fase0/            comandos da Fase 0 (npm run fase0:*)
 src/
+  commands/               comandos extract, transform e report, chamados pelo cli.js
   core/                   configuração, logger com mascaramento, cliente HubSpot (auth, pausa, retry 429), escrita atômica
-                          (planejado: SQLite)
-  extract/                registro de tipos de conteúdo, amostras e busca por ID, checagem na Source Code API
-                          (planejado: listagem paginada, parser de conteúdo)
-  report/                 relatório de campos da Fase 0 (planejado: exportação CSV e painel HTML)
-  transform/              (planejado) Markdown, mapper, agente de IA, validador
+  store/                  SQLite: schema versionado, máquina de estados e consultas do inventário
+  extract/                tipos de conteúdo, listagem paginada, índices de módulos e templates, parser de conteúdo,
+                          resolução de dependências e checagem na Source Code API
+  transform/              Markdown por página, verificação do MD e da cobertura do conteúdo
+                          (planejado: mapper, agente de IA, validador)
+  report/                 relatório de campos da Fase 0, exportação CSV e painel HTML
   backup/                 (planejado) snapshot e rollback de produção
   load/                   (planejado) casamento sandbox ↔ produção, atualização do rascunho, publicação
 test/                     testes unitários, sem rede, com fixtures sintéticas
 data/                     versionado no repositório privado (ADR-005)
-  raw/                    JSON bruto da API e relatorio-campos.md
-  migracao.db             (planejado) inventário e estado
-  markdown/<idioma>/      (planejado) um .md por página
+  raw/                    JSON bruto da API (paginas/<tipo>-<id>.json) e relatorio-campos.md
+  migracao.db             inventário e estado de cada página
+  markdown/<idioma>/      um .md por página
+  relatorios/             inventario.csv e painel.html
   layouts/                (planejado) JSON de layout no tema novo
   backups/producao/       (planejado) JSON de produção antes de cada carga
 ```
@@ -151,23 +155,57 @@ npm test                                                 # testes unitários, se
 
 Um `--tipo` ou `--env` fora da config, ou um argumento desconhecido, encerra o comando com código 1 antes de qualquer chamada à API.
 
-### Pipeline de migração
+### Fase 1: inventário, extração e Markdown
+
+Rode os três comandos nesta ordem. Cada um retoma a partir dos estados gravados em `data/migracao.db`, então você pode interrompê-lo e rodá-lo de novo sem perder nem duplicar nada.
+
+```bash
+npm run extract     # inventário da sandbox: só GET, exige o token
+npm run transform   # um Markdown verificado por página, sem token e sem rede
+npm run report      # inventario.csv e painel.html, sem token e sem rede
+```
+
+Os scripts chamam `node --disable-warning=ExperimentalWarning cli.js <comando>`. A flag desliga de propósito só o aviso de módulo experimental que o `node:sqlite` emite ao carregar ([ADR-008](docs/adr/008-sqlite-embutido-node.md)). Se você rodar `node cli.js <comando>` direto, sem a flag, o aviso aparece no stderr, e o comando funciona do mesmo jeito.
+
+| Comando | Grava em | Sai com código 1 quando |
+| --- | --- | --- |
+| `extract` | `data/raw/paginas/<tipo>-<id>.json` e `data/migracao.db` | Falta o `.env` ou o `HUBSPOT_TOKEN_SANDBOX`; a listagem de algum tipo falha no meio (o que já foi gravado fica, e nenhuma página desse tipo é marcada como ausente); a listagem de módulos falha; ou alguma checagem na Source Code API fica indeterminada |
+| `transform` | `data/markdown/<idioma>/<tipo>-<id>.md` (ou `sem-idioma/`) e o estado em `data/migracao.db` | Alguma página em `extraida` não chega a `md_gerado`. O motivo fica na coluna `erro` e aparece no resumo |
+| `report` | `data/relatorios/inventario.csv` e `data/relatorios/painel.html` | Não existe `data/migracao.db` ou o inventário não tem nenhuma página. Ele imprime "Nenhuma página no inventário. Rode extract antes." e não cria nenhum arquivo |
+
+Um comando desconhecido ou um argumento inválido mostra o uso e sai com código 1, sem chamar a API.
+
+- **`extract`** lista todas as páginas de cada tipo de `config/content-types.json`, inclusive as arquivadas no painel. Ele salva o JSON bruto com o SHA-256 e resolve os módulos de cada página, inclusive os referenciados só por `module_id`, pela API legada de módulos ([ADR-009](docs/adr/009-apis-legadas-para-modulos-e-templates.md)). Também checa a existência de cada template e de cada módulo uma única vez e marca as páginas que dependem de um tema diferente do `temaNovo` de `config/migracao.json`. Uma página com o mesmo hash fica como está. Uma página que sumiu da listagem é marcada como ausente, sem ser apagada. O resumo traz, por tipo, os totais de páginas listadas, novas, alteradas, inalteradas e ausentes.
+- **`transform`** processa só as páginas em `extraida`. Ele lê o MD gerado de volta e o compara com o conteúdo original ([ADR-010](docs/adr/010-markdown-verificavel-como-formato-de-conteudo.md)). Também confere que nenhum texto das estruturas de conteúdo ficou de fora. A página só vai para `md_gerado` se as duas verificações passarem.
+- **`report`** gera a planilha, com uma linha por página e proteção contra injeção de fórmula, e o painel. O painel é um arquivo HTML autocontido, sem recursos externos, com:
+  - os totais;
+  - o uso por tema;
+  - a tabela de páginas, filtrável por tema, legado e estado;
+  - os candidatos à exclusão, que são os templates e módulos que nenhuma página usa;
+  - os templates inexistentes ao lado dos templates de mesmo nome-base.
+
+  Antes de excluir qualquer candidato, confira os usos em blog, emails, partials globais e outros templates. Esses usos não são verificados.
+
+### Próximas etapas
 
 Os comandos abaixo são o plano para o `cli.js` e ainda não existem.
 
 ```bash
-node cli.js extract     # inventário e extração da sandbox
-node cli.js transform   # Markdown e layouts no tema novo
 node cli.js backup      # snapshot das páginas de produção
 node cli.js load        # atualização do rascunho em produção, com simulação
-node cli.js report      # planilha CSV e painel HTML
 ```
 
 ## Formato do Markdown por página
 
-Cada arquivo começa com um cabeçalho de metadados: ID, nome, URL, slug, domínio, idioma, ID da página original, tipo de conteúdo, tema, template, se o template existe, se o tema é legado, módulos usados e ausentes, datas de criação, atualização e publicação, e estado.
+O formato está no [ADR-010](docs/adr/010-markdown-verificavel-como-formato-de-conteudo.md). Cada arquivo começa com um front matter, com uma linha `chave: <valor em JSON>` por campo. Os campos são:
 
-O corpo traz o conteúdo módulo a módulo, na ordem da página: títulos como H1 e H2, textos, imagens com a URL completa do File Manager e o alt text, links e CTAs.
+- os metadados da página: ID, tipo, nome, URL, slug, domínio, idioma, ID da página original e traduções;
+- o tema, se ele é legado, o template e se o template existe;
+- os módulos usados e os ausentes;
+- as datas de criação, atualização e publicação, o estado no HubSpot e se a página está arquivada;
+- o título HTML, a meta description e a imagem destacada, quando existirem.
+
+O corpo traz o conteúdo módulo a módulo, na ordem da página. Para cada módulo, há um título e uma parte legível, com títulos, textos, o rich text em HTML, imagens e links. Depois vem um bloco ` ```json bloco ` com os parâmetros originais do módulo, que é o que a verificação compara. Uma página sem módulos sai com a linha "Nenhum bloco de conteúdo.". Nem o MD nem o painel incluem a senha nem as regras de acesso das páginas protegidas.
 
 ## Incluir o blog
 
@@ -184,16 +222,15 @@ As decisões ficam registradas como ADRs em [docs/adr/](docs/adr/README.md):
 - [ADR-005: Versionar `data/` no repositório privado durante a migração](docs/adr/005-versionar-data-no-repositorio-privado.md)
 - [ADR-006: Inventário e relatórios determinísticos, sem LLM lendo JSON bruto](docs/adr/006-inventario-e-relatorios-deterministicos.md)
 - [ADR-007: Usar a versão datada 2026-09 da API do HubSpot](docs/adr/007-api-hubspot-versao-2026-09.md)
+- [ADR-008: Usar o `node:sqlite` embutido como inventário e controle de estado](docs/adr/008-sqlite-embutido-node.md)
+- [ADR-009: Usar as APIs legadas de módulos (v4) e templates (v2) só para leitura do inventário](docs/adr/009-apis-legadas-para-modulos-e-templates.md)
+- [ADR-010: Markdown verificável como formato do conteúdo das páginas](docs/adr/010-markdown-verificavel-como-formato-de-conteudo.md)
 
-## Próximo passo: Fase 0 na sandbox
+## Próximo passo: Fase 1 na sandbox
 
-O código da Fase 0 está pronto e coberto por testes. Falta rodá-lo na sandbox:
+A Fase 0 já rodou na sandbox, e os achados dela entraram nas diretrizes e na especificação da Fase 1. O código da Fase 1 está pronto e coberto por testes. Falta rodá-lo na sandbox:
 
-- [ ] Criar o app ou service key na sandbox, só com escopos de leitura do CMS (páginas e source code)
-- [ ] Confirmar o token com `fase0:check-token`
-- [ ] Salvar 1 site page e 1 landing page com `fase0:amostras`
-- [ ] Buscar o JSON de quatro páginas com `fase0:pagina`: uma drag and drop, uma estática, uma em branco (template excluído) e uma traduzida
-- [ ] Testar a Source Code API com `fase0:source-code`, usando um caminho que existe e outro excluído
-- [ ] Gerar o relatório com `fase0:relatorio` e revisar as diretrizes, o schema do SQLite e as colunas da planilha
-
-Confirmar que a sandbox preserva o conteúdo órfão como produção exige ler produção e ficou fora desta entrega.
+- [ ] Rodar `npm run extract` e conferir, no resumo, se o total de cada tipo bate com o da API
+- [ ] Rodar `npm run transform` e conferir se todas as páginas chegaram a `md_gerado` ou têm o motivo da falha registrado
+- [ ] Rodar `npm run report` e revisar os totais, o uso por tema e os candidatos à exclusão no painel
+- [ ] Rodar os três comandos de novo e confirmar que nenhum JSON bruto, MD, relatório nem estado de página mudou

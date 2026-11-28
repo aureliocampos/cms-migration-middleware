@@ -71,17 +71,19 @@ function blocosDeLayout(secoes, emitir) {
   for (const [nome, secao] of Object.entries(secoes)) percorrer(secao, `layoutSections${segmento(nome)}`);
 }
 
-// Regra dos widgets: campos = body; a referência vem de module_id (da entrada ou do body), body.path,
-// type, name e label. Uma entrada que não é objeto vira bloco com o valor original.
+// Regra dos widgets (E8): campos = body ou, sem body, params; a referência vem de module_id (da
+// entrada, do body ou dos params), path (do body ou dos params), type, name e label. Uma entrada que
+// não é objeto vira bloco com o valor original.
 function emitirWidget(estrutura, entrada, caminho, emitir) {
   if (!ehObjeto(entrada)) {
     emitir(estrutura, caminho, {}, entrada);
     return;
   }
   emitir(estrutura, caminho, referencia([
-    ['path', entrada.body?.path], ['module_id', entrada.module_id ?? entrada.body?.module_id],
+    ['path', entrada.body?.path ?? entrada.params?.path],
+    ['module_id', entrada.module_id ?? entrada.body?.module_id ?? entrada.params?.module_id],
     ['type', entrada.type], ['name', entrada.name], ['label', entrada.label],
-  ]), entrada.body ?? null);
+  ]), entrada.body ?? entrada.params ?? null);
 }
 
 function blocosDeWidgets(widgets, emitir) {

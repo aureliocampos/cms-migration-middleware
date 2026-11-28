@@ -180,3 +180,36 @@ test('PAR-01 e DEP-10 (E8): uma célula type cell só com params.css_class conti
   const pagina = { layoutSections: { s: { type: 'cell', params: {}, rows: [{ 0: { type: 'cell', params: { css_class: 'dnd-column' }, rows: [] } }] } } };
   assert.deepEqual(parseContent(pagina), []);
 });
+
+// E8: na execução real, 3 páginas têm o footer global como widget com params no lugar de body.
+const PARAMS_FOOTER = {
+  path: '/cortex/modules/flex-footer-global', tag: 'module', smart_type: 'NOT_SMART', wrap_field_tag: 'div',
+  field_types: { texto: 'text', logo: 'image' }, texto: '© Cortex',
+};
+const footerGlobal = () => ({
+  type: 'custom_widget', name: 'footer', id: 'module_16349201482366', params: PARAMS_FOOTER,
+  custom_widget_display_name: 'Flex Footer Global', parent_template_path: 'cortex/templates/base.html', type_name: 'Flex Footer Global',
+});
+
+test('PAR-01 (E8): um widget sem body usa os params como campos, e o path vem dos params', () => {
+  const blocos = parseContent({ widgets: { footer: footerGlobal() } });
+  assert.deepEqual(blocos, [{
+    estrutura: 'widgets', ordem: 1, caminho_no_json: 'widgets.footer',
+    modulo: { path: '/cortex/modules/flex-footer-global', type: 'custom_widget', name: 'footer' }, campos: PARAMS_FOOTER,
+  }]);
+});
+
+test('PAR-01 (E8): em widgetContainers, um item sem body usa os params, com o module_id dos params', () => {
+  const blocos = parseContent({ widgetContainers: { c: { widgets: [{ type: 'module', params: { module_id: 987, texto: 'p' } }] } } });
+  assert.deepEqual(blocos, [{
+    estrutura: 'widgetContainers', ordem: 1, caminho_no_json: 'widgetContainers.c.widgets[0]',
+    modulo: { module_id: 987, type: 'module' }, campos: { module_id: 987, texto: 'p' },
+  }]);
+});
+
+test('PAR-01 (E8): um widget com body continua usando o body como campos e como fonte do path', () => {
+  const body = { path: '/cortex/modules/do-body', module_id: 1, texto: 'b' };
+  const blocos = parseContent({ widgets: { w: { type: 'module', body, params: { path: '/cortex/modules/dos-params', module_id: 2, texto: 'p' } } } });
+  assert.deepEqual(blocos[0].campos, body);
+  assert.deepEqual(blocos[0].modulo, { path: '/cortex/modules/do-body', module_id: 1, type: 'module' });
+});

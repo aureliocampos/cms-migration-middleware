@@ -1,7 +1,7 @@
 # Fase 1 — Inventário, extração e Markdown: especificação
 
 **Tamanho:** Complex. Introduz SQLite e estado retomável, mais duas APIs: a listagem paginada e a API legada de módulos. Também gera o MD que substitui a revisão humana do conteúdo.
-**Status:** Aprovada em 2026-11-28, com as emendas E1 a E3 do design aprovadas no mesmo dia, e as emendas E4 a E6 da rodada 1 do Verifier aprovadas no mesmo dia (ver [Emendas da rodada 1 do Verifier](#emendas-da-rodada-1-do-verifier)) · **Contexto:** [context.md](context.md) · **Diretrizes:** [docs/diretrizes-iniciais.md](../../../docs/diretrizes-iniciais.md) (revisadas em 2026-11-28) · **Revisão:** [revisao-diretrizes.md](revisao-diretrizes.md)
+**Status:** Aprovada em 2026-11-28, com as emendas E1 a E3 do design aprovadas no mesmo dia, as emendas E4 a E6 da rodada 1 do Verifier aprovadas no mesmo dia e a E7 da rodada 2 (ver [Emendas da rodada 1 do Verifier](#emendas-da-rodada-1-do-verifier)) · **Contexto:** [context.md](context.md) · **Diretrizes:** [docs/diretrizes-iniciais.md](../../../docs/diretrizes-iniciais.md) (revisadas em 2026-11-28) · **Revisão:** [revisao-diretrizes.md](revisao-diretrizes.md)
 
 ## Problema
 
@@ -148,7 +148,7 @@ A Fase 0 confirmou como a API entrega essas informações. Falta percorrer todas
 
 **Critérios de aceite:**
 
-1. **REP-01:** WHEN `report` roda THEN o sistema SHALL gerar `data/relatorios/inventario.csv` em UTF-8 com BOM, com uma linha por página e as colunas: ID, tipo, nome, URL, slug, idioma, ID da página original, tema, tema legado, template, template existe, depende de legado, quantidade de módulos, módulos não encontrados, estado HubSpot, arquivada, criada em, atualizada em, publicada em, estado da migração, caminho do MD, erro. *(Emenda E6)* Depois de "módulos não encontrados", SHALL entrar a coluna "folhas de estilo com problema": quantas folhas da página têm tema legado ou `existe` diferente de `sim`. O total passa a ser de 23 colunas.
+1. **REP-01:** WHEN `report` roda THEN o sistema SHALL gerar `data/relatorios/inventario.csv` em UTF-8 com BOM, com uma linha por página e as colunas: ID, tipo, nome, URL, slug, idioma, ID da página original, tema, tema legado, template, template existe, depende de legado, quantidade de módulos, módulos não encontrados, estado HubSpot, arquivada, criada em, atualizada em, publicada em, estado da migração, caminho do MD, erro. *(Emenda E6)* Depois de "módulos não encontrados", SHALL entrar a coluna "folhas de estilo com problema": quantas folhas da página têm tema legado ou `existe` diferente de `sim`. O total passa a ser de 23 colunas. *(Emenda E7)* As folhas de `temasNativos` ficam fora dessa contagem, como na DEP-09.
 2. **REP-02:** WHEN um valor de célula começa com `=`, `+`, `-`, `@`, tab ou CR THEN o CSV SHALL prefixá-lo com `'` (proteção contra injeção de fórmula). Todo valor SHALL ir entre aspas, com as aspas internas duplicadas.
 3. **REP-03:** WHEN `report` roda THEN o sistema SHALL gerar `data/relatorios/painel.html`, autocontido (CSS e JS inline, sem recursos externos), com:
    - **totais:** páginas, páginas que dependem de legado, templates inexistentes e módulos não encontrados;
@@ -190,14 +190,17 @@ Aprovadas em 2026-11-28, a partir do [validation.md](validation.md) (rodada 1).
 
 - **E4 (VER-01, SPG-2):** o front matter esperado é montado por um caminho independente do gerador do MD, com cada campo vindo da sua fonte (JSON bruto ou SQLite). O texto está na VER-01.
 - **E5 (SPG-1, SPG-3, SPG-4 e SPG-5):** fixa o que a implementação já fazia:
-  - **caminho inválido:** um `templatePath`, módulo ou folha de estilo com segmento `.` ou `..` depois de resolvido SHALL ser gravado com `existe = indeterminado` e o motivo `caminho inválido`, sem chamar a API. Para um módulo, o motivo `caminho inválido` se soma aos dois da DEP-08;
+  - **caminho inválido** *(texto corrigido pela E7)*: um caminho com segmento `.` ou `..` depois de resolvido SHALL ser rejeitado sem chamar a API:
+    - `templatePath` e folha de estilo: `existe = indeterminado`, com a mensagem começando por `Caminho inválido` (template) ou com o motivo `caminho inválido` (folha);
+    - módulo: `existe = nao_encontrado`, com o motivo `caminho inválido` para o caminho absoluto, que se soma aos dois motivos da DEP-08;
   - **`modulos_ausentes` (MD-02):** os módulos da página com `existe` igual a `nao` ou `nao_encontrado`. O `indeterminado` não entra;
   - **totais do painel (REP-03):** "templates inexistentes" conta os caminhos distintos usados por páginas com `existe = nao`. "Módulos não encontrados" conta as referências distintas, pelo caminho ou, sem ele, pela referência, com `existe` igual a `nao` ou `nao_encontrado`. No CSV, a contagem é por página;
   - **parte legível (MD-03):** ficam fora dela as chaves técnicas `css`, `css_class`, `schema_version`, `path`, `module_id`, `id`, `type`, `styles`, `child_css`, `order` e `id_secao`. Elas continuam no bloco JSON;
   - **resumos (OBS-01):**
-    - `extract` imprime, por tipo, as páginas listadas, novas, alteradas, inalteradas, ausentes e ignoradas. Depois imprime as checagens de templates, de módulos e (E6) de folhas de estilo, cada uma com quantas existem, quantas não existem e quantas ficaram indeterminadas, e por fim as páginas que dependem de legado;
+    - `extract` imprime, por tipo, as páginas listadas, novas, alteradas, inalteradas e ausentes, e as ignoradas quando houver alguma (E7). Depois imprime as checagens de templates, de módulos e (E6) de folhas de estilo, cada uma com quantas existem, quantas não existem e quantas ficaram indeterminadas, e por fim as páginas que dependem de legado;
     - `transform` imprime quantas estavam em `extraida`, quantas foram para `md_gerado` e quantas tiveram erro, e lista as 10 primeiras falhas;
     - `report` imprime os totais da REP-03.
+- **E7 (rodada 2 do Verifier, SPG-6, SPG-7 e O1):** decidida pelo orquestrador com a autorização do responsável para seguir sem parar, sempre pelo comportamento conservador que o código já tinha: as folhas nativas ficam fora da coluna da REP-01; o texto do caminho inválido da E5 deixa de se contradizer; e as ignoradas do resumo só aparecem quando existem. A mesma rodada corrigiu a DEP-11 para itens com outro esquema (`ftp:`, `data:` etc.), que agora caem em "qualquer outro formato".
 - **E6 (`attachedStylesheets`):** as folhas de estilo anexadas à página passam a ser uma dependência, com a DEP-11 nova e acréscimos na DEP-09, na MD-02, na REP-01 e na REP-03. Uma folha num tema legado quebraria a página quando a pasta fosse apagada do Design Manager. Ela não aparecia nas 7 amostras da Fase 0, então o formato dos itens não é conhecido. Por isso, qualquer item que não dá para interpretar fica `indeterminado` e conta como legado, que é o lado seguro.
 
 ---

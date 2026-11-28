@@ -1,0 +1,350 @@
+{
+  "total": 221,
+  "results": [
+    {
+      "archivedAt": "1970-01-01T00:00:00Z",
+      "archivedInDashboard": true,
+      "attachedStylesheets": [],
+      "authorName": "Sistema HubSpot",
+      "categoryId": 1,
+      "contentTypeCategory": 4,
+      "createdAt": "2021-10-22T16:33:15.865Z",
+      "createdById": "26184664",
+      "currentState": "DRAFT",
+      "domain": "",
+      "featuredImage": "",
+      "featuredImageAltText": "",
+      "htmlTitle": "Sobre a Cortex | Cortex Intelligence",
+      "id": "228742036112",
+      "language": "pt-br",
+      "layoutSections": {},
+      "metaDescription": "Saiba mais sobre a nossa empresa e como queremos simplificar dados com inteligência, transformando o caminho de pessoas e negócios!",
+      "name": "Sobre a Cortex -old",
+      "pageExpiryEnabled": false,
+      "pageRedirected": false,
+      "publicAccessRules": [],
+      "publicAccessRulesEnabled": false,
+      "publishDate": "2021-10-22T16:41:19Z",
+      "publishImmediately": true,
+      "published": false,
+      "slug": "sobre-a-cortex_old",
+      "state": "DRAFT",
+      "subcategory": "site_page",
+      "templatePath": "cortex-intelligence/templates/about.html",
+      "translations": {},
+      "updatedAt": "2026-11-26T21:36:06.959Z",
+      "updatedById": "100",
+      "url": "https://52375546.hs-sites.com/sobre-a-cortex_old",
+      "useFeaturedImage": false,
+      "widgetContainers": {},
+      "widgets": {
+        "module_16349201482366": {
+          "body": {
+            "card_solutions": [
+              {
+                "card_items": [
+                  {
+                    "card_item": "Liderança em Reputação",
+                    "card_item_icon": {
+                      "alt": "icon-liderança-em-reputacao",
+                      "height": 65,
+                      "loading": "lazy",
+                      "max_height": 65,
+                      "max_width": 81,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icon-lideran%C3%A7a-em-reputacao.svg",
+                      "width": 81
+                    }
+                  },
+                  {
+                    "card_item": "Retorno das ações",
+                    "card_item_icon": {
+                      "alt": "icon-retorno-das-acoes",
+                      "height": 65,
+                      "loading": "lazy",
+                      "max_height": 65,
+                      "max_width": 81,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icon-retorno-das-acoes.svg",
+                      "width": 81
+                    }
+                  },
+                  {
+                    "card_item": "Concorrentes e tendências",
+                    "card_item_icon": {
+                      "alt": "icon-concorrentes-e-tendências",
+                      "height": 64,
+                      "loading": "lazy",
+                      "max_height": 64,
+                      "max_width": 81,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icon-concorrentes-e-tend%C3%AAncias.svg",
+                      "width": 81
+                    }
+                  }
+                ],
+                "card_text": "Seus resultados com mais impacto no negócio e visibilidade",
+                "card_title": "Comunicação Estratégica e Reputação",
+                "link_do_card": 228743873183,
+                "texto_do_link": "Conheça a Solução"
+              },
+              {
+                "card_items": [
+                  {
+                    "card_item": "Mapeamento de empresas",
+                    "card_item_icon": {
+                      "alt": "icon-inteligencia-de-mercado",
+                      "height": 65,
+                      "loading": "lazy",
+                      "max_height": 65,
+                      "max_width": 80,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icon-inteligencia-de-mercado.svg",
+                      "width": 80
+                    }
+                  },
+                  {
+                    "card_item": "Enriquecimento de contatos",
+                    "card_item_icon": {
+                      "alt": "icon-enriquecimento-de-contatos",
+                      "height": 65,
+                      "loading": "lazy",
+                      "max_height": 65,
+                      "max_width": 81,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icon-enriquecimento-de-contatos.svg",
+                      "width": 81
+                    }
+                  },
+                  {
+                    "card_item": "Previsão de vendas",
+                    "card_item_icon": {
+                      "alt": "icon- vendas-assertiva",
+                      "height": 65,
+                      "loading": "lazy",
+                      "max_height": 65,
+                      "max_width": 80,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icon-%20vendas-assertiva.svg",
+                      "width": 80
+                    }
+                  }
+                ],
+                "card_text": "A maneira mais rápida de encontrar oportunidades e aumentar as vendas",
+                "card_title": "Inteligência de Vendas B2B",
+                "link_do_card": {
+                  "content_id": 49568857932,
+                  "type": "CONTENT"
+                },
+                "texto_do_link": "Conheça a Solução"
+              }
+            ],
+            "module_id": 58159074820,
+            "section_title": "Conheça nossas soluções para garantir uma jornada completa data driven"
+          },
+          "child_css": {},
+          "css": {},
+          "id": "module_16349201482366",
+          "label": "cards-solutions",
+          "module_id": 58159074820,
+          "name": "module_16349201482366",
+          "order": 9,
+          "styles": {},
+          "type": "module"
+        },
+        "module_16349224278291": {
+          "body": {
+            "image_field": [
+              {
+                "alt": "Group 50-1",
+                "height": 144,
+                "loading": "lazy",
+                "max_height": 144,
+                "max_width": 216,
+                "size_type": "auto",
+                "src": "https://f.hubspotusercontent40.net/hubfs/9391197/Group%2050-1.png",
+                "width": 216
+              },
+              {
+                "alt": "Group 50-1",
+                "height": 144,
+                "loading": "lazy",
+                "max_height": 144,
+                "max_width": 216,
+                "size_type": "auto",
+                "src": "https://f.hubspotusercontent40.net/hubfs/9391197/Group%2050-1.png",
+                "width": 216
+              },
+              {
+                "alt": "Group 50-1",
+                "height": 144,
+                "loading": "lazy",
+                "max_height": 144,
+                "max_width": 216,
+                "size_type": "auto",
+                "src": "https://f.hubspotusercontent40.net/hubfs/9391197/Group%2050-1.png",
+                "width": 216
+              },
+              {
+                "alt": "Group 50-1",
+                "height": 144,
+                "loading": "lazy",
+                "max_height": 144,
+                "max_width": 216,
+                "size_type": "auto",
+                "src": "https://f.hubspotusercontent40.net/hubfs/9391197/Group%2050-1.png",
+                "width": 216
+              },
+              {
+                "alt": "Group 50-1",
+                "height": 144,
+                "loading": "lazy",
+                "max_height": 144,
+                "max_width": 216,
+                "size_type": "auto",
+                "src": "https://f.hubspotusercontent40.net/hubfs/9391197/Group%2050-1.png",
+                "width": 216
+              },
+              {
+                "alt": "Group 50-1",
+                "height": 144,
+                "loading": "lazy",
+                "max_height": 144,
+                "max_width": 216,
+                "size_type": "auto",
+                "src": "https://f.hubspotusercontent40.net/hubfs/9391197/Group%2050-1.png",
+                "width": 216
+              },
+              {
+                "alt": "Group 50-1",
+                "height": 144,
+                "loading": "lazy",
+                "max_height": 144,
+                "max_width": 216,
+                "size_type": "auto",
+                "src": "https://f.hubspotusercontent40.net/hubfs/9391197/Group%2050-1.png",
+                "width": 216
+              },
+              {
+                "alt": "Group 50-1",
+                "height": 144,
+                "loading": "lazy",
+                "max_height": 144,
+                "max_width": 216,
+                "size_type": "auto",
+                "src": "https://f.hubspotusercontent40.net/hubfs/9391197/Group%2050-1.png",
+                "width": 216
+              },
+              {
+                "alt": "Group 50-1",
+                "height": 144,
+                "loading": "lazy",
+                "max_height": 144,
+                "max_width": 216,
+                "size_type": "auto",
+                "src": "https://f.hubspotusercontent40.net/hubfs/9391197/Group%2050-1.png",
+                "width": 216
+              },
+              {
+                "alt": "Group 50-1",
+                "height": 144,
+                "loading": "lazy",
+                "max_height": 144,
+                "max_width": 216,
+                "size_type": "auto",
+                "src": "https://f.hubspotusercontent40.net/hubfs/9391197/Group%2050-1.png",
+                "width": 216
+              }
+            ],
+            "section__text": "<p><span>Somos um time de pessoas altamente motivadas e focadas em gerar soluções simples e escaláveis para problemas de negócio concretos. Nosso propósito é simplificar dados com inteligência, para transformar o caminho de pessoas e negócios.</span></p>\n<p><span>Por isso, criamos a plataforma líder de inteligência para crescimento na América Latina. Nossas soluções ajudam na tomada de decisões inteligentes e baseadas em dados, permitindo que executivos de áreas geradoras de demanda e receita otimizem seus resultados e impulsionem o crescimento das empresas.</span></p>",
+            "section__title": "Nosso propósito é simplificar dados com inteligência, transformando o caminho de pessoas e negócios"
+          },
+          "module_id": 58159611547,
+          "type": "module"
+        },
+        "module_16349224520892": {
+          "body": {
+            "image_field": {
+              "alt": "nossa-historia",
+              "height": 1688,
+              "loading": "lazy",
+              "max_height": 1688,
+              "max_width": 2532,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/nossa-historia.jpg",
+              "width": 2532
+            },
+            "text": "<p>A Cortex nasceu da singular combinação de três elementos que estão no centro do nosso propósito: a paixão por tecnologia de dados, a veia consultiva para resolução de problemas complexos, e o desejo de transformar positivamente a vida dos profissionais e dos negócios.</p>\n<p>Demos os primeiros passos na incubadora da universidade. É de lá que vem o nosso DNA de inovação. Nesta época, a inteligência de dados ainda era quase desconhecida, e o segredo do nosso sucesso foi criar um time de excelência em consultoria. Dessa forma, conquistamos os primeiros grandes clientes.</p>\n<p>Alguns anos depois, percebemos a transformação digital dando seus primeiros sinais e logo mergulhamos de cabeça no revolucionário modelo de negócios SaaS. Construímos, assim, um produto tecnológico disruptivo, que tem apoiado o crescimento das maiores empresas do país.</p>\n<p>Em 2020, recebemos o maior investimento de I.A. e Big Data da América Latina. E no capítulo mais recente, temos consolidado a nossa liderança através das aquisições. Com elas, o portfólio de soluções Cortex aumenta e nossa plataforma segue em constante inovação.</p>",
+            "title": "Nossa História"
+          },
+          "module_id": 58164262324,
+          "type": "module"
+        },
+        "module_16349224598223": {
+          "body": {
+            "cta_trabalhe_conosco": {
+              "link_field": {
+                "href": "https://www.cortex-intelligence.com/cultura-e-time",
+                "type": "EXTERNAL"
+              },
+              "link_texto": "conheça nossa cultura"
+            },
+            "image_field": {
+              "alt": "all cortex festa",
+              "height": 4001,
+              "loading": "lazy",
+              "max_height": 4001,
+              "max_width": 5998,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/all%20cortex%20festa.jpg",
+              "width": 5998
+            },
+            "module_id": 58164376941,
+            "subtitle": "Vem para o nosso time!",
+            "text": "<p>Ser cortexiane é estar motivado e focado em gerar as melhores experiências aos nossos clientes. Trabalhamos duro, assumimos responsabilidades e riscos, mas também nos divertimos durante o processo.</p>\n<p>Nossa cultura estimula a autonomia e a colaboração. Valorizamos a troca de conhecimentos, aprendemos juntos, respiramos inovação e gostamos de celebrar nossas conquistas.</p>\n<p>Aqui você vai encontrar um ambiente de trabalho descontraído e acolhedor, onde você pode se manifestar e ser quem você é! Buscamos pessoas que, assim como nós, acreditam que o mundo evolui rápido e que inovar é sempre possível.</p>",
+            "title": "#BeCortex"
+          },
+          "child_css": {},
+          "css": {},
+          "id": "module_16349224598223",
+          "label": "work-with-us",
+          "module_id": 58164376941,
+          "name": "module_16349224598223",
+          "order": 6,
+          "styles": {},
+          "type": "module"
+        },
+        "module_16681453903752": {
+          "body": {
+            "button_content": [
+              {
+                "button_style_settings": {
+                  "color_button": "destructive",
+                  "size": "lg",
+                  "variants": "primary"
+                },
+                "text_field": "Texto Padrão"
+              }
+            ]
+          },
+          "child_css": {},
+          "css": {},
+          "deleted_at": 1671130346734,
+          "id": "module_16681453903752",
+          "label": "button",
+          "module_id": 91126110569,
+          "name": "module_16681453903752",
+          "order": 10,
+          "styles": {},
+          "type": "module"
+        }
+      }
+    }
+  ],
+  "paging": {
+    "next": {
+      "after": "MQ%3D%3D",
+      "link": "https://api.hubapi.com/cms/pages/2026-09/site-pages?limit=1&after=MQ%3D%3D"
+    }
+  }
+}

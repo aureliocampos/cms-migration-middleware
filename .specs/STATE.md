@@ -87,10 +87,25 @@ As decisões de nível de projeto estão detalhadas nos ADRs em [docs/adr/](../d
 ## Handoff
 
 - **Feature**: `.specs/features/fase-1-inventario-extracao`
-- **Phase / Task**: Tasks escrito e aguardando aprovação (Parada 3). A spec, o design e as emendas E1 a E3 foram aprovados em 2026-11-28
-- **Completed**: diretrizes revisadas (`1708470`), spec e contexto (`1849250`), design e ADRs 008 a 010 (`078c54e`), emendas aplicadas na spec, `tasks.md` com T1 a T20
+- **Phase / Task**: Execute concluído (T1 a T27). Execução real na sandbox concluída em 2026-11-28 (`89f9eff`)
+- **Completed**:
+  - T1 a T20 em 4 lotes, com a validação de borda entre os lotes;
+  - 3 rodadas do Verifier (FAIL, FAIL e 44/44 com 2 lacunas Minor, fechadas pelo orquestrador; ver `validation.md`);
+  - Fase E (T21 a T24: E4 e E6) e Fase F (T25 a T27 mais `80ae60f` e `c0031b0`: E8, a partir da execução real);
+  - correções `edaaf58` (`createdAt`) e `357ed6b` (`published`);
+  - 369 testes.
+- **Resultado real**:
+  - 1.841 páginas, que batem com o `total` da API, todas em `md_gerado`;
+  - 1.778 páginas dependem de legado (1.381 das 1.442 não arquivadas);
+  - 63 páginas estão só em `cortex`;
+  - 627 templates e 311 módulos são candidatos à exclusão.
 - **In-progress** (file:line): nenhum
-- **Next step**: o usuário aprova as tarefas e responde à oferta de sub-agentes (4 lotes). Depois, o Execute
-- **Blockers**: aprovação do usuário
+- **Next step**: o usuário revisa o painel e decide os pontos em aberto:
+  - se `@marketplace` entra em `temasNativos`;
+  - 39 `module_id` fora da listagem v4, provavelmente nativos, como `1155639`;
+  - os módulos nativos contados em "módulos não encontrados";
+  - os relativos que não existem mais;
+  - o merge da branch.
+- **Blockers**: nenhum
 - **Uncommitted files**: nenhum
-- **Branch**: `fase-1/inventario-extracao` (local, sem push)
+- **Branch**: `fase-1/inventario-extracao` (commits depois do último push do usuário ainda locais)

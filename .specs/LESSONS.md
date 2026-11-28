@@ -80,6 +80,60 @@ Seen once or not yet corroborated. Tracked, not trusted.
 - evidence: N8 src/report/field-report.js:260 (report)
 - last seen: 2026-11-27T20:39:02Z
 
+### L-012 — Para cada regra de ordem entre arquivo e estado, injete uma falha na escrita do arquivo e confira que o estado não mudou.
+- signal: `surviving_mutant` · recurrence: 1 feature(s) · scope: `commands` · harmful: 0
+- features: fase-1-inventario-extracao
+- evidence: M38 src/commands/extract.js:124-130 (EST-03) (commands)
+- last seen: 2026-11-28T16:29:25Z
+
+### L-013 — Numa lista de chaves permitidas, teste cada chave com uma string direta sob ela, sem outra chave permitida no caminho.
+- signal: `surviving_mutant` · recurrence: 1 feature(s) · scope: `transform` · harmful: 0
+- features: fase-1-inventario-extracao
+- evidence: M11 test/transform/coverage.test.js:39-43 (VER-04) (transform)
+- last seen: 2026-11-28T16:29:25Z
+
+### L-014 — Quando várias entradas compartilham um recurso checado uma vez, afirme também as contagens do resumo, não só as chamadas à API.
+- signal: `surviving_mutant` · recurrence: 1 feature(s) · scope: `commands` · harmful: 0
+- features: fase-1-inventario-extracao
+- evidence: M40 test/commands/extract.test.js:165-168 (OBS-01) (commands)
+- last seen: 2026-11-28T16:29:25Z
+
+### L-015 — Quando a spec manda tratar uma entrada como inválida, defina na spec o valor gravado e o motivo exatos.
+- signal: `spec_precision_gap` · recurrence: 1 feature(s) · scope: `spec` · harmful: 0
+- features: fase-1-inventario-extracao
+- evidence: SPG-1 spec.md casos de borda (caminho com . ou ..) (spec)
+- last seen: 2026-11-28T16:29:25Z
+
+### L-016 — Uma verificação de round-trip deve montar o valor esperado por um caminho independente da função que gera a saída.
+- signal: `spec_precision_gap` · recurrence: 1 feature(s) · scope: `transform` · harmful: 0
+- features: fase-1-inventario-extracao
+- evidence: SPG-2 VER-01, src/commands/transform.js:85 (transform)
+- last seen: 2026-11-28T16:29:25Z
+
+### L-017 — Quando a spec agrupa estados sob um rótulo como ausente ou não encontrado, liste na spec quais valores entram.
+- signal: `spec_precision_gap` · recurrence: 1 feature(s) · scope: `spec` · harmful: 0
+- features: fase-1-inventario-extracao
+- evidence: SPG-3 MD-02 modulos_ausentes, src/transform/to-markdown.js:150 (spec)
+- last seen: 2026-11-28T16:29:25Z
+
+### L-018 — Para cada total de relatório, defina na spec se ele conta itens distintos ou ocorrências.
+- signal: `spec_precision_gap` · recurrence: 1 feature(s) · scope: `report` · harmful: 0
+- features: fase-1-inventario-extracao
+- evidence: SPG-4 REP-03 totais, src/store/inventory-store.js:203-206 (report)
+- last seen: 2026-11-28T16:29:25Z
+
+### L-019 — Quando a spec define uma saída derivada ou um resumo, liste na spec as exclusões e as categorias exibidas.
+- signal: `spec_precision_gap` · recurrence: 1 feature(s) · scope: `spec` · harmful: 0
+- features: fase-1-inventario-extracao
+- evidence: SPG-5 MD-03 parte legível e OBS-01 resumo, src/transform/to-markdown.js:153-155 (spec)
+- last seen: 2026-11-28T16:29:25Z
+
+### L-020 — Carregue a configuração específica de uma fase sob demanda, para não quebrar comandos de fases anteriores que não a usam.
+- signal: `spec_deviation` · recurrence: 1 feature(s) · scope: `core/config` · harmful: 0
+- features: fase-1-inventario-extracao
+- evidence: SPEC_DEVIATION src/core/bootstrap.js:301-303 (core/config)
+- last seen: 2026-11-28T16:29:25Z
+
 ## Quarantined (failed when applied — ignore)
 
 A confirmed lesson that recurred alongside failure. Kept for the maintainer to review.

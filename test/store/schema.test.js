@@ -4,9 +4,10 @@ import { mkdtempSync, rmSync, existsSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { openStore } from '../../src/store/inventory-store.js';
-import { SCHEMA_VERSION } from '../../src/store/schema.js';
+import { DatabaseSync } from 'node:sqlite';
+import { SCHEMA_VERSION, migrar } from '../../src/store/schema.js';
 
-const TABELAS = ['eventos', 'execucoes', 'modulos', 'pagina_modulos', 'paginas', 'templates'];
+const TABELAS = ['eventos', 'execucoes', 'modulos', 'pagina_estilos', 'pagina_modulos', 'paginas', 'templates'];
 
 const tabelas = (db) => db.prepare("SELECT name FROM sqlite_master WHERE type = 'table' ORDER BY name").all().map((r) => r.name);
 const versao = (db) => db.prepare('PRAGMA user_version').get().user_version;
@@ -21,10 +22,10 @@ function inserirPagina(db, { estado = 'extraida', id = '1' } = {}) {
     VALUES ('site-page', ?, 'cortex', 0, ?, 'h', 'data/raw/paginas/site-page-1.json', ?)`).run(id, estado, execucao);
 }
 
-test('EST-04: um banco novo fica com user_version = 1 e as 6 tabelas', () => {
+test('EST-04: um banco novo fica com user_version = 2 e as 7 tabelas', () => {
   const store = openStore(':memory:');
-  assert.equal(SCHEMA_VERSION, 1);
-  assert.equal(versao(store.db), 1);
+  assert.equal(SCHEMA_VERSION, 2);
+  assert.equal(versao(store.db), 2);
   assert.deepEqual(tabelas(store.db), TABELAS);
   store.fechar();
 });
@@ -40,7 +41,7 @@ test('EST-04: cria a pasta do banco e reabrir não recria nem apaga nada', (t) =
   primeiro.fechar();
 
   const segundo = openStore(caminho);
-  assert.equal(versao(segundo.db), 1);
+  assert.equal(versao(segundo.db), 2);
   assert.deepEqual(tabelas(segundo.db), TABELAS);
   assert.equal(segundo.db.prepare('SELECT COUNT(*) AS n FROM execucoes').get().n, 1);
   assert.deepEqual(segundo.db.prepare('SELECT tipo, id FROM paginas').all().map((r) => ({ ...r })), [{ tipo: 'site-page', id: '1' }]);
@@ -96,5 +97,42 @@ test('CHECK: existe inválido é rejeitado em templates, modulos e pagina_modulo
     VALUES ('site-page', '1', ?, 'widgets', 'widgets.a', 'module_id', '10', ?)`);
   assert.throws(() => ref.run(1, 'talvez'), /CHECK constraint failed/);
   assert.doesNotThrow(() => ref.run(2, 'nao_encontrado'));
+  store.fechar();
+});
+
+test('EST-04 (E6): um banco v1 com dados migra para v2 sem perder linhas e ganha pagina_estilos', (t) => {
+  const pasta = mkdtempSync(join(tmpdir(), 'store-'));
+  t.after(() => rmSync(pasta, { recursive: true, force: true }));
+  const caminho = join(pasta, 'migracao.db');
+  const v1 = new DatabaseSync(caminho);
+  migrar(v1, 1);
+  assert.equal(versao(v1), 1);
+  assert.ok(!tabelas(v1).includes('pagina_estilos'));
+  inserirPagina(v1, { id: '1' });
+  inserirPagina(v1, { id: '2', estado: 'md_gerado' });
+  v1.prepare("INSERT INTO templates (caminho, tema, existe) VALUES ('cortex/templates/a.html', 'cortex', 'sim')").run();
+  v1.prepare(`INSERT INTO pagina_modulos (tipo, pagina_id, ordem, estrutura, caminho_no_json, tipo_referencia, referencia, existe)
+    VALUES ('site-page', '1', 1, 'widgets', 'widgets.a', 'module_id', '10', 'nao_encontrado')`).run();
+  v1.close();
+
+  const store = openStore(caminho);
+  t.after(() => store.fechar());
+  assert.equal(versao(store.db), 2);
+  assert.deepEqual(tabelas(store.db), TABELAS);
+  const contar = (tabela) => store.db.prepare(`SELECT COUNT(*) AS n FROM ${tabela}`).get().n;
+  assert.deepEqual(TABELAS.map((tabela) => [tabela, contar(tabela)]), [
+    ['eventos', 0], ['execucoes', 2], ['modulos', 0], ['pagina_estilos', 0], ['pagina_modulos', 1], ['paginas', 2], ['templates', 1],
+  ]);
+  assert.deepEqual(store.db.prepare('SELECT id, estado_migracao FROM paginas ORDER BY id').all().map((r) => ({ ...r })),
+    [{ id: '1', estado_migracao: 'extraida' }, { id: '2', estado_migracao: 'md_gerado' }]);
+});
+
+test('CHECK (E6): existe de pagina_estilos só aceita sim, nao ou indeterminado', () => {
+  const store = openStore(':memory:');
+  inserirPagina(store.db);
+  const estilo = store.db.prepare(`INSERT INTO pagina_estilos (tipo, pagina_id, ordem, referencia, existe)
+    VALUES ('site-page', '1', ?, '"a.css"', ?)`);
+  assert.throws(() => estilo.run(1, 'nao_encontrado'), /CHECK constraint failed/);
+  for (const [ordem, existe] of [[1, 'sim'], [2, 'nao'], [3, 'indeterminado']]) assert.doesNotThrow(() => estilo.run(ordem, existe));
   store.fechar();
 });

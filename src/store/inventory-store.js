@@ -88,6 +88,10 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
     upsertTemplate: db.prepare(`INSERT INTO templates (caminho, tema, na_listagem, deleted_na_listagem) VALUES (?, ?, 1, ?)
       ON CONFLICT (caminho) DO UPDATE SET tema = excluded.tema, na_listagem = 1, deleted_na_listagem = excluded.deleted_na_listagem`),
     removerDependencias: db.prepare('DELETE FROM pagina_modulos WHERE tipo = ? AND pagina_id = ?'),
+    removerEstilos: db.prepare('DELETE FROM pagina_estilos WHERE tipo = ? AND pagina_id = ?'),
+    inserirEstilo: db.prepare(`INSERT INTO pagina_estilos (tipo, pagina_id, ordem, referencia, caminho, tema, existe, motivo)
+      VALUES (?, ?, ?, ?, ?, ?, ?, ?)`),
+    estilosDasPaginas: db.prepare('SELECT tipo, pagina_id, tema, existe FROM pagina_estilos'),
     inserirDependencia: db.prepare(`INSERT INTO pagina_modulos (tipo, pagina_id, ordem, estrutura, caminho_no_json,
       tipo_referencia, referencia, module_id, modulo_caminho, existe, motivo) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`),
     checagem: Object.fromEntries(Object.entries(TABELAS_CHECAGEM).map(([tipo, tabela]) => [tipo, db.prepare(
@@ -216,6 +220,18 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
     });
   }
 
+  // DEP-11 (E6): troca todas as folhas de estilo da página de uma vez. estilos[] = { ordem, referencia
+  // (o item original em JSON), caminho, tema, existe, motivo }.
+  function substituirEstilos(tipo, id, estilos) {
+    transacao(() => {
+      sql.removerEstilos.run(tipo, id);
+      for (const estilo of estilos) {
+        sql.inserirEstilo.run(tipo, id, estilo.ordem, String(estilo.referencia), texto(estilo.caminho), texto(estilo.tema),
+          estilo.existe, texto(estilo.motivo));
+      }
+    });
+  }
+
   // DEP-02 e DEP-07: resultado da Source Code API. O tema só é usado quando a linha ainda não existe
   // (template ou módulo fora das listagens).
   function gravarChecagem(tipoAtivo, caminho, { existe, status = null, mensagem = null, tema }) {
@@ -224,22 +240,32 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
     comando.run(caminho, String(tema), existe, status, texto(mensagem), agora());
   }
 
-  // DEP-09 com a E2: 0 só se o template e todos os módulos não nativos estão em temaNovo com existe = sim.
-  // Um módulo com caminho resolvido usa o tema e o existe da tabela modulos; sem caminho, o existe da referência.
+  // DEP-09 com a E2 e a E6: 0 só se o template e todos os módulos e folhas de estilo não nativos estão em
+  // temaNovo com existe = sim. Um módulo com caminho resolvido usa o tema e o existe da tabela modulos;
+  // sem caminho, o existe da referência. A folha de estilo usa o tema e o existe da própria linha.
   function recalcularLegado(temaNovo, temasNativos) {
-    const modulosPorPagina = new Map();
-    for (const modulo of sql.modulosDasPaginas.all()) {
-      const chave = `${modulo.tipo}\u0000${modulo.pagina_id}`;
-      if (!modulosPorPagina.has(chave)) modulosPorPagina.set(chave, []);
-      modulosPorPagina.get(chave).push(modulo);
-    }
-    const emOrdem = (modulo) => temasNativos.includes(modulo.tema)
-      || (modulo.tema === temaNovo && (modulo.existe_modulo ?? modulo.existe_referencia) === 'sim');
+    const porPagina = (linhas) => {
+      const mapa = new Map();
+      for (const linha of linhas) {
+        const chave = `${linha.tipo}\u0000${linha.pagina_id}`;
+        if (!mapa.has(chave)) mapa.set(chave, []);
+        mapa.get(chave).push(linha);
+      }
+      return mapa;
+    };
+    const modulosPorPagina = porPagina(sql.modulosDasPaginas.all());
+    const estilosPorPagina = porPagina(sql.estilosDasPaginas.all());
+    const emOrdem = (tema, existe) => temasNativos.includes(tema) || (tema === temaNovo && existe === 'sim');
+    const moduloEmOrdem = (modulo) => emOrdem(modulo.tema, modulo.existe_modulo ?? modulo.existe_referencia);
+    const estiloEmOrdem = (estilo) => emOrdem(estilo.tema, estilo.existe);
     return transacao(() => {
       let dependentes = 0;
       for (const pagina of sql.paginasComTemplate.all()) {
-        const modulos = modulosPorPagina.get(`${pagina.tipo}\u0000${pagina.id}`) ?? [];
-        const depende = !(pagina.tema === temaNovo && pagina.template_existe === 'sim' && modulos.every(emOrdem));
+        const chave = `${pagina.tipo}\u0000${pagina.id}`;
+        const modulos = modulosPorPagina.get(chave) ?? [];
+        const estilos = estilosPorPagina.get(chave) ?? [];
+        const depende = !(pagina.tema === temaNovo && pagina.template_existe === 'sim'
+          && modulos.every(moduloEmOrdem) && estilos.every(estiloEmOrdem));
         sql.legado.run(Number(depende), pagina.tipo, pagina.id);
         dependentes += Number(depende);
       }
@@ -310,6 +336,7 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
     upsertModulo,
     upsertTemplateListado,
     substituirDependencias,
+    substituirEstilos,
     gravarChecagem,
     recalcularLegado,
     listarPaginas,

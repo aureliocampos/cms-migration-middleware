@@ -112,7 +112,7 @@ const CASOS_DEP09 = [
 ];
 const CONFIG = { temaNovo: 'cortex', temasNativos: ['@hubspot'] };
 
-function legadoPeloStore(template, modulos) {
+function legadoPeloStore(template, modulos, estilos = []) {
   const store = openStore(':memory:', { agora: () => '2026-11-28T00:00:00.000Z' });
   const templatePath = template.tema === 'ausente' ? null : `${template.tema}/templates/p.html`;
   store.registrarPagina({
@@ -129,6 +129,9 @@ function legadoPeloStore(template, modulos) {
     };
   });
   store.substituirDependencias('site-page', '1', refs);
+  store.substituirEstilos('site-page', '1', estilos.map(([tema, existe], i) => ({
+    ordem: i + 1, referencia: `"f${i}.css"`, caminho: tema === null ? null : `${tema}/css/f${i}.css`, tema, existe, motivo: null,
+  })));
   store.recalcularLegado(CONFIG.temaNovo, CONFIG.temasNativos);
   const valor = store.db.prepare('SELECT depende_de_legado AS d FROM paginas').get().d;
   store.fechar();
@@ -143,5 +146,30 @@ test('DEP-09 e E2: dependeDeLegado e recalcularLegado do store dão o mesmo resu
     }, CONFIG);
     assert.equal(pura, esperado, `função pura: ${nome}`);
     assert.equal(legadoPeloStore(template, modulos), esperado, `store: ${nome}`);
+  }
+});
+
+// DEP-09 com a E6: as folhas de estilo entram na mesma regra, e as duas implementações seguem concordando.
+const EM_ORDEM = { tema: 'cortex', existe: 'sim' };
+const CASOS_DEP09_ESTILOS = [
+  ['folha em cortex que existe', [['cortex', 'sim']], [['cortex', 'sim']], false],
+  ['folha em tema legado', [['cortex', 'sim']], [['antigo', 'sim']], true],
+  ['folha inexistente', [], [['cortex', 'nao']], true],
+  ['folha indeterminado', [], [['cortex', 'indeterminado']], true],
+  ['folha sem caminho nem tema (URL absoluta ou sem caminho)', [], [[null, 'indeterminado']], true],
+  ['folha @hubspot inexistente não conta', [], [['@hubspot', 'nao']], false],
+  ['folha @hubspot indeterminado não conta, com outra em ordem', [], [['@hubspot', 'indeterminado'], ['cortex', 'sim']], false],
+  ['folha legada com módulos em ordem', [['cortex', 'sim']], [['cortex', 'sim'], ['@marketplace', 'sim']], true],
+];
+
+test('DEP-09 e E6: dependeDeLegado e recalcularLegado concordam nos casos com folhas de estilo', () => {
+  for (const [nome, modulos, estilos, esperado] of CASOS_DEP09_ESTILOS) {
+    const pura = dependeDeLegado({
+      temaTemplate: EM_ORDEM.tema, templateExiste: EM_ORDEM.existe,
+      modulos: modulos.map(([tema, existe]) => ({ tema, existe })),
+      estilos: estilos.map(([tema, existe]) => ({ tema, existe })),
+    }, CONFIG);
+    assert.equal(pura, esperado, `função pura: ${nome}`);
+    assert.equal(legadoPeloStore(EM_ORDEM, modulos, estilos), esperado, `store: ${nome}`);
   }
 });

@@ -46,14 +46,25 @@ const MIGRACOES = [
   CREATE INDEX idx_pm_modulo ON pagina_modulos(modulo_caminho);
   CREATE INDEX idx_paginas_template ON paginas(template_path);
   `,
+  // Versão 2 (Emenda E6): as folhas de estilo anexadas à página (DEP-11). referencia = o item original em JSON.
+  `
+  CREATE TABLE pagina_estilos (
+    tipo TEXT NOT NULL, pagina_id TEXT NOT NULL, ordem INTEGER NOT NULL,
+    referencia TEXT NOT NULL, caminho TEXT, tema TEXT,
+    existe TEXT NOT NULL CHECK (existe IN ('sim','nao','indeterminado')), motivo TEXT,
+    PRIMARY KEY (tipo, pagina_id, ordem),
+    FOREIGN KEY (tipo, pagina_id) REFERENCES paginas (tipo, id)
+  );
+  `,
 ];
 
 export const SCHEMA_VERSION = MIGRACOES.length;
 
-// Aplica só as migrações que faltam. Um banco já na versão atual não é tocado.
-export function migrar(db) {
+// Aplica só as migrações que faltam. Um banco já na versão atual não é tocado. alvo < SCHEMA_VERSION
+// só serve para os testes montarem um banco de uma versão antiga.
+export function migrar(db, alvo = SCHEMA_VERSION) {
   const atual = db.prepare('PRAGMA user_version').get().user_version;
-  for (let versao = atual; versao < SCHEMA_VERSION; versao += 1) {
+  for (let versao = atual; versao < alvo; versao += 1) {
     db.exec('BEGIN');
     try {
       db.exec(MIGRACOES[versao]);

@@ -139,3 +139,73 @@ test('DEP-09: recalcularLegado volta para 0 quando a dependência legada some, e
   assert.equal(store.recalcularLegado(TEMA_NOVO, NATIVOS), 0);
   assert.equal(legado(store), 0);
 });
+
+// DEP-11 e DEP-09 (E6): folhas de estilo da página.
+const estilo = (ordem, { caminho = null, tema = null, existe = 'sim', motivo = null, referencia = JSON.stringify(caminho ?? 'x') } = {}) => ({
+  ordem, referencia, caminho, tema, existe, motivo,
+});
+
+test('DEP-11 (E6): substituirEstilos troca todas as folhas da página de uma vez, sem sobras e sem tocar outra página', () => {
+  const store = abrirComPagina();
+  abrirComPagina({ id: '2' }, store);
+  store.substituirEstilos('site-page', '1', [
+    estilo(1, { caminho: 'cortex/css/a.css', tema: 'cortex' }), estilo(2, { caminho: 'cortex/css/b.css', tema: 'cortex' }),
+  ]);
+  store.substituirEstilos('site-page', '2', [estilo(1, { caminho: 'cortex/css/z.css', tema: 'cortex' })]);
+
+  store.substituirEstilos('site-page', '1', [estilo(1, {
+    referencia: '{"url":"https://cdn.test/a.css"}', existe: 'indeterminado', motivo: 'URL absoluta: origem não verificável',
+  })]);
+
+  assert.deepEqual(store.db.prepare('SELECT * FROM pagina_estilos ORDER BY pagina_id, ordem').all().map((r) => ({ ...r })), [
+    { tipo: 'site-page', pagina_id: '1', ordem: 1, referencia: '{"url":"https://cdn.test/a.css"}', caminho: null, tema: null,
+      existe: 'indeterminado', motivo: 'URL absoluta: origem não verificável' },
+    { tipo: 'site-page', pagina_id: '2', ordem: 1, referencia: '"cortex/css/z.css"', caminho: 'cortex/css/z.css', tema: 'cortex',
+      existe: 'sim', motivo: null },
+  ]);
+});
+
+test('DEP-11 e EST-03 (E6): uma folha inválida no meio desfaz a troca inteira', () => {
+  const store = abrirComPagina();
+  store.substituirEstilos('site-page', '1', [estilo(1, { caminho: 'cortex/css/a.css', tema: 'cortex' })]);
+  assert.throws(() => store.substituirEstilos('site-page', '1', [
+    estilo(1, { caminho: 'cortex/css/b.css', tema: 'cortex' }), estilo(2, { existe: 'talvez' }),
+  ]), /CHECK constraint failed/);
+  assert.deepEqual(store.db.prepare('SELECT caminho FROM pagina_estilos').all().map((r) => r.caminho), ['cortex/css/a.css']);
+});
+
+// Cenário em ordem (template e módulos em cortex que existem) mais as folhas dadas.
+function comEstilos(estilos) {
+  const store = cenarioOk();
+  store.substituirEstilos('site-page', '1', estilos);
+  store.recalcularLegado(TEMA_NOVO, NATIVOS);
+  return store;
+}
+
+const CASOS_ESTILO_LEGADO = [
+  ['folha em tema legado', estilo(1, { caminho: 'antigo/css/a.css', tema: 'antigo', existe: 'sim' })],
+  ['folha com existe = nao', estilo(1, { caminho: 'cortex/css/a.css', tema: 'cortex', existe: 'nao' })],
+  ['folha indeterminado', estilo(1, { existe: 'indeterminado', motivo: 'folha de estilo sem caminho' })],
+];
+
+for (const [caso, folha] of CASOS_ESTILO_LEGADO) {
+  test(`DEP-09 (E6): ${caso} → depende_de_legado = 1`, () => {
+    assert.equal(legado(comEstilos([folha])), 1);
+  });
+}
+
+test('DEP-09 (E6): folha em cortex com existe = sim não muda o resultado', () => {
+  assert.equal(legado(comEstilos([estilo(1, { caminho: 'cortex/css/a.css', tema: 'cortex', existe: 'sim' })])), 0);
+  const store = cenarioOk({ modulos: [{ caminho: 'antigo/modules/x', tema: 'antigo', existe: 'sim' }] });
+  store.substituirEstilos('site-page', '1', [estilo(1, { caminho: 'cortex/css/a.css', tema: 'cortex', existe: 'sim' })]);
+  store.recalcularLegado(TEMA_NOVO, NATIVOS);
+  assert.equal(legado(store), 1);
+});
+
+for (const existe of ['sim', 'nao', 'indeterminado']) {
+  test(`DEP-09 (E6): folha de temasNativos com existe = ${existe} não conta`, () => {
+    const nativa = estilo(1, { caminho: '@hubspot/css/base.css', tema: '@hubspot', existe });
+    assert.equal(legado(comEstilos([nativa])), 0);
+    assert.equal(legado(comEstilos([nativa, estilo(2, { caminho: 'antigo/css/a.css', tema: 'antigo' })])), 1);
+  });
+}

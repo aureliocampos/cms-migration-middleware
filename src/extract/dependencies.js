@@ -74,9 +74,10 @@ export function resolverReferencia(bloco, templatePath, mapaModulos) {
   return { ...porId, caminhoResolvido: caminho };
 }
 
-// DEP-09 com a E2: false só se o template está em temaNovo com existe = sim e todo módulo não nativo
-// também. É a mesma regra do recalcularLegado do store (um teste confere que as duas concordam).
-export function dependeDeLegado({ temaTemplate, templateExiste, modulos = [] }, { temaNovo, temasNativos }) {
+// DEP-09 com a E2 e a E6: false só se o template está em temaNovo com existe = sim e todo módulo e toda
+// folha de estilo não nativos também. É a mesma regra do recalcularLegado do store (um teste confere que
+// as duas concordam).
+export function dependeDeLegado({ temaTemplate, templateExiste, modulos = [], estilos = [] }, { temaNovo, temasNativos }) {
   const emOrdem = ({ tema, existe }) => temasNativos.includes(tema) || (tema === temaNovo && existe === 'sim');
-  return !(temaTemplate === temaNovo && templateExiste === 'sim' && modulos.every(emOrdem));
+  return !(temaTemplate === temaNovo && templateExiste === 'sim' && modulos.every(emOrdem) && estilos.every(emOrdem));
 }

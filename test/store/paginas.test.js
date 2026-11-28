@@ -10,7 +10,7 @@ const PAGINA = {
   id: '101', name: 'Home', slug: 'home', url: 'https://exemplo.test/home', domain: 'exemplo.test',
   language: 'pt-br', translatedFromId: '100', templatePath: 'cortex/templates/home.html',
   state: 'PUBLISHED', currentlyPublished: true, archivedInDashboard: false,
-  created: '2026-01-01T00:00:00Z', updated: '2026-02-01T00:00:00Z', publishDate: '2026-01-15T00:00:00Z',
+  createdAt: '2026-01-01T00:00:00Z', updatedAt: '2026-02-01T00:00:00Z', publishDate: '2026-01-15T00:00:00Z',
 };
 const META = { ...PAGINA, tema: 'cortex', temaLegado: false };
 

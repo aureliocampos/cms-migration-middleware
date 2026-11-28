@@ -13,7 +13,7 @@ const EM_MEMORIA = ':memory:';
 const CAMPOS_HUBSPOT = [
   ['nome', 'name'], ['slug', 'slug'], ['url', 'url'], ['dominio', 'domain'], ['idioma', 'language'],
   ['id_original', 'translatedFromId'], ['template_path', 'templatePath'], ['estado_hubspot', 'state'],
-  ['criada_em', 'created'], ['atualizada_em', 'updated'], ['publicada_em', 'publishDate'],
+  ['criada_em', 'createdAt'], ['atualizada_em', 'updatedAt'], ['publicada_em', 'publishDate'],
 ];
 const COLUNAS_META = [...CAMPOS_HUBSPOT.map(([coluna]) => coluna), 'tema', 'tema_legado', 'publicada', 'arquivada'];
 

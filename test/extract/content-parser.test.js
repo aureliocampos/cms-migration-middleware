@@ -140,3 +140,43 @@ test('PAR-01: caminho_no_json usa colchetes com aspas para chaves que não são 
   const blocos = parseContent({ widgets: { 'meu widget.x': { type: 'module', body: {} } } });
   assert.deepEqual(caminhos(blocos), ['widgets["meu widget.x"]']);
 });
+
+// E8: na execução real, 3 páginas têm um módulo no nível da seção (type: cell com params.path e um logo).
+const LOGO = { src: 'https://exemplo.test/logo.png', alt: 'Cortex', loading: 'lazy', size_type: 'auto' };
+const secaoComModulo = () => ({
+  type: 'cell', name: 'topo', label: 'Topo',
+  params: { path: '/cortex-intelligence/modules/landing-page-logo', css_class: 'dnd-section', logo_cortex: LOGO },
+  rows: [{ 0: celula({ texto: 'abaixo da seção' }, { name: 'abaixo' }) }],
+});
+
+test('PAR-01 (E8): uma seção type cell com params.path vira bloco, com modulo.path e campos deep-equal aos params', () => {
+  const pagina = { layoutSections: { topo: secaoComModulo() } };
+  const blocos = parseContent(pagina);
+  assert.deepEqual(blocos[0], {
+    estrutura: 'layoutSections', ordem: 1, caminho_no_json: 'layoutSections.topo',
+    modulo: { path: '/cortex-intelligence/modules/landing-page-logo', type: 'cell', name: 'topo', label: 'Topo' },
+    campos: { path: '/cortex-intelligence/modules/landing-page-logo', css_class: 'dnd-section', logo_cortex: LOGO },
+  });
+});
+
+test('PAR-01 (E8): um nó type cell só com params.module_id também vira bloco, com modulo.module_id', () => {
+  const pagina = { layoutSections: { s: { type: 'cell', params: { module_id: 123, titulo: 'T' } } } };
+  assert.deepEqual(parseContent(pagina), [{
+    estrutura: 'layoutSections', ordem: 1, caminho_no_json: 'layoutSections.s',
+    modulo: { module_id: 123, type: 'cell' }, campos: { module_id: 123, titulo: 'T' },
+  }]);
+});
+
+test('PAR-02 (E8): a descida continua para as linhas da seção que virou bloco', () => {
+  const blocos = parseContent({ layoutSections: { topo: secaoComModulo() } });
+  assert.deepEqual(blocos.map((b) => [b.ordem, b.caminho_no_json, b.modulo.name]), [
+    [1, 'layoutSections.topo', 'topo'],
+    [2, 'layoutSections.topo.rows[0].0', 'abaixo'],
+  ]);
+  assert.deepEqual(blocos[1].campos, { texto: 'abaixo da seção' });
+});
+
+test('PAR-01 e DEP-10 (E8): uma célula type cell só com params.css_class continua sendo contêiner, sem bloco', () => {
+  const pagina = { layoutSections: { s: { type: 'cell', params: {}, rows: [{ 0: { type: 'cell', params: { css_class: 'dnd-column' }, rows: [] } }] } } };
+  assert.deepEqual(parseContent(pagina), []);
+});

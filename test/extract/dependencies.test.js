@@ -4,6 +4,7 @@ import {
   temaDe, resolverReferencia, dependeDeLegado, normalizarCaminho, normalizarCaminhoModulo, caminhoSourceModulo, extrairEstilos,
 } from '../../src/extract/dependencies.js';
 import { openStore } from '../../src/store/inventory-store.js';
+import { parseContent } from '../../src/extract/content-parser.js';
 
 const TEMPLATE = 't/templates/a.html';
 const MAPA = new Map([['555', '/cortex/modules/hero.module'], ['777', 'cortex/modules/rodape']]);
@@ -227,4 +228,14 @@ test('DEP-11: attachedStylesheets ausente, null ou vazio não dá nenhuma folha'
   assert.deepEqual(extrairEstilos({}), []);
   assert.deepEqual(extrairEstilos({ attachedStylesheets: null }), []);
   assert.deepEqual(extrairEstilos({ attachedStylesheets: [] }), []);
+});
+
+test('DEP-05 (E8): o bloco de uma seção type cell com params.path resolve para o caminho absoluto', () => {
+  const pagina = { layoutSections: { topo: { type: 'cell', params: { path: '/cortex-intelligence/modules/landing-page-logo', logo_cortex: { src: 'x.png', alt: 'X' } } } } };
+  const [blocoDaSecao] = parseContent(pagina);
+  assert.deepEqual(resolverReferencia(blocoDaSecao, TEMPLATE, MAPA), {
+    ordem: 1, estrutura: 'layoutSections', caminhoNoJson: 'layoutSections.topo',
+    tipoReferencia: 'absoluto', referencia: '/cortex-intelligence/modules/landing-page-logo', moduleId: null,
+    caminhoResolvido: 'cortex-intelligence/modules/landing-page-logo',
+  });
 });

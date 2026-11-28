@@ -43,9 +43,14 @@ function ordenarEntradas(colecao) {
   });
 }
 
-// PAR-02: profundidade primeiro, sem limite. Um nó com params (objeto) e type diferente de cell é
-// um bloco. Linhas, células e seções são contêineres: a descida segue nas chaves numéricas (como
-// número), em rows e em cells.
+// PAR-01 (E8): um nó com params (objeto) é um bloco quando o type é diferente de cell ou quando os
+// params trazem path ou module_id (um módulo, mesmo com type: cell). Sem isso, o cell é só contêiner.
+const presente = (valor) => valor !== undefined && valor !== null;
+const ehBlocoDeLayout = (no) => ehObjeto(no.params)
+  && (no.type !== 'cell' || presente(no.params.path) || presente(no.params.module_id));
+
+// PAR-02: profundidade primeiro, sem limite. Linhas, células e seções são contêineres: a descida
+// segue nas chaves numéricas (como número), em rows e em cells, também abaixo de um bloco.
 function blocosDeLayout(secoes, emitir) {
   function percorrer(no, caminho) {
     if (Array.isArray(no)) {
@@ -53,7 +58,7 @@ function blocosDeLayout(secoes, emitir) {
       return;
     }
     if (!ehObjeto(no)) return;
-    if (ehObjeto(no.params) && no.type !== 'cell') {
+    if (ehBlocoDeLayout(no)) {
       emitir('layoutSections', caminho, referencia([
         ['path', no.params.path], ['module_id', no.params.module_id], ['type', no.type], ['name', no.name], ['label', no.label],
       ]), no.params);

@@ -78,6 +78,8 @@ export function createHubSpotClient({
   function retryAfterEmMs(valor) {
     if (valor === null) return null;
     if (/^\d+$/.test(valor.trim())) return Number(valor) * 1000;
+    // Toda data HTTP traz nome de dia ou mês; sem letras ("-1", "1.5"), o Date.parse aceitaria lixo.
+    if (!/[A-Za-z]/.test(valor)) return null;
     const data = Date.parse(valor);
     return Number.isNaN(data) ? null : Math.max(0, data - now());
   }

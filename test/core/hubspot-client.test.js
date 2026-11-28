@@ -175,6 +175,14 @@ test('HSC-08: Retry-After que não pode ser interpretado é ignorado e o backoff
   assert.deepEqual(clock.sleeps, [1000]);
 });
 
+test('HSC-08: Retry-After que não é inteiro nem data HTTP (-1, 1.5) é ignorado e o backoff é usado', async () => {
+  for (const valor of ['-1', '1.5']) {
+    const { client, clock } = montar([r429({ 'retry-after': valor }), ok()]);
+    await client.get('/x');
+    assert.deepEqual(clock.sleeps, [1000], `Retry-After: ${valor}`);
+  }
+});
+
 // HSC-09
 test('HSC-09: status de erro (401, 403, 404, 500) lança HubSpotError com os campos do corpo, sem repetir', async () => {
   for (const status of [401, 403, 404, 500]) {

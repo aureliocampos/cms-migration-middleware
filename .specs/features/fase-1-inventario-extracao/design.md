@@ -1,7 +1,7 @@
 # Fase 1 — Design
 
 **Spec:** [spec.md](spec.md) (aprovada em 2026-11-28) · **Contexto:** [context.md](context.md)
-**Status:** Rascunho para aprovação (2026-11-28)
+**Status:** Aprovado em 2026-11-28, com as emendas E1 a E3
 **Abordagem escolhida pelo usuário:** três etapas, com o SQLite no centro. As alternativas descartadas foram "arquivos como fonte, SQLite derivado" e "passada única por página".
 
 Restrições ativas do `STATE.md`, respeitadas sem substituir nenhuma:
@@ -291,7 +291,7 @@ CREATE INDEX idx_paginas_template ON paginas(template_path);
 
 ---
 
-## Emendas propostas à spec
+## Emendas à spec (aprovadas em 2026-11-28 e aplicadas na spec)
 
 | # | Emenda | Motivo |
 | --- | --- | --- |

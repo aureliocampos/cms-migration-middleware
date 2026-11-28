@@ -87,10 +87,10 @@ As decisões de nível de projeto estão detalhadas nos ADRs em [docs/adr/](../d
 ## Handoff
 
 - **Feature**: `.specs/features/fase-1-inventario-extracao`
-- **Phase / Task**: Design escrito e aguardando aprovação (Parada 2). A spec foi aprovada em 2026-11-28
-- **Completed**: diretrizes revisadas (`1708470`), spec e contexto (`1849250`), design e ADRs 008 a 010
+- **Phase / Task**: Tasks escrito e aguardando aprovação (Parada 3). A spec, o design e as emendas E1 a E3 foram aprovados em 2026-11-28
+- **Completed**: diretrizes revisadas (`1708470`), spec e contexto (`1849250`), design e ADRs 008 a 010 (`078c54e`), emendas aplicadas na spec, `tasks.md` com T1 a T20
 - **In-progress** (file:line): nenhum
-- **Next step**: o usuário aprova o design e as emendas E1 a E3. Depois, a etapa Tasks, com a oferta de sub-agentes se passar de cerca de 8 tarefas
+- **Next step**: o usuário aprova as tarefas e responde à oferta de sub-agentes (4 lotes). Depois, o Execute
 - **Blockers**: aprovação do usuário
 - **Uncommitted files**: nenhum
 - **Branch**: `fase-1/inventario-extracao` (local, sem push)

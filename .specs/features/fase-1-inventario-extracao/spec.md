@@ -1,7 +1,7 @@
 # Fase 1 — Inventário, extração e Markdown: especificação
 
 **Tamanho:** Complex. Introduz SQLite e estado retomável, mais duas APIs: a listagem paginada e a API legada de módulos. Também gera o MD que substitui a revisão humana do conteúdo.
-**Status:** Rascunho para aprovação (2026-11-28) · **Contexto:** [context.md](context.md) · **Diretrizes:** [docs/diretrizes-iniciais.md](../../../docs/diretrizes-iniciais.md) (revisadas em 2026-11-28) · **Revisão:** [revisao-diretrizes.md](revisao-diretrizes.md)
+**Status:** Aprovada em 2026-11-28, com as emendas E1 a E3 do design aprovadas no mesmo dia · **Contexto:** [context.md](context.md) · **Diretrizes:** [docs/diretrizes-iniciais.md](../../../docs/diretrizes-iniciais.md) (revisadas em 2026-11-28) · **Revisão:** [revisao-diretrizes.md](revisao-diretrizes.md)
 
 ## Problema
 
@@ -36,14 +36,14 @@ A Fase 0 confirmou como a API entrega essas informações. Falta percorrer todas
 | # | Ponto | Padrão escolhido | Motivo | Confirmado? |
 | --- | --- | --- | --- | --- |
 | A1 | Tema novo | `cortex`. Fica em `config/migracao.json` (`temaNovo`), para poder mudar sem mexer no código | Resposta do usuário | sim |
-| A2 | "Arquivadas" | Páginas com `archivedInDashboard: true`, que vêm na listagem normal. Páginas na lixeira (`archived=true` na API) ficam fora | No HubSpot, "arquivada no painel" e "excluída" são estados diferentes. O usuário falou de arquivadas. O Design confirma o parâmetro da listagem | não |
+| A2 | "Arquivadas" | Páginas com `archivedInDashboard: true`, que vêm na listagem normal. Páginas na lixeira ficam fora | Confirmada no Design (P3): a listagem normal traz as arquivadas, e `archived=true` não muda os totais | sim |
 | A3 | Tema de um template ou módulo | O primeiro segmento do caminho, sem a `/` inicial. Ex.: `cortex-intelligence/templates/about.html` → `cortex-intelligence` | Mesma regra da Fase 0, que se mostrou consistente | sim |
 | A4 | "Depende de tema descontinuado" | A página depende se o tema do template for diferente de `temaNovo`, **ou** se algum módulo resolvido estiver numa pasta raiz diferente de `temaNovo`. Módulo não encontrado também conta como dependência a resolver | A limpeza só é segura se nem o template nem os módulos apontarem para um tema antigo | não |
 | A5 | Rich text | O HTML do rich text vai para o MD como está, sem conversão para Markdown. Markdown aceita HTML, e isso não perde nada | Conversão própria (sem dependências) arrisca perda, e o MD não passa por revisão humana | não |
 | A6 | Pasta de idioma | `data/markdown/<language>/`, com `language` em minúsculas e caracteres fora de `[a-z0-9-]` trocados por `_`. Sem `language`: `data/markdown/sem-idioma/` | Diretrizes revisadas (D8) | sim |
 | A7 | Nome do arquivo MD | `<tipo>-<id>.md`. O slug pode ser temporário ou vazio, e o ID é estável dentro da sandbox | Fase 0: slugs como `-temporary-slug-…` | sim |
-| A8 | Lista de todos os templates (para os órfãos) | O Design pesquisa a fonte: a Source Code API (percorrendo as pastas) ou uma API legada de templates. Se não houver fonte confiável, a lista de templates órfãos fica fora e o relatório diz isso | Ainda não sabemos como listar todos os templates | não |
-| A9 | `node:sqlite` | Usar o módulo embutido, o que mantém o ADR-001. O Design decide o que fazer com o `ExperimentalWarning` | Testado no Node v24.11.1 (SQLite 3.50.4) | não |
+| A8 | Lista de todos os templates (para os órfãos) | `GET /content/api/v2/templates` (Emenda E3, ADR-009) | Confirmada na sandbox: 693 templates | sim |
+| A9 | `node:sqlite` | Módulo embutido, com `--disable-warning=ExperimentalWarning` (ADR-008) | Testado no Node v24.11.1 | sim |
 | A10 | Painel HTML | Um arquivo estático e autocontido em `data/relatorios/painel.html`, sem scripts externos | Abre localmente e é versionado com `data/` | sim |
 
 **Perguntas abertas:** nenhuma além das marcadas com "não" acima. Essas seguem com o padrão escolhido até você dizer o contrário.
@@ -88,7 +88,7 @@ A Fase 0 confirmou como a API entrega essas informações. Falta percorrer todas
 6. **DEP-06:** WHEN a referência tem `path` e `module_id` THEN o sistema SHALL usar o `path` para resolver e SHALL gravar também o `module_id`.
 7. **DEP-07:** WHEN um caminho de módulo resolvido ainda não foi checado THEN o sistema SHALL consultar a Source Code API (`<caminho>.module`, ambiente `published`) uma única vez por execução e SHALL gravar o resultado `existe` com os mesmos valores da DEP-02.
 8. **DEP-08:** WHEN um `module_id` não está no mapa, ou um caminho relativo é inválido THEN o sistema SHALL gravar a referência com `existe = nao_encontrado` e o motivo (`module_id fora da listagem` ou `caminho relativo inválido`), sem chamar a API.
-9. **DEP-09:** WHEN a página tem template ou algum módulo com tema diferente de `temaNovo`, ou com `existe` diferente de `sim` THEN o sistema SHALL gravar `depende_de_legado = 1`, e SHALL gravar `0` só se o template e todos os módulos estiverem em `temaNovo` com `existe = sim`.
+9. **DEP-09:** WHEN a página tem template ou algum módulo com tema diferente de `temaNovo`, ou com `existe` diferente de `sim` THEN o sistema SHALL gravar `depende_de_legado = 1`, e SHALL gravar `0` só se o template e todos os módulos estiverem em `temaNovo` com `existe = sim`. *(Emenda E2)* Módulos cujo tema está em `temasNativos` (padrão `["@hubspot"]`, em `config/migracao.json`) SHALL não contar para essa regra, nem pelo tema nem pela existência. A existência deles continua sendo checada e gravada.
 10. **DEP-10:** WHEN uma referência a módulo não traz `path` nem `module_id` (ex.: `type: cell`) THEN o sistema SHALL ignorá-la como dependência, sem gravar linha em `pagina_modulos`.
 
 **Teste independente:** com fixtures de páginas que usam um caminho absoluto, um relativo, um `module_id` presente no mapa e outro ausente, as tabelas `pagina_modulos` e `paginas` ficam com os valores de `existe` e `depende_de_legado` esperados.
@@ -126,6 +126,7 @@ A Fase 0 confirmou como a API entrega essas informações. Falta percorrer todas
    - o front matter interpretado contém os mesmos valores do JSON bruto para os campos da MD-02.
 10. **VER-02:** WHEN a VER-01 passa THEN o estado da página SHALL ir para `md_gerado`, com o caminho do MD gravado. WHEN falha THEN o estado SHALL continuar `extraida`, o campo `erro` SHALL descrever o primeiro bloco ou campo divergente, e o MD gerado SHALL ser apagado ou não promovido.
 11. **VER-03:** WHEN `transform` roda THEN o sistema SHALL processar só páginas em `extraida`. Páginas já em `md_gerado` com o mesmo SHA-256 SHALL ficar como estão.
+12. **VER-04** *(Emenda E1)***:** WHEN `transform` gera um MD THEN o sistema SHALL conferir que toda string não vazia de `layoutSections`, `widgets` e `widgetContainers` está dentro do `campos` de algum bloco ou sob uma chave de layout permitida (`cssClass`, `cssId`, `cssStyle`, `styles`, `name`, `label`, `type`, `w`, `x`, `rowMetaData`). WHEN alguma string fica fora dos dois THEN a página SHALL ser reprovada como na VER-02, com o `erro` indicando o caminho no JSON da primeira string descoberta.
 
 **Teste independente:** com fixtures das três estruturas (inclusive aninhamento com mais de 8 níveis), o MD gerado passa a VER-01. Um MD adulterado (um campo removido do bloco JSON) faz a VER-01 falhar, e o estado fica `extraida`.
 
@@ -144,7 +145,7 @@ A Fase 0 confirmou como a API entrega essas informações. Falta percorrer todas
    - **uso por tema:** para cada tema, quantas páginas usam o template e quantas usam algum módulo dele;
    - **páginas:** uma tabela filtrável por tema, legado e estado;
    - **candidatos à exclusão:** a seção da REP-04.
-4. **REP-04:** A seção **Candidatos à exclusão** SHALL listar os módulos da tabela `modulos` (e os templates, se a A8 tiver fonte) que nenhuma página referencia, agrupados por tema. Ela SHALL abrir com o aviso fixo: "Nenhuma página usa estes itens, mas blog, emails, partials globais e outros templates não foram verificados. Confira antes de excluir."
+4. **REP-04:** A seção **Candidatos à exclusão** SHALL listar os módulos da tabela `modulos` que nenhuma página referencia e, *(Emenda E3)* os templates da listagem `GET /content/api/v2/templates` com `deleted=false` que nenhuma página usa, agrupados por tema. Módulos de `temasNativos` ficam fora da lista. Ela SHALL abrir com o aviso fixo: "Nenhuma página usa estes itens, mas blog, emails, partials globais e outros templates não foram verificados. Confira antes de excluir."
 5. **REP-05:** Todo texto vindo do HubSpot SHALL ser escapado para HTML (`&`, `<`, `>`, `"`, `'`) antes de entrar no painel.
 6. **REP-06:** WHEN não há nenhuma página no SQLite THEN `report` SHALL imprimir "Nenhuma página no inventário. Rode extract antes." e sair com código 1, sem gerar arquivos.
 
@@ -208,11 +209,11 @@ A Fase 0 confirmou como a API entrega essas informações. Falta percorrer todas
 | --- | --- | --- | --- |
 | INV-01 a INV-08 | Inventário completo | Design | Pending |
 | DEP-01 a DEP-10 | Dependências | Design | Pending |
-| PAR-01 a PAR-04, MD-01 a MD-04, VER-01 a VER-03 | Conteúdo e Markdown | Design | Pending |
+| PAR-01 a PAR-04, MD-01 a MD-04, VER-01 a VER-04 | Conteúdo e Markdown | Design | Pending |
 | REP-01 a REP-06 | Planilha e painel | Design | Pending |
 | CLI-01, CLI-02, EST-01 a EST-04, OBS-01 | Comandos e estado | Design | Pending |
 
-**Cobertura:** 42 critérios, 0 mapeados para tarefas (a Etapa Tasks vem depois do Design).
+**Cobertura:** 43 critérios (42 + VER-04), todos mapeados para tarefas em [tasks.md](tasks.md).
 
 ---
 

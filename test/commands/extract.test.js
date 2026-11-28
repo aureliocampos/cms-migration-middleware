@@ -162,10 +162,13 @@ test('DEP-02, DEP-07 e caminhos canônicos: template e módulo usados por vária
     templates: [{ path: TEMPLATE_OK, deleted: false }],
     existentes: [TEMPLATE_OK, 'cortex/modules/hero.module'],
   });
-  const { codigo } = await executar(client, { store });
+  const { codigo, saida } = await executar(client, { store });
 
   assert.equal(codigo, 0);
   assert.deepEqual(metadataChamadas(client), [TEMPLATE_OK, 'cortex/modules/hero.module']);
+  // OBS-01: o resumo conta caminhos únicos checados, não referências por página.
+  assert.ok(saida.includes('templates checados: 1 (1 existem, 0 não existem, 0 indeterminados)'), saida.join('\n'));
+  assert.ok(saida.includes('módulos checados: 1 (1 existem, 0 não existem, 0 indeterminados)'), saida.join('\n'));
   assert.deepEqual(linhas(store, 'SELECT caminho, tema, na_listagem, existe, status FROM templates'), [
     { caminho: TEMPLATE_OK, tema: 'cortex', na_listagem: 1, existe: 'sim', status: 200 },
   ]);

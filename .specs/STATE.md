@@ -84,6 +84,14 @@ As decisões de nível de projeto estão detalhadas nos ADRs em [docs/adr/](../d
 - **Date**: 2026-11-28
 - **Status**: active
 
+### AD-011
+- **Decision**: `@marketplace` entra em `temasNativos` (`config/migracao.json`), junto com o `@hubspot`. Sem ADR próprio: é um valor de configuração previsto na DEP-09
+- **Reason**: decisão do usuário depois da execução real da Fase 1
+- **Trade-off**: os módulos do `@marketplace` saem da regra de legado e dos candidatos à exclusão; os templates dele seguem como candidatos, porque a REP-04 só filtra os nativos nos módulos
+- **Scope**: `config/migracao.json`, `report` e o cálculo de legado
+- **Date**: 2026-11-28
+- **Status**: active
+
 ## Handoff
 
 - **Feature**: `.specs/features/fase-1-inventario-extracao`

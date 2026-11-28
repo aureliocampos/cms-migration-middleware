@@ -87,7 +87,7 @@ test('CLI-02: com requireToken false e sem .env, o run roda, o ctx traz a migrac
   assert.equal(recebido.config.token, undefined);
   assert.equal(recebido.client, null);
   assert.equal(recebido.migracao.temaNovo, 'cortex');
-  assert.deepEqual(recebido.migracao.temasNativos, ['@hubspot']);
+  assert.deepEqual(recebido.migracao.temasNativos, ['@hubspot', '@marketplace']);
   assert.equal(stderr.mock.callCount(), 0);
   assert.equal(fetch.mock.callCount(), 0);
 });

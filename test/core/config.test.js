@@ -64,7 +64,7 @@ test('CLI-02: com requireToken false e token no .env, o token continua sendo lid
 
 // A1 e E2: config/migracao.json.
 const escreverMigracao = (conteudo) => writeFileSync(join(dir, 'config', 'migracao.json'), JSON.stringify(conteudo));
-const MIGRACAO_VALIDA = { temaNovo: 'cortex', temasNativos: ['@hubspot'], ambienteSourceCode: 'published' };
+const MIGRACAO_VALIDA = { temaNovo: 'cortex', temasNativos: ['@hubspot', '@marketplace'], ambienteSourceCode: 'published' };
 
 test('A1: loadMigracao devolve temaNovo, temasNativos e ambienteSourceCode', () => {
   escreverMigracao(MIGRACAO_VALIDA);
@@ -87,7 +87,7 @@ test('E2: migracao.json com temasNativos que não é lista de textos lança Conf
   );
 });
 
-test('A1: o config/migracao.json do repositório tem temaNovo cortex e temasNativos @hubspot', () => {
+test('A1: o config/migracao.json do repositório tem temaNovo cortex e temasNativos @hubspot e @marketplace', () => {
   const real = loadMigracao({ configDir: join(import.meta.dirname, '..', '..', 'config') });
   assert.deepEqual(real, MIGRACAO_VALIDA);
 });

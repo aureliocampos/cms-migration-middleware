@@ -9,6 +9,9 @@
   },
   "scripts": {
     "test": "node --disable-warning=ExperimentalWarning --test",
+    "extract": "node --disable-warning=ExperimentalWarning cli.js extract",
+    "transform": "node --disable-warning=ExperimentalWarning cli.js transform",
+    "report": "node --disable-warning=ExperimentalWarning cli.js report",
     "fase0:check-token": "node scripts/fase0/check-token.js",
     "fase0:amostras": "node scripts/fase0/amostras.js",
     "fase0:pagina": "node scripts/fase0/pagina.js",

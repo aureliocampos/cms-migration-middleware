@@ -213,7 +213,8 @@ test('DEP-11: objeto sem caminho e outros formatos dão indeterminado, folha de 
 });
 
 test('DEP-11: caminho com outro esquema (ftp:, data:, file:, javascript:) dá indeterminado, folha de estilo sem caminho', () => {
-  const itens = ['ftp://x.test/a.css', 'data:text/css,body{}', 'file:///etc/a.css', { href: 'javascript:alert(1)' }];
+  const itens = ['ftp://x.test/a.css', 'data:text/css,body{}', 'file:///etc/a.css', { href: 'javascript:alert(1)' },
+    'FTP://x.test/a.css', 'Data:text/css,a{}', 'git+https://x.test/a.css', 'svn+ssh://x.test/a.css', 'a.b-c:x/y.css'];
   assert.deepEqual(folhas(...itens), itens.map((item, i) => indeterminada(i + 1, item, 'folha de estilo sem caminho')));
 });
 

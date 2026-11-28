@@ -21,6 +21,9 @@ const COLUNAS_META = [...CAMPOS_HUBSPOT.map(([coluna]) => coluna), 'tema', 'tema
 // então só entram os desta lista fixa.
 const EXTRAS_PERMITIDOS = new Set(['arquivo_md', 'erro']);
 
+// gravarChecagem: tipo do ativo → tabela. Nome de tabela não vai como parâmetro, então só estes.
+const TABELAS_CHECAGEM = { template: 'templates', modulo: 'modulos' };
+
 const texto = (valor) => (valor === undefined || valor === null ? null : String(valor));
 const flag = (valor) => (valor === undefined || valor === null ? null : Number(valor === true));
 
@@ -69,6 +72,24 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
     evento: db.prepare('INSERT INTO eventos (tipo, pagina_id, de, para, quando, detalhe) VALUES (?, ?, ?, ?, ?, ?)'),
     ausentes: db.prepare('UPDATE paginas SET ausente_na_listagem = 1 WHERE tipo = ? AND vista_em_execucao <> ?'),
     paginasEm: db.prepare('SELECT * FROM paginas WHERE estado_migracao = ? ORDER BY tipo, id'),
+    upsertModulo: db.prepare(`INSERT INTO modulos (caminho, tema, module_id, id_sandbox, na_listagem) VALUES (?, ?, ?, ?, 1)
+      ON CONFLICT (caminho) DO UPDATE SET tema = excluded.tema, module_id = excluded.module_id,
+      id_sandbox = excluded.id_sandbox, na_listagem = 1`),
+    upsertTemplate: db.prepare(`INSERT INTO templates (caminho, tema, na_listagem, deleted_na_listagem) VALUES (?, ?, 1, ?)
+      ON CONFLICT (caminho) DO UPDATE SET tema = excluded.tema, na_listagem = 1, deleted_na_listagem = excluded.deleted_na_listagem`),
+    removerDependencias: db.prepare('DELETE FROM pagina_modulos WHERE tipo = ? AND pagina_id = ?'),
+    inserirDependencia: db.prepare(`INSERT INTO pagina_modulos (tipo, pagina_id, ordem, estrutura, caminho_no_json,
+      tipo_referencia, referencia, module_id, modulo_caminho, existe, motivo) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`),
+    checagem: Object.fromEntries(Object.entries(TABELAS_CHECAGEM).map(([tipo, tabela]) => [tipo, db.prepare(
+      `INSERT INTO ${tabela} (caminho, tema, existe, status, mensagem, checado_em) VALUES (?, ?, ?, ?, ?, ?)
+      ON CONFLICT (caminho) DO UPDATE SET existe = excluded.existe, status = excluded.status,
+      mensagem = excluded.mensagem, checado_em = excluded.checado_em`,
+    )])),
+    paginasComTemplate: db.prepare(`SELECT p.tipo, p.id, p.tema, t.existe AS template_existe
+      FROM paginas p LEFT JOIN templates t ON t.caminho = p.template_path`),
+    modulosDasPaginas: db.prepare(`SELECT pm.tipo, pm.pagina_id, pm.existe AS existe_referencia,
+      m.tema, m.existe AS existe_modulo FROM pagina_modulos pm LEFT JOIN modulos m ON m.caminho = pm.modulo_caminho`),
+    legado: db.prepare('UPDATE paginas SET depende_de_legado = ? WHERE tipo = ? AND id = ?'),
   };
 
   const gravarEvento = (tipo, id, de, para, detalhe) => sql.evento.run(tipo, id, de, para, agora(), detalhe ?? null);
@@ -129,6 +150,59 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
     return sql.paginasEm.all(estado).map((linha) => ({ ...linha }));
   }
 
+  // DEP-04: módulo da listagem v4. Atualizar não apaga a checagem de existência já gravada.
+  function upsertModulo({ moduleId, idSandbox, caminho, tema }) {
+    sql.upsertModulo.run(caminho, tema, texto(moduleId), texto(idSandbox));
+  }
+
+  // E3: template da listagem v2, com o deleted dela.
+  function upsertTemplateListado({ caminho, tema, deleted }) {
+    sql.upsertTemplate.run(caminho, tema, Number(deleted === true));
+  }
+
+  // DEP-05: troca todas as referências da página de uma vez. refs[] = { ordem, estrutura, caminhoNoJson,
+  // tipoReferencia, referencia, moduleId, caminhoResolvido, existe, motivo }.
+  function substituirDependencias(tipo, id, refs) {
+    transacao(() => {
+      sql.removerDependencias.run(tipo, id);
+      for (const ref of refs) {
+        sql.inserirDependencia.run(tipo, id, ref.ordem, ref.estrutura, ref.caminhoNoJson, ref.tipoReferencia,
+          String(ref.referencia), texto(ref.moduleId), texto(ref.caminhoResolvido), ref.existe, texto(ref.motivo));
+      }
+    });
+  }
+
+  // DEP-02 e DEP-07: resultado da Source Code API. O tema só é usado quando a linha ainda não existe
+  // (template ou módulo fora das listagens).
+  function gravarChecagem(tipoAtivo, caminho, { existe, status = null, mensagem = null, tema }) {
+    const comando = Object.hasOwn(sql.checagem, tipoAtivo) ? sql.checagem[tipoAtivo] : undefined;
+    if (!comando) throw new Error(`Tipo de checagem desconhecido: ${tipoAtivo}`);
+    comando.run(caminho, String(tema), existe, status, texto(mensagem), agora());
+  }
+
+  // DEP-09 com a E2: 0 só se o template e todos os módulos não nativos estão em temaNovo com existe = sim.
+  // Um módulo com caminho resolvido usa o tema e o existe da tabela modulos; sem caminho, o existe da referência.
+  function recalcularLegado(temaNovo, temasNativos) {
+    const modulosPorPagina = new Map();
+    for (const modulo of sql.modulosDasPaginas.all()) {
+      const chave = `${modulo.tipo}\u0000${modulo.pagina_id}`;
+      if (!modulosPorPagina.has(chave)) modulosPorPagina.set(chave, []);
+      modulosPorPagina.get(chave).push(modulo);
+    }
+    const emOrdem = (modulo) => temasNativos.includes(modulo.tema)
+      || (modulo.tema === temaNovo && (modulo.existe_modulo ?? modulo.existe_referencia) === 'sim');
+    return transacao(() => {
+      let dependentes = 0;
+      for (const pagina of sql.paginasComTemplate.all()) {
+        const modulos = modulosPorPagina.get(`${pagina.tipo}\u0000${pagina.id}`) ?? [];
+        const depende = !(pagina.tema === temaNovo && pagina.template_existe === 'sim' && modulos.every(emOrdem));
+        sql.legado.run(Number(depende), pagina.tipo, pagina.id);
+        dependentes += Number(depende);
+      }
+      return dependentes;
+    });
+  }
+
   return {
     db,
     transacao,
@@ -138,6 +212,11 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
     mudarEstado,
     marcarAusentes,
     paginasEm,
+    upsertModulo,
+    upsertTemplateListado,
+    substituirDependencias,
+    gravarChecagem,
+    recalcularLegado,
     fechar: () => db.close(),
   };
 }

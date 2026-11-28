@@ -60,13 +60,37 @@ As decisões de nível de projeto estão detalhadas nos ADRs em [docs/adr/](../d
 - **Date**: 2026-11-27
 - **Status**: active
 
+### AD-008
+- **Decision**: `node:sqlite` embutido, com `--disable-warning=ExperimentalWarning` nos scripts e todo o uso isolado em `src/store/`. Ver [ADR-008](../docs/adr/008-sqlite-embutido-node.md)
+- **Reason**: mantém zero dependências (AD-001)
+- **Trade-off**: o módulo é experimental no Node 24
+- **Scope**: `src/store/` e `package.json`
+- **Date**: 2026-11-28
+- **Status**: active
+
+### AD-009
+- **Decision**: APIs legadas `GET /content/api/v4/custom_widgets` (mapa `moduleId → path`) e `GET /content/api/v2/templates` (lista de templates), só leitura e com queda controlada. Ver [ADR-009](../docs/adr/009-apis-legadas-para-modulos-e-templates.md)
+- **Reason**: são as únicas fontes encontradas para resolver o `module_id` e listar os órfãos
+- **Trade-off**: são APIs legadas, sem data de desativação documentada
+- **Scope**: `src/extract/` e `config/hubspot.json`
+- **Date**: 2026-11-28
+- **Status**: active
+
+### AD-010
+- **Decision**: o MD de cada página tem front matter com valores em JSON e um bloco ` ```json bloco ` por módulo, verificado na leitura de volta. Ver [ADR-010](../docs/adr/010-markdown-verificavel-como-formato-de-conteudo.md)
+- **Reason**: o MD recria as páginas sem revisão humana
+- **Trade-off**: o arquivo fica maior
+- **Scope**: `src/transform/` e as fases seguintes
+- **Date**: 2026-11-28
+- **Status**: active
+
 ## Handoff
 
-- **Feature**: `.specs/features/fase-0-validacao-api`
-- **Phase / Task**: Execute concluído — T1 a T14, Verifier PASS na iteração 2 ([validation.md](features/fase-0-validacao-api/validation.md))
-- **Completed**: T1 a T14; segurança S1 a S7 corrigidos ou aplicados; correções do Verifier em `5b76053`, `a789661` e `224f989`
+- **Feature**: `.specs/features/fase-1-inventario-extracao`
+- **Phase / Task**: Design escrito e aguardando aprovação (Parada 2). A spec foi aprovada em 2026-11-28
+- **Completed**: diretrizes revisadas (`1708470`), spec e contexto (`1849250`), design e ADRs 008 a 010
 - **In-progress** (file:line): nenhum
-- **Next step**: F5 e F6 aplicados em 2026-11-28. Etapa 5: o usuário cola o token no `.env`, roda `check-token` e `amostras`, informa 4 IDs e 2 caminhos; gerar o relatório e ler só `data/raw/relatorio-campos.md`
-- **Blockers**: token da sandbox e IDs/caminhos reais (usuário)
+- **Next step**: o usuário aprova o design e as emendas E1 a E3. Depois, a etapa Tasks, com a oferta de sub-agentes se passar de cerca de 8 tarefas
+- **Blockers**: aprovação do usuário
 - **Uncommitted files**: nenhum
-- **Branch**: fase-0/validacao-api (push até `e30b8f8` feito pelo usuário; correções do Verifier e este registro ainda locais)
+- **Branch**: `fase-1/inventario-extracao` (local, sem push)

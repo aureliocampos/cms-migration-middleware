@@ -1,7 +1,7 @@
 # Fase 1 — Inventário, extração e Markdown: especificação
 
 **Tamanho:** Complex. Introduz SQLite e estado retomável, mais duas APIs: a listagem paginada e a API legada de módulos. Também gera o MD que substitui a revisão humana do conteúdo.
-**Status:** Aprovada em 2026-11-28, com as emendas E1 a E3 do design aprovadas no mesmo dia, as emendas E4 a E6 da rodada 1 do Verifier aprovadas no mesmo dia e a E7 da rodada 2 (ver [Emendas da rodada 1 do Verifier](#emendas-da-rodada-1-do-verifier)) · **Contexto:** [context.md](context.md) · **Diretrizes:** [docs/diretrizes-iniciais.md](../../../docs/diretrizes-iniciais.md) (revisadas em 2026-11-28) · **Revisão:** [revisao-diretrizes.md](revisao-diretrizes.md)
+**Status:** Aprovada em 2026-11-28, com as emendas E1 a E3 do design aprovadas no mesmo dia, as emendas E4 a E6 da rodada 1 do Verifier aprovadas no mesmo dia a E7 da rodada 2 e a E8 da execução real (ver [Emendas da rodada 1 do Verifier](#emendas-da-rodada-1-do-verifier)) · **Contexto:** [context.md](context.md) · **Diretrizes:** [docs/diretrizes-iniciais.md](../../../docs/diretrizes-iniciais.md) (revisadas em 2026-11-28) · **Revisão:** [revisao-diretrizes.md](revisao-diretrizes.md)
 
 ## Problema
 
@@ -106,7 +106,7 @@ A Fase 0 confirmou como a API entrega essas informações. Falta percorrer todas
 
 **Critérios de aceite:**
 
-1. **PAR-01:** WHEN uma página é processada THEN o parser SHALL ler `layoutSections`, `widgets` e `widgetContainers`, todos os que existirem, e SHALL devolver uma lista única de blocos. Cada bloco tem `estrutura`, `ordem`, `caminho_no_json`, referência do módulo (`path`, `module_id`, `type`, `name`, quando existirem) e `campos`, que é o objeto de parâmetros original (`params` ou `body`), sem alteração.
+1. **PAR-01:** WHEN uma página é processada THEN o parser SHALL ler `layoutSections`, `widgets` e `widgetContainers`, todos os que existirem, e SHALL devolver uma lista única de blocos. Cada bloco tem `estrutura`, `ordem`, `caminho_no_json`, referência do módulo (`path`, `module_id`, `type`, `name`, quando existirem) e `campos`, que é o objeto de parâmetros original (`params` ou `body`), sem alteração. *(Emenda E8)* Em `layoutSections`, um nó com `params` SHALL virar bloco quando o `type` for diferente de `cell` **ou** quando os `params` trouxerem `path` ou `module_id` (é um módulo, mesmo com `type: cell`, como a DEP-10 já supõe). Em `widgets` e `widgetContainers`, `campos` SHALL ser o `body` ou, sem `body`, os `params`, e o `path` e o `module_id` da referência SHALL vir também dos `params`.
 2. **PAR-02:** WHEN a estrutura é `layoutSections` THEN a ordem SHALL seguir a das seções, linhas e células do JSON (profundidade primeiro, na ordem dos arrays), sem limite de profundidade.
 3. **PAR-03:** WHEN a estrutura é `widgets` ou `widgetContainers` THEN a ordem SHALL seguir o campo `order` quando ele existir e, sem ele, o nome da chave em ordem alfabética.
 4. **PAR-04:** WHEN uma estrutura está ausente, é `null` ou está vazia THEN o parser SHALL seguir sem erro e sem blocos dessa estrutura.
@@ -136,7 +136,7 @@ A Fase 0 confirmou como a API entrega essas informações. Falta percorrer todas
      Um erro no mapeamento do gerador do MD SHALL reprovar a página na VER-01, e não só nos testes.
 10. **VER-02:** WHEN a VER-01 passa THEN o estado da página SHALL ir para `md_gerado`, com o caminho do MD gravado. WHEN falha THEN o estado SHALL continuar `extraida`, o campo `erro` SHALL descrever o primeiro bloco ou campo divergente, e o MD gerado SHALL ser apagado ou não promovido.
 11. **VER-03:** WHEN `transform` roda THEN o sistema SHALL processar só páginas em `extraida`. Páginas já em `md_gerado` com o mesmo SHA-256 SHALL ficar como estão.
-12. **VER-04** *(Emenda E1)***:** WHEN `transform` gera um MD THEN o sistema SHALL conferir que toda string não vazia de `layoutSections`, `widgets` e `widgetContainers` está dentro do `campos` de algum bloco ou sob uma chave de layout permitida (`cssClass`, `cssId`, `cssStyle`, `styles`, `name`, `label`, `type`, `w`, `x`, `rowMetaData`). WHEN alguma string fica fora dos dois THEN a página SHALL ser reprovada como na VER-02, com o `erro` indicando o caminho no JSON da primeira string descoberta.
+12. **VER-04** *(Emenda E1)***:** WHEN `transform` gera um MD THEN o sistema SHALL conferir que toda string não vazia de `layoutSections`, `widgets` e `widgetContainers` está dentro do `campos` de algum bloco ou sob uma chave de layout permitida (`cssClass`, `cssId`, `cssStyle`, `styles`, `name`, `label`, `type`, `w`, `x`, `rowMetaData`, e *(Emenda E8)* `css_class`, `id`, `custom_widget_display_name`, `parent_template_path` e `type_name`). WHEN alguma string fica fora dos dois THEN a página SHALL ser reprovada como na VER-02, com o `erro` indicando o caminho no JSON da primeira string descoberta.
 
 **Teste independente:** com fixtures das três estruturas (inclusive aninhamento com mais de 8 níveis), o MD gerado passa a VER-01. Um MD adulterado (um campo removido do bloco JSON) faz a VER-01 falhar, e o estado fica `extraida`.
 
@@ -200,6 +200,12 @@ Aprovadas em 2026-11-28, a partir do [validation.md](validation.md) (rodada 1).
     - `extract` imprime, por tipo, as páginas listadas, novas, alteradas, inalteradas e ausentes, e as ignoradas quando houver alguma (E7). Depois imprime as checagens de templates, de módulos e (E6) de folhas de estilo, cada uma com quantas existem, quantas não existem e quantas ficaram indeterminadas, e por fim as páginas que dependem de legado;
     - `transform` imprime quantas estavam em `extraida`, quantas foram para `md_gerado` e quantas tiveram erro, e lista as 10 primeiras falhas;
     - `report` imprime os totais da REP-03.
+- **E8 (execução real na sandbox, 2026-11-28):** o primeiro `transform` real reprovou 1.803 de 1.841 páginas na VER-04. O agregado de todas as strings não cobertas mostrou três casos:
+  - **técnico:** `css_class` nos `params` de células (`"dnd-column"`, 18.211 strings) e o `id` dos widgets (`module_…`, 4.669 strings). Entram na lista de chaves permitidas, junto com `custom_widget_display_name`, `parent_template_path` e `type_name`, que são metadados dos widgets globais;
+  - **conteúdo perdido pelo parser:** 3 páginas com um módulo no nível da seção (`type: cell` com `params.path`, logo com `src` e `alt`). O parser passa a tratá-lo como bloco, e a dependência dele entra no inventário;
+  - **widgets com `params` no lugar de `body`:** 3 páginas (footer global). O `campos` e a referência passam a vir dos `params`.
+
+  Decidida pelo orquestrador com a autorização do responsável para seguir sem parar: os dois últimos casos só aumentam o que é capturado, e o primeiro só libera chaves técnicas.
 - **E7 (rodada 2 do Verifier, SPG-6, SPG-7 e O1):** decidida pelo orquestrador com a autorização do responsável para seguir sem parar, sempre pelo comportamento conservador que o código já tinha: as folhas nativas ficam fora da coluna da REP-01; o texto do caminho inválido da E5 deixa de se contradizer; e as ignoradas do resumo só aparecem quando existem. A mesma rodada corrigiu a DEP-11 para itens com outro esquema (`ftp:`, `data:` etc.), que agora caem em "qualquer outro formato".
 - **E6 (`attachedStylesheets`):** as folhas de estilo anexadas à página passam a ser uma dependência, com a DEP-11 nova e acréscimos na DEP-09, na MD-02, na REP-01 e na REP-03. Uma folha num tema legado quebraria a página quando a pasta fosse apagada do Design Manager. Ela não aparecia nas 7 amostras da Fase 0, então o formato dos itens não é conhecido. Por isso, qualquer item que não dá para interpretar fica `indeterminado` e conta como legado, que é o lado seguro.
 

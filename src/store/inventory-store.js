@@ -320,11 +320,13 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
   }
 
   // REP-04 com a E3: templates da listagem v2 com deleted = 0 que nenhuma página usa, e módulos da
-  // listagem v4 que nenhuma página referencia (por caminho resolvido ou por module_id), sem os nativos.
-  function candidatosExclusao(temasNativos) {
+  // listagem v4 que nenhuma página referencia (por caminho resolvido ou por module_id). E9: os dois
+  // ficam sem os itens do temaNovo e de temasNativos, que não são para excluir.
+  function candidatosExclusao(temaNovo, temasNativos) {
+    const excluivel = ({ tema }) => tema !== temaNovo && !temasNativos.includes(tema);
     return {
-      templates: sql.templatesOrfaos.all().map(({ caminho, tema }) => ({ caminho, tema })),
-      modulos: sql.modulosOrfaos.all().filter((modulo) => !temasNativos.includes(modulo.tema))
+      templates: sql.templatesOrfaos.all().filter(excluivel).map(({ caminho, tema }) => ({ caminho, tema })),
+      modulos: sql.modulosOrfaos.all().filter(excluivel)
         .map(({ caminho, tema, module_id: moduleId }) => ({ caminho, tema, moduleId })),
       ...listagensDisponiveis(),
     };

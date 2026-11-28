@@ -1,7 +1,7 @@
 # Fase 1 — Inventário, extração e Markdown: especificação
 
 **Tamanho:** Complex. Introduz SQLite e estado retomável, mais duas APIs: a listagem paginada e a API legada de módulos. Também gera o MD que substitui a revisão humana do conteúdo.
-**Status:** Aprovada em 2026-11-28, com as emendas E1 a E3 do design aprovadas no mesmo dia, as emendas E4 a E6 da rodada 1 do Verifier aprovadas no mesmo dia a E7 da rodada 2 e a E8 da execução real (ver [Emendas da rodada 1 do Verifier](#emendas-da-rodada-1-do-verifier)) · **Contexto:** [context.md](context.md) · **Diretrizes:** [docs/diretrizes-iniciais.md](../../../docs/diretrizes-iniciais.md) (revisadas em 2026-11-28) · **Revisão:** [revisao-diretrizes.md](revisao-diretrizes.md)
+**Status:** Aprovada em 2026-11-28, com as emendas E1 a E3 do design aprovadas no mesmo dia, as emendas E4 a E6 da rodada 1 do Verifier aprovadas no mesmo dia a E7 da rodada 2, a E8 da execução real e a E9 da decisão do responsável depois dela (ver [Emendas da rodada 1 do Verifier](#emendas-da-rodada-1-do-verifier)) · **Contexto:** [context.md](context.md) · **Diretrizes:** [docs/diretrizes-iniciais.md](../../../docs/diretrizes-iniciais.md) (revisadas em 2026-11-28) · **Revisão:** [revisao-diretrizes.md](revisao-diretrizes.md)
 
 ## Problema
 
@@ -155,7 +155,7 @@ A Fase 0 confirmou como a API entrega essas informações. Falta percorrer todas
    - **uso por tema:** para cada tema, quantas páginas usam o template, quantas usam algum módulo dele e *(Emenda E6)* quantas usam alguma folha de estilo dele;
    - **páginas:** uma tabela filtrável por tema, legado e estado;
    - **candidatos à exclusão:** a seção da REP-04.
-4. **REP-04:** A seção **Candidatos à exclusão** SHALL listar os módulos da tabela `modulos` que nenhuma página referencia e, *(Emenda E3)* os templates da listagem `GET /content/api/v2/templates` com `deleted=false` que nenhuma página usa, agrupados por tema. Módulos de `temasNativos` ficam fora da lista. Ela SHALL abrir com o aviso fixo: "Nenhuma página usa estes itens, mas blog, emails, partials globais e outros templates não foram verificados. Confira antes de excluir."
+4. **REP-04:** A seção **Candidatos à exclusão** SHALL listar os módulos da tabela `modulos` que nenhuma página referencia e, *(Emenda E3)* os templates da listagem `GET /content/api/v2/templates` com `deleted=false` que nenhuma página usa, agrupados por tema. Módulos de `temasNativos` ficam fora da lista. *(Emenda E9)* Templates e módulos do `temaNovo` ou de `temasNativos` SHALL ficar fora da lista: só é candidato o que não é do tema novo nem nativo. Ela SHALL abrir com o aviso fixo: "Nenhuma página usa estes itens, mas blog, emails, partials globais e outros templates não foram verificados. Confira antes de excluir."
 5. **REP-05:** Todo texto vindo do HubSpot SHALL ser escapado para HTML (`&`, `<`, `>`, `"`, `'`) antes de entrar no painel.
 6. **REP-06:** WHEN não há nenhuma página no SQLite THEN `report` SHALL imprimir "Nenhuma página no inventário. Rode extract antes." e sair com código 1, sem gerar arquivos.
 
@@ -206,6 +206,7 @@ Aprovadas em 2026-11-28, a partir do [validation.md](validation.md) (rodada 1).
   - **widgets com `params` no lugar de `body`:** 3 páginas (footer global). O `campos` e a referência passam a vir dos `params`. Quando o widget tem `body` **e** `params`, os `params` espelham o `body`: uma string dos `params` SHALL contar como coberta na VER-04 se o `body` (o `campos` do bloco) tem o mesmo valor no mesmo caminho relativo. Uma string que só existe nos `params` continua reprovando a página.
 
   Decidida pelo orquestrador com a autorização do responsável para seguir sem parar: os dois últimos casos só aumentam o que é capturado, e o primeiro só libera chaves técnicas.
+- **E9 (REP-04, decisão do responsável em 2026-11-28, depois da execução real):** só vão para a exclusão os arquivos que não são do tema novo. Por isso, os candidatos à exclusão SHALL deixar de fora os templates e os módulos do `temaNovo` e de `temasNativos`, que agora são `@hubspot` e `@marketplace` (AD-011). Antes, só os módulos nativos ficavam fora, e os templates sem uso do `cortex` e do `@marketplace` apareciam na lista.
 - **E7 (rodada 2 do Verifier, SPG-6, SPG-7 e O1):** decidida pelo orquestrador com a autorização do responsável para seguir sem parar, sempre pelo comportamento conservador que o código já tinha: as folhas nativas ficam fora da coluna da REP-01; o texto do caminho inválido da E5 deixa de se contradizer; e as ignoradas do resumo só aparecem quando existem. A mesma rodada corrigiu a DEP-11 para itens com outro esquema (`ftp:`, `data:` etc.), que agora caem em "qualquer outro formato".
 - **E6 (`attachedStylesheets`):** as folhas de estilo anexadas à página passam a ser uma dependência, com a DEP-11 nova e acréscimos na DEP-09, na MD-02, na REP-01 e na REP-03. Uma folha num tema legado quebraria a página quando a pasta fosse apagada do Design Manager. Ela não aparecia nas 7 amostras da Fase 0, então o formato dos itens não é conhecido. Por isso, qualquer item que não dá para interpretar fica `indeterminado` e conta como legado, que é o lado seguro.
 

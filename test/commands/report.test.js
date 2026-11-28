@@ -148,3 +148,18 @@ test('REP-01 (E6, SPG-6): uma folha de temasNativos fica fora da coluna folhas d
   const coluna = cabecalho.indexOf('folhas de estilo com problema');
   assert.deepEqual(registros.map((r) => [r[0], r[coluna]]), [['1', '0'], ['2', '0']]);
 });
+
+test('REP-04 (E9): o painel não lista templates nem módulos sem uso do temaNovo ou de temasNativos', async () => {
+  const store = popular(openStore(':memory:'));
+  store.upsertTemplateListado({ caminho: 'cortex/templates/sobra.html', tema: 'cortex', deleted: false });
+  store.upsertTemplateListado({ caminho: '@hubspot/templates/nativo.html', tema: '@hubspot', deleted: false });
+  store.upsertModulo({ moduleId: '500', idSandbox: '9500', caminho: 'cortex/modules/sobra', tema: 'cortex' });
+  const { codigo, saida } = await executar({ store });
+  assert.equal(codigo, 0);
+  assert.equal(saida[1], 'candidatos à exclusão: 1 templates, 1 módulos');
+  const html = readFileSync(join(relatorios(), 'painel.html'), 'utf8');
+  assert.ok(html.includes('<li>antigo/templates/orfao.html</li>'));
+  assert.ok(!html.includes('cortex/templates/sobra.html'));
+  assert.ok(!html.includes('@hubspot/templates/nativo.html'));
+  assert.ok(!html.includes('cortex/modules/sobra'));
+});

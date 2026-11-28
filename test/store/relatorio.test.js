@@ -5,6 +5,7 @@ import { openStore } from '../../src/store/inventory-store.js';
 
 const AGORA = '2026-11-28T12:00:00.000Z';
 const NATIVOS = ['@hubspot'];
+const TEMA_NOVO = 'cortex';
 const novoStore = () => openStore(':memory:', { agora: () => AGORA });
 
 function pagina(store, execucaoId, { id, tipo = 'site-page', templatePath = 'cortex/templates/home.html', tema, ...meta }) {
@@ -58,22 +59,33 @@ function cenario() {
   return { store, exec };
 }
 
-test('REP-04 e E3: candidatos excluem módulos usados por caminho ou por module_id, os nativos e os templates deleted ou em uso', () => {
+test('REP-04, E3 e E9: candidatos excluem módulos usados por caminho ou por module_id, os nativos, o temaNovo e os templates deleted ou em uso', () => {
   const { store } = cenario();
-  const { templates, modulos } = store.candidatosExclusao(NATIVOS);
-  assert.deepEqual(templates, [
-    { caminho: 'antigo/templates/orfao.html', tema: 'antigo' },
-    { caminho: 'cortex/templates/sobra.html', tema: 'cortex' },
+  const { templates, modulos } = store.candidatosExclusao(TEMA_NOVO, NATIVOS);
+  assert.deepEqual(templates, [{ caminho: 'antigo/templates/orfao.html', tema: 'antigo' }]);
+  assert.deepEqual(modulos, [{ caminho: 'antigo/modules/orfao', tema: 'antigo', moduleId: '300' }]);
+});
+
+test('REP-04 (E9): templates e módulos sem uso do temaNovo ou de temasNativos não são candidatos; os de outro tema são', () => {
+  const { store } = cenario();
+  store.upsertTemplateListado({ caminho: '@marketplace/tema/templates/x.html', tema: '@marketplace', deleted: false });
+  store.upsertModulo({ moduleId: '600', idSandbox: '9600', caminho: '@marketplace/tema/modules/y', tema: '@marketplace' });
+  const caminhos = (temaNovo, nativos) => {
+    const { templates, modulos } = store.candidatosExclusao(temaNovo, nativos);
+    return [...templates, ...modulos].map((item) => item.caminho);
+  };
+  assert.deepEqual(caminhos(TEMA_NOVO, ['@hubspot', '@marketplace']), ['antigo/templates/orfao.html', 'antigo/modules/orfao']);
+  assert.deepEqual(caminhos(TEMA_NOVO, ['@hubspot']), [
+    '@marketplace/tema/templates/x.html', 'antigo/templates/orfao.html', '@marketplace/tema/modules/y', 'antigo/modules/orfao',
   ]);
-  assert.deepEqual(modulos, [
-    { caminho: 'antigo/modules/orfao', tema: 'antigo', moduleId: '300' },
-    { caminho: 'cortex/modules/orfao-sem-id', tema: 'cortex', moduleId: null },
+  assert.deepEqual(caminhos('outro', ['@hubspot', '@marketplace']), [
+    'antigo/templates/orfao.html', 'cortex/templates/sobra.html', 'antigo/modules/orfao', 'cortex/modules/orfao-sem-id',
   ]);
 });
 
 test('REP-04: um módulo nativo sem uso só fica fora por ser nativo', () => {
   const { store } = cenario();
-  const caminhos = (nativos) => store.candidatosExclusao(nativos).modulos.map((m) => m.caminho);
+  const caminhos = (nativos) => store.candidatosExclusao(TEMA_NOVO, nativos).modulos.map((m) => m.caminho);
   assert.ok(!caminhos(NATIVOS).includes('@hubspot/rich_text'));
   assert.ok(caminhos([]).includes('@hubspot/rich_text'));
 });
@@ -82,22 +94,22 @@ test('REP-04: um template ou módulo fora da listagem (só checado) não é cand
   const store = novoStore();
   store.gravarChecagem('template', 'velho/templates/so-checado.html', { existe: 'nao', status: 404, tema: 'velho' });
   store.gravarChecagem('modulo', 'velho/modules/so-checado', { existe: 'nao', status: 404, tema: 'velho' });
-  assert.deepEqual(store.candidatosExclusao(NATIVOS), {
+  assert.deepEqual(store.candidatosExclusao(TEMA_NOVO, NATIVOS), {
     templates: [], modulos: [], templatesDisponivel: true, modulosDisponivel: true,
   });
 });
 
 test('REP-04 e design (erros): a falha da listagem na última extração marca a lista como indisponível', () => {
   const { store, exec } = cenario();
-  assert.equal(store.candidatosExclusao(NATIVOS).templatesDisponivel, true);
+  assert.equal(store.candidatosExclusao(TEMA_NOVO, NATIVOS).templatesDisponivel, true);
   store.finalizarExecucao(exec, JSON.stringify({ codigo: 1, listagemModulos: false, listagemTemplates: false }));
-  const resultado = store.candidatosExclusao(NATIVOS);
+  const resultado = store.candidatosExclusao(TEMA_NOVO, NATIVOS);
   assert.equal(resultado.templatesDisponivel, false);
   assert.equal(resultado.modulosDisponivel, false);
   const nova = store.iniciarExecucao('extract');
   store.finalizarExecucao(nova, JSON.stringify({ codigo: 0, listagemModulos: true, listagemTemplates: true }));
-  assert.equal(store.candidatosExclusao(NATIVOS).templatesDisponivel, true);
-  assert.equal(store.candidatosExclusao(NATIVOS).modulosDisponivel, true);
+  assert.equal(store.candidatosExclusao(TEMA_NOVO, NATIVOS).templatesDisponivel, true);
+  assert.equal(store.candidatosExclusao(TEMA_NOVO, NATIVOS).modulosDisponivel, true);
 });
 
 test('REP-03: o uso por tema conta as páginas por template e por módulo, em separado', () => {

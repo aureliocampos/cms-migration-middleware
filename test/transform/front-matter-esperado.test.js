@@ -21,6 +21,15 @@ test('E4: o módulo do front matter esperado não importa nada de to-markdown.js
     ['./to-markdown.js', '../transform/to-markdown.js']);
 });
 
+// Design (adendo E4): o transform passa o frontMatterEsperado para a verifyMarkdown, no lugar de montarFrontMatter.
+// Com o gerador correto, os dois caminhos dão o mesmo valor, então só a leitura do código separa os dois.
+test('E4: o transform usa o frontMatterEsperado na VER-01 e não usa montarFrontMatter', () => {
+  const transform = readFileSync(join(import.meta.dirname, '..', '..', 'src', 'commands', 'transform.js'), 'utf8');
+  assert.ok(importsDe(transform).includes('../transform/front-matter-esperado.js'));
+  assert.match(transform, /frontMatterEsperado: frontMatterEsperado\(/);
+  assert.doesNotMatch(transform, /montarFrontMatter/);
+});
+
 const PAGINA_RAW = {
   id: '101', name: 'Home', url: 'https://exemplo.test/home', slug: 'home', domain: 'exemplo.test', language: 'pt-br',
   translatedFromId: '100', translations: { en: {}, es: {} }, templatePath: `/${TEMPLATE}`,

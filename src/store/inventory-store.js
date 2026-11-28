@@ -72,6 +72,7 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
     evento: db.prepare('INSERT INTO eventos (tipo, pagina_id, de, para, quando, detalhe) VALUES (?, ?, ?, ?, ?, ?)'),
     ausentes: db.prepare('UPDATE paginas SET ausente_na_listagem = 1 WHERE tipo = ? AND vista_em_execucao <> ?'),
     paginasEm: db.prepare('SELECT * FROM paginas WHERE estado_migracao = ? ORDER BY tipo, id'),
+    erro: db.prepare('UPDATE paginas SET erro = ? WHERE tipo = ? AND id = ?'),
     upsertModulo: db.prepare(`INSERT INTO modulos (caminho, tema, module_id, id_sandbox, na_listagem) VALUES (?, ?, ?, ?, 1)
       ON CONFLICT (caminho) DO UPDATE SET tema = excluded.tema, module_id = excluded.module_id,
       id_sandbox = excluded.id_sandbox, na_listagem = 1`),
@@ -146,6 +147,11 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
     return Number(sql.ausentes.run(tipo, execucaoId).changes);
   }
 
+  // VER-02: grava (ou limpa, com null) o erro da página sem mudar o estado nem gravar evento.
+  function registrarErro(tipo, id, mensagem) {
+    if (sql.erro.run(texto(mensagem), tipo, id).changes === 0) throw new Error(`Página não encontrada no inventário: ${tipo} ${id}`);
+  }
+
   function paginasEm(estado) {
     return sql.paginasEm.all(estado).map((linha) => ({ ...linha }));
   }
@@ -210,6 +216,7 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
     finalizarExecucao,
     registrarPagina,
     mudarEstado,
+    registrarErro,
     marcarAusentes,
     paginasEm,
     upsertModulo,

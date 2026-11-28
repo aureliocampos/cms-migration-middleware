@@ -171,3 +171,16 @@ test('paginasEm devolve só as páginas no estado pedido, por tipo e id', () => 
   assert.deepEqual(store.paginasEm('extraida').map((p) => [p.tipo, p.id]), [['landing-page', '3'], ['site-page', '1']]);
   assert.deepEqual(store.paginasEm('md_gerado').map((p) => [p.tipo, p.id, p.arquivo_md]), [['site-page', '2', 'x.md']]);
 });
+
+test('VER-02: registrarErro grava e limpa o erro sem mudar o estado e sem evento; página inexistente lança', () => {
+  const store = abrir();
+  registrar(store, store.iniciarExecucao('extract'));
+  const antes = eventos(store);
+  store.registrarErro('site-page', '101', 'JSON bruto difere do hash; rode extract');
+  assert.equal(linha(store).erro, 'JSON bruto difere do hash; rode extract');
+  assert.equal(linha(store).estado_migracao, 'extraida');
+  store.registrarErro('site-page', '101', null);
+  assert.equal(linha(store).erro, null);
+  assert.deepEqual(eventos(store), antes);
+  assert.throws(() => store.registrarErro('site-page', '999', 'x'), /Página não encontrada/);
+});

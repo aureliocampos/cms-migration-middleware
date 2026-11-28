@@ -1,7 +1,7 @@
 // Repositório do inventário em SQLite (EST-03, EST-04, ADR-008). Todo o uso de node:sqlite fica
 // em src/store/. Segurança: os valores entram só como parâmetros (?), nunca concatenados no SQL.
 import { mkdirSync } from 'node:fs';
-import { dirname } from 'node:path';
+import { basename, dirname } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
 import { migrar } from './schema.js';
 import { ESTADOS, assertTransicao } from './estados.js';
@@ -23,6 +23,15 @@ const EXTRAS_PERMITIDOS = new Set(['arquivo_md', 'erro']);
 
 // gravarChecagem: tipo do ativo → tabela. Nome de tabela não vai como parâmetro, então só estes.
 const TABELAS_CHECAGEM = { template: 'templates', modulo: 'modulos' };
+
+// Relatório: SQL fixo, sem valor externo. "Não encontrado" segue o modulos_ausentes do MD (nao ou nao_encontrado),
+// e uma referência usa um módulo pelo caminho resolvido ou, sem ele, pelo module_id (REP-04).
+const EXISTE_AUSENTE = "('nao', 'nao_encontrado')";
+const MODULO_DA_REFERENCIA = `(pm.modulo_caminho = m.caminho
+  OR (pm.modulo_caminho IS NULL AND m.module_id IS NOT NULL AND pm.module_id = m.module_id))`;
+
+// R6: nome do arquivo sem a extensão e sem o sufixo a partir de "__" (levantada-de-mao__excluido.html).
+const nomeBase = (caminho) => basename(caminho).replace(/\.[^.]*$/, '').split('__')[0].toLowerCase();
 
 const texto = (valor) => (valor === undefined || valor === null ? null : String(valor));
 const flag = (valor) => (valor === undefined || valor === null ? null : Number(valor === true));
@@ -91,6 +100,35 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
     modulosDasPaginas: db.prepare(`SELECT pm.tipo, pm.pagina_id, pm.existe AS existe_referencia,
       m.tema, m.existe AS existe_modulo FROM pagina_modulos pm LEFT JOIN modulos m ON m.caminho = pm.modulo_caminho`),
     legado: db.prepare('UPDATE paginas SET depende_de_legado = ? WHERE tipo = ? AND id = ?'),
+    listarPaginas: db.prepare(`SELECT p.tipo, p.id, p.nome, p.url, p.slug, p.idioma, p.id_original, p.tema, p.tema_legado,
+      p.template_path, t.existe AS template_existe, p.depende_de_legado,
+      (SELECT COUNT(*) FROM pagina_modulos pm WHERE pm.tipo = p.tipo AND pm.pagina_id = p.id) AS quantidade_modulos,
+      (SELECT COUNT(*) FROM pagina_modulos pm WHERE pm.tipo = p.tipo AND pm.pagina_id = p.id
+        AND pm.existe IN ${EXISTE_AUSENTE}) AS modulos_nao_encontrados,
+      p.estado_hubspot, p.arquivada, p.criada_em, p.atualizada_em, p.publicada_em, p.estado_migracao, p.arquivo_md, p.erro
+      FROM paginas p LEFT JOIN templates t ON t.caminho = p.template_path
+      ORDER BY p.tipo, length(p.id), p.id`),
+    totalPaginas: db.prepare('SELECT COUNT(*) AS paginas, SUM(depende_de_legado) AS dependem FROM paginas'),
+    totalTemplatesInexistentes: db.prepare(`SELECT COUNT(DISTINCT p.template_path) AS n
+      FROM paginas p JOIN templates t ON t.caminho = p.template_path WHERE t.existe = 'nao'`),
+    totalModulosNaoEncontrados: db.prepare(`SELECT COUNT(DISTINCT COALESCE(modulo_caminho, referencia)) AS n
+      FROM pagina_modulos WHERE existe IN ${EXISTE_AUSENTE}`),
+    usoPorTema: db.prepare(`WITH temas AS (SELECT tema FROM paginas UNION SELECT tema FROM templates UNION SELECT tema FROM modulos)
+      SELECT temas.tema,
+      (SELECT COUNT(*) FROM paginas p WHERE p.tema = temas.tema) AS paginas_template,
+      (SELECT COUNT(*) FROM paginas p WHERE EXISTS (SELECT 1 FROM pagina_modulos pm JOIN modulos m ON ${MODULO_DA_REFERENCIA}
+        WHERE pm.tipo = p.tipo AND pm.pagina_id = p.id AND m.tema = temas.tema)) AS paginas_modulo
+      FROM temas ORDER BY temas.tema`),
+    ultimaExtracao: db.prepare(`SELECT resultado FROM execucoes WHERE comando = 'extract' AND resultado IS NOT NULL
+      ORDER BY id DESC LIMIT 1`),
+    templatesOrfaos: db.prepare(`SELECT caminho, tema FROM templates t WHERE na_listagem = 1 AND deleted_na_listagem = 0
+      AND NOT EXISTS (SELECT 1 FROM paginas p WHERE p.template_path = t.caminho) ORDER BY tema, caminho`),
+    modulosOrfaos: db.prepare(`SELECT caminho, tema, module_id FROM modulos m WHERE na_listagem = 1
+      AND NOT EXISTS (SELECT 1 FROM pagina_modulos pm WHERE ${MODULO_DA_REFERENCIA}) ORDER BY tema, caminho`),
+    templatesListados: db.prepare('SELECT caminho FROM templates WHERE na_listagem = 1 AND deleted_na_listagem = 0 ORDER BY caminho'),
+    templatesInexistentes: db.prepare(`SELECT t.caminho, t.tema, COUNT(*) AS paginas
+      FROM paginas p JOIN templates t ON t.caminho = p.template_path WHERE t.existe = 'nao'
+      GROUP BY t.caminho, t.tema ORDER BY t.caminho`),
   };
 
   const gravarEvento = (tipo, id, de, para, detalhe) => sql.evento.run(tipo, id, de, para, agora(), detalhe ?? null);
@@ -209,6 +247,56 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
     });
   }
 
+  // REP-01: uma linha por página, com os dados das colunas do CSV. A ordem é por tipo e id numérico.
+  function listarPaginas() {
+    return sql.listarPaginas.all().map((linha) => ({ ...linha }));
+  }
+
+  // REP-03: totais do painel. Templates inexistentes = caminhos distintos usados por páginas com
+  // existe = nao; módulos não encontrados = referências distintas com existe nao ou nao_encontrado.
+  function totais() {
+    const { paginas, dependem } = sql.totalPaginas.get();
+    return {
+      paginas, dependemDeLegado: dependem ?? 0,
+      templatesInexistentes: sql.totalTemplatesInexistentes.get().n,
+      modulosNaoEncontrados: sql.totalModulosNaoEncontrados.get().n,
+    };
+  }
+
+  // REP-03: para cada tema conhecido, as páginas que usam o template dele e as que usam algum módulo dele.
+  function usoPorTema() {
+    return sql.usoPorTema.all().map(({ tema, paginas_template: paginasTemplate, paginas_modulo: paginasModulo }) =>
+      ({ tema, paginasTemplate, paginasModulo }));
+  }
+
+  // Design (tratamento de erros): a última extração diz se as listagens v2 e v4 estavam disponíveis.
+  function listagensDisponiveis() {
+    const ultima = sql.ultimaExtracao.get();
+    const resultado = ultima ? JSON.parse(ultima.resultado) : {};
+    return { templatesDisponivel: resultado.listagemTemplates !== false, modulosDisponivel: resultado.listagemModulos !== false };
+  }
+
+  // REP-04 com a E3: templates da listagem v2 com deleted = 0 que nenhuma página usa, e módulos da
+  // listagem v4 que nenhuma página referencia (por caminho resolvido ou por module_id), sem os nativos.
+  function candidatosExclusao(temasNativos) {
+    return {
+      templates: sql.templatesOrfaos.all().map(({ caminho, tema }) => ({ caminho, tema })),
+      modulos: sql.modulosOrfaos.all().filter((modulo) => !temasNativos.includes(modulo.tema))
+        .map(({ caminho, tema, module_id: moduleId }) => ({ caminho, tema, moduleId })),
+      ...listagensDisponiveis(),
+    };
+  }
+
+  // R6: cada template inexistente usado por páginas, com os templates listados (e não excluídos) de
+  // mesmo nome-base. Só informativo: não muda o existe.
+  function templatesComMesmoNomeBase() {
+    const listados = sql.templatesListados.all().map(({ caminho }) => caminho);
+    return sql.templatesInexistentes.all().map(({ caminho, tema, paginas }) => ({
+      caminho, tema, paginas,
+      semelhantes: listados.filter((outro) => outro !== caminho && nomeBase(outro) === nomeBase(caminho)),
+    }));
+  }
+
   return {
     db,
     transacao,
@@ -224,6 +312,11 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
     substituirDependencias,
     gravarChecagem,
     recalcularLegado,
+    listarPaginas,
+    totais,
+    usoPorTema,
+    candidatosExclusao,
+    templatesComMesmoNomeBase,
     fechar: () => db.close(),
   };
 }

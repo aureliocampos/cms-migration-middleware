@@ -87,6 +87,16 @@ test('VER-04 (E8): uma string direta sob cada chave técnica nova não reprova',
   }
 });
 
+test('VER-04 (E8): params.field_types (esquema de tipos dos campos) de um widget com body e params não reprova', () => {
+  const pagina = { widgets: { footer: {
+    type: 'module', body: { title_form: 'Fale conosco', field_types: { title_form: 'text' } },
+    params: { title_form: 'Fale conosco', field_types: { title_form: 'text', contact: 'richtext' } },
+  } } };
+  assert.deepEqual(verificarCobertura(pagina, parseContent(pagina)), { ok: true });
+  pagina.widgets.footer.params.contact = 'texto que não está no body';
+  assert.deepEqual(verificarCobertura(pagina, parseContent(pagina)).caminho, 'widgets.footer.params.contact');
+});
+
 // Os 4 padrões da execução real (E8): célula com params.css_class, widget com id, seção type cell com
 // params.path e um logo, e o footer global com params no lugar de body.
 function paginaE8() {

@@ -7,7 +7,7 @@ const ESTRUTURAS = ['layoutSections', 'widgets', 'widgetContainers'];
 // A lista da spec, sem acréscimos. A segunda linha veio da E8: chaves técnicas do HubSpot (css_class
 // das células, id dos widgets e os metadados dos widgets globais).
 const CHAVES_PERMITIDAS = new Set(['cssClass', 'cssId', 'cssStyle', 'styles', 'name', 'label', 'type', 'w', 'x', 'rowMetaData',
-  'css_class', 'id', 'custom_widget_display_name', 'parent_template_path', 'type_name']);
+  'css_class', 'id', 'custom_widget_display_name', 'parent_template_path', 'type_name', 'field_types']);
 // Onde o parser guarda o campos de um bloco, relativo ao nó do bloco.
 const CHAVES_DE_CAMPOS = new Set(['params', 'body']);
 // Mesmo formato de caminho do content-parser (caminho_no_json).

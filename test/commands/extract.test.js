@@ -1,7 +1,7 @@
 import { test, beforeEach, afterEach } from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync } from 'node:fs';
+import { chmodSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { run } from '../../src/commands/extract.js';
@@ -293,6 +293,23 @@ test('Borda: página que não é objeto (ou com id inválido) não é gravada, e
   assert.deepEqual(arquivosRaw(), ['site-page-1.json']);
   assert.equal(saida.filter((linha) => linha.startsWith('site-page: item ignorado')).length, 4, saida.join('\n'));
   assert.ok(saida.includes('site-page: 1 listadas, 1 novas, 0 alteradas, 0 inalteradas, 0 ausentes, 4 ignoradas'), saida.join('\n'));
+});
+
+test('EST-03: se a escrita do JSON bruto falha, a página não ganha linha, estado nem evento, e o extract falha', async () => {
+  const store = novoStore();
+  const pasta = join(dataDir, 'raw', 'paginas');
+  mkdirSync(pasta, { recursive: true });
+  // Pasta sem permissão de escrita: a leitura do hash dá ENOENT e a escrita do temporário dá EACCES.
+  chmodSync(pasta, 0o555);
+  try {
+    const client = clienteFalso({ listagens: { [SITE]: [[pagina(1)]], [LANDING]: [[]] }, existentes: [TEMPLATE_OK] });
+    await assert.rejects(executar(client, { store }), { code: 'EACCES' });
+  } finally {
+    chmodSync(pasta, 0o755);
+  }
+  assert.deepEqual(arquivosRaw(), []);
+  assert.deepEqual(linhas(store, 'SELECT tipo, id, estado_migracao FROM paginas'), []);
+  assert.deepEqual(linhas(store, 'SELECT pagina_id, detalhe FROM eventos'), []);
 });
 
 test('EST-04: sem store no ctx, abre data/migracao.db dentro da raiz', async () => {

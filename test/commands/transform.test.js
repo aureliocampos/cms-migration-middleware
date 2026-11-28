@@ -7,7 +7,7 @@ import { join } from 'node:path';
 import { run } from '../../src/commands/transform.js';
 import { parseContent } from '../../src/extract/content-parser.js';
 import { verifyMarkdown } from '../../src/transform/md-verify.js';
-import { montarFrontMatter } from '../../src/transform/to-markdown.js';
+import { montarFrontMatter, renderMarkdown } from '../../src/transform/to-markdown.js';
 import { openStore } from '../../src/store/inventory-store.js';
 
 const TEMPLATE = 'cortex/templates/a.html';
@@ -201,4 +201,36 @@ test('CLI-01: argumento inválido mostra o uso e sai com 1', async () => {
   const { codigo, erros } = await executar(store, ['--foo']);
   assert.equal(codigo, 1);
   assert.ok(erros.includes('Uso: npm run transform'));
+});
+
+// E4: o gerador do MD é trocado por um com erro de mapeamento; a VER-01 do transform precisa reprovar.
+async function executarComGerador(store, gerador) {
+  const saida = [];
+  const ctx = { client: null, config: {}, dataDir, store, renderMarkdown: gerador, out: (l) => saida.push(l), err: () => {} };
+  return { codigo: await run([], ctx), saida };
+}
+
+test('VER-01 (E4) e VER-02: idioma lido de outro campo no gerador deixa a página em extraida, sem MD', async () => {
+  const store = novoStore();
+  extrair(store, [pagina(1, { slug: 'slug-1' })]);
+  const idiomaDoSlug = ({ pagina: p, ...resto }) => renderMarkdown({ ...resto, pagina: { ...p, language: p.slug } });
+  const { codigo, saida } = await executarComGerador(store, idiomaDoSlug);
+  assert.equal(codigo, 1);
+  assert.deepEqual(saida, ['transform: 1 em extraida, 0 com md_gerado, 1 com erro', '  site-page 1: front matter: chave idioma diferente']);
+  assert.deepEqual(estado(store, '1'), { estado: 'extraida', arquivoMd: null, erro: 'front matter: chave idioma diferente' });
+  assert.deepEqual(markdown(), [], 'nem o MD nem o temporário');
+});
+
+test('VER-01 (E4): template_existe errado no MD, com o valor certo no SQLite, reprova a página; a válida vai para md_gerado', async () => {
+  const store = novoStore();
+  extrair(store, [pagina(1), pagina(2)]);
+  store.gravarChecagem('template', TEMPLATE, { existe: 'sim', status: 200, tema: 'cortex' });
+  const templateErrado = ({ linha: l, dependencias, ...resto }) => renderMarkdown({
+    ...resto, linha: l, dependencias: l.id === '1' ? { ...dependencias, templateExiste: 'nao' } : dependencias,
+  });
+  const { codigo } = await executarComGerador(store, templateErrado);
+  assert.equal(codigo, 1);
+  assert.deepEqual(estado(store, '1'), { estado: 'extraida', arquivoMd: null, erro: 'front matter: chave template_existe diferente' });
+  assert.deepEqual(estado(store, '2'), { estado: 'md_gerado', arquivoMd: 'data/markdown/pt-br/site-page-2.md', erro: null });
+  assert.deepEqual(markdown(), ['pt-br/site-page-2.md']);
 });

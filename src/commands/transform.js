@@ -9,8 +9,9 @@ import { parseContent } from '../extract/content-parser.js';
 import { ESTADOS } from '../store/estados.js';
 import { openStore } from '../store/inventory-store.js';
 import { verificarCobertura } from '../transform/coverage.js';
+import { frontMatterEsperado } from '../transform/front-matter-esperado.js';
 import { verifyMarkdown } from '../transform/md-verify.js';
-import { caminhoDoMarkdown, montarFrontMatter, renderMarkdown } from '../transform/to-markdown.js';
+import { caminhoDoMarkdown, renderMarkdown } from '../transform/to-markdown.js';
 import { lerArgumentos } from './comum.js';
 
 const USO = 'npm run transform';
@@ -68,7 +69,7 @@ async function gravarVerificado(destino, md, esperado) {
 
 // Devolve null quando a página chegou a md_gerado, ou o motivo da falha. Um erro inesperado sobe:
 // o estado só muda depois do arquivo, então a próxima execução retoma a página (EST-03).
-async function transformarPagina({ linha, dataDir, store, dependenciasDe }) {
+async function transformarPagina({ linha, dataDir, store, dependenciasDe, gerar }) {
   const raiz = dirname(dataDir);
   const { bytes, erro } = await lerRaw(raiz, dataDir, linha);
   if (erro) return erro;
@@ -81,8 +82,9 @@ async function transformarPagina({ linha, dataDir, store, dependenciasDe }) {
 
   const dependencias = dependenciasDe(linha);
   const destino = caminhoDoMarkdown(dataDir, linha);
-  const falha = await gravarVerificado(destino, renderMarkdown({ pagina, linha, dependencias, blocos }), {
-    blocosEsperados: blocos, frontMatterEsperado: montarFrontMatter({ pagina, linha, dependencias }),
+  // E4: o front matter esperado sai do JSON bruto e do SQLite por um caminho próprio, não do gerador.
+  const falha = await gravarVerificado(destino, gerar({ pagina, linha, dependencias, blocos }), {
+    blocosEsperados: blocos, frontMatterEsperado: frontMatterEsperado({ paginaRaw: pagina, linha, store }),
   });
   if (falha) return falha;
 
@@ -99,10 +101,12 @@ async function transformarPagina({ linha, dataDir, store, dependenciasDe }) {
 async function transformar(ctx, store) {
   const execucaoId = store.iniciarExecucao('transform');
   const dependenciasDe = consultasDeDependencias(store);
+  // O gerador é injetável só para os testes provarem que a VER-01 pega um erro de mapeamento (E4).
+  const gerar = ctx.renderMarkdown ?? renderMarkdown;
   const pendentes = store.paginasEm(ESTADOS.EXTRAIDA);
   const falhas = [];
   for (const linha of pendentes) {
-    const motivo = await transformarPagina({ linha, dataDir: ctx.dataDir, store, dependenciasDe });
+    const motivo = await transformarPagina({ linha, dataDir: ctx.dataDir, store, dependenciasDe, gerar });
     if (motivo === null) continue;
     store.registrarErro(linha.tipo, linha.id, motivo);
     falhas.push(`${linha.tipo} ${linha.id}: ${motivo}`);

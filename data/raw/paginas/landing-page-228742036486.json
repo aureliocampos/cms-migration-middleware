@@ -1,0 +1,455 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2022-04-26T18:45:01.956Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "id": "228742036486",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Main",
+            "name": "dnd_area-module-1",
+            "params": {
+              "button": {
+                "link_field": {
+                  "href": "#section-form",
+                  "type": "EXTERNAL"
+                },
+                "texto_do_link": "QUERO CONHECER A CORTEX"
+              },
+              "css_class": "dnd-module",
+              "image_field": {
+                "alt": "image 119",
+                "height": 349,
+                "loading": "disabled",
+                "max_height": 349,
+                "max_width": 481,
+                "size_type": "auto",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/image%20119.png",
+                "width": 481
+              },
+              "path": "/cortex-intelligence/sections/landing-pages/main-case-primary",
+              "schema_version": 2,
+              "smart_type": "NOT_SMART",
+              "style": {
+                "backgroundimage_field": {
+                  "background_position": "MIDDLE_CENTER",
+                  "background_size": "cover",
+                  "src": ""
+                },
+                "estilo_do_cta": "button--lp-cta",
+                "herdar_estilo_do_template": false
+              },
+              "subtitle_1": "",
+              "subtitle_2": "Use nossa solução para ter detalhes sobre os leads mais propensos a comprar",
+              "title": "Enriquecimento de dados para vender mais de forma inteligente",
+              "usar_imagem_como_plano_de_fundo": true,
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Descrição da solução",
+            "name": "dnd_area-module-2",
+            "params": {
+              "css_class": "dnd-module",
+              "description": [
+                {
+                  "icon": {
+                    "alt": "Icone estrela",
+                    "loading": "lazy",
+                    "size_type": "auto",
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%202908.png"
+                  },
+                  "texto": "<p>Ao utilizar a solução integrada da Cortex, você conseguirá cruzar diferentes tipos de ações de comunicação, com o objetivo de monitorar a exposição promotora da marca.</p><p>Obtendo os indicadores, de quais ações estão sendo mais efetivas para a exposição positiva da marca. Permitindo que a área de comunicação possa comprovar seus resultados baseando-se em dados como as demais áreas da companhia.</p>",
+                  "title": "Exposição promotora de marca"
+                },
+                {
+                  "icon": {
+                    "alt": "Icone seta",
+                    "loading": "lazy",
+                    "size_type": "auto",
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%202907.png"
+                  },
+                  "texto": "<p>Painel de monitoramento para acompanhar os principais assuntos debatidos na sociedade, agenda da imprensa e líderes de opinião.</p><p>Com essa funcionalidade é possível compreender as tendências da agenda das mídias, mapeando pautas que estão ganhando ou perdendo espaço no interesse da opinião pública.</p><p>Possibilitando executar estratégias de comunicação mais alinhadas e assertivas ao momento da imprensa e dos líderes de opinião.</p>",
+                  "title": "Tendências na mídia"
+                },
+                {
+                  "icon": {
+                    "alt": "Ícone bolhas",
+                    "loading": "lazy",
+                    "size_type": "auto",
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%202905-1.png"
+                  },
+                  "texto": "<p>Funcionalidade exclusiva da Cortex, que possibilita a visualização da repercussão de temas nas bolhas ideológicas progressista, centro e conservador. São mais de 1700 líderes de opinião mapeados (influenciadores, veículos de imprensa, jornalistas, instituições, entidades, ONGs, poder público, políticos etc.) e categorizados, de acordo com a audiência, em viés ideológico (progressista, centro e conservador), Twitter, Facebook e Instagram.</p>",
+                  "title": "Bolhas ideológicas"
+                },
+                {
+                  "icon": {
+                    "alt": "Ícone Flecha no alvo",
+                    "loading": "lazy",
+                    "size_type": "auto",
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%202906%20(1).png"
+                  },
+                  "texto": "<p>Painel para gerenciamento dos Key Performance Indicator (KPIs) definidos para a área de Comunicação e Marketing. Acompanhe as principais metas, elabore estratégias assertivas para o atingimento ou correção de rota e receba alertas de gatilho de outliers (queda ou crescimento de indicadores). Disponibilizamos também um painel executivo para reports internos para o board da empresa.</p>",
+                  "title": "Gestão de KPI’s de comunicação"
+                }
+              ],
+              "path": "/cortex-intelligence/sections/landing-pages/merco/solution-description",
+              "schema_version": 2,
+              "section_text": "<strong>Tudo isso e muito mais!</strong> A única solução end-to-end de Comunicação",
+              "section_title": "Com a solução de comunicação estratégica e reputação da Cortex você vai ter:",
+              "smart_type": "NOT_SMART",
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Quero conhecer a Cortex",
+            "name": "dnd_area-module-3",
+            "params": {
+              "css_class": "dnd-module",
+              "marcas": {
+                "marca": [
+                  {
+                    "link_field_1": {
+                      "href": "",
+                      "type": "CONTENT"
+                    },
+                    "logo": {
+                      "alt": "logo-xp-investimentos",
+                      "height": 180,
+                      "loading": "lazy",
+                      "max_height": 180,
+                      "max_width": 300,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-xp-investimentos.png",
+                      "width": 300
+                    }
+                  },
+                  {
+                    "link_field_1": {
+                      "href": "",
+                      "type": "CONTENT"
+                    },
+                    "logo": {
+                      "alt": "logo-vivo",
+                      "height": 180,
+                      "loading": "lazy",
+                      "max_height": 180,
+                      "max_width": 300,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-vivo.png",
+                      "width": 300
+                    }
+                  },
+                  {
+                    "link_field_1": {
+                      "href": "",
+                      "type": "CONTENT"
+                    },
+                    "logo": {
+                      "alt": "logo-visa",
+                      "height": 180,
+                      "loading": "lazy",
+                      "max_height": 180,
+                      "max_width": 300,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-visa.png",
+                      "width": 300
+                    }
+                  }
+                ],
+                "texto": "Conheça algumas marcas que já utilizam Cortex e estão liderando no ranking setorial da Merco:"
+              },
+              "path": "/cortex-intelligence/sections/landing-pages/merco/about-cortex",
+              "schema_version": 2,
+              "se_o_de_destaque": {
+                "cta": {
+                  "link_field": {
+                    "href": "#section-form",
+                    "type": "EXTERNAL"
+                  },
+                  "text_field": "QUERO CONHECER A CORTEX"
+                },
+                "image_field": {
+                  "alt": "mulher segurando tablet",
+                  "height": 751,
+                  "loading": "lazy",
+                  "max_height": 751,
+                  "max_width": 963,
+                  "size_type": "auto",
+                  "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Destaque-LP-Meios-de-pagamento-1.png",
+                  "width": 963
+                },
+                "texto": "Na Cortex, você conta com um <strong>time de especialistas</strong> que vai te ajudar a <strong>desenvolver insights poderosos</strong>, e a torna-se um <strong>campeão no Ranking Merco</strong>."
+              },
+              "smart_type": "NOT_SMART",
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Como funciona a ferramenta",
+            "name": "dnd_area-module-4",
+            "params": {
+              "css_class": "dnd-module",
+              "path": "/cortex-intelligence/sections/landing-pages/merco/preview-software",
+              "schema_version": 2,
+              "smart_type": "NOT_SMART",
+              "texto": "",
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Formulário",
+            "name": "dnd_area-module-5",
+            "params": {
+              "css_class": "dnd-module",
+              "extra_classes": "widget-type-form",
+              "form": {
+                "follow_up_type_automation": false,
+                "follow_up_type_simple": false,
+                "form": {
+                  "form_id": "e6d612c9-ff1c-4847-ab97-6cf97f17db85",
+                  "form_type": "HUBSPOT",
+                  "message": "Obrigado por enviar o formulário.",
+                  "response_type": "inline"
+                },
+                "notifications_are_overridden": false,
+                "notifications_override_email_addresses": "",
+                "sfdc_campaign": "",
+                "simple_email_for_live_id": "",
+                "title": "Cadastre-se para receber nossos conteúdos do blog"
+              },
+              "path": "/cortex-intelligence/modules/form-content-sticky",
+              "richtext_field": "<p>Ao contrário dos departamentos de marketing, que já se deram conta há anos da importância de ser data driven, as áreas de comunicação e relações públicas iniciaram a transformação digital com mais intensidade somente nos últimos anos.</p>\n<p>Agora, esse movimento foi ainda mais intensificado com a pandemia da Covid-19, que forçou as empresas a se adaptarem ao digital do dia para a noite e enxugou os orçamentos das áreas. <strong>Ou seja, não há espaço para erros.</strong> É preciso ser assertivo nas decisões.</p>",
+              "schema_version": 2,
+              "smart_objects": [],
+              "smart_type": "NOT_SMART",
+              "style": {
+                "change_section_custom_form": true,
+                "cor_da_fonte": "white",
+                "form_color": "white",
+                "plano_de_fundo": {
+                  "background_color": {
+                    "color": "#642D96",
+                    "opacity": 100
+                  },
+                  "gradient": {
+                    "colors": [
+                      {
+                        "color": {
+                          "a": 1,
+                          "b": 150,
+                          "g": 45,
+                          "r": 100
+                        }
+                      },
+                      {
+                        "color": {
+                          "a": 1,
+                          "b": 75,
+                          "g": 50,
+                          "r": 55
+                        }
+                      }
+                    ],
+                    "side_or_corner": {
+                      "verticalSide": "BOTTOM"
+                    }
+                  },
+                  "types": "bg_gradient"
+                }
+              },
+              "title": "Neste eBook, vamos te provar que na verdade você está diante de uma grande oportunidade.",
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "name": "Merco",
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "1970-01-01T00:00:00Z",
+  "published": false,
+  "slug": "-temporary-slug-6dc2b96d-6151-464b-ae70-96a2d810f2c1",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/merco.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:50:52.550Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/-temporary-slug-6dc2b96d-6151-464b-ae70-96a2d810f2c1",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_neutral"
+      },
+      "module_id": 63321694364,
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    }
+  }
+}

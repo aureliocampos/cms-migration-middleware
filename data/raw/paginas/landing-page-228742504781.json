@@ -1,0 +1,2309 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2026-09-09T19:48:06.896Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "headHtml": "<style>\n/* Vídeos com cantos arredondados */\n.hs-video-widget .hs-video-wrapper {\n  border-radius: 12px;\n  overflow: hidden;\n  isolation: isolate;\n  -webkit-mask-image: -webkit-radial-gradient(white, black); /* clipping em Safari */\n}\n\n.hs-video-widget .hs-video-wrapper iframe {\n  border-radius: 12px;\n  display: block;\n}\n\n@media (max-width: 767px) {\n  .hs-video-widget .hs-video-wrapper,\n  .hs-video-widget .hs-video-wrapper iframe {\n    border-radius: 16px;\n  }\n}\n  \n</style>",
+  "htmlTitle": "Cortex Brand | Lançamentos Cortex Summit 2026",
+  "id": "228742504781",
+  "layoutSections": {
+    "main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://8917234.fs1.hubspotusercontent-na1.net/hub/8917234/hubfs/marca-footer.webp?width=2000&height=847.65625"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 80
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 80
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 80
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 80
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1200
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/Frame%2021004.png"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 80
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1300
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1300
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://8917234.fs1.hubspotusercontent-na1.net/hub/8917234/hubfs/marca-hero.webp?width=2000&height=784.375"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1300
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1300
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 94,
+              "g": 8,
+              "r": 72
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1300
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://8917234.fs1.hubspotusercontent-na1.net/hub/8917234/hubfs/marca-conexao.webp?width=2000&height=666.40625"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1300
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "main-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "widget_1788880383298",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "Logo Cortex 2026",
+                      "height": 57,
+                      "loading": "lazy",
+                      "max_height": 57,
+                      "max_width": 182,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%2045.png",
+                      "width": 182
+                    },
+                    "link": "",
+                    "module_id": 1155231,
+                    "schema_version": 2,
+                    "target": false
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Espaçador horizontal",
+                  "name": "module_1788880422428",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "13px",
+                      "padding-left": "13px",
+                      "padding-right": "13px",
+                      "padding-top": "13px"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 1847337,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "main-module-2",
+                  "params": {
+                    "child_css": {},
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "extra_classes": "widget-type-rich_text",
+                    "html": "<h1 style=\"line-height: 1.15; font-weight: bold;\"><span style=\"color: #ffffff;\">E se você tivesse um Analista de Mídia focado na sua Comunicação todos os dias?<br></span></h1>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Espaçador horizontal",
+                  "name": "module_1788880431461",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "13px",
+                      "padding-left": "13px",
+                      "padding-right": "13px",
+                      "padding-top": "13px"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 1847337,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "main-module-3",
+                  "params": {
+                    "child_css": {},
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "extra_classes": "widget-type-rich_text",
+                    "html": "<p><span style=\"color: #ffffff;\">Apresentado para mais de 1.300 líderes no Cortex Summit 2026, o novo Cortex Brand traz a evolução da inteligência de reputação: abandone os dashboards complexos e passe a receber diagnósticos e recomendações estratégicas baseados em dados confiáveis e inteligência artificial.<br></span></p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Espaçador horizontal",
+                  "name": "module_1788880438629",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "13px",
+                      "padding-left": "13px",
+                      "padding-right": "13px",
+                      "padding-top": "13px"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 1847337,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "main-module-4",
+                  "params": {
+                    "button_text": "Conhecer o Analista Cortex",
+                    "child_css": {},
+                    "css": {
+                      "background-color": "#fea931",
+                      "border-radius": "6px",
+                      "padding-bottom": "16px",
+                      "padding-left": "20px",
+                      "padding-right": "20px",
+                      "padding-top": "16px"
+                    },
+                    "css_class": "dnd-module",
+                    "horizontal_alignment": "LEFT",
+                    "link": {
+                      "href": "#page-form",
+                      "href_with_scheme": "#page-form",
+                      "type": "EXTERNAL"
+                    },
+                    "path": "@hubspot/button",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "style": {
+                      "button_color": {
+                        "color": "#000000",
+                        "css": "rgba(0, 0, 0, 0%)",
+                        "hex": "#000000",
+                        "opacity": 0,
+                        "rgb": "rgb(0, 0, 0)",
+                        "rgba": "rgba(0, 0, 0, 0)"
+                      },
+                      "button_font": {
+                        "color": "#48085e",
+                        "css": "color: #48085e;font-size: 18px;font-family: REM, sans-serif; font-weight: 600;",
+                        "fallback": "sans-serif",
+                        "font": "REM",
+                        "font_set": "GOOGLE",
+                        "size": 18,
+                        "size_unit": "px",
+                        "style": "font-family: REM, sans-serif; font-style: normal; font-weight: 600; text-decoration: none",
+                        "styles": {
+                          "font-family": "REM, sans-serif",
+                          "font-style": "normal",
+                          "font-weight": 600,
+                          "text-decoration": "none"
+                        },
+                        "variant": "600"
+                      },
+                      "button_hover_color": {
+                        "color": "#71bda3",
+                        "css": "#71bda3",
+                        "hex": "#71bda3",
+                        "opacity": 100,
+                        "rgb": "rgb(113, 189, 163)",
+                        "rgba": "rgba(113, 189, 163, 1)"
+                      },
+                      "horizontal_padding": "",
+                      "override_default_style": true,
+                      "text_hover_color": {
+                        "color": "#741e91",
+                        "css": "#741e91",
+                        "hex": "#741e91",
+                        "opacity": 100,
+                        "rgb": "rgb(116, 30, 145)",
+                        "rgba": "rgba(116, 30, 145, 1)"
+                      },
+                      "vertical_padding": ""
+                    },
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "main-column-5",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "main-module-6",
+                  "params": {
+                    "child_css": {},
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "extra_classes": "widget-type-linked_image",
+                    "horizontal_alignment": "CENTER",
+                    "img": {
+                      "alt": "Group 4060",
+                      "height": 1831,
+                      "loading": "lazy",
+                      "max_height": 472,
+                      "max_width": 400,
+                      "size_type": "auto_custom_max",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%204060.png",
+                      "width": 1553
+                    },
+                    "link": "",
+                    "path": "@hubspot/linked_image",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "target": false,
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1788878221964",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1788878232948",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_17888782219643",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h2 style=\"line-height: 1.15; font-weight: bold; font-size: 36px;\"><span style=\"color: #ffffff;\">A revolução para a sua Comunicação começou no palco do Cortex Summit 2026.</span></h2>\n<ul>\n<li>&nbsp;</li>\n</ul>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1788878493742",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_17888784937423",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 20px;\"><span style=\"color: #f3f1f4;\">O Cortex Summit 2026 foi um marco. Reunimos líderes das maiores empresas do país para apresentar o que há de mais avançado em tecnologia de reputação. Apresentamos a inovação que transforma pilhas de clipping em diagnósticos acionáveis para o board e para a sua estratégia de marca.<br><br></span></p>\n<ul>\n<li>&nbsp;</li>\n</ul>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Grade de imagens",
+                  "name": "widget_1789418061409",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "grid_settings": {
+                      "group_aspect_ratio": {
+                        "aspect_ratio": "16/9"
+                      },
+                      "group_image_click": {
+                        "image_click_functionality": "lightbox"
+                      },
+                      "group_image_hover": {
+                        "image_hover_functionality": [],
+                        "overlay_show_on": "hover"
+                      },
+                      "group_uniform_display_options": {
+                        "mobile_columns": true,
+                        "mobile_number_of_columns": 1,
+                        "number_of_columns": 3
+                      }
+                    },
+                    "module_id": 98251788440,
+                    "schema_version": 2,
+                    "slides": [
+                      {
+                        "hover_message": "Hover message",
+                        "img": {
+                          "alt": "plateia-alto",
+                          "height": 1000,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/plateia-alto.jpg",
+                          "width": 1500
+                        }
+                      },
+                      {
+                        "hover_message": "Hover message",
+                        "img": {
+                          "alt": "palco-abertura-26",
+                          "height": 1000,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/palco-abertura-26.jpg",
+                          "width": 1500
+                        }
+                      },
+                      {
+                        "hover_message": "Hover message",
+                        "img": {
+                          "alt": "palco-paula",
+                          "height": 853,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/palco-paula.jpg",
+                          "width": 1280
+                        }
+                      },
+                      {
+                        "hover_message": "Hover message",
+                        "img": {
+                          "alt": "palco-martha",
+                          "height": 800,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/palco-martha.jpg",
+                          "width": 1200
+                        }
+                      },
+                      {
+                        "hover_message": "Hover message",
+                        "img": {
+                          "alt": "palco-jacco",
+                          "height": 800,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/palco-jacco.jpg",
+                          "width": 1200
+                        }
+                      }
+                    ],
+                    "styles": {
+                      "container": {
+                        "spacing": {}
+                      },
+                      "grid_images": {
+                        "group_corner": {
+                          "corner": 8
+                        },
+                        "group_gap": {
+                          "gap": 10
+                        },
+                        "overlay": {
+                          "background": {
+                            "color": {}
+                          },
+                          "hover": {
+                            "color": {},
+                            "font": {
+                              "font_set": "DEFAULT"
+                            }
+                          },
+                          "text": {
+                            "font": {
+                              "font_set": "DEFAULT"
+                            }
+                          }
+                        }
+                      },
+                      "lightbox_images": {
+                        "group_aspect_ratio": {
+                          "aspect_ratio": "natural"
+                        },
+                        "group_corner": {
+                          "corner": ""
+                        }
+                      },
+                      "lightbox_navigation": {
+                        "background_color": {},
+                        "fill_color": {},
+                        "left_icon": {
+                          "name": "angle-left",
+                          "type": "SOLID",
+                          "unicode": "f104"
+                        },
+                        "right_icon": {
+                          "name": "angle-right",
+                          "type": "SOLID",
+                          "unicode": "f105"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Espaçador horizontal",
+                  "name": "module_1789485197959",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "13px",
+                      "padding-left": "13px",
+                      "padding-right": "13px",
+                      "padding-top": "13px"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 1847337,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17888786655692",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_17888786655696",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_17888786655699",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h2 style=\"line-height: 1.15; font-weight: bold; text-align: center; font-size: 24px;\">Junte-se às grandes empresas que já tomam decisões com a Cortex</h2>\n<ul>\n<li>&nbsp;</li>\n</ul>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Grid do logotipo",
+                        "name": "widget_1788878711749",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "group_logos": [
+                            {
+                              "logo": {
+                                "alt": "Logo Engie",
+                                "height": 56,
+                                "loading": "lazy",
+                                "max_height": 56,
+                                "max_width": 141,
+                                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/engie.webp",
+                                "width": 141
+                              }
+                            },
+                            {
+                              "logo": {
+                                "alt": "Logo Azul",
+                                "height": 56,
+                                "loading": "lazy",
+                                "max_height": 56,
+                                "max_width": 141,
+                                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/azul.webp",
+                                "width": 141
+                              }
+                            },
+                            {
+                              "logo": {
+                                "alt": "Logo McDonalds",
+                                "height": 56,
+                                "loading": "lazy",
+                                "max_height": 56,
+                                "max_width": 140,
+                                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-mcdonalds.png",
+                                "width": 140
+                              }
+                            },
+                            {
+                              "logo": {
+                                "alt": "loreal-logo",
+                                "height": 600,
+                                "loading": "lazy",
+                                "max_height": 600,
+                                "max_width": 800,
+                                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/loreal-logo.png",
+                                "width": 800
+                              }
+                            }
+                          ],
+                          "module_id": 130792639785,
+                          "schema_version": 2,
+                          "styles": {
+                            "group_logo": {
+                              "group_background": {
+                                "aspect_ratio": "",
+                                "background_color": {}
+                              },
+                              "group_spacing": {
+                                "padding": {
+                                  "padding": {
+                                    "bottom": {
+                                      "value": 0
+                                    },
+                                    "left": {
+                                      "value": 0
+                                    },
+                                    "right": {
+                                      "value": 0
+                                    },
+                                    "top": {
+                                      "value": 0
+                                    }
+                                  }
+                                }
+                              },
+                              "max_logo_height": 75
+                            },
+                            "group_logo_grid": {
+                              "column_count": 4,
+                              "grid_gap": 30
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17888811410692",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_17888811410696",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<h2 style=\"line-height: 1.15; font-size: 36px; font-weight: bold; text-align: left;\"><span style=\"color: #ffffff;\">O analista que trabalha junto com você</span><span style=\"color: #ffffff;\"></span></h2>\n<ul>\n<li>&nbsp;</li>\n</ul>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Espaçador horizontal",
+                  "name": "widget_1788878594035",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "13px",
+                      "padding-left": "13px",
+                      "padding-right": "13px",
+                      "padding-top": "13px"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 1847337,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1789497204981",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_17888864885537",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 20px;\"><span style=\"font-size: 20px; color: #f3f1f4;\">&nbsp;</span></p>\n<h3 style=\"line-height: 2rem; color: #27213d;\"><span style=\"color: #71bda3;\"><strong>Transforma análises em recomendações</strong></span></h3>\n<p style=\"line-height: 23.68px; color: #27213d;\">&nbsp;</p>\n<p style=\"line-height: 23.68px; color: #27213d;\"><span style=\"color: #ffffff;\">Entende o negócio, explica o impacto da cobertura na reputação e recomenda a estratégia para avançar.</span></p>\n<h2 style=\"line-height: 1.5; color: #37324b; font-weight: bold;\"><span style=\"color: #f3f1f4; font-size: 20px; font-weight: 400;\">&nbsp;</span></h2>\n<ul>\n<li>&nbsp;</li>\n</ul>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 3,
+                  "x": 0
+                },
+                "3": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_17894972049813",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_1789129736568",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 20px;\"><span style=\"font-size: 20px; color: #f3f1f4;\">&nbsp;</span></p>\n<h3 style=\"line-height: 2rem; color: #27213d;\"><span style=\"color: #71bda3;\"><strong>Orquestra ativamente a investigação</strong></span></h3>\n<p style=\"line-height: 23.68px; color: #27213d;\"><br><span style=\"color: #ffffff;\">Ele aciona os agentes especializados para buscar, monitorar, classificar, comparar e cruzar os achados.</span></p>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 3,
+                  "x": 3
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_17894972049822",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_1789129738366",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 20px;\"><span style=\"font-size: 20px; color: #f3f1f4;\">&nbsp;</span></p>\n<h3 style=\"line-height: 2rem; color: #27213d;\"><span style=\"color: #71bda3;\"><strong>Entende </strong><strong>o que você precisa</strong></span></h3>\n<p style=\"line-height: 23.68px; color: #27213d;\"><br><span style=\"color: #ffffff;\">Seu analista entende seus objetivos de negócio e traduz o papel da Comunicação em objetivos e métricas.</span></p>\n<p style=\"font-size: 20px;\"><span style=\"font-size: 20px; color: #ffffff;\">&nbsp;</span></p>\n<ul>\n<li>&nbsp;</li>\n</ul>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 3,
+                  "x": 6
+                },
+                "9": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_17894972049824",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Espaçador horizontal",
+                        "name": "module_1789497201530",
+                        "params": {
+                          "css": {
+                            "padding-bottom": "13px",
+                            "padding-left": "13px",
+                            "padding-right": "13px",
+                            "padding-top": "13px"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 1847337,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 3,
+                  "x": 9
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17888816483442",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1788882120245",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_17888816483447",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h2 style=\"line-height: 1.15; font-weight: bold; font-size: 36px; text-align: left;\">Ele não espera você saber</h2>\n<h2 style=\"line-height: 1.15; font-weight: bold; font-size: 36px; text-align: left;\">o que perguntar</h2>\n<ul>\n<li>&nbsp;</li>\n</ul>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_1788881858652",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 20px;\"><span style=\"font-size: 18px;\">Todos os dias, o analista chega até você pelo WhatsApp com o que realmente importa: o que movimentou a mídia, o que merece atenção para a sua marca e onde estão os sinais de risco ou oportunidade. Você começa o dia com contexto para decidir, não com uma lista de notícias para analisar.<br></span></p>\n<ul>\n<li>&nbsp;</li>\n</ul>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1789477503843",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Video",
+                        "name": "widget_1789477503551",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "embed_field": {
+                            "source_type": "oembed"
+                          },
+                          "hubspot_video": {
+                            "autoplay": true,
+                            "height": 1066,
+                            "hide_controls": true,
+                            "loop_video": true,
+                            "mute_by_default": true,
+                            "player_id": 228751352175,
+                            "player_type": "hsvideo2",
+                            "width": 1600
+                          },
+                          "module_id": 182692402047,
+                          "oembed_thumbnail": {
+                            "loading": "disabled",
+                            "src": ""
+                          },
+                          "schema_version": 2,
+                          "style_options": {
+                            "oembed_thumbnail_play_button_color": {
+                              "color": "#ffffff"
+                            }
+                          },
+                          "video_type": "hubspot_video"
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Espaçador horizontal",
+                  "name": "module_1788882190289",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "13px",
+                      "padding-left": "13px",
+                      "padding-right": "13px",
+                      "padding-top": "13px"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 1847337,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1789482549071",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Video",
+                        "name": "module_17894825414593",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "embed_field": {
+                            "source_type": "oembed"
+                          },
+                          "hubspot_video": {
+                            "autoplay": true,
+                            "height": 1066,
+                            "hide_controls": true,
+                            "loop_video": true,
+                            "mute_by_default": true,
+                            "player_id": 228751352173,
+                            "player_type": "hsvideo2",
+                            "width": 1600
+                          },
+                          "module_id": 182692402047,
+                          "oembed_thumbnail": {
+                            "loading": "disabled",
+                            "src": ""
+                          },
+                          "schema_version": 2,
+                          "style_options": {
+                            "oembed_thumbnail_play_button_color": {
+                              "color": "#ffffff"
+                            }
+                          },
+                          "video_type": "hubspot_video"
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_17888821343982",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_17888821343997",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h2 style=\"line-height: 1.15; font-weight: bold; font-size: 36px; text-align: left;\">Onboarding autopilot</h2>\n<p>&nbsp;</p>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_17888821343998",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 20px;\">Você dá o briefing. O analista faz o resto. Em minutos, ele gera o Radar de Reputação da sua empresa e dos seus concorrentes, identificando como a marca aparece na imprensa, os temas que moldam essa percepção e os principais riscos e oportunidades. Sem semanas de setup. No mesmo dia, você já começa a trabalhar com inteligência.</p>\n<ul>\n<li>&nbsp;</li>\n</ul>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Espaçador horizontal",
+                  "name": "module_1788882199529",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "13px",
+                      "padding-left": "13px",
+                      "padding-right": "13px",
+                      "padding-top": "13px"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 1847337,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_17888822140522",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_178888221405210",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h2 style=\"line-height: 1.15; font-weight: bold; font-size: 36px; text-align: left;\">Flashs temáticos</h2>\n<ul>\n<li>&nbsp;</li>\n</ul>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_178888221405211",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 20px;\">Seja um assunto sensível para o negócio ou um tema estratégico que você queira acompanhar no setor, o analista investiga o tema e conecta volume, repercussão, veículos, narrativa e contexto para mostrar o que está acontecendo e o que isso significa para a sua estratégia. Sem garimpar matérias ou montar análises manualmente.</p>\n<p style=\"font-size: 20px;\">&nbsp;</p>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1789496660912",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Video",
+                        "name": "module_17894966609123",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "embed_field": {
+                            "source_type": "oembed"
+                          },
+                          "hubspot_video": {
+                            "autoplay": true,
+                            "height": 1066,
+                            "hide_controls": true,
+                            "loop_video": true,
+                            "mute_by_default": true,
+                            "player_id": 228751352172,
+                            "player_type": "hsvideo2",
+                            "width": 1600
+                          },
+                          "module_id": 182692402047,
+                          "oembed_thumbnail": {
+                            "loading": "disabled",
+                            "src": ""
+                          },
+                          "schema_version": 2,
+                          "style_options": {
+                            "oembed_thumbnail_play_button_color": {
+                              "color": "#ffffff"
+                            }
+                          },
+                          "video_type": "hubspot_video"
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Espaçador horizontal",
+                  "name": "module_1788886390550",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "13px",
+                      "padding-left": "13px",
+                      "padding-right": "13px",
+                      "padding-top": "13px"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 1847337,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1789496678081",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Video",
+                        "name": "module_17894966420752",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "embed_field": {
+                            "source_type": "oembed"
+                          },
+                          "hubspot_video": {
+                            "autoplay": true,
+                            "height": 1066,
+                            "hide_controls": true,
+                            "loop_video": true,
+                            "mute_by_default": true,
+                            "player_id": 228751352171,
+                            "player_type": "hsvideo2",
+                            "width": 1600
+                          },
+                          "module_id": 182692402047,
+                          "oembed_thumbnail": {
+                            "loading": "disabled",
+                            "src": ""
+                          },
+                          "schema_version": 2,
+                          "style_options": {
+                            "oembed_thumbnail_play_button_color": {
+                              "color": "#ffffff"
+                            }
+                          },
+                          "video_type": "hubspot_video"
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_17888864034533",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_17888864034549",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h2 style=\"line-height: 1.15; font-weight: bold; font-size: 36px; text-align: left;\">Agentes desenvolvidos para comunicação</h2>\n<p>&nbsp;</p>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_178888640345410",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 20px;\">Por trás do seu analista, diferentes agentes trabalham juntos para monitorar a mídia, interpretar dados, acompanhar concorrentes, identificar tendências e transformar sinais em recomendações. Você conversa com um único analista. Ele aciona o ecossistema necessário para chegar à resposta. Sem esperar por relatório mensal. É a resposta no ritmo que a comunicação exige.</p>\n<ul>\n<li>&nbsp;</li>\n</ul>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17888864885532",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_17888864885536",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<h2 style=\"line-height: 1.15; font-weight: bold; font-size: 36px; text-align: center;\"><span style=\"color: #ffffff;\">Os principais ganhos para o profissional de Comunicação<br></span></h2>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Espaçador horizontal",
+                  "name": "module_1788887204676",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "32px",
+                      "padding-left": "32px",
+                      "padding-right": "32px",
+                      "padding-top": "32px"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 1847337,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Card",
+                  "name": "module_1789496820841",
+                  "params": {
+                    "card": [
+                      {
+                        "text": "<h3><strong>Horas de análise de volta ao time</strong></h3>\n<p>&nbsp;</p>\n<p>Sai a rotina de coletar, organizar e formatar relatório. Entra o tempo para a decisão de narrativa, que só o seu time consegue tomar.</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>"
+                      },
+                      {
+                        "text": "<h3><strong>Leitura executiva e acionável</strong></h3>\n<p><br>Entrega o diagnóstico em uma linha, com os indicadores que provam a leitura e a recomendação do que fazer agora.</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>"
+                      },
+                      {
+                        "text": "<h3><strong>Investigação e recomendação</strong></h3>\n<p><br>O Analista de Mídia Cortex entende o contexto, investiga as mídias com o Método Cortex e recomenda o que fazer a seguir.</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>"
+                      },
+                      {
+                        "text": "<h3 style=\"font-size: 24px;\"><strong>Tecnologia desenvolvida para PR</strong></h3>\n<h3>&nbsp;</h3>\n<p>Parte do seu objetivo de negócio, combinado à metodologia Cortex para trazer os indicadores que explicam o que aconteceu e o que isso significa.</p>"
+                      }
+                    ],
+                    "css_class": "dnd-module",
+                    "module_id": 181888424764,
+                    "schema_version": 2,
+                    "styles": {
+                      "card": {
+                        "background": {
+                          "background_type": "gradient",
+                          "color": {
+                            "color": "#741e91",
+                            "opacity": 100
+                          },
+                          "gradient": {
+                            "colors": [
+                              {
+                                "color": {
+                                  "a": 1,
+                                  "b": 244,
+                                  "g": 241,
+                                  "r": 243
+                                }
+                              },
+                              {
+                                "color": {
+                                  "a": 1,
+                                  "b": 189,
+                                  "g": 168,
+                                  "r": 185
+                                }
+                              }
+                            ],
+                            "side_or_corner": {
+                              "horizontalSide": "RIGHT",
+                              "verticalSide": "BOTTOM"
+                            }
+                          },
+                          "image": {
+                            "background_position": "MIDDLE_CENTER",
+                            "background_size": "cover",
+                            "src": ""
+                          }
+                        },
+                        "border": {
+                          "border": {}
+                        },
+                        "corner": {
+                          "radius": 12
+                        },
+                        "spacing": {
+                          "spacing": {
+                            "margin": {
+                              "bottom": {},
+                              "top": {
+                                "units": "px",
+                                "value": 0
+                              }
+                            },
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 24
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 24
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 24
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 24
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "image": {
+                        "corner": {
+                          "radius": 9
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17888870406702",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_17888870406704",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Espaçador horizontal",
+                        "name": "module_1789475087592",
+                        "params": {
+                          "css": {
+                            "padding-bottom": "13px",
+                            "padding-left": "13px",
+                            "padding-right": "13px",
+                            "padding-top": "13px"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 1847337,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_17888870406708",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h2 style=\"line-height: 1.15; font-weight: bold; font-size: 36px;\"><span style=\"color: #ffffff;\"><span>Você dá o briefing. O Analista Cortex investiga e recomenda.</span>&nbsp;</span></h2>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_17888870406709",
+                        "params": {
+                          "css": {
+                            "padding-top": "35px"
+                          },
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 20px;\"><span style=\"color: #e8e2e9;\">Mude a forma como você enxerga a reputação da sua marca. Da cobertura jornalística à decisão estratégica em poucos minutos.<br></span></p>\n<ul>\n<li>&nbsp;</li>\n</ul>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1788887166609",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "main-dnd_partial-7-module-4",
+                        "params": {
+                          "child_css": {
+                            "button": {
+                              "background-color": "#fea931",
+                              "border-radius": "12px",
+                              "color": "#48085e",
+                              "font-weight": "bold",
+                              "padding-bottom": "12px",
+                              "padding-left": "12px",
+                              "padding-right": "12px",
+                              "padding-top": "12px"
+                            },
+                            "buttonAlignment": {
+                              "text-align": "CENTER"
+                            }
+                          },
+                          "css": {
+                            "background-color": "#e8e2e9",
+                            "border-radius": "12px",
+                            "padding-bottom": "32px",
+                            "padding-left": "32px",
+                            "padding-right": "32px",
+                            "padding-top": "32px"
+                          },
+                          "css_class": "dnd-module",
+                          "extra_classes": "widget-type-form",
+                          "follow_up_type_automation": false,
+                          "follow_up_type_simple": false,
+                          "form": {
+                            "form_id": "3d520c4d-9630-4e72-bedb-f96a5c2bb5ba",
+                            "form_type": "HUBSPOT",
+                            "message": "Obrigado por enviar o formulário.",
+                            "redirect_id": 207465868603,
+                            "response_type": "redirect"
+                          },
+                          "form_follow_ups_workflow_id": "",
+                          "module_id": 1155238,
+                          "notifications_are_overridden": false,
+                          "notifications_override_email_addresses": "",
+                          "path": "@hubspot/form",
+                          "schema_version": 2,
+                          "sfdc_campaign": "",
+                          "simple_email_for_live_id": "",
+                          "smart_objects": [],
+                          "smart_type": "NOT_SMART",
+                          "title": "",
+                          "wrap_field_tag": "div"
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "metaDescription": "Analista de Mídia da Cortex: tenha diagnósticos estratégicos e recomendações em tempo real baseadas em dados e inteligência artificial para a sua marca.",
+  "name": "[Brand] Lançamentos Summit",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2026-09-09T20:35:54Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "lancamentos-cortex-summit-2029",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex/templates/landing-page.hubl.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T22:19:21.581Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/lancamentos-cortex-summit-2029",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

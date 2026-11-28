@@ -1,0 +1,615 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-02-25T22:51:25.980Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "https://f.hubspotusercontent30.net/hubfs/8917234/destaque-templateprcanvas.png",
+  "featuredImageAltText": "",
+  "htmlTitle": "[PR] Template - LP - PR Canvas",
+  "id": "228740739939",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://21650114.fs1.hubspotusercontent-na1.net/hubfs/21650114/CDN/mockups/main-material-blue-gradient.png"
+            },
+            "breakpointStyles": {
+              "default": {}
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1147
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1140
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_169844440900510",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_169844440900512",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Tag",
+                        "name": "module_169844440900519",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "module_id": 142388863348,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/Tag",
+                          "schema_version": 2,
+                          "styles": {
+                            "theme_type_idv": "border border-solid"
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Pré título (UpperTitle)",
+                        "name": "module_169844440900520",
+                        "params": {
+                          "atomic__text_group": {
+                            "choice_format": "default",
+                            "editor_basic": "<p>Plataforma de #1 de Sales Inteligence da América Latina</p>",
+                            "editor_default": "<p><span style=\"color: #f6f7fc;\">Plataforma de #1 de Sales Inteligence da América Latina</span></p>",
+                            "editor_full": ""
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 141804139364,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicRichText",
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__text_group": {
+                              "atomic_style__overwrite": true,
+                              "font_size": 18
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Título",
+                        "name": "module_169844440900521",
+                        "params": {
+                          "atomic__title_group": {
+                            "title_simple": "Enriquecimento de dados para vender mais de forma inteligente"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 141655232839,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicTitle",
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__title_group": {
+                              "atomic_style__overwrite": true,
+                              "font": {
+                                "color": "#F6F7FC",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Subtítulo",
+                        "name": "module_1698444409006",
+                        "params": {
+                          "atomic__text_group": {
+                            "choice_format": "default",
+                            "editor_default": "<p><span style=\"color: #f6f7fc;\">Use nossa solução para ter detalhes sobre os leads mais propensos a comprar</span></p>",
+                            "editor_full": "<p style=\"font-size: 24px;\"><span style=\"color: #433e59;\">Use nossa solução para ter detalhes sobre os leads mais propensos a comprar</span></p>"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 141804139364,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicRichText",
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__text_group": {
+                              "atomic_style__overwrite": true,
+                              "font_size": 24
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Botão (cta)",
+                        "name": "module_16984444090062",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "module_id": 141113284126,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/ButtonLink",
+                          "schema_version": 2,
+                          "style": {
+                            "alignment_and_spacing": {
+                              "alignment": {
+                                "css": "",
+                                "horizontal_align": "LEFT"
+                              }
+                            },
+                            "colors": {
+                              "choice_type": "secondary",
+                              "preset_colors": "brand-2"
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 7,
+                  "x": 0
+                },
+                "7": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_169844440900513",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem de destaque",
+                        "name": "module_16984444090064",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "imagem-de-destaque-ebook",
+                            "height": 540,
+                            "loading": "disabled",
+                            "max_height": 540,
+                            "max_width": 494,
+                            "src": "https://21650114.fs1.hubspotusercontent-na1.net/hubfs/21650114/CDN/mockups/imagem-de-destaque-ebook.png",
+                            "width": 494
+                          },
+                          "module_id": 141704367792,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicFeaturedImage",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 5,
+                  "x": 7
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-2",
+                  "params": {
+                    "banner_background": {
+                      "imagem_de_fundo": {
+                        "alt": "PR-headerlp-cartilha-mundovuca",
+                        "height": 720,
+                        "max_height": 720,
+                        "max_width": 2158,
+                        "src": "https://f.hubspotusercontent30.net/hubfs/8917234/PR-headerlp-cartilha-mundovuca.png",
+                        "width": 2158
+                      },
+                      "tipo_de_fundo": "background-image"
+                    },
+                    "css_class": "dnd-module",
+                    "logotipo_field": [
+                      {
+                        "alt": "logo negativo-1",
+                        "height": 147,
+                        "loading": "lazy",
+                        "max_height": 147,
+                        "max_width": 867,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent30.net/hubfs/8917234/logo%20negativo-1.png",
+                        "width": 867
+                      }
+                    ],
+                    "path": "../modules/banners/banner-primary",
+                    "schema_version": 2,
+                    "texto_do_banner": "<h1 class=\"banner__title\" style=\"text-align: center;\">PR Canvas<br>Aplique a metodologia do Growth PR com mais assertividade</h1>\n<p>Clique no link abaixo e baixe o material.</p>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p><span>O </span><strong>PR Canvas</strong><span> é uma ferramenta essencial para a implementação do Growth PR, metodologia que representa um dos atuais pilares da inteligência de comunicação.</span></p>\n<p><span>Na prática, esse método funciona através de ciclos compostos por cinco etapas, em que a primeira delas consiste em </span><strong>entender e definir os fatores necessários para realizar um planejamento data driven</strong><span>. </span></p>\n<p><span>Entretanto, </span><strong>o preenchimento do PR Canvas demanda a reunião de informações internas e externas</strong><span>. </span></p>\n<p><span>Por isso, desenvolvemos um template do PR Canvas para auxiliar os times de comunicação a preencherem e definirem os fatores de sucesso necessários para realizar um planejamento data driven.</span></p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-5",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "follow_up_type_automation": true,
+                    "follow_up_type_simple": false,
+                    "form": {
+                      "form_id": "2f634c8a-098c-421f-8b4b-cf8f84504389",
+                      "form_type": "HUBSPOT",
+                      "message": "Thanks for submitting the form.",
+                      "redirect_id": 42002259161,
+                      "response_type": "redirect"
+                    },
+                    "form_follow_ups_workflow_id": 22589710,
+                    "path": "@hubspot/form",
+                    "schema_version": 2,
+                    "title": "Preencha para baixar gratuitamente o eBook"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {},
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16141065839932",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Video PR",
+                  "name": "widget_1614106583546",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 41734544187,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-8",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "section-brand-cta",
+                  "name": "dnd_area-main-module-9",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "logo": {
+                      "alt": "logotipo-pr-branco-128px-8",
+                      "height": 68,
+                      "loading": "lazy",
+                      "max_height": 68,
+                      "max_width": 129,
+                      "size_type": "auto",
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/logotipo-pr-branco-128px-8.png",
+                      "width": 129
+                    },
+                    "path": "/hs-cortex-theme/modules/components-section/section-brand-cta",
+                    "schema_version": 2,
+                    "texto": "<p style=\"font-size: 24px; text-align: center;\"><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Transforme dados em inteligência de vendas</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Obtenha respostas preditivas</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Lidere o</em> crescimento</span></p>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Aplique a metodologia do Growth PR identificando todos os fatores fundamentais para um planejamento orientado por dados. ",
+  "name": "[PR] Template - LP - PR Canvas (template-pr-canvas)",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-02-25T22:55:13Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "template-pr-canvas",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/landing-page--ebook.html",
+  "translations": {},
+  "updatedAt": "2023-12-11T20:10:58.907Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/template-pr-canvas",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_pr"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

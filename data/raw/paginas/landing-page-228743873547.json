@@ -1,0 +1,185 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2022-03-04T18:57:17.955Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/PR%20-%20meetup%20-%20LP-INVERT%20%283%29.png",
+  "featuredImageAltText": "",
+  "htmlTitle": "Entrevista - Como a tecnologia pode simplificar a gestão de oportunidades ",
+  "id": "228743873547",
+  "layoutSections": {},
+  "metaDescription": "Neste encontro entre a Cortex e a JValério, durante o Vendas B2B Summit, você vai entender os detalhes da implementação deste tipo de tecnologia e muito mais!",
+  "name": "[SI] Entrevista - TR - B2B Summit - Como a tecnologia pode simplificar a gestão de oportunidades",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-03-04T19:04:29Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "tr-entrevista-como-tecnologia-simplifica-gestao-de-oportunidades",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/meetup-transmission.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T20:49:38.656Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/tr-entrevista-como-tecnologia-simplifica-gestao-de-oportunidades",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16407979092019": {
+      "body": {
+        "button_cta": {
+          "text_field": "Assistir à gravação"
+        },
+        "escolha_o_tipo_de_imagem": "meetup",
+        "image_field": {
+          "alt": "PR - meetup - LP-INVERT (3)",
+          "height": 790,
+          "loading": "lazy",
+          "max_height": 790,
+          "max_width": 1443,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/PR%20-%20meetup%20-%20LP-INVERT%20(3).png",
+          "width": 1443
+        },
+        "module_id": 62820439703,
+        "tag": "Entrevista",
+        "title_h1": "Como a tecnologia pode <strong>simplificar a gestão de oportunidades</strong> para melhorar a conversão e reduzir o ciclo de vendas"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16407979092019",
+      "label": "Main Landing Page",
+      "module_id": 62820439703,
+      "name": "module_16407979092019",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_color_3",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415189198955",
+      "label": "Configurar tema de cores",
+      "module_id": 63321694364,
+      "name": "module_16415189198955",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo_mainô_colorida (4)",
+          "height": 415,
+          "max_height": 415,
+          "max_width": 910,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo_main%C3%B4_colorida%20(4).png",
+          "width": 910
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "module_id": 63326322746,
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415250535541",
+      "label": "Header",
+      "module_id": 63326322746,
+      "name": "module_16415250535541",
+      "order": 1,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16425300801322": {
+      "body": {
+        "embed_field": {
+          "embed_html": "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/rokhJ9NLcjQ\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>",
+          "height": 452,
+          "max_height": 113,
+          "max_width": 200,
+          "oembed_response": {
+            "author_name": "Cortex",
+            "author_url": "https://www.youtube.com/c/CORTEXINTELLIGENCE",
+            "height": "113",
+            "html": "<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/9FfdwvhtSJU?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>",
+            "provider_name": "YouTube",
+            "provider_url": "https://www.youtube.com/",
+            "thumbnail_height": "360",
+            "thumbnail_url": "https://i.ytimg.com/vi/9FfdwvhtSJU/hqdefault.jpg",
+            "thumbnail_width": "480",
+            "title": "Meetup Posicionamento da Marca com dados: use o Big Data para ações de Marketing e Comunicação",
+            "type": "video",
+            "version": "1.0",
+            "width": "200"
+          },
+          "oembed_url": "https://youtu.be/9FfdwvhtSJU",
+          "size_type": "exact",
+          "source_type": "html",
+          "width": 800
+        },
+        "module_id": 64178372718
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16425300801322",
+      "label": "embed-video",
+      "module_id": 64178372718,
+      "name": "module_16425300801322",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

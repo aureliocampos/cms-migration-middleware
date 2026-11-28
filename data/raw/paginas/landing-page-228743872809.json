@@ -1,0 +1,523 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-03-09T12:47:54.375Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "https://f.hubspotusercontent30.net/hubfs/8917234/mi-banner-social-cartilha-mindset-data-driven-para-iniciantes.png",
+  "featuredImageAltText": "[Cartilha] Mindset data driven para iniciantes",
+  "headHtml": "<style>\n  .figure__logo .image__logo:first-of-type {\n    margin-top: 30px;\n}\n</style>",
+  "htmlTitle": "[Cartilha] Mindset data driven para iniciantes",
+  "id": "228743872809",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 100
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 100
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1140
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-2",
+                  "params": {
+                    "banner_background": {
+                      "imagem_de_fundo": {
+                        "alt": "mi-banner-destaque-cartilha-mindset-data-driven-para-iniciantes",
+                        "height": 720,
+                        "max_height": 720,
+                        "max_width": 2158,
+                        "src": "https://f.hubspotusercontent30.net/hubfs/8917234/mi-banner-destaque-cartilha-mindset-data-driven-para-iniciantes.png",
+                        "width": 2158
+                      },
+                      "tipo_de_fundo": "background-image"
+                    },
+                    "css_class": "dnd-module",
+                    "logotipo_field": [
+                      {
+                        "alt": "logo negativo-3",
+                        "height": 147,
+                        "loading": "lazy",
+                        "max_height": 147,
+                        "max_width": 867,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent30.net/hubfs/8917234/Cortex/Logos%20Cortex/logo%20negativo-3.png",
+                        "width": 867
+                      }
+                    ],
+                    "path": "../modules/banners/banner-primary",
+                    "schema_version": 2,
+                    "texto_do_banner": "<p style=\"text-align: center;\"><strong><span>Cartilha</span><span></span></strong></p>\n<h1><strong>Mindset data driven para iniciantes</strong></h1>\n<p class=\"banner__text\" style=\"text-align: center;\">Preencha o formulário e baixe gratuitamente o eBook</p>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p><span>A cada ano que passa </span><strong>novas tecnologias surgem para atender as demandas do consumidor e impulsionam a geração de dados em um ritmo acelerado</strong><span>.</span></p>\n<p><span>Em um ambiente de competitividade como o corporativo, saber se adaptar a essa realidade é crucial para se destacar. </span></p>\n<p><span>Por isso, as empresas que ainda não têm um mindset data driven devem procurar </span><strong>virar o jogo e abandonar os achismos na tomada de decisão</strong><span>. </span></p>\n<p><span>Afinal, em um contexto em que tempo é dinheiro, a assertividade e agilidade dos processos deve </span><strong>permear todos os departamentos</strong><span> de uma organização. </span></p>\n<p><span>Se a companhia em que você trabalha está precisando evoluir nesse sentido, essa cartilha te ajudará a entender:</span></p>\n<p><span>✅o que é, de fato, um mindset data driven;<br></span><span>✅quais são suas vantagens;<br></span><span>✅o passo a passo para estruturá-lo.</span></p>\n<p><strong>Preencha o formulário ao lado para baixar gratuitamente o material!</strong></p>\n<p>&nbsp;</p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-5",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "follow_up_type_automation": true,
+                    "follow_up_type_simple": false,
+                    "form": {
+                      "form_id": "2f634c8a-098c-421f-8b4b-cf8f84504389",
+                      "form_type": "HUBSPOT",
+                      "message": "Thanks for submitting the form.",
+                      "redirect_id": 42745710511,
+                      "response_type": "redirect"
+                    },
+                    "form_follow_ups_workflow_id": 23090737,
+                    "path": "@hubspot/form",
+                    "schema_version": 2,
+                    "title": "Preencha para baixar gratuitamente a cartilha"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Seção de depoimento com vídeo",
+            "name": "widget_1614103854815",
+            "params": {
+              "css_class": "dnd-module",
+              "module_id": 41859806533,
+              "schema_version": 2
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-8",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "section-brand-cta",
+                  "name": "dnd_area-main-module-9",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "logo": {
+                      "alt": "logotipo-cortex-mi",
+                      "height": 289,
+                      "loading": "lazy",
+                      "max_height": 289,
+                      "max_width": 513,
+                      "size_type": "auto",
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/logotipo-mi-branco-512px-8.png",
+                      "width": 513
+                    },
+                    "path": "/hs-cortex-theme/modules/components-section/section-brand-cta",
+                    "schema_version": 2,
+                    "texto": "<p style=\"font-size: 24px; text-align: center;\"><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Transforme dados em inteligência de vendas</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Obtenha respostas preditivas</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Lidere o</em> crescimento</span></p>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Saiba como implementar um mindset data driven na sua empresa e todos os benefícios envolvidos nesse processo",
+  "name": "[MI] Cartilha - LP - Mindset Data Driven para iniciantes (cartilha-mindset-data-driven-para-iniciantes)",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-03-09T12:50:49Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "cartilha-mindset-data-driven-para-iniciantes",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/ebook.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T22:18:57.571Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/cartilha-mindset-data-driven-para-iniciantes",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_mi"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1682343986176,
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16407979092019": {
+      "body": {
+        "button_cta": {
+          "text_field": "Baixar cartilha"
+        },
+        "escolha_o_tipo_de_imagem": "ebook",
+        "image_field": {
+          "alt": "Mockup LP-case-de-sucesso-fechado-1 (1)",
+          "height": 1265,
+          "loading": "lazy",
+          "max_height": 1265,
+          "max_width": 1631,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Mockup%20LP-case-de-sucesso-fechado-1%20(1).png",
+          "width": 1631
+        },
+        "tag": "Cartilha",
+        "title_h1": "<strong>Mindset Data Driven</strong> para iniciantes"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16407979092019",
+      "label": "Main Landing Page",
+      "module_id": 62820439703,
+      "name": "module_16407979092019",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408033469389": {
+      "body": {
+        "item": [
+          {
+            "image_field": {
+              "alt": "Data-Driven-Selling_-entenda-por-que-esse-e-o-futuro-da-area-de-vendas-1",
+              "height": 350,
+              "max_height": 350,
+              "max_width": 630,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Data-Driven-Selling_-entenda-por-que-esse-e-o-futuro-da-area-de-vendas-1.jpg",
+              "width": 630
+            },
+            "text_field": "",
+            "title": "O que é mindset data driven?"
+          },
+          {
+            "image_field": {
+              "alt": "Sales-stack_-o-que-e-e-como-definir-as-ferramentas-de-vendas-do-seu-time_-1",
+              "height": 350,
+              "max_height": 350,
+              "max_width": 630,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Sales-stack_-o-que-e-e-como-definir-as-ferramentas-de-vendas-do-seu-time_-1.jpg",
+              "width": 630
+            },
+            "text_field": "",
+            "title": "Quais são as vantagens da aplicação dessa metodologia?"
+          },
+          {
+            "image_field": {
+              "alt": "NEWS_ 7 passos para criar uma estratégia de segmentação de mercado",
+              "height": 250,
+              "max_height": 250,
+              "max_width": 250,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/NEWS_%207%20passos%20para%20criar%20uma%20estrat%C3%A9gia%20de%20segmenta%C3%A7%C3%A3o%20de%20mercado.png",
+              "width": 250
+            },
+            "text_field": "Quais são as métricas mais importantes atualmente e o quedeve ser mensurado",
+            "title": "Métricas"
+          }
+        ],
+        "title_h2": "O que você vai encontrar nesse material"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408033469389",
+      "label": "Slide de conteúdo do material",
+      "module_id": 62827009652,
+      "name": "module_16408033469389",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408200462891": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": true,
+          "form": {
+            "form_id": "89fdc313-280f-4a22-8020-f5a0c8447e55",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_id": 42745710511,
+            "response_type": "redirect"
+          },
+          "notifications_are_overridden": false,
+          "notifications_override_email_addresses": "",
+          "sfdc_campaign": "",
+          "simple_email_for_live_id": 112564102782,
+          "title": "Preencha para receber gratuitamente a cartilha!"
+        },
+        "richtext_field": "<p><span>A cada ano que passa&nbsp;</span><strong>novas tecnologias surgem para atender as demandas do consumidor e impulsionam a geração de dados em um ritmo acelerado</strong><span>.</span></p>\n<p><span>Em um ambiente de competitividade como o corporativo, saber se adaptar a essa realidade é crucial para se destacar.</span></p>\n<p><span>Por isso, as empresas que ainda não têm um mindset data driven devem procurar&nbsp;</span><strong>virar o jogo e abandonar os achismos na tomada de decisão</strong><span>.</span></p>\n<p><span>Afinal, em um contexto em que tempo é dinheiro, a assertividade e agilidade dos processos deve&nbsp;</span><strong>permear todos os departamentos</strong><span>&nbsp;de uma organização.</span></p>\n<p><span>Se a companhia em que você trabalha está precisando evoluir nesse sentido, essa cartilha te ajudará a entender:</span></p>\n<p><span>✅o que é, de fato, um mindset data driven;<br></span><span>✅quais são suas vantagens;<br></span><span>✅o passo a passo para estruturá-lo.</span></p>\n<p><strong>Preencha para receber o conteúdo completo gratuitamente!&nbsp;</strong></p>",
+        "style": {
+          "change_section_custom_form": false,
+          "cor_da_fonte": "black",
+          "form_color": "black",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {},
+            "types": ""
+          }
+        },
+        "title": "Sabia que, em 2020, a produção de dados girou em torno de 40 trilhões de gigabytes, segundo a Gartner?"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408200462891",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16408200462891",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_neutral"
+      },
+      "module_id": 63321694364,
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    }
+  }
+}

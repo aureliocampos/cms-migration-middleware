@@ -1,0 +1,221 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2023-08-24T19:34:26.412Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "PR Day: um dia de imersão em Comunicação",
+  "footerHtml": "<script>\n  const logo = document.querySelector(\"#hs_cos_wrapper_widget_1691698984208 > section > div > figure > img\")\n  \n  logo.setAttribute(\"src\", \"https://pages.cortex-intelligence.com/hubfs/images-b2b-week/logo-pr-day.svg\")\n  \n</script>",
+  "headHtml": "<!-- Facebook Pixel Code -->\n<script>\n!function(f,b,e,v,n,t,s)\n{if(f.fbq)return;n=f.fbq=function(){n.callMethod?\nn.callMethod.apply(n,arguments):n.queue.push(arguments)};\nif(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';\nn.queue=[];t=b.createElement(e);t.async=!0;\nt.src=v;s=b.getElementsByTagName(e)[0];\ns.parentNode.insertBefore(t,s)}(window,document,'script',\n'https://connect.facebook.net/en_US/fbevents.js');\n fbq('init', '212406600065834'); \nfbq('track', 'PageView');\n</script>\n<noscript>\n <img height=\"1\" width=\"1\" \nsrc=\"https://www.facebook.com/tr?id=212406600065834&ev=PageView\n&noscript=1\"/>\n</noscript>\n<!-- End Facebook Pixel Code -->\n<style>\n  .event__info>.text {\n    max-width:575px;\n  }\n  .section__specialists {\n    background-color: var(--darkest);\n  }\n  .section__specialists .section__title {\n    color: var(--white);\n  }\n  .banner__event {\nbackground: radial-gradient(177.96% 112.24% at 15.45% 21.43%, #FFF 0%, #EDDDF9 100%) !important;\n\t}\n  .event__info>.text {\n\tcolor: var(--darkest);\n}\n  \n</style>\n",
+  "htmlTitle": "PR Day: um dia de imersão em Comunicação",
+  "id": "228742467480",
+  "layoutSections": {
+    "main_portal": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "main",
+      "name": "main_portal",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1691698984427",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "main-b2b-week-v2",
+                  "name": "widget_1691698984208",
+                  "params": {
+                    "config_module": {
+                      "remover_cta": true
+                    },
+                    "css_class": "dnd-module",
+                    "cta": {
+                      "link_field": {
+                        "href": "https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=M2ljMDczbHYybjlxczY4NXZxZnZzZ2g4dWIgbWFyY2Vsby5lZ3lwdG9AY29ydGV4LWludGVsbGlnZW5jZS5jb20&tmsrc=marcelo.egypto%40cortex-intelligence.com",
+                        "type": "EXTERNAL"
+                      },
+                      "text_field": "Marcar na agenda Google"
+                    },
+                    "data_escrita": "4 de outubro",
+                    "elemento_1_": {
+                      "alt": "logo-pr-day",
+                      "height": 38,
+                      "loading": "eager",
+                      "max_height": 38,
+                      "max_width": 99,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-pr-day.svg",
+                      "width": 99
+                    },
+                    "elemento_2_": {
+                      "alt": "logo-pr-day",
+                      "height": 38,
+                      "loading": "eager",
+                      "max_height": 38,
+                      "max_width": 99,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-pr-day.svg",
+                      "width": 99
+                    },
+                    "event_description": "Obrigado por se inscrever no evento. <br>Fique atento ao e-mail cadastrado <br>para mais informações!",
+                    "logo_do_evento": {
+                      "alt": "logo-6-vendas-b2b-week (1)",
+                      "height": 691,
+                      "loading": "lazy",
+                      "max_height": 691,
+                      "max_width": 956,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-6-vendas-b2b-week%20(1).svg",
+                      "width": 956
+                    },
+                    "module_id": 129474581772,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {}
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "No dia 12 de setembro, especialistas da Cortex e de grandes empresas do mercado se reúnem em três webinars enriquecedores para profissionais de Comunicação. Não perca!",
+  "name": "[PR] TY - PR Day",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2023-08-24T19:43:26Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "obrigado-pr-day",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/b2b-week-ty.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T22:33:32.968Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/obrigado-pr-day",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_neutral"
+      },
+      "module_id": 63321694364,
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": true,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logotipo aberje (1)",
+          "height": 257,
+          "max_height": 257,
+          "max_width": 281,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logotipo%20aberje%20(1).png",
+          "width": 281
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "module_id": 101084289897,
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415250535541",
+      "label": "Header",
+      "module_id": 101084289897,
+      "name": "module_16415250535541",
+      "order": 1,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

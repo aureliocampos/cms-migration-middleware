@@ -1,0 +1,769 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 4,
+  "createdAt": "2021-11-04T14:47:45.654Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "headHtml": "<style>\n  .relationship-resources {\n    display: none;\n  }\n    .button[data-com=\"true\"] {\n    display: none;\n  }\n  #slide-casos-de-uso {\n    display: none;\n  }\n</style>",
+  "htmlTitle": "Discover what our B2B Sales Intelligence solution offers",
+  "id": "228742036124",
+  "language": "en",
+  "layoutSections": {},
+  "metaDescription": "Generate more business opportunities, measure your market and so much more with our Sales Intelligence solution, which is as reference in Latin America",
+  "name": "B2B Sales Intelligence",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-11-04T14:51:58Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "en/b2b-sales-intelligence",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "site_page",
+  "templatePath": "cortex-intelligence/templates/solutions.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:12:06.501Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/en/b2b-sales-intelligence",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "16220712136603": {
+      "body": {
+        "button_text": "Fale com um especialista",
+        "choice_button": "secondary",
+        "link": {
+          "no_follow": false,
+          "open_in_new_tab": false,
+          "url": {
+            "href": "https://pages.cortex-intelligence.com/agendar-conversa-com-especialistas-cortex",
+            "type": "EXTERNAL"
+          }
+        },
+        "module_id": 49567828637,
+        "style_secondary": {
+          "button_color": {
+            "color": "#000000",
+            "opacity": 0
+          },
+          "button_font": {
+            "color": "#FFFFFF",
+            "fallback": "sans-serif",
+            "font": "Open Sans",
+            "font_set": "GOOGLE",
+            "size": 1,
+            "size_unit": "em",
+            "styles": {},
+            "variant": "regular"
+          },
+          "button_hover_color": {
+            "color": "#FFFFFF",
+            "opacity": 100
+          },
+          "override_default_style": true,
+          "text_hover_color": {
+            "color": "#37324b",
+            "opacity": 100
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1632788564577,
+      "id": "16220712136603",
+      "label": "Seção Main Solução - CTA",
+      "module_id": 49567828637,
+      "name": "16220712136603",
+      "order": 5,
+      "styles": {},
+      "type": "module"
+    },
+    "162207121366031": {
+      "body": {
+        "button_text": "Quero conhecer",
+        "choice_button": "secondary",
+        "link": {
+          "no_follow": false,
+          "open_in_new_tab": false,
+          "url": {
+            "href": "https://pages.cortex-intelligence.com/agendar-conversa-com-especialistas-cortex",
+            "type": "EXTERNAL"
+          }
+        },
+        "module_id": 49567828637,
+        "style_secondary": {
+          "button_color": {
+            "color": "#ffffff",
+            "opacity": 100
+          },
+          "button_hover_color": {
+            "color": "#37324b",
+            "opacity": 100
+          },
+          "override_default_style": true,
+          "text_hover_color": {
+            "color": "#FFFFFF",
+            "opacity": 100
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1632788564577,
+      "id": "162207121366031",
+      "label": "Seção CTA - Button",
+      "module_id": 49567828637,
+      "name": "162207121366031",
+      "order": 11,
+      "styles": {},
+      "type": "module"
+    },
+    "main_background_image": {
+      "body": {
+        "src": "https://pages.cortex-intelligence.com/hubfs/Rectangle%20326.png"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1632788564577,
+      "id": "main_background_image",
+      "label": "Seção Apresentação Solução - Background Image",
+      "name": "main_background_image",
+      "order": 2,
+      "styles": {},
+      "type": "image_src"
+    },
+    "module_16233414273656": {
+      "body": {
+        "module_id": 49567765033,
+        "number_of_posts": 3,
+        "select_blog": 38163672214
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1632788564577,
+      "id": "module_16233414273656",
+      "label": "slide-resources",
+      "module_id": 49567765033,
+      "name": "module_16233414273656",
+      "order": 12,
+      "styles": {},
+      "type": "module"
+    },
+    "module_162335586161529": {
+      "body": {
+        "card": [
+          {
+            "color_field": {
+              "color": "#642D96",
+              "opacity": 100
+            },
+            "link_field": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 49568857910,
+                "type": "CONTENT"
+              }
+            },
+            "text": "Gestão integrada de RP e Marketing. Monitore o retorno estratégico da Comunicação",
+            "title": "Comunicação e Marketing"
+          },
+          {
+            "color_field": {
+              "color": "#1E9B50",
+              "opacity": 100
+            },
+            "link_field": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 49568805459,
+                "type": "CONTENT"
+              }
+            },
+            "text": "Modelagem customizada para o seu desafio de inteligência de dados",
+            "title": "Inteligência de Mercado"
+          }
+        ],
+        "module_id": 49567764898
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1632788564577,
+      "id": "module_162335586161529",
+      "label": "Outras Soluções",
+      "module_id": 49567764898,
+      "name": "module_162335586161529",
+      "order": 13,
+      "styles": {},
+      "type": "module"
+    },
+    "module_162367810713715": {
+      "body": {
+        "clientes": {
+          "image_field": [
+            {
+              "alt": "clientes_adobe_112px",
+              "height": 112,
+              "max_height": 112,
+              "max_width": 112,
+              "src": "https://pages.cortex-intelligence.com/hubfs/clientes_adobe_112px.png",
+              "width": 112
+            },
+            {
+              "alt": "clientes_autodesk_112px",
+              "height": 112,
+              "max_height": 112,
+              "max_width": 112,
+              "src": "https://pages.cortex-intelligence.com/hubfs/clientes_autodesk_112px.png",
+              "width": 112
+            },
+            {
+              "alt": "clientes_bayer_112px",
+              "height": 112,
+              "max_height": 112,
+              "max_width": 112,
+              "src": "https://pages.cortex-intelligence.com/hubfs/clientes_bayer_112px.png",
+              "width": 112
+            },
+            {
+              "alt": "clientes_central-de-materiais_112px",
+              "height": 112,
+              "max_height": 112,
+              "max_width": 112,
+              "src": "https://pages.cortex-intelligence.com/hubfs/clientes_central-de-materiais_112px.png",
+              "width": 112
+            },
+            {
+              "alt": "clientes_microsoft_112px",
+              "height": 112,
+              "max_height": 112,
+              "max_width": 112,
+              "src": "https://pages.cortex-intelligence.com/hubfs/clientes_microsoft_112px.png",
+              "width": 112
+            }
+          ]
+        },
+        "cor_do_fundo_clientes": {
+          "color": "#285FC3",
+          "opacity": 100
+        },
+        "linha_de_background": {
+          "alt": "line-blue",
+          "height": 205,
+          "loading": "lazy",
+          "max_height": 205,
+          "max_width": 1920,
+          "size_type": "auto",
+          "src": "https://pages.cortex-intelligence.com/hubfs/website-images/placeholders/line-blue.png",
+          "width": 1920
+        },
+        "module_id": 49567718470,
+        "quotes": {
+          "quotes_text": [
+            "<p><span style=\"color: #7a7589;\">\"A partir do momento que começamos a usar os serviços da Cortex, notamos uma melhora muito grande na qualidade dos dados. Chegamos a 90% de acuracidade dos dados recebidos, o que impactou diretamente nos resultados das nossas campanhas\".</span><span></span></p>\n<p>Flavio Godinho<br>Head of Marketing Analytics<br><strong>Microsoft</strong></p>\n<p><span>&nbsp;</span></p>",
+            "<p><span style=\"color: #7a7589;\">\"Estamos conseguindo ganhar muita escala na nossa operação de dados. Já trabalhamos com dados há 10 anos, mas somente conseguimos este nível de escala depois de começar a trabalhar com a solução Cortex\".</span></p>\n<p>Irving Prochnow<br>Coordenador de Product Marketing<br><strong>Neogrid</strong></p>\n<p><span>&nbsp;</span></p>",
+            "<p><span style=\"color: #7a7589;\">\"Percebemos que as taxas de conversão de leads aumentaram significativamente após o uso de filtros específicos gerados para o nosso mercado\".</span></p>\n<p><span></span>José Carlos Yazbek<br>Head de Vendas<br><strong>Autodesk Brasil</strong></p>\n<p><span>&nbsp;</span></p>"
+          ]
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1632788564577,
+      "id": "module_162367810713715",
+      "label": "quotes",
+      "module_id": 49567718470,
+      "name": "module_162367810713715",
+      "order": 9,
+      "styles": {},
+      "type": "module"
+    },
+    "module_162392626326815": {
+      "body": {
+        "imagem_do_workflow": {
+          "alt": "workflow-Sales",
+          "height": 1193,
+          "max_height": 1193,
+          "max_width": 3000,
+          "size_type": "auto",
+          "src": "https://pages.cortex-intelligence.com/hubfs/workflow-Sales.webp",
+          "width": 3000
+        },
+        "images_responsives": {
+          "imagem_desktop": {
+            "alt": "drag-and-drop-si",
+            "height": 769,
+            "max_height": 769,
+            "max_width": 1440,
+            "size_type": "auto",
+            "src": "https://pages.cortex-intelligence.com/hubfs/drag-and-drop-si.gif",
+            "width": 1440
+          }
+        },
+        "module_id": 49567765117,
+        "section_part_1": "Customize sua plataforma Cortex de acordo com as demandas do negócio. Crie painéis e gere insights com o apoio de indicadores e fontes de dados integradas em tempo real. Tudo isso em um ambiente digital e inteligente, amigável a todos os tipos de usuários.",
+        "section_title": "Implantação rápida em uma plataforma interativa e fácil de usar",
+        "texto_part_ii": "Além disso, já está pré-configurada, o que garante uma rápida implantação para os nossos clientes, e possui design intuitivo com drag and drop para qualquer usuário poder usá-la."
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1632788564577,
+      "id": "module_162392626326815",
+      "label": "Seção de Workflow",
+      "module_id": 49567765117,
+      "name": "module_162392626326815",
+      "order": 8,
+      "styles": {},
+      "type": "module"
+    },
+    "module_162403400543611": {
+      "body": {
+        "color_field": {
+          "color": "#3574E3",
+          "opacity": 100
+        },
+        "funcionalidades": [
+          {
+            "grupo_de_funcionalidades": [
+              {
+                "func_text": "Leads search",
+                "func_title": "Captação de dados públicos em mais de 17 mil fontes de 179 milhões de empresas em 150 países, garantindo precisão e alcance únicos e muito mais variáveis exclusivas"
+              },
+              {
+                "func_text": "Leads enrichment",
+                "func_title": "Enriqueça seus leads inbound de forma sistemática, mantenha sua base de empresas sempre atualizada, e crie campanhas e respostas personalizadas e de alta eficácia"
+              }
+            ],
+            "image": {
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": ""
+            },
+            "image_desktop": {
+              "alt": "Base_B2B",
+              "height": 371,
+              "loading": "lazy",
+              "max_height": 371,
+              "max_width": 1114,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/Base_B2B.jpg",
+              "width": 1114
+            },
+            "subtitle": "Cobertura global, qualidade e precisão de contatos comprovadamente superior. O leque de variáveis B2B mais amplo do mercado e a maior variedade de listas setoriais e internacionais.",
+            "title": "A base B2B mais completa do mercado"
+          },
+          {
+            "grupo_de_funcionalidades": [
+              {
+                "func_text": "Scoring de leads",
+                "func_title": "Receba as recomendações dos melhores leads. Converta mais negócios, com maior agilidade e eficácia"
+              }
+            ],
+            "image": {
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": ""
+            },
+            "image_desktop": {
+              "alt": "IA para focar nos leads mais quentes",
+              "height": 371,
+              "loading": "lazy",
+              "max_height": 371,
+              "max_width": 1114,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/IA%20para%20focar%20nos%20leads%20mais%20quentes.webp",
+              "width": 1114
+            },
+            "subtitle": "Identifique leads de alta propensão com a ajuda do nosso motor de Inteligência Artificial  via API ou plataforma da Cortex.",
+            "title": "IA para focar nos leads mais quentes"
+          },
+          {
+            "grupo_de_funcionalidades": [
+              {
+                "func_text": "Market sizing",
+                "func_title": "Descubra o tamanho potencial do seu mercado, quais segmentos são mais atrativos e se o foco do seu time de vendas está distribuído da forma correta"
+              },
+              {
+                "func_text": "Customer analysis",
+                "func_title": "Descubra o perfil dos clientes (setor, porte, dentre outras variáveis Cortex) e Que características os melhores clientes têm em comum"
+              }
+            ],
+            "image": {
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": ""
+            },
+            "image_desktop": {
+              "alt": "Insights inteligência de mercado em tempo real",
+              "height": 371,
+              "loading": "lazy",
+              "max_height": 371,
+              "max_width": 1114,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/Insights%20intelig%C3%AAncia%20de%20mercado%20em%20tempo%20real.webp",
+              "width": 1114
+            },
+            "subtitle": "Entenda o potencial do seu mercado e identifique segmentos ou regiões ainda não explorados. Monitore concorrentes e market share por meio de uma plataforma flexível. Acesse os dados organizados para identificar oportunidades e lacunas de atuação.",
+            "title": "Insights de Inteligência de Mercado em tempo real"
+          },
+          {
+            "grupo_de_funcionalidades": [
+              {
+                "func_text": "Forecast",
+                "func_title": "Tenha previsões de venda mensal e trimestral mais assertivas e atualizadas em tempo real"
+              },
+              {
+                "func_text": "Performance de vendas",
+                "func_title": "Acompanhe o desempenho de vendas por vendedor, produto e segmento"
+              }
+            ],
+            "image": {
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": ""
+            },
+            "image_desktop": {
+              "alt": "Eficiência de vendas",
+              "height": 371,
+              "loading": "lazy",
+              "max_height": 371,
+              "max_width": 1114,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/Efici%C3%AAncia%20de%20vendas.webp",
+              "width": 1114
+            },
+            "subtitle": "Obtenha análises das oportunidades, tenha maior previsibilidade das vendas e acompanhe os resultados. Plataforma que é a principal referência em analytics e inteligência artificial da América Latina.",
+            "title": "Eficiência de vendas e forecast"
+          }
+        ],
+        "module_id": 49567718464
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1632788564577,
+      "id": "module_162403400543611",
+      "label": "Seção de Funcionalidades",
+      "module_id": 49567718464,
+      "name": "module_162403400543611",
+      "order": 7,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163171798122020": {
+      "body": {
+        "escolha_a_cor_da_marca": "brand_color_3",
+        "module_id": 55259586214
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_163171798122020",
+      "label": "Definir Cores da Marca",
+      "module_id": 55259586214,
+      "name": "module_163171798122020",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163171799481621": {
+      "body": {
+        "image_field": {
+          "alt": "Main-inteligencia-vendas-ingles",
+          "height": 868,
+          "loading": "lazy",
+          "max_height": 868,
+          "max_width": 1122,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Main-inteligencia-vendas-ingles.png",
+          "width": 1122
+        },
+        "link_field": {
+          "href": "https://www.cortex-intelligence.com/en/request-presentation-sales-and-market",
+          "type": "EXTERNAL"
+        },
+        "module_id": 55234796827,
+        "solution": "B2B Sales Intelligence",
+        "texto": "<p>Have Artificial Intelligence as an ally to find new and more qualified B2B opportunities, to map the market and your ideal customer, to improve conversion rates, gain revenue predictability and, above all, to hit your sales targets more easily and quickly.</p>",
+        "texto_do_link": "Request a demo",
+        "title": "The fastest way to find opportunities and increase sales"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_163171799481621",
+      "label": "Main Soluções",
+      "module_id": 55234796827,
+      "name": "module_163171799481621",
+      "order": 5,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163171835946125": {
+      "body": {
+        "depoimentos": [
+          {
+            "cargo": "Head of Marketing Analytics",
+            "imagem": {
+              "alt": "Flavio Godinho conta como a Microsoft aumentou a acuracidade dos dados com a solução da Cortex",
+              "height": 1252,
+              "max_height": 1252,
+              "max_width": 1310,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-microsoft.png",
+              "width": 1310
+            },
+            "nome": "Flavio Godinho",
+            "texto": "<p>\"From the moment we started using Cortex services, we noticed a huge improvement in the quality of the data. We reached 90% accuracy of the data received, which directly impacted the results of our campaigns.\"</p>"
+          },
+          {
+            "cargo": "Product Marketing Coordinator",
+            "imagem": {
+              "alt": "Irving Prochnow explica como a solução da Cortex ajudou a Neogrid a aumentar sua escala na operação de dados",
+              "height": 1252,
+              "max_height": 1252,
+              "max_width": 1310,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-neogrid.png",
+              "width": 1310
+            },
+            "nome": "Irving Prochnow",
+            "texto": "<p>\"We are managing to gain a lot of scale in our data operation. We have been working with data for 10 years, but we only achieved this level of scale after hiring the Cortex solution.\"</p>"
+          },
+          {
+            "cargo": "Head of Sales",
+            "imagem": {
+              "alt": "José Carlos Yazbek conta como a Autodesk ampliou a conversão de leads graças à solução da Cortex",
+              "height": 1252,
+              "max_height": 1252,
+              "max_width": 1310,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-autodesk.png",
+              "width": 1310
+            },
+            "nome": "José Carlos Yazbek",
+            "texto": "<p>\"We noticed that lead conversion rates increased significantly after using specific filters generated for our market.\"</p>"
+          }
+        ],
+        "lista_de_logos_dos_clientes": "inteligencia_de_vendas_b2b",
+        "module_id": 55312780327
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_163171835946125",
+      "label": "Depoimentos dos Clientes",
+      "module_id": 55312780327,
+      "name": "module_163171835946125",
+      "order": 8,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163171836850828": {
+      "body": {
+        "button_cta": {
+          "link_field": {
+            "href": "https://www.cortex-intelligence.com/en/request-presentation-sales-and-market",
+            "type": "EXTERNAL"
+          },
+          "link_text": "Request a demo"
+        },
+        "link_field": {
+          "no_follow": false,
+          "open_in_new_tab": true,
+          "url": {
+            "href": "https://pages.cortex-intelligence.com/solicitar-apresentacao-vendas-e-mercado",
+            "type": "EXTERNAL"
+          }
+        },
+        "link_text": "Request a demo",
+        "module_id": 55258324833,
+        "style": {
+          "brand_light": {
+            "color": "#f6f6fb",
+            "opacity": 100
+          },
+          "brand_official": {
+            "color": "#27213D",
+            "opacity": 100
+          },
+          "brand_spotlight": {
+            "color": "#7a7589",
+            "opacity": 100
+          },
+          "button_style_primary": false,
+          "custom_colors": false,
+          "esconder_elementos": false
+        },
+        "text_field": "",
+        "title_field": "Do you want your brand to lead the market?"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_163171836850828",
+      "label": "Call to Action",
+      "module_id": 55258324833,
+      "name": "module_163171836850828",
+      "order": 9,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16325089753409": {
+      "body": {
+        "card_de_conte_do": [
+          {
+            "image": {
+              "alt": "SI-card-1-EN",
+              "height": 800,
+              "max_height": 800,
+              "max_width": 841,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/SI-card-1-EN.png",
+              "width": 841
+            },
+            "texto": "<p>Understand the real size of your market and discover new niches. Scale the potential of different segments and identify macroeconomic trends.</p>",
+            "title": "MARKET SIZING AND NICHES IDENTIFICATION "
+          },
+          {
+            "image": {
+              "alt": "SI-card-2-EN",
+              "height": 801,
+              "max_height": 801,
+              "max_width": 841,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/SI-card-2-EN.png",
+              "width": 841
+            },
+            "texto": "<p>Identify your ideal customer profile, obtain contacts information for prospecting and enrich your CRM with exclusive data about the targeted companies.</p>",
+            "title": "CONTACTS SEARCH AND CRM ENRICHMENT"
+          },
+          {
+            "image": {
+              "alt": "SI-card-3-EN",
+              "height": 800,
+              "max_height": 800,
+              "max_width": 841,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/SI-card-3-EN.png",
+              "width": 841
+            },
+            "texto": "<p>Have the support of Artificial Intelligence in prospecting to receive suggestions from potential customers, to define priorities and forecast revenue more assertively.</p>",
+            "title": "BUYING PROPENSION AND REVENUE PREDICTABILITY"
+          },
+          {
+            "image": {
+              "alt": "SI-card-4-EN",
+              "height": 801,
+              "max_height": 801,
+              "max_width": 866,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/SI-card-4-EN.png",
+              "width": 866
+            },
+            "texto": "<p>Integrate your data and track results in real time, gain insights from flexible dashboards and trigger improvement actions. All in one place.</p>",
+            "title": "PERFORMANCE MEASUREMENT AND MONITORING"
+          }
+        ],
+        "module_id": 55999581707,
+        "title": "Veja a nossa solução por <strong>objetivos</strong>"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16325089753409",
+      "label": "Conteúdo da Solução",
+      "module_id": 55999581707,
+      "name": "module_16325089753409",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163284130774212": {
+      "body": {
+        "materiais": [
+          {
+            "categorias": [
+              "vendas"
+            ],
+            "material": 48543595680,
+            "tag_field": "eBook",
+            "tamanho_do_arquivo": "1 mb"
+          },
+          {
+            "categorias": [
+              "vendas"
+            ],
+            "material": 53047806246,
+            "tag_field": "eBook",
+            "tamanho_do_arquivo": "800 kb"
+          },
+          {
+            "categorias": [
+              "ebook"
+            ],
+            "material": 46457026051,
+            "tag_field": "eBook",
+            "tamanho_do_arquivo": " 956 kb"
+          }
+        ],
+        "material": [],
+        "module_id": 56260690508,
+        "section_title": " Get inspired with our content on Sales Intelligence"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_163284130774212",
+      "label": "Materiais Relacionados",
+      "module_id": 56260690508,
+      "name": "module_163284130774212",
+      "order": 10,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16591081595041": {
+      "body": {
+        "caso_de_uso": []
+      },
+      "module_id": 80550081537,
+      "type": "module"
+    },
+    "section_apresent_solutions": {
+      "body": {
+        "html": "<p><span><strong>Geração e enriquecimento de leads com cobertura global, precisão de contatos comprovadamente superior e muito mais variáveis próprias. </strong>Conheça o seu mercado em detalhes, descubra novos nichos e use Inteligência Artificial para acelerar vendas.</span></p>"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1632788564577,
+      "id": "section_apresent_solutions",
+      "label": "Seção Apresentação Solução - Texto",
+      "name": "section_apresent_solutions",
+      "order": 6,
+      "styles": {},
+      "type": "rich_text"
+    },
+    "section_cta": {
+      "body": {
+        "html": "<h2>Chegou a hora de<strong> bater suas metas</strong> com <strong>metade do esforço</strong> e muito mais <strong>previsibilidade</strong></h2>\n<p>Queremos ouvir seus planos e compartilhar nossas experiências. Vamos bater um papo para avaliar como podemos te ajudar a alavancar resultados?</p>"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1632788564577,
+      "id": "section_cta",
+      "label": "Seção CTA - Texto",
+      "name": "section_cta",
+      "order": 10,
+      "styles": {},
+      "type": "rich_text"
+    },
+    "section_main_solutions": {
+      "body": {
+        "html": "<h2><span style=\"color: #ffffff;\">Inteligência de Vendas B2B</span></h2>\n<p><span style=\"color: #ffffff;\">Da geração de demanda ao forecast de vendas</span></p>"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1632788564577,
+      "id": "section_main_solutions",
+      "label": "Seção Main Background - Texto",
+      "name": "section_main_solutions",
+      "order": 4,
+      "styles": {},
+      "type": "rich_text"
+    }
+  }
+}

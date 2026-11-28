@@ -1,0 +1,269 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2022-10-19T15:56:25.463Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "footerHtml": "",
+  "htmlTitle": "Nosso WhatsApp está à sua disposição",
+  "id": "228742467136",
+  "layoutSections": {
+    "casos_de_sucesso": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "",
+      "name": "casos_de_sucesso",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section"
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16661953429502",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "form-content-sticky-main",
+                  "name": "widget_1666195342692",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "form": {
+                      "form": {
+                        "form_id": "e6f93143-94e9-4cc7-bdc8-6801e93ca671",
+                        "form_type": "HUBSPOT",
+                        "redirect_url": "https://pages.cortex-intelligence.com/obrigado-solucao-sales-intelligence-b2b",
+                        "response_type": "redirect"
+                      },
+                      "title": "Preencha com os seus dados"
+                    },
+                    "image_field": {
+                      "alt": "Group 2953-1",
+                      "height": 500,
+                      "loading": "lazy",
+                      "max_height": 500,
+                      "max_width": 636,
+                      "size_type": "auto",
+                      "src": "https://pages.cortex-intelligence.com/hubfs/Group%202953-1.png",
+                      "width": 636
+                    },
+                    "module_id": 71529504581,
+                    "richtext_field": "<p>Com a sua autorização, podemos enviar via WhatsApp informações e atualizações importantes sobre inteligência de dados e nossas soluções de Comunicação e Vendas B2B. Topa receber nossas mensagens? Preencha o formulário ao lado!</p>",
+                    "schema_version": 2,
+                    "style": {
+                      "change_section_custom_form": true,
+                      "cor_da_fonte": "white",
+                      "form_color": "white",
+                      "plano_de_fundo": {
+                        "gradient": {
+                          "colors": [
+                            {
+                              "color": {
+                                "a": 1,
+                                "b": 80,
+                                "g": 155,
+                                "r": 30
+                              }
+                            },
+                            {
+                              "color": {
+                                "a": 1,
+                                "b": 100,
+                                "g": 90,
+                                "r": 69
+                              }
+                            }
+                          ],
+                          "side_or_corner": {
+                            "horizontalSide": "LEFT",
+                            "verticalSide": "BOTTOM"
+                          }
+                        },
+                        "types": "bg_gradient"
+                      }
+                    },
+                    "title": "Nosso WhatsApp está à sua disposição"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16669882162632",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Whatsapp Opt-out (Script)",
+                  "name": "widget_1666988216051",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 89841874339,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Podemos enviar via WhatsApp informações e atualizações importantes sobre inteligência de dados e nossas soluções de Comunicação e Vendas B2B. ",
+  "name": "[IVB/COM] Landing Page - WhatsApp",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-10-19T18:57:44Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "nosso-whatsapp-a-sua-disposicao",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/success-case-dd.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T20:21:16.287Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/nosso-whatsapp-a-sua-disposicao",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_color_4",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415189198955",
+      "label": "Configurar tema de cores",
+      "module_id": 63321694364,
+      "name": "module_16415189198955",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    }
+  }
+}

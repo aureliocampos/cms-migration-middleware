@@ -1,0 +1,228 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-04-05T16:01:21.701Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Gracias!",
+  "id": "228743872953",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 0,
+              "g": 0,
+              "r": 0
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 250
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 80
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16172926078182",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "widget_1617292607580",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "itb+cortex",
+                      "height": 225,
+                      "max_height": 31,
+                      "max_width": 250,
+                      "size_type": "auto_custom_max",
+                      "src": "https://pages.cortex-intelligence.com/hubfs/itb+cortex.png",
+                      "width": 1811
+                    },
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1617292614978",
+                  "params": {
+                    "css": {
+                      "margin-top": "100px",
+                      "padding-top": "80px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<h1 style=\"font-size: 60px; text-align: center;\"><span style=\"color: #ffffff;\">¡Gracias!</span></h1>\n<p style=\"font-size: 30px; text-align: center;\"><span style=\"color: #ffffff;\">¡Pronto uno de nuestros especialistas se pondrá en contacto con usted!</span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Button",
+                  "name": "widget_1617638329392",
+                  "params": {
+                    "button_text": "Volver al sitio",
+                    "css": {
+                      "background-color": "#f0991c",
+                      "margin-top": "50px",
+                      "padding-bottom": "12px",
+                      "padding-left": "40px",
+                      "padding-right": "40px",
+                      "padding-top": "12px"
+                    },
+                    "css_class": "dnd-module",
+                    "link": {
+                      "no_follow": false,
+                      "open_in_new_tab": false,
+                      "url": {
+                        "href": "http://itb360.com.br/es/",
+                        "type": "EXTERNAL"
+                      }
+                    },
+                    "module_id": 8243667,
+                    "schema_version": 2,
+                    "style": {
+                      "button_color": {
+                        "color": "#f0991c",
+                        "opacity": 100
+                      },
+                      "button_font": {
+                        "color": "#000000",
+                        "font_set": "DEFAULT",
+                        "size": 20,
+                        "size_unit": "px",
+                        "styles": {
+                          "font-style": "normal",
+                          "font-weight": "bold",
+                          "text-decoration": "none"
+                        }
+                      },
+                      "button_hover_color": {
+                        "color": "#f0991c",
+                        "opacity": 100
+                      },
+                      "override_default_style": true
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "name": "[SI] Site - TY - Home Espanhol (/es)",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-04-05T16:02:35Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "agradecimento-topo-es",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/base-empty.html",
+  "translations": {},
+  "updatedAt": "2025-10-06T06:55:07.942Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/agradecimento-topo-es",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

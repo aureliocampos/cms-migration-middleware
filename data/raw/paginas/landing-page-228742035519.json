@@ -1,0 +1,407 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-03-02T19:12:46.587Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "https://f.hubspotusercontent30.net/hubfs/8917234/PR-bannerblog-meetup-comunica%C3%A7%C3%A3o-institucional-servi%C3%A7os.png",
+  "featuredImageAltText": "Meetup:  Comunicação institucional no setor de serviços",
+  "htmlTitle": "Meetup:  Comunicação institucional no setor de serviços",
+  "id": "228742035519",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://f.hubspotusercontent30.net/hubfs/8917234/PR-HeaderLP-meetup-comunica%C3%A7%C3%A3o-institucional-servi%C3%A7os.png"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 70
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 70
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1614607582158",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Logotipo",
+                  "name": "widget_1614607656828",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "logo negativo-2",
+                      "height": 20,
+                      "override_inherited_src": true,
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/logo%20negativo-2.png",
+                      "width": 120
+                    },
+                    "module_id": 1155232,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1614607581941",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div style=\"text-align: center; font-size: 20px;\"><span>&nbsp;</span></div>\n<div style=\"text-align: center; font-size: 20px;\"><span style=\"color: #ffffff;\">Meetup gravado</span></div>\n<div style=\"text-align: center;\">&nbsp;</div>\n<div style=\"text-align: center; font-size: 40px;\"><span style=\"color: #ffffff;\"><strong>Comunicação institucional no setor de serviços</strong></span></div>\n<div style=\"text-align: center; font-size: 40px;\"><span style=\"color: #ffffff;\">&nbsp;</span></div>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16146078992232",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Video",
+                  "name": "widget_1614607899222",
+                  "params": {
+                    "css": {
+                      "padding-left": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "embed_field": {
+                      "height": 113,
+                      "max_height": 113,
+                      "max_width": 200,
+                      "oembed_response": {
+                        "author_name": "CORTEX INTELLIGENCE",
+                        "author_url": "https://www.youtube.com/channel/UCjdeJIfiL06ytSWxvGTiL5A",
+                        "height": "113",
+                        "html": "<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/SzKPv9wiSEs?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>",
+                        "provider_name": "YouTube",
+                        "provider_url": "https://www.youtube.com/",
+                        "thumbnail_height": "360",
+                        "thumbnail_url": "https://i.ytimg.com/vi/SzKPv9wiSEs/hqdefault.jpg",
+                        "thumbnail_width": "480",
+                        "title": "Meetup: Comunicação institucional no setor de serviços",
+                        "type": "video",
+                        "version": "1.0",
+                        "width": "200"
+                      },
+                      "oembed_url": "https://youtu.be/SzKPv9wiSEs",
+                      "size_type": "auto_full_width",
+                      "source_type": "oembed",
+                      "width": 200
+                    },
+                    "module_id": 35056501883,
+                    "schema_version": 2,
+                    "video_type": "embed"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-5",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-6",
+                  "params": {
+                    "coluna_de_texto_1": "<p><span>Empresas de serviços compartilham um desafio em comum: </span><strong>impulsionar a reputação da marca com aspectos positivos da operação</strong><span> nas mídias.</span></p>\n<p><span>Por isso, preparamos um meetup que debateu estratégias que ajudem a maximizar a reputação da empresa, além de abordar tecnologias que podem ajudar nesse processo.</span></p>",
+                    "coluna_de_texto_2": "<p><strong>Entre os temas que foram debatidos estão:</strong></p>\n<p><span>✅</span><span>Como a comunicação impacta nas operações e no negócio para melhorar o trabalho e a reputação da empresa;</span></p>\n<p><span>✅</span><span> Atuação regional da comunicação e relacionamento com a imprensa;</span></p>\n<p><span>✅ E</span><span>stratégias de comunicação para empresas que atuam sozinhas numa região.</span></p>",
+                    "css_class": "dnd-module",
+                    "path": "../modules/two-column-text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "grupo_de_convidados": [
+                      {
+                        "border_radius": 100,
+                        "border_size": 5,
+                        "cargo": "Diretora de Comunicação Corporativa na Vivo",
+                        "image_field": {
+                          "alt": "palestrante-meetup-elisa-prado",
+                          "height": 200,
+                          "loading": "lazy",
+                          "max_height": 1154,
+                          "max_width": 1154,
+                          "size_type": "exact",
+                          "src": "https://f.hubspotusercontent30.net/hubfs/8917234/palestrante-meetup-elisa-prado.jpg",
+                          "width": 200
+                        },
+                        "nome": "Elisa Prado"
+                      },
+                      {
+                        "border_color": {
+                          "color": "#6E3D9C",
+                          "opacity": 100
+                        },
+                        "border_radius": 100,
+                        "border_size": 5,
+                        "cargo": "Diretora de Comunicação e Marca Institucional na CPFL Energia",
+                        "image_field": {
+                          "alt": "palestrante-meetup-juliana-nunes",
+                          "height": 200,
+                          "loading": "lazy",
+                          "max_height": 640,
+                          "max_width": 640,
+                          "size_type": "exact",
+                          "src": "https://f.hubspotusercontent30.net/hubfs/8917234/palestrante-meetup-juliana-nunes.jpg",
+                          "width": 200
+                        },
+                        "nome": "Juliana Nunes"
+                      },
+                      {
+                        "border_color": {
+                          "color": "#6E3D9C",
+                          "opacity": 100
+                        },
+                        "border_radius": 100,
+                        "border_size": 5,
+                        "cargo": "Diretora de Customer Success na Cortex (mediadora)",
+                        "image_field": {
+                          "alt": "palestrante-meetup-leila-cardoso",
+                          "height": 800,
+                          "loading": "lazy",
+                          "max_height": 200,
+                          "max_width": 200,
+                          "size_type": "auto_custom_max",
+                          "src": "https://f.hubspotusercontent30.net/hubfs/8917234/palestrante-meetup-leila-cardoso.jpg",
+                          "width": 800
+                        },
+                        "nome": "Leila Cardoso"
+                      }
+                    ],
+                    "path": "../modules/components/cards-people",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Assista ao meetup completo!",
+  "name": "[PR] Meetup - TR - 11/02/2021 - Comunicação institucional no setor de serviços (comunicação-institucional-servicos-tr)",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-03-02T19:22:35Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "comunicacao-institucional-servicos-tr",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/landing-page--meetup.html",
+  "translations": {},
+  "updatedAt": "2023-12-06T19:08:04.615Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/comunicacao-institucional-servicos-tr",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_pr"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

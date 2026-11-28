@@ -1,0 +1,252 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2022-02-22T14:31:28.163Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Obrigado! Guia do benchmarking competitivo em Comunicação",
+  "id": "228742036366",
+  "layoutSections": {},
+  "metaDescription": "Saiba por que comparar o impacto dos seus principais concorrentes e confira dicas imperdíveis de como fazer isso.",
+  "name": "[PR] eBook - TY - Guia do benchmarking competitivo em Comunicação: compare o impacto dos seus principais concorrentes",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-02-22T14:32:29Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "guia-do-benchmarking-competitivo-em-comunicacao-obrigado",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/thank-you.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T20:48:09.276Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/guia-do-benchmarking-competitivo-em-comunicacao-obrigado",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_164132476492912": {
+      "body": {
+        "style": {
+          "escolha_a_cor_da_marca": "brand_color_2"
+        },
+        "tag": "Ebook"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1641395698666,
+      "id": "module_164132476492912",
+      "label": "lp-main-secondary",
+      "module_id": 63148224696,
+      "name": "module_164132476492912",
+      "order": 2,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16413937310352": {
+      "body": {
+        "image_field": {
+          "alt": "eBook_LP-guia-do-benchmarking-competitivo-em-comunicacao",
+          "height": 1566,
+          "loading": "lazy",
+          "max_height": 1566,
+          "max_width": 1388,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/eBook_LP-guia-do-benchmarking-competitivo-em-comunicacao.png",
+          "width": 1388
+        },
+        "module_id": 63148224696,
+        "p_gina_de_compartilhamento": 228742036359,
+        "style": {
+          "escolha_a_cor_da_marca": "brand_color_2"
+        },
+        "subtitulo": "<p>O eBook \"Guia do benchmarking competitivo em Comunicação\" <strong>foi enviado para o e-mail que você cadastrou</strong> em nosso formulário.</p>",
+        "tag": "eBook",
+        "title_h1": "Obrigado pelo interesse em<br>nosso conteúdo!"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16413937310352",
+      "label": "ty-main-primary",
+      "module_id": 63148224696,
+      "name": "module_16413937310352",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16413977458682": {
+      "body": {
+        "materiais": [
+          {
+            "material": 64674316647,
+            "tamanho_do_arquivo": "1MB"
+          },
+          {
+            "material": 65493132937,
+            "tamanho_do_arquivo": "1MB"
+          },
+          {
+            "material": 64093629536,
+            "tamanho_do_arquivo": "1MB"
+          }
+        ],
+        "material": [],
+        "module_id": 56260690508,
+        "section_title": "Inspire-se com nossos conteúdos "
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16413977458682",
+      "label": "relationship-resources",
+      "module_id": 56260690508,
+      "name": "module_16413977458682",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16413980133374": {
+      "body": {
+        "button_cta": {
+          "link_field": {
+            "href": "",
+            "type": "EXTERNAL"
+          },
+          "link_text": "Fale com a gente "
+        },
+        "link_field": {
+          "no_follow": false,
+          "open_in_new_tab": true,
+          "url": {
+            "content_id": 62335526329,
+            "type": "BLOG"
+          }
+        },
+        "link_text": "Assine o blog",
+        "module_id": 55258324833,
+        "style": {
+          "brand_light": {
+            "color": "#f6f6fb",
+            "opacity": 100
+          },
+          "brand_official": {
+            "color": "#27213D",
+            "opacity": 100
+          },
+          "brand_spotlight": {
+            "color": "#7a7589",
+            "opacity": 100
+          },
+          "button_style_primary": false,
+          "custom_colors": false,
+          "esconder_elementos": false
+        },
+        "text_field": "Cresça com a gente!",
+        "title_field": "Quer tornar a sua marca a líder do mercado?"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16413980133374",
+      "label": "call-to-action",
+      "module_id": 55258324833,
+      "name": "module_16413980133374",
+      "order": 5,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16414375497161": {
+      "body": {
+        "escolha_a_cor_da_marca": "brand_color_2",
+        "module_id": 55259586214
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1643058305114,
+      "id": "module_16414375497161",
+      "label": "style-solutions",
+      "module_id": 55259586214,
+      "name": "module_16414375497161",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_neutral"
+      },
+      "module_id": 63321694364,
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "module_id": 63326322746,
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415250535541",
+      "label": "Header",
+      "module_id": 63326322746,
+      "name": "module_16415250535541",
+      "order": 1,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

@@ -1,0 +1,448 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 4,
+  "createdAt": "2021-06-25T17:46:06.060Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Plataforma Cortex | Líder em Inteligência de Dados",
+  "id": "228743873179",
+  "language": "pt-br",
+  "layoutSections": {},
+  "metaDescription": "A plataforma Cortex de BIG DATA é a única capaz de capturar estes dados externos (estruturados ou não), uni-los a dados internos, analisá-los e disparar as ações certas no momento correto. Tudo ao alcance do usuário de negócios, com flexibilidade e simplicidade.",
+  "name": "Plataforma",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-06-25T17:55:38Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "plataforma",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "site_page",
+  "templatePath": "cortex-intelligence/templates/plataform.html",
+  "translations": {
+    "en": {
+      "archivedInDashboard": false,
+      "createdAt": "2021-11-04T14:52:15.535Z",
+      "id": 228742036126,
+      "name": "Plataform",
+      "publicAccessRules": [],
+      "publicAccessRulesEnabled": false,
+      "publishDate": "2021-11-04T15:07:23Z",
+      "slug": "en/plataform",
+      "state": "PUBLISHED_OR_SCHEDULED",
+      "updatedAt": "2026-11-26T21:19:35.999Z"
+    }
+  },
+  "updatedAt": "2026-11-26T21:38:52.297Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/plataforma",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "16220712136603": {
+      "body": {
+        "button_text": "Fale com um especialista",
+        "choice_button": "secondary",
+        "link": {
+          "no_follow": false,
+          "open_in_new_tab": false,
+          "url": {
+            "href": "https://pages.cortex-intelligence.com/agendar-conversa-com-especialistas-cortex",
+            "type": "EXTERNAL"
+          }
+        },
+        "module_id": 49567828637,
+        "style_secondary": {
+          "button_color": {
+            "color": "#000000",
+            "opacity": 0
+          },
+          "button_font": {
+            "color": "#FFFFFF",
+            "fallback": "sans-serif",
+            "font": "Open Sans",
+            "font_set": "GOOGLE",
+            "size": 1,
+            "size_unit": "em",
+            "styles": {},
+            "variant": "regular"
+          },
+          "button_hover_color": {
+            "color": "#FFFFFF",
+            "opacity": 100
+          },
+          "override_default_style": true,
+          "text_hover_color": {
+            "color": "#37324b",
+            "opacity": 100
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1629919156371,
+      "id": "16220712136603",
+      "label": "Seção Main Solução - CTA",
+      "module_id": 49567828637,
+      "name": "16220712136603",
+      "order": 5,
+      "styles": {},
+      "type": "module"
+    },
+    "162207121366031": {
+      "body": {
+        "button_text": "Agendar Conversa",
+        "choice_button": "secondary",
+        "link": {
+          "no_follow": false,
+          "open_in_new_tab": false,
+          "url": {
+            "href": "https://pages.cortex-intelligence.com/agendar-conversa-com-especialistas-cortex",
+            "type": "EXTERNAL"
+          }
+        },
+        "module_id": 49567828637,
+        "style_secondary": {
+          "button_hover_color": {
+            "color": "#37324b",
+            "opacity": 100
+          },
+          "override_default_style": true,
+          "text_hover_color": {
+            "color": "#FFFFFF",
+            "opacity": 100
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1629919156371,
+      "id": "162207121366031",
+      "label": "Seção CTA - Button",
+      "module_id": 49567828637,
+      "name": "162207121366031",
+      "order": 12,
+      "styles": {},
+      "type": "module"
+    },
+    "filtro_escuro": {
+      "body": {
+        "value": true
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1629919156371,
+      "id": "filtro_escuro",
+      "label": "Não alterar! Background com Video",
+      "name": "filtro_escuro",
+      "order": 3,
+      "styles": {},
+      "type": "boolean"
+    },
+    "main_background_image": {
+      "body": {
+        "src": "https://pages.cortex-intelligence.com/hubfs/bg-plataforma.gif"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1629919156371,
+      "id": "main_background_image",
+      "label": "Seção Apresentação Solução - Background Image",
+      "name": "main_background_image",
+      "order": 2,
+      "styles": {},
+      "type": "image_src"
+    },
+    "module_162335586161529": {
+      "body": {
+        "card": [
+          {
+            "color_field": {
+              "color": "#285FC3",
+              "opacity": 100
+            },
+            "link_field": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 49568857932,
+                "type": "CONTENT"
+              }
+            },
+            "text": "Transforme dados em Inteligência de Vendas. Venda mais e atinja suas metas",
+            "title": "INTELIGÊNCIA DE VENDAS B2B"
+          },
+          {
+            "color_field": {
+              "color": "#642D96",
+              "opacity": 100
+            },
+            "link_field": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 49568857910,
+                "type": "CONTENT"
+              }
+            },
+            "text": "Gestão integrada de RP e Marketing. Monitore o retorno estratégico da Comunicação",
+            "title": "comunicação e marketing"
+          },
+          {
+            "color_field": {
+              "color": "#1E9B50",
+              "opacity": 100
+            },
+            "link_field": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 49568805459,
+                "type": "CONTENT"
+              }
+            },
+            "text": "Modelagem customizada para o seu desafio de inteligência de dados",
+            "title": "inteligência de mercado"
+          }
+        ],
+        "module_id": 49567764898,
+        "section_title": "A plataforma Cortex é a garantia de robustez e flexibilidade por trás de nossas soluções"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1629919156371,
+      "id": "module_162335586161529",
+      "label": "Outras Soluções",
+      "module_id": 49567764898,
+      "name": "module_162335586161529",
+      "order": 10,
+      "styles": {},
+      "type": "module"
+    },
+    "module_162335981999341": {
+      "body": {
+        "module_id": 49567765109,
+        "section_workflow": {
+          "section_title": "Como a nossa plataforma funciona?"
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1629919156371,
+      "id": "module_162335981999341",
+      "label": "Seção Workflow Plataforma",
+      "module_id": 49567765109,
+      "name": "module_162335981999341",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16245651391023": {
+      "body": {
+        "color_field": {
+          "color": "#1e9b50",
+          "opacity": 100
+        },
+        "funcionalidades": [
+          {
+            "frase": "Harmonização automática de todas suas bases",
+            "grupo_de_funcionalidades": {},
+            "image": {
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": ""
+            },
+            "imagem_desktop": {
+              "alt": "integração-de-dados-final",
+              "height": 459,
+              "loading": "lazy",
+              "max_height": 459,
+              "max_width": 816,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/integra%C3%A7%C3%A3o-de-dados-final.webp",
+              "width": 816
+            },
+            "subtitle": "Integre seus dados internos, manuais ou não manuais, de qualquer banco e em qualquer formato, com dados externos. Tenha todos num só lugar de forma automática e transforme-os em insights de negócios.",
+            "title": "Integração de dados"
+          },
+          {
+            "frase": "Análises fáceis para dados complexos",
+            "grupo_de_funcionalidades": {},
+            "image": {
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": ""
+            },
+            "imagem_desktop": {
+              "alt": "analise-360-final",
+              "height": 426,
+              "loading": "lazy",
+              "max_height": 426,
+              "max_width": 757,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/analise-360-final.webp",
+              "width": 757
+            },
+            "subtitle": "Com a plataforma Cortex, você prepara análises visuais sem precisar de conhecimento técnico. Quer misturar dados de bases diferentes em uma mesma análise? Simplesmente arraste os itens para onde desejar e suas bases já estarão relacionadas e prontas para a ação.",
+            "title": "Análises 360º"
+          },
+          {
+            "frase": "Painéis executivos como você nunca viu",
+            "grupo_de_funcionalidades": {},
+            "image": {
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": ""
+            },
+            "imagem_desktop": {
+              "alt": "dashboards-interativos-final",
+              "height": 680,
+              "loading": "lazy",
+              "max_height": 680,
+              "max_width": 1209,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/dashboards-interativos-final.webp",
+              "width": 1209
+            },
+            "subtitle": "Crie dashboards vivos, interativos e em tempo real, sem depender da ajuda de ninguém. Escolha seus filtros e defina as análises que deseja. Visualize causas e efeitos, faça suas previsões e tome decisões baseadas em insights inteligentes.",
+            "title": "Dashboards interativos"
+          },
+          {
+            "frase": "A ação certa, no momento certo, pela pessoa certa",
+            "grupo_de_funcionalidades": {},
+            "image": {
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": ""
+            },
+            "imagem_desktop": {
+              "alt": "workflow-baseado-em-dados",
+              "height": 599,
+              "loading": "lazy",
+              "max_height": 599,
+              "max_width": 1064,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/workflow-baseado-em-dados.webp",
+              "width": 1064
+            },
+            "subtitle": "Configure experiências completas de execução de fluxos de trabalho e as acompanhe pelo sistema ou com a ajuda de e-mails e alertas.",
+            "title": "Workflow baseado em dados"
+          },
+          {
+            "frase": "A informação que você precisa por e-mail",
+            "grupo_de_funcionalidades": {},
+            "image": {
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": ""
+            },
+            "imagem_desktop": {
+              "alt": "alertas-personalizados-final",
+              "height": 703,
+              "loading": "lazy",
+              "max_height": 703,
+              "max_width": 1247,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/alertas-personalizados-final.webp",
+              "width": 1247
+            },
+            "subtitle": "Personalize a configuração do disparo de e-mails e receba avisos sobre tudo o que quiser saber, com a periodicidade que desejar ou quando fatos relevantes ocorrerem.",
+            "title": "Alertas personalizados"
+          },
+          {
+            "frase": "Em qualquer lugar, a qualquer hora",
+            "grupo_de_funcionalidades": {},
+            "image": {
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": ""
+            },
+            "imagem_desktop": {
+              "alt": "mobilidade-final",
+              "height": 426,
+              "loading": "lazy",
+              "max_height": 426,
+              "max_width": 757,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/mobilidade-final.webp",
+              "width": 757
+            },
+            "subtitle": "A qualquer momento, do seu celular ou tablet, receba alertas, alimente a plataforma com informações relevantes de mercado, da concorrência ou sobre seu próprio negócio. ",
+            "title": "Mobilidade "
+          }
+        ],
+        "module_id": 49567764904
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1629919156371,
+      "id": "module_16245651391023",
+      "label": "Seção Funcionalidades Plataforma",
+      "module_id": 49567764904,
+      "name": "module_16245651391023",
+      "order": 7,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163424584912714": {
+      "body": {
+        "image_field": {
+          "alt": "GDA_stacked_white 1",
+          "height": 86,
+          "max_height": 86,
+          "max_width": 232,
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/GDA_stacked_white%201.png",
+          "width": 232
+        },
+        "module_id": 57565675896,
+        "texto": "<p>Somos a única empresa brasileira no Global Data Alliance, coalizão de seletas companhias globais, comprometidas com altos padrões de uso de dados.</p>"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_163424584912714",
+      "label": "GDA",
+      "module_id": 57565675896,
+      "name": "module_163424584912714",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "section_cta": {
+      "body": {
+        "html": "<h2>Fale com nossos especialistas</h2>\n<p>Vamos bater um papo? Podemos avaliar juntos qual é a melhor solução para você alavancar resultados</p>"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1629919156371,
+      "id": "section_cta",
+      "label": "Seção CTA - Texto",
+      "name": "section_cta",
+      "order": 11,
+      "styles": {},
+      "type": "rich_text"
+    },
+    "section_main_solutions": {
+      "body": {
+        "html": "<h2><span style=\"color: #ffffff;\">A plataforma líder em soluções de inteligência para crescimento</span></h2>\n<p><span style=\"color: #ffffff;\">Nossa tecnologia proprietária única simplifica dados para alavancar resultados das áreas de Comunicação, Marketing e Vendas</span></p>"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1629919156371,
+      "id": "section_main_solutions",
+      "label": "Seção Main Background - Texto",
+      "name": "section_main_solutions",
+      "order": 4,
+      "styles": {},
+      "type": "rich_text"
+    }
+  }
+}

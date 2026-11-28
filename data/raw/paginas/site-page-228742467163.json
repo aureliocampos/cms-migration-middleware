@@ -1,0 +1,369 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 4,
+  "createdAt": "2022-12-21T17:16:16.382Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/destaque-caso-de-uso-venda-de-beneficios.png",
+  "featuredImageAltText": "",
+  "htmlTitle": "Benefits of B2B Sales Intelligence",
+  "id": "228742467163",
+  "language": "en",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Main",
+            "name": "dnd_area-module-1",
+            "params": {
+              "button": {
+                "link_field": {
+                  "href": "#section-form",
+                  "type": "EXTERNAL"
+                },
+                "texto_do_link": "I want to talk to a consultant"
+              },
+              "css_class": "dnd-module",
+              "image_field": {
+                "alt": "caso de uso - beneficios",
+                "height": 418,
+                "loading": "disabled",
+                "max_height": 418,
+                "max_width": 541,
+                "size_type": "auto",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/caso%20de%20uso%20-%20beneficios.png",
+                "width": 541
+              },
+              "path": "/cortex-intelligence/sections/pages/use-case/main-case",
+              "schema_version": 2,
+              "smart_type": "NOT_SMART",
+              "style": {
+                "backgroundimage_field": {
+                  "background_position": "MIDDLE_CENTER",
+                  "background_size": "cover",
+                  "src": ""
+                }
+              },
+              "subtitle_2": "Get the support of Artificial Intelligence to find contact data of decision makers for prospecting and enrich your CRM with unique information about target companies.",
+              "tag": "Benefits",
+              "title": "Increase your conversion rate and reduce the sales cycle with more assertiveness in the contact information of companies that offer benefits",
+              "usar_imagem_como_plano_de_fundo": false,
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "metaDescription": "Why invest in data? Learn how SI reduces customer acquisition costs, shortens sales cycles, and empowers your team to close bigger deals faster.\n\n",
+  "name": "[SI] Por Caso de uso - Benefícios",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-12-21T17:28:47Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "en/b2b-sales-intelligence/benefits",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "site_page",
+  "templatePath": "cortex-intelligence/templates/use-case.html",
+  "translatedFromId": "228742036584",
+  "translations": {
+    "pt-br": {
+      "archivedInDashboard": false,
+      "createdAt": "2022-07-13T11:44:21.395Z",
+      "id": 228742036584,
+      "name": "[SI] Por Caso de uso - Benefícios",
+      "publicAccessRules": [],
+      "publicAccessRulesEnabled": false,
+      "publishDate": "2022-08-01T20:09:24Z",
+      "slug": "inteligencia-de-vendas-b2b/beneficios",
+      "state": "PUBLISHED_OR_SCHEDULED",
+      "updatedAt": "2026-11-26T20:55:52.306Z"
+    }
+  },
+  "updatedAt": "2026-11-26T22:44:14.914Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/en/b2b-sales-intelligence/benefits",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_163171835946125": {
+      "body": {
+        "depoimentos": [
+          {
+            "cargo": "Head of Marketing Analytics",
+            "imagem": {
+              "alt": "testemunho-microsoft",
+              "height": 1252,
+              "loading": "lazy",
+              "max_height": 1252,
+              "max_width": 1310,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-microsoft.png",
+              "width": 1310
+            },
+            "nome": "Flavio Godinho ",
+            "texto": "<p>\"From the moment we started using Cortex's services, we noticed a very big improvement in data quality. We reached 90% accuracy of the data received, which directly impacted the results of our campaigns.\"<br><br></p>"
+          },
+          {
+            "cargo": "Product Marketing Coordinator",
+            "imagem": {
+              "alt": "testemunho-neogrid",
+              "height": 524,
+              "loading": "lazy",
+              "max_height": 524,
+              "max_width": 548,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-neogrid-1.png",
+              "width": 548
+            },
+            "nome": "Irving Prochnow ",
+            "texto": "<p>\"We are managing to gain a lot of scale in our data operation. We've been working with data for 10 years, but we only got this level of scale after starting to work with the Cortex solution.\"<br><br></p>"
+          }
+        ],
+        "lista_de_logos_dos_clientes": "inteligencia_de_vendas_b2b",
+        "module_id": 55312780327
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_163171835946125",
+      "label": "Depoimentos dos Clientes",
+      "module_id": 55312780327,
+      "name": "module_163171835946125",
+      "order": 10,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408200462891": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": false,
+          "form": {
+            "form_id": "38cb8df4-aeba-4a7d-a678-332a1ac569b0",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_url": "https://pages.cortex-intelligence.com/obrigado-solucao-sales-intelligence-b2b",
+            "response_type": "redirect"
+          },
+          "notifications_are_overridden": false,
+          "notifications_override_email_addresses": "",
+          "sfdc_campaign": "",
+          "simple_email_for_live_id": "",
+          "title": "Fill out the form and talk to a specialist!"
+        },
+        "module_id": 62838101512,
+        "richtext_field": "",
+        "style": {
+          "change_section_custom_form": false,
+          "cor_da_fonte": "black",
+          "form_color": "black",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {},
+            "types": ""
+          }
+        },
+        "title": "Want to beat your goals with half the effort and much more predictability?"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408200462891",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16408200462891",
+      "order": 12,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16557416269253": {
+      "body": {
+        "color_theming": "brand_color_3",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16557416269253",
+      "label": "color-theme-config",
+      "module_id": 63321694364,
+      "name": "module_16557416269253",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_165575221356411": {
+      "body": {
+        "intro": "Offering corporate benefits has been a competitive differentiator for many companies. But despite the sales potential, companies specializing in employee benefits still struggle to find accurate information about the addressable market of new customers or work with up-sell strategies on current ones.",
+        "item": [
+          {
+            "icon": {
+              "alt": "icones-canisindiretos-sec1-1",
+              "height": 48,
+              "loading": "lazy",
+              "max_height": 48,
+              "max_width": 47,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icones-canisindiretos-sec1-1.png",
+              "width": 47
+            },
+            "texto_do_item": "<p>Identifying the addressable market or buying potential of new leads from a number of market parameters that may vary depending on your business strategy.<br><br></p>"
+          },
+          {
+            "icon": {
+              "alt": "icones-canisindiretos-sec1-2",
+              "height": 53,
+              "loading": "lazy",
+              "max_height": 53,
+              "max_width": 46,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icones-canisindiretos-sec1-2.png",
+              "width": 46
+            },
+            "texto_do_item": "<p>Difficulty in quickly and assertively finding the right contact for prospecting, relying on manual searches on professional profile websites.<br><br></p>"
+          },
+          {
+            "icon": {
+              "alt": "icone-beneficios-sec1-3",
+              "height": 46,
+              "loading": "lazy",
+              "max_height": 46,
+              "max_width": 46,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone-beneficios-sec1-3.png",
+              "width": 46
+            },
+            "texto_do_item": "<p>Sales teams process a very high volume of contacts manually, jeopardizing productivity and Marketing and Sales investment metrics.<br><br></p>"
+          }
+        ],
+        "module_id": 76935915816,
+        "texto": "Essa é a realidade da sua empresa? Então você precisa saber como uma solução de inteligência de vendas B2B vai trazer muito mais qualidade e precisão para a sua análise.",
+        "title": "These are some of the challenges in benefits sales:"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_165575221356411",
+      "label": "Desafios",
+      "module_id": 76935915816,
+      "name": "module_165575221356411",
+      "order": 7,
+      "styles": {},
+      "type": "module"
+    },
+    "module_165575257626612": {
+      "body": {
+        "file_field": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Tend%C3%AAncias%20de%20m%C3%ADdia%20(573%C2%A0%C3%97%C2%A0363%C2%A0px).mp4",
+        "item": [
+          {
+            "icon": {
+              "alt": "icones-canisindiretos-sec2-1",
+              "height": 80,
+              "loading": "lazy",
+              "max_height": 80,
+              "max_width": 80,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icones-canisindiretos-sec2-1.png",
+              "width": 80
+            },
+            "texto": "<p>Check the graphical representation of all data collected from more than 250 thousand companies registered in PAT and customize your analysis. Find out who is the person responsible for the company's registration in the program, which company provides the benefits for a given organization, the number of beneficiaries, and much more.<br><br></p>",
+            "title": "Market analytics dashboard with PAT (Worker's Food Program) information"
+          },
+          {
+            "icon": {
+              "alt": "icone-marketplace-sec2-3",
+              "height": 80,
+              "loading": "lazy",
+              "max_height": 80,
+              "max_width": 80,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone-marketplace-sec2-3.png",
+              "width": 80
+            },
+            "texto": "<p>Find out the contact of the person responsible for the company's PAT registration and decision makers. In addition, enrich your base with contacts in the desired positions and have more assertiveness in your offer.<br><br></p>",
+            "title": "Export of B2B professional contacts"
+          },
+          {
+            "icon": {
+              "alt": "icone-pagonline-sec2-2",
+              "height": 80,
+              "loading": "lazy",
+              "max_height": 80,
+              "max_width": 80,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone-pagonline-sec2-2.png",
+              "width": 80
+            },
+            "texto": "<p>Integrate your data and follow the results in real time, get insights from flexible dashboards and trigger improvement actions. All in one place.<br><br></p>",
+            "title": "Integration with CRM and internal data sources with API"
+          },
+          {
+            "icon": {
+              "alt": "icone-marketplace-sec2-4",
+              "height": 80,
+              "loading": "lazy",
+              "max_height": 80,
+              "max_width": 80,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone-marketplace-sec2-4.png",
+              "width": 80
+            },
+            "texto": "<p>Get access to detailed information on companies offering employee benefits across the country.<br><br></p>",
+            "title": "Export company data"
+          }
+        ],
+        "module_id": 76939244401,
+        "resultados": {
+          "texto": [
+            "<h3 style=\"font-size: 16px;\">Increase conversion rate and revenue<br><br></h3>\n<p style=\"font-size: 16px;\">Since you make the identification of companies registered in PAT and assertiveness in the contact information of decision makers.<br><br></p>\n<h3 style=\"font-size: 16px;\">Increased opportunity generation<br><br></h3>\n<p style=\"font-size: 16px;\">Because you can verify potential customers using flexible parameters to refine the ICP and unique information about the target companies.<br><br></p>\n<h3 style=\"font-size: 16px;\">Improved Marketing and Sales ROI<br><br></h3>\n<p style=\"font-size: 16px;\">By using data intelligence to automate processes and create strategies that minimize costs and increase revenue.<br><br></p>"
+          ],
+          "title": "Understand how Cortex helps solve these challenges:"
+        },
+        "title": "See how we make your growth simpler:"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_165575257626612",
+      "label": "Como a Cortex",
+      "module_id": 76939244401,
+      "name": "module_165575257626612",
+      "order": 9,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

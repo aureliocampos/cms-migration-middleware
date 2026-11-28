@@ -1,0 +1,571 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-09-15T14:33:22.598Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/MEETUP_PR_post-propeccao-1.png",
+  "featuredImageAltText": "",
+  "htmlTitle": "[Meetup] Prospecção B2B: como articular times de vendas e tecnologia para vender mais",
+  "id": "228742036084",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 227,
+              "g": 116,
+              "r": 53
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 70
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 70
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "maxWidthSectionCentering": 1280
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": true
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1614607582158",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1614622485236",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Logotipo",
+                        "name": "widget_1614607656828",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "logo negativo-2",
+                            "height": 20,
+                            "override_inherited_src": true,
+                            "src": "https://f.hubspotusercontent30.net/hubfs/8917234/logo%20negativo-2.png",
+                            "width": 120
+                          },
+                          "module_id": 1155232,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 7,
+                  "x": 0
+                },
+                "7": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1614622485241",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Logotipo",
+                        "name": "widget_1614622485033",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "override_inherited_src": true,
+                            "suppress_company_name": true
+                          },
+                          "module_id": 1155232,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 5,
+                  "x": 7
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1614607581941",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div style=\"text-align: center; font-size: 20px;\"><span>&nbsp;</span></div>\n<div style=\"text-align: center; font-size: 20px;\"><span style=\"color: #ffffff;\"><strong>Meetup gravado - 15/09/2021</strong></span></div>\n<div style=\"text-align: center;\">&nbsp;</div>\n<div style=\"text-align: center; font-size: 40px;\"><strong><span style=\"color: #ffffff;\">Prospecção B2B: como articular times de vendas e tecnologia para vender mais</span></strong></div>\n<div style=\"text-align: center; font-size: 40px;\">&nbsp;</div>\n<div style=\"text-align: center;\">&nbsp;</div>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16146078992232",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Video",
+                  "name": "widget_1614607899222",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "embed_field": {
+                      "height": 113,
+                      "max_height": 113,
+                      "max_width": 200,
+                      "oembed_response": {
+                        "author_name": "Cortex",
+                        "author_url": "https://www.youtube.com/c/CORTEXINTELLIGENCE",
+                        "height": "113",
+                        "html": "<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/feUgKTupQWg?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>",
+                        "provider_name": "YouTube",
+                        "provider_url": "https://www.youtube.com/",
+                        "thumbnail_height": "360",
+                        "thumbnail_url": "https://i.ytimg.com/vi/feUgKTupQWg/hqdefault.jpg",
+                        "thumbnail_width": "480",
+                        "title": "Meetup Prospecção B2B: como articular times de vendas e tecnologia para vender mais",
+                        "type": "video",
+                        "version": "1.0",
+                        "width": "200"
+                      },
+                      "oembed_url": "https://youtu.be/feUgKTupQWg",
+                      "size_type": "auto_full_width",
+                      "source_type": "oembed",
+                      "width": 200
+                    },
+                    "module_id": 35056501883,
+                    "oembed_thumbnail": {
+                      "src": ""
+                    },
+                    "schema_version": 2,
+                    "video_type": "embed"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-5",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-6",
+                  "params": {
+                    "coluna_de_texto_1": "<div id=\"rd-text-jwatg4ye\">\n<h2><span style=\"color: #003383;\"><strong>Sobre o meetup</strong></span></h2>\n<div data-widget-type=\"cell\" data-x=\"0\" data-w=\"6\">\n<div data-widget-type=\"custom_widget\" data-x=\"0\" data-w=\"12\">\n<p><strong>Prospectar clientes é a parte mais desafiadora da rotina de 40% dos vendedores</strong>, segundo pesquisa da HubSpot, superando até mesmo o momento de fechar uma venda.<br><br>A McKinsey, inclusive, destaca que os vendedores gastam muito tempo pesquisando registros antes de fazer contato com potenciais clientes (cerca de <strong>400 horas anuais</strong>) e, ainda, que um cliente B2B médio usa <strong>seis canais diferentes</strong> para se informar antes de tomar a decisão de compra.<br><br>Ou seja, com a era dos dados, iniciada a partir da digitalização dos últimos anos, tudo o que conhecíamos sobre prospecção B2B virou de cabeça para baixo. Além disso, o maior acesso ao digital tornou os clientes corporativos mais exigentes.</p>\n</div>\n</div>\n</div>",
+                    "coluna_de_texto_2": "<p>Apesar disso, a era dos dados também trouxe uma série de facilidades: <strong>da definição do cliente ideal à qualificação de leads</strong>. Assim, as equipes que contam com a inteligência de dados conseguem desempenhar melhor suas funções e, com isso, obter resultados mais significativos.<br><br>Para discutir o tema, convidamos o<strong> diretor de Vendas da Cortex</strong>, <strong>Heitor Almeida</strong> e <strong>Álisson Razoni</strong>, <strong>co-fundador e diretor de Projetos da DNA de Vendas</strong> para um meetup no último dia 15/09.</p>",
+                    "css_class": "dnd-module",
+                    "path": "../modules/two-column-text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Convidados",
+            "name": "widget_1614612395833",
+            "params": {
+              "css_class": "dnd-module",
+              "grupo_de_convidados": [
+                {
+                  "border_color": {
+                    "color": "#6E3D9C",
+                    "opacity": 100
+                  },
+                  "border_radius": 100,
+                  "border_size": 5,
+                  "cargo": "Diretor de Vendas na Cortex",
+                  "image_field": {
+                    "alt": "MI-palestrante-cortex-heitor-almeida-1",
+                    "height": 200,
+                    "loading": "lazy",
+                    "max_height": 200,
+                    "max_width": 200,
+                    "size_type": "exact",
+                    "src": "https://pages.cortex-intelligence.com/hubfs/Materiais%20de%20Convers%C3%A3o/Palestrantes/MI-palestrante-cortex-heitor-almeida-1.jpg",
+                    "width": 200
+                  },
+                  "nome": "Heitor Almeida"
+                },
+                {
+                  "border_color": {
+                    "color": "#6E3D9C",
+                    "opacity": 100
+                  },
+                  "border_radius": 100,
+                  "border_size": 5,
+                  "cargo": "co-fundador e diretor de Projetos da DNA de Vendas",
+                  "image_field": {
+                    "alt": "Foto Alisson",
+                    "height": 3456,
+                    "loading": "lazy",
+                    "max_height": 200,
+                    "max_width": 200,
+                    "size_type": "auto_custom_max",
+                    "src": "https://pages.cortex-intelligence.com/hubfs/Foto%20Alisson.jpg",
+                    "width": 3456
+                  },
+                  "nome": "Álisson Razoni"
+                },
+                {
+                  "border_color": {
+                    "color": "#6E3D9C",
+                    "opacity": 100
+                  },
+                  "border_radius": 100,
+                  "border_size": 5,
+                  "cargo": "Product Marketing Manager na Cortex",
+                  "image_field": {
+                    "alt": "meetup-inbound-pr-lucas-rangel",
+                    "height": 200,
+                    "loading": "lazy",
+                    "max_height": 378,
+                    "max_width": 378,
+                    "size_type": "exact",
+                    "src": "https://pages.cortex-intelligence.com/hubfs/Materiais%20de%20Convers%C3%A3o/Palestrantes/meetup-inbound-pr-lucas-rangel.jpg",
+                    "width": 200
+                  },
+                  "nome": "Lucas Rangel (mediação)"
+                }
+              ],
+              "module_id": 41931357770,
+              "schema_version": 2
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Saiba o que mudou na prospecção com a era de dados e como usar esses insumos para otimizar esse processo da definição do cliente ideal à qualificação de leads",
+  "name": "[SI] Meetup - TR - 15/09/2021 - Prospecção B2B: como articular times de vendas e tecnologia para vender mais",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-09-15T14:52:13Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "meetup-prospeccao-b2b-como-articular-times-de-vendas-e-tecnologia-para-vender-mais-transmissao",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/meetup-transmission.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:38:10.212Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/meetup-prospeccao-b2b-como-articular-times-de-vendas-e-tecnologia-para-vender-mais-transmissao",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_mi"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1649957491031,
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16407979092019": {
+      "body": {
+        "button_cta": {
+          "text_field": "Assistir à gravação"
+        },
+        "escolha_o_tipo_de_imagem": "meetup",
+        "image_field": {
+          "alt": "MEETUP_SI_LANDING_PAGE-propeccao (1) (1)-1",
+          "height": 875,
+          "loading": "lazy",
+          "max_height": 875,
+          "max_width": 1400,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/MEETUP_SI_LANDING_PAGE-propeccao%20(1)%20(1)-1.png",
+          "width": 1400
+        },
+        "module_id": 62820439703,
+        "tag": "Meetup",
+        "title_h1": "Prospecção B2B: como articular times de vendas"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16407979092019",
+      "label": "Main Landing Page",
+      "module_id": 62820439703,
+      "name": "module_16407979092019",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_neutral"
+      },
+      "module_id": 63321694364,
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    },
+    "module_16425300801322": {
+      "body": {
+        "embed_field": {
+          "embed_html": "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/feUgKTupQWg\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>",
+          "source_type": "html"
+        },
+        "module_id": 64178372718
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16425300801322",
+      "label": "embed-video",
+      "module_id": 64178372718,
+      "name": "module_16425300801322",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

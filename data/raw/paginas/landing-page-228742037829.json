@@ -1,0 +1,1966 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2024-03-07T19:57:44.552Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Plataforma de Go-To-Market Intelligence | Cortex",
+  "id": "228742037829",
+  "layoutSections": {
+    "dnd-bottom-footer": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Bottom dnd footer",
+      "name": "dnd-bottom-footer",
+      "params": {},
+      "rowMetaData": [],
+      "rows": [],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "dnd-top-footer": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Top dnd footer",
+      "name": "dnd-top-footer",
+      "params": {},
+      "rowMetaData": [],
+      "rows": [],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section ac-tab-full-width",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://pages.cortex-intelligence.com/hubfs/main_material_default_laptop_gradient_fill-1.webp"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section ac-tab-full-width",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 100
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 50
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1709837441014",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_1709837620285",
+                  "params": {
+                    "child_css": {},
+                    "content": "<h4 style=\"line-height: 1;\">Obrigado pelo download!</h4>\n<p style=\"line-height: 1; font-size: 18px;\">O link de acesso ao conteúdo foi enviado para o seu e-mail.</p>",
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "path": "@marketplace/MakeWebBetter/Academia/modules/title-content",
+                    "primary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_dark",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "schema_version": 2,
+                    "secondary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_light",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "style": {
+                      "alignment": {
+                        "alignment_choice": "center",
+                        "alignment_choice_mobile_": "center"
+                      },
+                      "bottom_spacing": {
+                        "description": {
+                          "margin_bottom_desktop_": 25,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "subtitle": {
+                          "margin_bottom_desktop_": 0,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "title": {
+                          "margin_bottom_desktop_": 25,
+                          "margin_bottom_mobile_": 15
+                        }
+                      },
+                      "description": {
+                        "overwrite_style": true,
+                        "text": {
+                          "color": "#37324B",
+                          "opacity": 100
+                        }
+                      },
+                      "max_width": {
+                        "enable": true,
+                        "value": 850
+                      },
+                      "subtitle": {
+                        "font_field": {
+                          "color": "#285fc3",
+                          "fallback": "sans-serif",
+                          "font": "Open Sans",
+                          "font_set": "GOOGLE",
+                          "size": 30,
+                          "styles": {},
+                          "variant": "regular"
+                        },
+                        "line_height": 40,
+                        "overwrite_style": true
+                      },
+                      "title": {
+                        "overwrite_style": true,
+                        "text": {
+                          "color": "#37324B",
+                          "opacity": 100
+                        }
+                      }
+                    },
+                    "subtitle": "",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Spacer",
+                  "name": "widget_1709839351428",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 158736876608,
+                    "schema_version": 2,
+                    "style": {
+                      "background_color": {
+                        "color": "#ffffff",
+                        "opacity": 100
+                      },
+                      "height_desktop_": 10,
+                      "height_mobile_": 0,
+                      "height_tablet_": 0
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_1709837706990",
+                  "params": {
+                    "child_css": {},
+                    "content": "<h4><span style=\"color: #285fc3;\">Selecionamos outro material que pode ser do seu interesse</span></h4>",
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "path": "@marketplace/MakeWebBetter/Academia/modules/title-content",
+                    "primary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_dark",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "schema_version": 2,
+                    "secondary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_light",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "style": {
+                      "alignment": {
+                        "alignment_choice": "center",
+                        "alignment_choice_mobile_": "center"
+                      },
+                      "bottom_spacing": {
+                        "description": {
+                          "margin_bottom_desktop_": 25,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "subtitle": {
+                          "margin_bottom_desktop_": 0,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "title": {
+                          "margin_bottom_desktop_": 25,
+                          "margin_bottom_mobile_": 15
+                        }
+                      },
+                      "description": {
+                        "overwrite_style": true,
+                        "text": {
+                          "color": "#37324B",
+                          "opacity": 100
+                        }
+                      },
+                      "max_width": {
+                        "enable": true,
+                        "value": 850
+                      },
+                      "subtitle": {
+                        "font_field": {
+                          "color": "#285fc3",
+                          "fallback": "sans-serif",
+                          "font": "Open Sans",
+                          "font_set": "GOOGLE",
+                          "size": 30,
+                          "styles": {},
+                          "variant": "regular"
+                        },
+                        "line_height": 40,
+                        "overwrite_style": true
+                      },
+                      "title": {
+                        "overwrite_style": true,
+                        "text": {
+                          "color": "#37324B",
+                          "opacity": 100
+                        }
+                      }
+                    },
+                    "subtitle": "",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Custome Image",
+                  "name": "widget_1709839382054",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "image": {
+                      "alt": "oie_14183934iPoGAU9o-1",
+                      "height": 37,
+                      "loading": "lazy",
+                      "max_height": 37,
+                      "max_width": 22,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/oie_14183934iPoGAU9o-1.gif",
+                      "width": 22
+                    },
+                    "module_id": 158462458801,
+                    "schema_version": 2,
+                    "style": {
+                      "image_alignment": {
+                        "desktop": "center",
+                        "mobile": "center"
+                      },
+                      "image_border_radius": {
+                        "overwrite": false,
+                        "value": 8
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17096735649722",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "left": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    },
+                    "mobile": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 30
+                        },
+                        "left": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1709842891516",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Custom Rich Text",
+                        "name": "module_1709674915463",
+                        "params": {
+                          "alignment": "left",
+                          "content": "<h2><span style=\"color: #ffffff;\">Passo a passo: Como fazer prospecção via LinkedIn</span></h2>\n<p><span style=\"color: #ffffff;\"><span style=\"font-size: 18px;\">Neste guia, nós te ajudamos a desvendar os segredos da prospecção via LinkedIn.&nbsp;</span><strong><br></strong></span></p>",
+                          "css_class": "dnd-module",
+                          "form": {
+                            "enabled": false,
+                            "selector": {
+                              "message": "Thanks for submitting the form.",
+                              "response_type": "inline"
+                            }
+                          },
+                          "max_width": {
+                            "enabled": false,
+                            "value": 680
+                          },
+                          "module_id": 124378998273,
+                          "preheader": "ebook",
+                          "preheader_color": {
+                            "color": {
+                              "color": "#ffffff",
+                              "opacity": 100
+                            },
+                            "overwrite": true
+                          },
+                          "primary_cta": {
+                            "anchor": {
+                              "href": "#",
+                              "link": {
+                                "href": "",
+                                "type": "EXTERNAL"
+                              },
+                              "type": "href"
+                            },
+                            "background": {
+                              "color": {
+                                "color": "#4678EE",
+                                "opacity": 100
+                              },
+                              "overwrite": false
+                            },
+                            "background_hover": {
+                              "color": {
+                                "color": "#4678EE",
+                                "opacity": 100
+                              },
+                              "overwrite": false
+                            },
+                            "border": {
+                              "color": {
+                                "color": "#4678EE",
+                                "opacity": 100
+                              },
+                              "overwrite": false
+                            },
+                            "border_hover": {
+                              "color": {
+                                "color": "#4678EE",
+                                "opacity": 100
+                              },
+                              "overwrite": false
+                            },
+                            "style": "filled",
+                            "text": "GET STARTED",
+                            "text_color": {
+                              "color": {
+                                "color": "#4678EE",
+                                "opacity": 100
+                              },
+                              "overwrite": false
+                            },
+                            "text_hover_color": {
+                              "color": {
+                                "color": "#4678EE",
+                                "opacity": 100
+                              },
+                              "overwrite": false
+                            },
+                            "type": "none"
+                          },
+                          "schema_version": 2,
+                          "secondary_cta": {
+                            "anchor": {
+                              "href": "#",
+                              "link": {
+                                "href": "",
+                                "type": "EXTERNAL"
+                              },
+                              "type": "href"
+                            },
+                            "background": {
+                              "color": {
+                                "color": "#4678EE",
+                                "opacity": 100
+                              },
+                              "overwrite": false
+                            },
+                            "background_hover": {
+                              "color": {
+                                "color": "#4678EE",
+                                "opacity": 100
+                              },
+                              "overwrite": false
+                            },
+                            "border": {
+                              "color": {
+                                "color": "#4678EE",
+                                "opacity": 100
+                              },
+                              "overwrite": false
+                            },
+                            "border_hover": {
+                              "color": {
+                                "color": "#4678EE",
+                                "opacity": 100
+                              },
+                              "overwrite": false
+                            },
+                            "style": "filled",
+                            "text": "LEARN MORE",
+                            "text_color": {
+                              "color": {
+                                "color": "#4678EE",
+                                "opacity": 100
+                              },
+                              "overwrite": false
+                            },
+                            "text_hover_color": {
+                              "color": {
+                                "color": "#4678EE",
+                                "opacity": 100
+                              },
+                              "overwrite": false
+                            },
+                            "type": "none"
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Custom Button",
+                        "name": "module_1709675076254",
+                        "params": {
+                          "button": {
+                            "link": {
+                              "href": "https://pages.cortex-intelligence.com/go-to-market-intelligence#form",
+                              "type": "EXTERNAL"
+                            },
+                            "style": "filled_dark",
+                            "text": "Quero baixar >"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 158738614384,
+                          "schema_version": 2,
+                          "style": {
+                            "alignment": {
+                              "alignment_desktop_": "left",
+                              "alignment_mobile_": "center"
+                            },
+                            "customize_button_settings": {
+                              "background_color": {
+                                "color": "#ffffff",
+                                "opacity": 100
+                              },
+                              "border": {
+                                "border_color": {
+                                  "color": "#ffffff",
+                                  "opacity": 100
+                                },
+                                "border_radius": 37,
+                                "border_width": 6
+                              },
+                              "on_hover": {
+                                "background_color": {
+                                  "color": "#ffffff",
+                                  "opacity": 100
+                                },
+                                "border_color": {
+                                  "color": "#2B4EFF",
+                                  "opacity": 100
+                                },
+                                "overwrite_style": false,
+                                "text_color": {
+                                  "color": "#2B4EFF",
+                                  "opacity": 100
+                                }
+                              },
+                              "overwrite_style": true,
+                              "text_color": {
+                                "color": "#285FC3",
+                                "opacity": 100
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 7,
+                  "x": 0
+                },
+                "7": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1709842891517",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Custome Image",
+                        "name": "widget_1709842891267",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "image": {
+                            "alt": "Mockup de Tablet com capa do eBook Passo a passo_  Como fazer prospecção  via LinkedIn",
+                            "height": 1515,
+                            "loading": "lazy",
+                            "max_height": 1515,
+                            "max_width": 1464,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Mockup%20de%20Tablet%20com%20capa%20do%20eBook%20Passo%20a%20passo_%20%20Como%20fazer%20prospec%C3%A7%C3%A3o%20%20via%20LinkedIn.webp",
+                            "width": 1464
+                          },
+                          "module_id": 158462458801,
+                          "schema_version": 2,
+                          "style": {
+                            "image_alignment": {
+                              "desktop": "left",
+                              "mobile": "center"
+                            },
+                            "image_border_radius": {
+                              "overwrite": false,
+                              "value": 8
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 5,
+                  "x": 7
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_17096735649727",
+                  "params": {
+                    "content": "<h2>Our teacher are the best & highly qualified</h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Elementum, egestas rutrum pellentesque malesuada imperdiet. Integer fermentum imperdiet id magna nunc augue. Varius vel maecenas nec dictum interdum tortor.</p>",
+                    "css_class": "dnd-module",
+                    "module_id": 158737034146,
+                    "overrideable": true,
+                    "path": "/Academia-copy/modules/title-content",
+                    "primary_cta": {
+                      "style": "filled_dark",
+                      "text": "View More",
+                      "type": "btn"
+                    },
+                    "schema_version": 2,
+                    "secondary_cta": {
+                      "style": "",
+                      "text": "",
+                      "type": "none"
+                    },
+                    "style": {
+                      "subtitle": {
+                        "overwrite_style": true
+                      }
+                    },
+                    "subtitle": "Why to enroll?"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17090619339416",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_170906193394110",
+                  "params": {
+                    "content": "<h3>O que você vai encontrar neste material</h3>\n<p style=\"font-size: 24px;\"><span style=\"color: #000000;\"><strong>➡️</strong> <span style=\"font-size: 18px;\">Por que o LinkedIn é um canal importante para prospectar clientes B2B;<br><span style=\"font-size: 24px;\"><strong>➡️</strong></span> Dicas e boas práticas de como prospectar pelo LinkedIn<br><span style=\"font-size: 24px;\"><strong>➡️</strong></span> Exemplos de mensagens de prospecção por LinkedIn<br></span></span><span style=\"color: #000000;\"><span style=\"font-size: 18px;\"></span></span></p>\n<h5 style=\"font-size: 24px;\"><span style=\"color: #000000;\"><span style=\"font-size: 18px;\">Basta preencher o formulário para fazer o download.</span></span></h5>",
+                    "css_class": "dnd-module",
+                    "module_id": 158462567036,
+                    "overrideable": true,
+                    "path": "@marketplace/MakeWebBetter/Academia/modules/title-content",
+                    "primary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_dark",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "schema_version": 2,
+                    "secondary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_light",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "style": {
+                      "alignment": {
+                        "alignment_choice": "left",
+                        "alignment_choice_mobile_": "center"
+                      },
+                      "bottom_spacing": {
+                        "description": {
+                          "margin_bottom_desktop_": 25,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "subtitle": {
+                          "margin_bottom_desktop_": 0,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "title": {
+                          "margin_bottom_desktop_": 25,
+                          "margin_bottom_mobile_": 15
+                        }
+                      },
+                      "description": {
+                        "overwrite_style": false,
+                        "text": {
+                          "color": "#535353",
+                          "opacity": 100
+                        }
+                      },
+                      "max_width": {
+                        "enable": true,
+                        "value": 700
+                      },
+                      "subtitle": {
+                        "font_field": {
+                          "color": "#ff9f0d",
+                          "fallback": "cursive",
+                          "font": "Caveat",
+                          "font_set": "GOOGLE",
+                          "size": 32,
+                          "styles": {},
+                          "variant": "700"
+                        },
+                        "line_height": 40,
+                        "overwrite_style": true
+                      },
+                      "title": {
+                        "overwrite_style": false,
+                        "text": {
+                          "color": "#111111",
+                          "opacity": 100
+                        }
+                      }
+                    },
+                    "subtitle": ""
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_170906193394111",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 158447726639,
+                    "overrideable": true,
+                    "path": "@marketplace/MakeWebBetter/Academia/modules/spacer",
+                    "schema_version": 2,
+                    "style": {
+                      "background_color": {
+                        "color": "#ffffff",
+                        "opacity": 100
+                      },
+                      "height_desktop_": 0,
+                      "height_mobile_": 30,
+                      "height_tablet_": 30
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17090619339417",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_170906193394113",
+                  "params": {
+                    "button": {
+                      "choice_field": "filled_dark",
+                      "overwrite": false
+                    },
+                    "css_class": "dnd-module",
+                    "enable_form_box_shadow": true,
+                    "enable_input_field_box_shadow": false,
+                    "field_types": {
+                      "button": "group",
+                      "enable_form_box_shadow": "boolean",
+                      "enable_input_field_box_shadow": "boolean",
+                      "form_box_shadow": "group",
+                      "form_layouts_choice": "group",
+                      "form_title": "text",
+                      "input_field_box_shadow": "group",
+                      "module_id_group": "group",
+                      "multiple_field_form": "form",
+                      "single_field_inline_button": "form",
+                      "style": "group"
+                    },
+                    "form_box_shadow": {
+                      "shades": [
+                        {
+                          "blur": 4,
+                          "color": {
+                            "color": "#515151",
+                            "opacity": 4
+                          },
+                          "horizontal_value": 0,
+                          "inset": false,
+                          "spread": 0,
+                          "vertical_value": 4
+                        },
+                        {
+                          "blur": 16,
+                          "color": {
+                            "color": "#515151",
+                            "opacity": 8
+                          },
+                          "horizontal_value": 0,
+                          "inset": false,
+                          "spread": 0,
+                          "vertical_value": 4
+                        }
+                      ]
+                    },
+                    "form_layouts_choice": {
+                      "form_layouts": "multiple_field_form"
+                    },
+                    "form_title": "",
+                    "input_field_box_shadow": {
+                      "shades": [
+                        {
+                          "blur": 7,
+                          "color": {
+                            "color": "#333333",
+                            "opacity": 30
+                          },
+                          "horizontal_value": 0,
+                          "inset": false,
+                          "spread": 0,
+                          "vertical_value": 6
+                        }
+                      ]
+                    },
+                    "module_id": 158447726640,
+                    "module_id_group": {
+                      "enable_module_id": false,
+                      "enter_module_id": "ac-form"
+                    },
+                    "multiple_field_form": {
+                      "form_id": "89fdc313-280f-4a22-8020-f5a0c8447e55",
+                      "form_type": "HUBSPOT",
+                      "message": "Obrigado por enviar o formulário.",
+                      "response_type": "inline"
+                    },
+                    "overrideable": true,
+                    "path": "Academy-copy/modules/form",
+                    "schema_version": 2,
+                    "single_field_inline_button": {
+                      "form_id": "",
+                      "form_type": "HUBSPOT",
+                      "message": "Thanks for submitting the form.",
+                      "response_type": "inline"
+                    },
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "style": {
+                      "button_full_width": true,
+                      "form_alignment": {
+                        "form_horizontal_alignment_choice": {
+                          "form_horizontal_alignment": "center"
+                        }
+                      },
+                      "form_background_color": {
+                        "color": {
+                          "color": "#285FC3",
+                          "opacity": 100
+                        },
+                        "enable": false
+                      },
+                      "form_corners": {
+                        "overwrite": false,
+                        "radius": 8
+                      },
+                      "form_max_width": {
+                        "enable": true,
+                        "form_max_width": 600
+                      },
+                      "form_spacing": {
+                        "desktop": {
+                          "overwrite": false,
+                          "spacing": {
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 30
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 10
+                              }
+                            }
+                          }
+                        },
+                        "mobile": {
+                          "overwrite": false,
+                          "spacing_mobile_": {
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 30
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 30
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "form_title": {
+                        "alignment": {
+                          "form_horizontal_alignment_choice": {
+                            "form_horizontal_alignment": "center"
+                          }
+                        },
+                        "border": {
+                          "border_field": {
+                            "bottom": {
+                              "color": "#f1f1f1",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            }
+                          },
+                          "enable": true
+                        },
+                        "color": {
+                          "color_field": {
+                            "color": "#ffffff",
+                            "opacity": 100
+                          },
+                          "overwrite": false
+                        }
+                      },
+                      "gdpr_text": {
+                        "overwrite_style": false,
+                        "text_color": {
+                          "color": "#666666",
+                          "opacity": 100
+                        }
+                      },
+                      "input_fields": {
+                        "background_color": {
+                          "color": {
+                            "color": "#FCF9F5",
+                            "opacity": 100
+                          },
+                          "overwrite": true
+                        },
+                        "border": {
+                          "enable": false
+                        }
+                      },
+                      "side_btn_form_alignment": {
+                        "desktop": {
+                          "form_horizontal_alignment": "center"
+                        }
+                      }
+                    },
+                    "tag": "module",
+                    "type": "module",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17095892446892",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Divisor",
+                  "name": "widget_1709589244398",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 8247500,
+                    "schema_version": 2,
+                    "styles": {
+                      "alignment": {
+                        "alignment": {
+                          "horizontal_align": "CENTER"
+                        }
+                      },
+                      "line": {
+                        "color": {
+                          "color": "#f6f7fc",
+                          "opacity": 100
+                        },
+                        "style": "solid",
+                        "thickness": 3
+                      },
+                      "size": {
+                        "width": 100
+                      },
+                      "spacing": {
+                        "spacing": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": "10"
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": "10"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-column-17",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Spacer",
+                  "name": "widget_1709589184223",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 158736876608,
+                    "schema_version": 2,
+                    "style": {
+                      "background_color": {
+                        "color": "#ffffff",
+                        "opacity": 100
+                      },
+                      "height_desktop_": 0,
+                      "height_mobile_": 0,
+                      "height_tablet_": 0
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "footer": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Footer",
+      "name": "footer",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 80
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "footer-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "left": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "left": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Logo",
+                  "name": "footer-module-2",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "logo": {
+                      "logo": {
+                        "alt": "academia-logo",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 203,
+                        "size_type": "auto",
+                        "src": "//8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/raw_assets/public/@marketplace/MakeWebBetter/Academia/images/icons/academia-logo-white.svg",
+                        "width": 203
+                      }
+                    },
+                    "path": "@marketplace/MakeWebBetter/modules/logo",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Address",
+                  "name": "footer-module-3",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div>\n<p>Academia is one of the best educational theme with which you can create astounding websites. It is easy to use, highly customizable, and built with the modern approach.</p>\n</div>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Social-links",
+                  "name": "footer-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "flexbox_positioning": "TOP_LEFT",
+                    "path": "@marketplace/MakeWebBetter/modules/social-follow",
+                    "schema_version": 2,
+                    "social_links": [
+                      {
+                        "social_account": "facebook"
+                      },
+                      {
+                        "social_account": "instagram"
+                      },
+                      {
+                        "social_account": "linkedin"
+                      },
+                      {
+                        "social_account": "youtube"
+                      },
+                      {
+                        "social_account": "twitter"
+                      }
+                    ]
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 4,
+            "x": 0
+          },
+          "4": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "footer-column-5",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "footer-column-6",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Footer Nav",
+                        "name": "footer-module-7",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "path": "@marketplace/MakeWebBetter/modules/footer-nav",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "footer-column-8",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Footer Nav",
+                        "name": "footer-module-9",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "path": "@marketplace/MakeWebBetter/modules/footer-nav",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 5,
+            "x": 4
+          },
+          "9": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "footer-column-10",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Menu-Title",
+                  "name": "footer-module-11",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div class=\"ac-footer__menu-heading ac-footer__menu-icon-heading\">\n<h6>Get In Touch</h6>\n</div>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "footer-module-12",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "icon_box_repeater": [
+                      {
+                        "content": "<p>(209) 555-0104</p>",
+                        "icon": {
+                          "name": "Cube",
+                          "type": "SOLID",
+                          "unicode": "f1b2"
+                        },
+                        "image": {
+                          "alt": "contact",
+                          "height": 20,
+                          "loading": "lazy",
+                          "max_height": 20,
+                          "max_width": 20,
+                          "size_type": "auto",
+                          "src": "//8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/raw_assets/public/@marketplace/MakeWebBetter/Academia/images/icons/phone-blue.svg",
+                          "width": 20
+                        }
+                      },
+                      {
+                        "content": "<p>deanna.curtis@example.com</p>",
+                        "icon": {
+                          "name": "Cube",
+                          "type": "SOLID",
+                          "unicode": "f1b2"
+                        },
+                        "image": {
+                          "alt": "Envelope",
+                          "height": 24,
+                          "loading": "lazy",
+                          "max_height": 24,
+                          "max_width": 24,
+                          "size_type": "auto",
+                          "src": "//8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/raw_assets/public/@marketplace/MakeWebBetter/Academia/images/icons/envelope-blue.svg",
+                          "width": 24
+                        }
+                      },
+                      {
+                        "content": "<p>4140 Parker Rd. Allentown, New Mexico 31134</p>",
+                        "icon": {
+                          "name": "Cube",
+                          "type": "SOLID",
+                          "unicode": "f1b2"
+                        },
+                        "image": {
+                          "alt": "map",
+                          "height": 25,
+                          "loading": "lazy",
+                          "max_height": 25,
+                          "max_width": 25,
+                          "size_type": "auto",
+                          "src": "//8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/raw_assets/public/@marketplace/MakeWebBetter/Academia/images/icons/location-blue.svg",
+                          "width": 25
+                        }
+                      }
+                    ],
+                    "icon_image_selection": "image",
+                    "path": "@marketplace/MakeWebBetter/modules/icon-box",
+                    "schema_version": 2,
+                    "style": {
+                      "icon_box_spacing": {
+                        "spacing_desktop_": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 20
+                            },
+                            "top": {}
+                          },
+                          "padding": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "left": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "right": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 0
+                            }
+                          }
+                        },
+                        "spacing_mobile_": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 20
+                            },
+                            "top": {}
+                          },
+                          "padding": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "left": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "right": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 0
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 3,
+            "x": 9
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "footer-column-13",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "footer-copyright",
+                  "name": "footer-module-14",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "path": "@marketplace/MakeWebBetter/modules/footer-copyright",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "name": "[SI] TY Material Rico - TOFU",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "1970-01-01T00:00:00Z",
+  "published": false,
+  "slug": "go-to-market-intelligence-0-0",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "Academy-copy/templates/homepage-one.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T22:06:43.131Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/go-to-market-intelligence-0-0",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

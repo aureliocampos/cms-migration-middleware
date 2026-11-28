@@ -1,0 +1,245 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2022-01-12T17:19:31.198Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "eBook - Guia Completo das Bolhas de Informação",
+  "id": "228742036312",
+  "layoutSections": {},
+  "metaDescription": "Guia Completo das Bolhas de Informação: entenda por que o conceito é essencial para Comunicação e Marketing",
+  "name": "[PR] eBook - LP - Guia Completo das Bolhas de Informação",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-01-12T19:26:32Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "guia-completo-das-bolhas-de-informacao",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/ebook.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:16:09.224Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/guia-completo-das-bolhas-de-informacao",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16407979092019": {
+      "body": {
+        "button_cta": {
+          "text_field": "Baixar eBook"
+        },
+        "escolha_o_tipo_de_imagem": "ebook",
+        "image_field": {
+          "alt": "eBook_LP_brand (2)",
+          "height": 1566,
+          "loading": "lazy",
+          "max_height": 1566,
+          "max_width": 1388,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/eBook_LP_brand%20(2).png",
+          "width": 1388
+        },
+        "module_id": 62820439703,
+        "style": {
+          "escolha_a_cor_da_marca": "brand_color_3"
+        },
+        "tag": "eBook",
+        "title_h1": "<h1 style=\"line-height: 1.15; font-size: 30px;\"><span style=\"font-family: Arial, Helvetica, sans-serif;\">Guia completo das Bolhas de Informação: entenda por que o conceito é essencial para Comunicação e Marketing</span></h1>"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16407979092019",
+      "label": "Main Landing Page",
+      "module_id": 62820439703,
+      "name": "module_16407979092019",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408033469389": {
+      "body": {
+        "item": [
+          {
+            "image_field": {
+              "alt": "Reputacao-digital_-como-cuidar-da-imagem-do-seu-negocio_-1-1",
+              "height": 350,
+              "max_height": 350,
+              "max_width": 630,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Reputacao-digital_-como-cuidar-da-imagem-do-seu-negocio_-1-1.png",
+              "width": 630
+            },
+            "text_field": "",
+            "title": "Desafios da reputação corporativa na era da polarização política"
+          },
+          {
+            "image_field": {
+              "alt": "[8] Convergência midiática_ como e por que esse fenômeno impacta a Comunicação Corporativa-2",
+              "height": 350,
+              "max_height": 350,
+              "max_width": 630,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/%5B8%5D%20Converg%C3%AAncia%20midi%C3%A1tica_%20como%20e%20por%20que%20esse%20fen%C3%B4meno%20impacta%20a%20Comunica%C3%A7%C3%A3o%20Corporativa-2.jpg",
+              "width": 630
+            },
+            "text_field": "",
+            "title": "Como as bolhas de informação podem ser um problema"
+          },
+          {
+            "image_field": {
+              "alt": "O-que-e-clipping_-Otimize-a-gestao-de-reputacao-da-sua-marca-1",
+              "height": 350,
+              "max_height": 350,
+              "max_width": 630,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/O-que-e-clipping_-Otimize-a-gestao-de-reputacao-da-sua-marca-1.jpg",
+              "width": 630
+            },
+            "text_field": "",
+            "title": "As bolhas de informação no radar das empresas"
+          }
+        ],
+        "module_id": 62827009652,
+        "title_h2": "O que você vai encontrar nesse material"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408033469389",
+      "label": "Slide de conteúdo do material",
+      "module_id": 62827009652,
+      "name": "module_16408033469389",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408200462891": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": false,
+          "form": {
+            "followup_email_id": 63721747752,
+            "form_id": "2f634c8a-098c-421f-8b4b-cf8f84504389",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_id": 63725791821,
+            "response_type": "redirect"
+          },
+          "notifications_are_overridden": false,
+          "notifications_override_email_addresses": "",
+          "sfdc_campaign": "",
+          "simple_email_for_live_id": "",
+          "title": "Preencha para baixar gratuitamente o eBook"
+        },
+        "module_id": 62838101512,
+        "richtext_field": "<p>Pois com a crescente polarização política, <strong>o acirramento das bolhas vem crescendo em fóruns de discussão, feeds e comunidades de redes sociais, grupos de aplicativos de mensagens</strong>, entre outros espaços.</p>\n<p>E, muitas vezes, esse fenômeno respinga sobre as organizações, que podem ser enredadas em polêmicas nas quais nem sempre estão diretamente envolvidas — boatos, detrações intencionais, fake news etc.&nbsp;</p>\n<p>Por isso, saber como a empresa está sendo vista por cada vertente política é um trunfo e tanto. <strong>E isso é perfeitamente possível ao usar dados para visualizar as principais bolhas de informações da sociedade</strong>, o que não pode ser feito a “olho nu”, mas sim por meio de ferramentas especializadas.&nbsp;</p>\n<p>Sobre isso vamos te ajudar a refletir ao longo do nosso mais novo eBook. <strong>Para baixar o material, basta preencher o formulário ao lado! <span>👉</span></strong></p>",
+        "style": {
+          "change_section_custom_form": false,
+          "cor_da_fonte": "black",
+          "form_color": "black",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {},
+            "types": ""
+          }
+        },
+        "title": "Há alguns anos, a gestão de reputação nas mídias digitais ganhou um novo patamar de complexidade com o surgimento das chamadas “bolhas ideológicas”.  "
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408200462891",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16408200462891",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_color_2",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415189198955",
+      "label": "Configurar tema de cores",
+      "module_id": 63321694364,
+      "name": "module_16415189198955",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "module_id": 101084289897,
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415250535541",
+      "label": "Header",
+      "module_id": 101084289897,
+      "name": "module_16415250535541",
+      "order": 1,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

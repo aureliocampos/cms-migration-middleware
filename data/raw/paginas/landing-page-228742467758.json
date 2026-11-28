@@ -1,0 +1,4627 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2024-02-27T16:26:08.444Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "dynamicPageDataSourceId": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Plataforma de Go-To-Market Intelligence | Cortex",
+  "id": "228742467758",
+  "layoutSections": {
+    "dnd-bottom-footer": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Bottom dnd footer",
+      "name": "dnd-bottom-footer",
+      "params": {},
+      "rowMetaData": [],
+      "rows": [],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "dnd-top-footer": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Top dnd footer",
+      "name": "dnd-top-footer",
+      "params": {},
+      "rowMetaData": [],
+      "rows": [],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/bg%20lp-2.jpg"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 80
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 80
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 252,
+              "g": 247,
+              "r": 246
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section ac-tab-full-width",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/Ativo%209@2x-1.png"
+            },
+            "breakpointStyles": {
+              "default": {}
+            },
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 50
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 50
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section ac-tab-full-width",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 248,
+              "g": 244,
+              "r": 243
+            },
+            "breakpointStyles": {
+              "default": {}
+            },
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section ac-tab-full-width",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 248,
+              "g": 244,
+              "r": 243
+            },
+            "breakpointStyles": {
+              "default": {}
+            },
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section ac-tab-full-width",
+          "styles": {
+            "backgroundGradient": {
+              "colors": [
+                {
+                  "color": {
+                    "a": 1,
+                    "b": 145,
+                    "g": 30,
+                    "r": 116
+                  }
+                },
+                {
+                  "color": {
+                    "a": 1,
+                    "b": 94,
+                    "g": 8,
+                    "r": 72
+                  }
+                }
+              ],
+              "sideOrCorner": {
+                "horizontalSide": "RIGHT",
+                "verticalSide": "BOTTOM"
+              }
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 100
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 100
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 50
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-module-2",
+                  "params": {
+                    "banner_content": {
+                      "content": "<h1><span style=\"color: #37324b;\"><span style=\"color: #ffffff;\">Atraia o público ideal e conquiste mais mercado com </span><br><span style=\"color: #ffffff;\">Go-to-Market Intelligence</span><br></span></h1>\n<p><span style=\"color: #f3f1f4;\">Somos a solução definitiva para sua empresa crescer com eficiência.</span></p>\n<p><span style=\"color: #f3f1f4;\">Usamos inteligência artificial e dados de alta precisão para te apoiar, de maneira contínua, a encontrar clientes, com grande propensão a fechar os melhores negócios.</span></p>",
+                      "primary_cta": {
+                        "link": {
+                          "href": "https://pages.cortex-intelligence.com/go-to-market-intelligence#form",
+                          "type": "EXTERNAL"
+                        },
+                        "style": "filled_dark",
+                        "text": "Fale com a gente > ",
+                        "type": "btn"
+                      },
+                      "secondary_cta": {
+                        "link": {
+                          "href": "https://www.hubspot.com/",
+                          "type": "EXTERNAL"
+                        },
+                        "style": "outline_dark",
+                        "text": "Get Started",
+                        "type": "none"
+                      },
+                      "subtitle": ""
+                    },
+                    "banner_img": {
+                      "image": {
+                        "alt": "Assets-LPs(7)",
+                        "height": 637,
+                        "loading": "lazy",
+                        "max_height": 637,
+                        "max_width": 1135,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Assets-LPs(7).png",
+                        "width": 1135
+                      }
+                    },
+                    "banner_layouts_choice": {
+                      "banner_layouts": "banner_with_image"
+                    },
+                    "banner_slider": [
+                      {
+                        "content": "<h1>Better education for Better World</h1>\n<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Amet adipiscing nam suspendisse et lobortis. Adipiscing auctor lobortis in lorem cursus cursus eget duis massa. Diam sem volutpat turpis condimentum.</p>",
+                        "content_alignment": {
+                          "desktop": {
+                            "alignment_choice": "center"
+                          }
+                        },
+                        "image": {
+                          "alt": "Banner-two",
+                          "height": 622,
+                          "loading": "lazy",
+                          "max_height": 622,
+                          "max_width": 1366,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/Banner-two.jpg",
+                          "width": 1366
+                        },
+                        "primary_cta": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "style": "filled_dark",
+                          "text": "Discover More",
+                          "type": "btn"
+                        },
+                        "secondary_cta": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "style": "outline_dark",
+                          "text": "Get Started",
+                          "type": "none"
+                        },
+                        "subtitle": "Ready to Learn"
+                      },
+                      {
+                        "content": "<h1>Better education for Better World</h1>\n<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Amet adipiscing nam suspendisse et lobortis. Adipiscing auctor lobortis in lorem cursus cursus eget duis massa. Diam sem volutpat turpis condimentum.</p>",
+                        "content_alignment": {
+                          "desktop": {
+                            "alignment_choice": "center"
+                          }
+                        },
+                        "image": {
+                          "alt": "Banner-two",
+                          "height": 622,
+                          "loading": "lazy",
+                          "max_height": 622,
+                          "max_width": 1366,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/Banner-two.jpg",
+                          "width": 1366
+                        },
+                        "primary_cta": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "style": "filled_dark",
+                          "text": "Discover More",
+                          "type": "btn"
+                        },
+                        "secondary_cta": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "style": "outline_dark",
+                          "text": "Get Started",
+                          "type": "none"
+                        },
+                        "subtitle": "Ready to Learn"
+                      },
+                      {
+                        "content": "<h1>Better education for Better World</h1>\n<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Amet adipiscing nam suspendisse et lobortis. Adipiscing auctor lobortis in lorem cursus cursus eget duis massa. Diam sem volutpat turpis condimentum.</p>",
+                        "content_alignment": {
+                          "desktop": {
+                            "alignment_choice": "center"
+                          }
+                        },
+                        "image": {
+                          "alt": "Banner-two",
+                          "height": 622,
+                          "loading": "lazy",
+                          "max_height": 622,
+                          "max_width": 1366,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/Banner-two.jpg",
+                          "width": 1366
+                        },
+                        "primary_cta": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "style": "filled_dark",
+                          "text": "Discover More",
+                          "type": "btn"
+                        },
+                        "secondary_cta": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "style": "outline_dark",
+                          "text": "Get Started",
+                          "type": "none"
+                        },
+                        "subtitle": "Ready to Learn"
+                      },
+                      {
+                        "content": "<h1>Better education for Better World</h1>\n<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Amet adipiscing nam suspendisse et lobortis. Adipiscing auctor lobortis in lorem cursus cursus eget duis massa. Diam sem volutpat turpis condimentum.</p>",
+                        "content_alignment": {
+                          "desktop": {
+                            "alignment_choice": "center"
+                          }
+                        },
+                        "image": {
+                          "alt": "Banner-two",
+                          "height": 622,
+                          "loading": "lazy",
+                          "max_height": 622,
+                          "max_width": 1366,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/Banner-two.jpg",
+                          "width": 1366
+                        },
+                        "primary_cta": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "style": "filled_dark",
+                          "text": "Discover More",
+                          "type": "btn"
+                        },
+                        "secondary_cta": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "style": "outline_dark",
+                          "text": "Get Started",
+                          "type": "none"
+                        },
+                        "subtitle": "Ready to Learn"
+                      }
+                    ],
+                    "breadcrumb": {
+                      "breadcrumb": {
+                        "current": {
+                          "current_page": "About Us"
+                        },
+                        "parent": [
+                          {
+                            "parent_name": "Home",
+                            "parent_page_link": {
+                              "href": "https://www.hubspot.com/",
+                              "type": "EXTERNAL"
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    "button_breadcrumb_choice": {
+                      "select_actions": "button"
+                    },
+                    "child_css": {},
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "enable_reverse_order": false,
+                    "field_types": {
+                      "banner_content": "group",
+                      "banner_img": "group",
+                      "banner_layouts_choice": "group",
+                      "banner_slider": "group",
+                      "breadcrumb": "group",
+                      "button_breadcrumb_choice": "group",
+                      "enable_reverse_order": "boolean",
+                      "module_id_group": "group",
+                      "slider_settings": "group",
+                      "style": "group",
+                      "video_url": "text"
+                    },
+                    "module_id": 158462567044,
+                    "module_id_group": {
+                      "enable_module_id": false,
+                      "enter_module_id": "ac-banner"
+                    },
+                    "path": "@marketplace/MakeWebBetter/Academia/modules/banner-layouts",
+                    "schema_version": 2,
+                    "slider_settings": {
+                      "next_icon": {
+                        "name": "angle-right",
+                        "type": "SOLID",
+                        "unicode": "f105"
+                      },
+                      "next_navigation_img": {
+                        "alt": "next",
+                        "height": 18,
+                        "loading": "lazy",
+                        "max_height": 18,
+                        "max_width": 10,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent10.net/hubfs/19956213/next.svg",
+                        "width": 10
+                      },
+                      "previous_icon": {
+                        "name": "angle-left",
+                        "type": "SOLID",
+                        "unicode": "f104"
+                      },
+                      "previous_navigation_img": {
+                        "alt": "previous",
+                        "height": 18,
+                        "loading": "lazy",
+                        "max_height": 18,
+                        "max_width": 10,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent10.net/hubfs/19956213/previous.svg",
+                        "width": 10
+                      },
+                      "select_image_icon": "img"
+                    },
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "style": {
+                      "background_color": {
+                        "background_color": {
+                          "color": "#FFFFFF",
+                          "opacity": 100
+                        }
+                      },
+                      "background_image": {
+                        "image": {
+                          "alt": "Library",
+                          "height": 482,
+                          "loading": "lazy",
+                          "max_height": 482,
+                          "max_width": 1366,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/academia/banner-three.png",
+                          "width": 1366
+                        }
+                      },
+                      "banner_content_alignment": {
+                        "banner_content_alignment_desktop_": {
+                          "alignment_choice": "left"
+                        },
+                        "banner_content_alignment_mobile_": {
+                          "alignment_choice": "center"
+                        }
+                      },
+                      "breadcrumb": {
+                        "breadcrumb_text": {
+                          "color": {
+                            "color": "#FFFFFF",
+                            "opacity": 100
+                          }
+                        },
+                        "overwrite_color": false
+                      },
+                      "content_color": {
+                        "content_color_on_mobile": {
+                          "description_color": {
+                            "color": "#666666",
+                            "opacity": 100
+                          },
+                          "sub_title_color": {
+                            "color": "#FF9F0D",
+                            "opacity": 100
+                          },
+                          "title_color": {
+                            "color": "#0e1133",
+                            "opacity": 100
+                          }
+                        },
+                        "heading": {
+                          "enable_heading_color": true,
+                          "heading_color": {
+                            "color": "#37324B",
+                            "opacity": 100
+                          }
+                        },
+                        "subtitle": {
+                          "font_field": {
+                            "color": "#285fc3",
+                            "fallback": "sans-serif",
+                            "font": "Open Sans",
+                            "font_set": "GOOGLE",
+                            "size": 30,
+                            "styles": {},
+                            "variant": "600"
+                          },
+                          "line_height": 30,
+                          "overwrite_style": true
+                        },
+                        "text": {
+                          "content_color": {
+                            "color": "#37324B",
+                            "opacity": 100
+                          },
+                          "enable_content_color": true
+                        }
+                      },
+                      "max_width": {
+                        "enable": true,
+                        "value": 600
+                      },
+                      "overlay": {
+                        "enable_banner_overlay": false,
+                        "overlay_color": {
+                          "color": "#000000",
+                          "opacity": 40
+                        }
+                      },
+                      "slider": {
+                        "icon_color": {
+                          "color": "#00FF03",
+                          "opacity": 100
+                        }
+                      },
+                      "spacing": {
+                        "desktop": {
+                          "spacing": {
+                            "css": "padding-top: 60px;\npadding-right: 0px;\npadding-bottom: 80px;\npadding-left: 0px;\nmargin-top: 0px;\nmargin-bottom: 0px;\n",
+                            "margin": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 0
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 0
+                              }
+                            },
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 80
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 0
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 0
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 15
+                              }
+                            }
+                          }
+                        },
+                        "mobile": {
+                          "spacing_mobile_": {
+                            "css": "padding-top: 40px;\npadding-right: 0px;\npadding-bottom: 40px;\npadding-left: 0px;\nmargin-top: 0px;\nmargin-bottom: 0px;\n",
+                            "margin": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 0
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 0
+                              }
+                            },
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 40
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 0
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 0
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 40
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "tag": "module",
+                    "type": "module",
+                    "video_url": "https://f.hubspotusercontent10.net/hubfs/19956213/academia/video.mp4",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17091566569404",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_1709137115953",
+                  "params": {
+                    "child_css": {},
+                    "content": "<h3><span style=\"color: #741e91;\">Uma nova era do Go-to-Market: interação, inteligência e mais eficiência</span></h3>",
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "path": "@marketplace/MakeWebBetter/Academia/modules/title-content",
+                    "primary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_dark",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "schema_version": 2,
+                    "secondary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_light",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "style": {
+                      "alignment": {
+                        "alignment_choice": "center",
+                        "alignment_choice_mobile_": "center"
+                      },
+                      "bottom_spacing": {
+                        "description": {
+                          "margin_bottom_desktop_": 25,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "subtitle": {
+                          "margin_bottom_desktop_": 0,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "title": {
+                          "margin_bottom_desktop_": 25,
+                          "margin_bottom_mobile_": 15
+                        }
+                      },
+                      "description": {
+                        "overwrite_style": true,
+                        "text": {
+                          "color": "#37324B",
+                          "opacity": 100
+                        }
+                      },
+                      "max_width": {
+                        "enable": true,
+                        "value": 850
+                      },
+                      "subtitle": {
+                        "font_field": {
+                          "color": "#285fc3",
+                          "fallback": "sans-serif",
+                          "font": "Open Sans",
+                          "font_set": "GOOGLE",
+                          "size": 30,
+                          "styles": {},
+                          "variant": "regular"
+                        },
+                        "line_height": 40,
+                        "overwrite_style": true
+                      },
+                      "title": {
+                        "overwrite_style": true,
+                        "text": {
+                          "color": "#37324B",
+                          "opacity": 100
+                        }
+                      }
+                    },
+                    "subtitle": "",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_1709671303346",
+                  "params": {
+                    "child_css": {},
+                    "content": "<p style=\"font-size: 14px;\">Para aumentar a performance em Vendas B2B, trazer mais eficiência à operação e, de fato, crescer, é preciso deixar pra trás os velhos conceitos de como levar um produto ao mercado.&nbsp;</p>\n<p style=\"font-size: 14px;\">Com a Cortex, sua empresa ingressa na nova era do Go-to-Market, com mais inteligência, precisão e lucratividade.</p>",
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "path": "@marketplace/MakeWebBetter/Academia/modules/title-content",
+                    "primary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_dark",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "schema_version": 2,
+                    "secondary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_light",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "style": {
+                      "alignment": {
+                        "alignment_choice": "center",
+                        "alignment_choice_mobile_": "center"
+                      },
+                      "bottom_spacing": {
+                        "description": {
+                          "margin_bottom_desktop_": 25,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "subtitle": {
+                          "margin_bottom_desktop_": 0,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "title": {
+                          "margin_bottom_desktop_": 25,
+                          "margin_bottom_mobile_": 15
+                        }
+                      },
+                      "description": {
+                        "overwrite_style": true,
+                        "text": {
+                          "color": "#37324B",
+                          "opacity": 100
+                        }
+                      },
+                      "max_width": {
+                        "enable": true,
+                        "value": 850
+                      },
+                      "subtitle": {
+                        "font_field": {
+                          "color": "#285fc3",
+                          "fallback": "sans-serif",
+                          "font": "Open Sans",
+                          "font_set": "GOOGLE",
+                          "size": 30,
+                          "styles": {},
+                          "variant": "regular"
+                        },
+                        "line_height": 40,
+                        "overwrite_style": true
+                      },
+                      "title": {
+                        "overwrite_style": true,
+                        "text": {
+                          "color": "#37324B",
+                          "opacity": 100
+                        }
+                      }
+                    },
+                    "subtitle": "",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Vídeo",
+                  "name": "widget_1709671563923",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "embed_field": {
+                      "height": 113,
+                      "max_height": 113,
+                      "max_width": 200,
+                      "oembed_response": {
+                        "author_name": "Cortex",
+                        "author_url": "https://www.youtube.com/@cortexintelligence",
+                        "height": "113",
+                        "html": "<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/_oO2EdKYdO0?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen title=\"Bem-vindo à era de Inteligência de Go-to-Market\"></iframe>",
+                        "provider_name": "YouTube",
+                        "provider_url": "https://www.youtube.com/",
+                        "thumbnail_height": "360",
+                        "thumbnail_url": "https://i.ytimg.com/vi/_oO2EdKYdO0/hqdefault.jpg",
+                        "thumbnail_width": "480",
+                        "title": "Bem-vindo à era de Inteligência de Go-to-Market",
+                        "type": "video",
+                        "version": "1.0",
+                        "width": "200"
+                      },
+                      "oembed_url": "https://www.youtube.com/watch?v=_oO2EdKYdO0",
+                      "size_type": "auto",
+                      "source_type": "oembed",
+                      "width": 200
+                    },
+                    "hubspot_video": {
+                      "height": 1080,
+                      "max_height": 422,
+                      "max_width": 750,
+                      "player_id": 228748790356,
+                      "player_type": "hsvideo2",
+                      "size_type": "auto_custom_max",
+                      "width": 1920
+                    },
+                    "module_id": 159099838802,
+                    "oembed_thumbnail": {
+                      "loading": "disabled",
+                      "src": ""
+                    },
+                    "schema_version": 2,
+                    "style_options": {
+                      "oembed_thumbnail_play_button_color": {
+                        "color": "#ffffff"
+                      }
+                    },
+                    "video_type": "hubspot_video"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Spacer",
+                  "name": "widget_1709672388052",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 158736876608,
+                    "schema_version": 2,
+                    "style": {
+                      "background_color": {
+                        "color": "#f6f7fc",
+                        "opacity": 100
+                      },
+                      "height_desktop_": 30,
+                      "height_mobile_": 0,
+                      "height_tablet_": 0
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Custom Button",
+                  "name": "widget_1709237560690",
+                  "params": {
+                    "button": {
+                      "link": {
+                        "href": "https://pages.cortex-intelligence.com/go-to-market-intelligence#form",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_dark",
+                      "text": "Fale com a gente >"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 158738614384,
+                    "schema_version": 2,
+                    "style": {
+                      "alignment": {
+                        "alignment_desktop_": "center",
+                        "alignment_mobile_": "center"
+                      },
+                      "customize_button_settings": {
+                        "background_color": {
+                          "color": "#801245",
+                          "opacity": 100
+                        },
+                        "border": {
+                          "border_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          },
+                          "border_radius": 8,
+                          "border_width": 1
+                        },
+                        "on_hover": {
+                          "background_color": {
+                            "color": "#ffffff",
+                            "opacity": 100
+                          },
+                          "border_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          },
+                          "overwrite_style": false,
+                          "text_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          }
+                        },
+                        "overwrite_style": true,
+                        "text_color": {
+                          "color": "#ffffff",
+                          "opacity": 100
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17093244538236",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "left": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    },
+                    "mobile": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 30
+                        },
+                        "left": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Custom Rich Text",
+                  "name": "widget_1709325531386",
+                  "params": {
+                    "alignment": "left",
+                    "content": "<h4><span style=\"color: #ffffff;\">Faça a gestão completa da cadeia comercial - da definição de ICP à análise contínua da performance.</span></h4>",
+                    "css_class": "dnd-module",
+                    "form": {
+                      "enabled": false,
+                      "selector": {
+                        "message": "Thanks for submitting the form.",
+                        "response_type": "inline"
+                      }
+                    },
+                    "max_width": {
+                      "enabled": false,
+                      "value": 680
+                    },
+                    "module_id": 124378998273,
+                    "preheader": "",
+                    "preheader_color": {
+                      "color": {
+                        "color": "#4678EE",
+                        "opacity": 100
+                      },
+                      "overwrite": false
+                    },
+                    "primary_cta": {
+                      "anchor": {
+                        "href": "#form",
+                        "link": {
+                          "href": "",
+                          "type": "EXTERNAL"
+                        },
+                        "type": "href"
+                      },
+                      "background": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": true
+                      },
+                      "background_hover": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "border": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "border_hover": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "style": "filled",
+                      "text": "Fale com a gente",
+                      "text_color": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "text_hover_color": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "type": "none"
+                    },
+                    "schema_version": 2,
+                    "secondary_cta": {
+                      "anchor": {
+                        "href": "#",
+                        "link": {
+                          "href": "",
+                          "type": "EXTERNAL"
+                        },
+                        "type": "href"
+                      },
+                      "background": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "background_hover": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "border": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "border_hover": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "style": "filled",
+                      "text": "LEARN MORE",
+                      "text_color": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "text_hover_color": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "type": "none"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_17093244538239",
+                  "params": {
+                    "content": "<h2>Our teacher are the best & highly qualified</h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Elementum, egestas rutrum pellentesque malesuada imperdiet. Integer fermentum imperdiet id magna nunc augue. Varius vel maecenas nec dictum interdum tortor.</p>",
+                    "css_class": "dnd-module",
+                    "module_id": 158737034146,
+                    "overrideable": true,
+                    "path": "/Academia-copy/modules/title-content",
+                    "primary_cta": {
+                      "style": "filled_dark",
+                      "text": "View More",
+                      "type": "btn"
+                    },
+                    "schema_version": 2,
+                    "secondary_cta": {
+                      "style": "",
+                      "text": "",
+                      "type": "none"
+                    },
+                    "style": {
+                      "subtitle": {
+                        "overwrite_style": true
+                      }
+                    },
+                    "subtitle": "Why to enroll?"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Custom Button",
+                  "name": "module_1709674053971",
+                  "params": {
+                    "button": {
+                      "link": {
+                        "href": "https://pages.cortex-intelligence.com/go-to-market-intelligence#form",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_dark",
+                      "text": "Fale com a gente >"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 158738614384,
+                    "schema_version": 2,
+                    "style": {
+                      "alignment": {
+                        "alignment_desktop_": "left",
+                        "alignment_mobile_": "center"
+                      },
+                      "customize_button_settings": {
+                        "background_color": {
+                          "color": "#801245",
+                          "opacity": 100
+                        },
+                        "border": {
+                          "border_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          },
+                          "border_radius": 8,
+                          "border_width": 1
+                        },
+                        "on_hover": {
+                          "background_color": {
+                            "color": "#ffffff",
+                            "opacity": 100
+                          },
+                          "border_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          },
+                          "overwrite_style": false,
+                          "text_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          }
+                        },
+                        "overwrite_style": true,
+                        "text_color": {
+                          "color": "#ffffff",
+                          "opacity": 100
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 5,
+            "x": 0
+          },
+          "5": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17093244538237",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "left": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    },
+                    "mobile": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "left": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "widget_1709673666252",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "Assets-LPs(10)",
+                      "height": 351,
+                      "loading": "lazy",
+                      "max_height": 351,
+                      "max_width": 675,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Assets-LPs(10).png",
+                      "width": 675
+                    },
+                    "link": "",
+                    "module_id": 1155231,
+                    "schema_version": 2,
+                    "target": false
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 7,
+            "x": 5
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_1709058565680",
+                  "params": {
+                    "child_css": {},
+                    "content": "<h2>Our Courses</h2>\n<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Leo nec felis at pellentesque. Sed amet dolor penatibus sed at posuere justo, lacinia neque</p>",
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "definition_id": "null",
+                    "field_types": {
+                      "content": "richtext",
+                      "primary_cta": "group",
+                      "secondary_cta": "group",
+                      "style": "group",
+                      "subtitle": "text"
+                    },
+                    "module_id": 158737034146,
+                    "path": "/Academia-copy/modules/title-content",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "style": {
+                      "alignment": {
+                        "alignment_choice": "center"
+                      },
+                      "max_width": {
+                        "enable": true,
+                        "value": 760
+                      },
+                      "subtitle": {
+                        "overwrite_style": true
+                      }
+                    },
+                    "subtitle": "What we offer",
+                    "tag": "module",
+                    "type": "module",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_1709156847951",
+                  "params": {
+                    "child_css": {},
+                    "content": "<h3><span style=\"color: #741e91;\">Como a nossa plataforma te auxilia em cada etapa do ciclo de Go-to-Market</span></h3>\n<p style=\"font-size: 18px;\">Ajudamos você a desenvolver uma gestão aprofundada de dados B2B, que vai continuamente definir e ajustar os rumos de seus processos de ida ao mercado.</p>",
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "path": "@marketplace/MakeWebBetter/Academia/modules/title-content",
+                    "primary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_dark",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "schema_version": 2,
+                    "secondary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_light",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "style": {
+                      "alignment": {
+                        "alignment_choice": "center",
+                        "alignment_choice_mobile_": "center"
+                      },
+                      "bottom_spacing": {
+                        "description": {
+                          "margin_bottom_desktop_": 25,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "subtitle": {
+                          "margin_bottom_desktop_": 0,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "title": {
+                          "margin_bottom_desktop_": 25,
+                          "margin_bottom_mobile_": 15
+                        }
+                      },
+                      "description": {
+                        "overwrite_style": true,
+                        "text": {
+                          "color": "#37324B",
+                          "opacity": 100
+                        }
+                      },
+                      "max_width": {
+                        "enable": true,
+                        "value": 850
+                      },
+                      "subtitle": {
+                        "font_field": {
+                          "color": "#285fc3",
+                          "fallback": "sans-serif",
+                          "font": "Open Sans",
+                          "font_set": "GOOGLE",
+                          "size": 30,
+                          "styles": {},
+                          "variant": "regular"
+                        },
+                        "line_height": 40,
+                        "overwrite_style": true
+                      },
+                      "title": {
+                        "overwrite_style": true,
+                        "text": {
+                          "color": "#37324B",
+                          "opacity": 100
+                        }
+                      }
+                    },
+                    "subtitle": "",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Spacer",
+                  "name": "widget_1709156991587",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 158736876608,
+                    "schema_version": 2,
+                    "style": {
+                      "background_color": {
+                        "color": "#ffffff",
+                        "opacity": 100
+                      },
+                      "height_desktop_": 40,
+                      "height_mobile_": 0,
+                      "height_tablet_": 0
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Listing Layouts",
+                  "name": "widget_1709058577883",
+                  "params": {
+                    "box_shadow": {
+                      "shades": [
+                        {
+                          "blur": 20,
+                          "color": {
+                            "color": "#08002A",
+                            "opacity": 8
+                          },
+                          "horizontal_value": 0,
+                          "inset": false,
+                          "spread": 0,
+                          "vertical_value": 10
+                        }
+                      ]
+                    },
+                    "column_count_choice": {
+                      "column_count": "two_column"
+                    },
+                    "css_class": "dnd-module",
+                    "enable_box_shadow": true,
+                    "enable_button": false,
+                    "enable_description": true,
+                    "enable_tabs": false,
+                    "listing_content": [
+                      {
+                        "button": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "text": "Enroll Now"
+                        },
+                        "date": {
+                          "date": 1637902800000,
+                          "enable_date": true
+                        },
+                        "date_field": {
+                          "date_field_1": 1644987600000,
+                          "enable_date": false,
+                          "icon": {
+                            "name": "Calendar",
+                            "type": "REGULAR",
+                            "unicode": "f133"
+                          }
+                        },
+                        "description": "<p>Identifique o seu ICP com base na sua carteira de clientes atual. Com isso em mãos, entenda o real tamanho do mercado potencial, orientando seu time para uma prospecção mais certeira.&nbsp;</p>",
+                        "duration": {
+                          "enable_duration": false,
+                          "icon": {
+                            "name": "Clock",
+                            "type": "REGULAR",
+                            "unicode": "f017"
+                          },
+                          "text": "12hours"
+                        },
+                        "grid_item_class": "*,hire",
+                        "image": {
+                          "alt": "-Group 310355",
+                          "height": 300,
+                          "loading": "lazy",
+                          "max_height": 300,
+                          "max_width": 540,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/-Group%20310355.png",
+                          "width": 540
+                        },
+                        "subtitle": {
+                          "enable_subtitle": false,
+                          "subtitle": "4 months ago"
+                        },
+                        "tag": {
+                          "enable_tag": false,
+                          "tag": "development"
+                        },
+                        "title": "Definição do cliente ideal e do tamanho de mercado",
+                        "user_name": {
+                          "enable_username": false,
+                          "icon": {
+                            "name": "User Tie",
+                            "type": "SOLID",
+                            "unicode": "f508"
+                          },
+                          "text": "Devon Lane"
+                        }
+                      },
+                      {
+                        "button": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "text": "Enroll Now"
+                        },
+                        "date": {
+                          "date": 1637902800000,
+                          "enable_date": true
+                        },
+                        "date_field": {
+                          "date_field_1": 1644987600000,
+                          "enable_date": false,
+                          "icon": {
+                            "name": "Calendar",
+                            "type": "REGULAR",
+                            "unicode": "f133"
+                          }
+                        },
+                        "description": "<p>Abra novas frentes de prospecção, com apoio de nossa IA proprietária. Acesse contatos atualizados dos tomadores de decisão e avalie o valor provável de compra, produtos/serviços mais indicados para venda e a propensão de fechamento de negócio.</p>",
+                        "duration": {
+                          "enable_duration": false,
+                          "icon": {
+                            "name": "Clock",
+                            "type": "REGULAR",
+                            "unicode": "f017"
+                          },
+                          "text": "12hours"
+                        },
+                        "grid_item_class": "*,hire",
+                        "image": {
+                          "alt": "-Group 310655",
+                          "height": 300,
+                          "loading": "lazy",
+                          "max_height": 300,
+                          "max_width": 541,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/-Group%20310655.png",
+                          "width": 541
+                        },
+                        "subtitle": {
+                          "enable_subtitle": false,
+                          "subtitle": "4 months ago"
+                        },
+                        "tag": {
+                          "enable_tag": false,
+                          "tag": "development"
+                        },
+                        "title": "Geração de demanda qualificada para prospecção",
+                        "user_name": {
+                          "enable_username": false,
+                          "icon": {
+                            "name": "User Tie",
+                            "type": "SOLID",
+                            "unicode": "f508"
+                          },
+                          "text": "Devon Lane"
+                        }
+                      },
+                      {
+                        "button": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "text": "Enroll Now"
+                        },
+                        "date": {
+                          "date": 1637902800000,
+                          "enable_date": true
+                        },
+                        "date_field": {
+                          "date_field_1": 1644987600000,
+                          "enable_date": false,
+                          "icon": {
+                            "name": "Calendar",
+                            "type": "REGULAR",
+                            "unicode": "f133"
+                          }
+                        },
+                        "description": "<p>Analise a sua carteira de clientes para traçar novas estratégias e refiná-las ao longo do tempo. Isso permite para só manter os clientes como descobrir quais deles têm o perfil para adquirir novos produtos ou serviços, potencializando ações de cross e upsell.&nbsp;</p>",
+                        "duration": {
+                          "enable_duration": false,
+                          "icon": {
+                            "name": "Clock",
+                            "type": "REGULAR",
+                            "unicode": "f017"
+                          },
+                          "text": "12hours"
+                        },
+                        "grid_item_class": "*,hire",
+                        "image": {
+                          "alt": "-Group 310755",
+                          "height": 300,
+                          "loading": "lazy",
+                          "max_height": 300,
+                          "max_width": 540,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/-Group%20310755.png",
+                          "width": 540
+                        },
+                        "subtitle": {
+                          "enable_subtitle": false,
+                          "subtitle": "4 months ago"
+                        },
+                        "tag": {
+                          "enable_tag": false,
+                          "tag": "development"
+                        },
+                        "title": "Fidelização de clientes para maior longevidade do negócio",
+                        "user_name": {
+                          "enable_username": false,
+                          "icon": {
+                            "name": "User Tie",
+                            "type": "SOLID",
+                            "unicode": "f508"
+                          },
+                          "text": "Devon Lane"
+                        }
+                      },
+                      {
+                        "button": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "text": "Enroll Now"
+                        },
+                        "date": {
+                          "date": 1637902800000,
+                          "enable_date": true
+                        },
+                        "date_field": {
+                          "date_field_1": 1644987600000,
+                          "enable_date": false,
+                          "icon": {
+                            "name": "Calendar",
+                            "type": "REGULAR",
+                            "unicode": "f133"
+                          }
+                        },
+                        "description": "<p>Com apoio da IA, acompanhe suas vendas e controle a probabilidade de atingimento de metas, o que o seu time está entregando e a propensão de fechamento de vendas para conduzir os ajustes necessários.&nbsp;</p>",
+                        "duration": {
+                          "enable_duration": false,
+                          "icon": {
+                            "name": "Clock",
+                            "type": "REGULAR",
+                            "unicode": "f017"
+                          },
+                          "text": "12hours"
+                        },
+                        "grid_item_class": "*,hire",
+                        "image": {
+                          "alt": "-Group 310855",
+                          "height": 300,
+                          "loading": "lazy",
+                          "max_height": 300,
+                          "max_width": 541,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/-Group%20310855.png",
+                          "width": 541
+                        },
+                        "subtitle": {
+                          "enable_subtitle": false,
+                          "subtitle": "4 months ago"
+                        },
+                        "tag": {
+                          "enable_tag": false,
+                          "tag": "development"
+                        },
+                        "title": "Análise das ações para obtenção de insights e otimização de processos",
+                        "user_name": {
+                          "enable_username": false,
+                          "icon": {
+                            "name": "User Tie",
+                            "type": "SOLID",
+                            "unicode": "f508"
+                          },
+                          "text": "Devon Lane"
+                        }
+                      }
+                    ],
+                    "listing_layout_choice": {
+                      "listing_layouts": "grid_layout"
+                    },
+                    "module_id": 158462567043,
+                    "module_id_group": {
+                      "enable_module_id": false,
+                      "enter_module_id": "ac-listing-layout"
+                    },
+                    "schema_version": 2,
+                    "style": {
+                      "background": {
+                        "background_color": {
+                          "color": "#FFFFFF",
+                          "opacity": 100
+                        }
+                      },
+                      "border_radius": {
+                        "card": {
+                          "border_radius": 16,
+                          "override_border_radius": false
+                        },
+                        "image": {
+                          "override_border_radius": false
+                        }
+                      },
+                      "card_border": {
+                        "color": {
+                          "color": "#ffffff",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "card_button": {
+                        "overwrite": false,
+                        "text_and_border": {
+                          "color": "#ffffff",
+                          "opacity": 100
+                        }
+                      },
+                      "card_inner_sapcing": {
+                        "spacing_field": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 0
+                            }
+                          },
+                          "padding": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 40
+                            },
+                            "left": {
+                              "units": "px",
+                              "value": 40
+                            },
+                            "right": {
+                              "units": "px",
+                              "value": 40
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 40
+                            }
+                          }
+                        },
+                        "spacing_mobile": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 0
+                            }
+                          },
+                          "padding": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 40
+                            },
+                            "left": {
+                              "units": "px",
+                              "value": 20
+                            },
+                            "right": {
+                              "units": "px",
+                              "value": 20
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 40
+                            }
+                          }
+                        }
+                      },
+                      "content_alignment": {
+                        "desktop": {
+                          "alignment_choice_desktop_": "left"
+                        }
+                      },
+                      "icon_setting": {
+                        "icon_color": {
+                          "color": "#6E41E2",
+                          "opacity": 100
+                        },
+                        "override_icon_color": false
+                      },
+                      "subtitle": {
+                        "color_field": {
+                          "color": "#6D6E75",
+                          "opacity": 100
+                        },
+                        "overwrite_color": false
+                      },
+                      "tag": {
+                        "background": {
+                          "color": {
+                            "color": "#000000",
+                            "opacity": 50
+                          }
+                        },
+                        "text": {
+                          "color": {
+                            "color": "#ffffff",
+                            "opacity": 100
+                          }
+                        }
+                      },
+                      "text_color": {
+                        "color": {
+                          "color": "#ffffff",
+                          "opacity": 100
+                        },
+                        "override_text_color": false
+                      },
+                      "title": {
+                        "color": {
+                          "color": "#ffffff",
+                          "opacity": 100
+                        },
+                        "override_title_color": false
+                      }
+                    },
+                    "tab_links_repeater": []
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Custom Button",
+                  "name": "module_1709237784201",
+                  "params": {
+                    "button": {
+                      "link": {
+                        "href": "https://pages.cortex-intelligence.com/go-to-market-intelligence#form",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_dark",
+                      "text": "Fale com a gente >"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 158738614384,
+                    "schema_version": 2,
+                    "style": {
+                      "alignment": {
+                        "alignment_desktop_": "center",
+                        "alignment_mobile_": "center"
+                      },
+                      "customize_button_settings": {
+                        "background_color": {
+                          "color": "#801245",
+                          "opacity": 100
+                        },
+                        "border": {
+                          "border_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          },
+                          "border_radius": 8,
+                          "border_width": 1
+                        },
+                        "on_hover": {
+                          "background_color": {
+                            "color": "#ffffff",
+                            "opacity": 100
+                          },
+                          "border_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          },
+                          "overwrite_style": false,
+                          "text_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          }
+                        },
+                        "overwrite_style": true,
+                        "text_color": {
+                          "color": "#ffffff",
+                          "opacity": 100
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17090612396702",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_1709157050912",
+                  "params": {
+                    "child_css": {},
+                    "content": "<h3><span style=\"color: #741e91;\">Resultados que nossos clientes tiveram usando a plataforma</span></h3>\n<p style=\"font-size: 18px;\">Conheça casos reais de empresas que já foram impactadas pela nossa metodologia inovadora e dados certeiros para prospecção e domínio do mercado.</p>",
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "path": "@marketplace/MakeWebBetter/Academia/modules/title-content",
+                    "primary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_dark",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "schema_version": 2,
+                    "secondary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_light",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "style": {
+                      "alignment": {
+                        "alignment_choice": "center",
+                        "alignment_choice_mobile_": "center"
+                      },
+                      "bottom_spacing": {
+                        "description": {
+                          "margin_bottom_desktop_": 25,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "subtitle": {
+                          "margin_bottom_desktop_": 0,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "title": {
+                          "margin_bottom_desktop_": 25,
+                          "margin_bottom_mobile_": 15
+                        }
+                      },
+                      "description": {
+                        "overwrite_style": true,
+                        "text": {
+                          "color": "#37324B",
+                          "opacity": 100
+                        }
+                      },
+                      "max_width": {
+                        "enable": true,
+                        "value": 850
+                      },
+                      "subtitle": {
+                        "font_field": {
+                          "color": "#285fc3",
+                          "fallback": "sans-serif",
+                          "font": "Open Sans",
+                          "font_set": "GOOGLE",
+                          "size": 30,
+                          "styles": {},
+                          "variant": "regular"
+                        },
+                        "line_height": 40,
+                        "overwrite_style": true
+                      },
+                      "title": {
+                        "overwrite_style": true,
+                        "text": {
+                          "color": "#37324B",
+                          "opacity": 100
+                        }
+                      }
+                    },
+                    "subtitle": "",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Spacer",
+                  "name": "widget_1709157066567",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 158736876608,
+                    "schema_version": 2,
+                    "style": {
+                      "background_color": {
+                        "color": "#ffffff",
+                        "opacity": 100
+                      },
+                      "height_desktop_": 40,
+                      "height_mobile_": 0,
+                      "height_tablet_": 0
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Our Partners",
+                  "name": "widget_1709061067031",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "enable_link": true,
+                    "layout_choice": {
+                      "select_layout": "slider"
+                    },
+                    "module_id": 158447726645,
+                    "module_id_group": {
+                      "enable_module_id": false,
+                      "enter_module_id": "ac-partner-wrap"
+                    },
+                    "partner_content": [
+                      {
+                        "content": "<p>Percebemos que as taxas de conversão de leads aumentaram significativamente após as recomendações específicas geradas para o nosso mercado.&nbsp;<br><br></p>\n<p><strong>José Carlos Yasbek,</strong><br>Head de Vendas</p>",
+                        "logo": {
+                          "alt": "Design sem nome (35)",
+                          "height": 46,
+                          "loading": "lazy",
+                          "max_height": 46,
+                          "max_width": 161,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Design%20sem%20nome%20(35).png",
+                          "width": 161
+                        },
+                        "partner_logo_link": {
+                          "href": "https://www.hubspot.com/",
+                          "type": "EXTERNAL"
+                        }
+                      },
+                      {
+                        "content": "<p>Estamos conseguindo ganhar muita escala na nossa operação de dados. Já trabalhamos com dados há 10 anos, mas somente conseguimos esse nível de escala depois de começar a trabalhar com a solução Cortex.&nbsp;<br><br></p>\n<p><strong>Irving Prochnow,</strong><br>Coordenador de Product Marketing</p>",
+                        "logo": {
+                          "alt": "Design sem nome (36)",
+                          "height": 46,
+                          "loading": "lazy",
+                          "max_height": 46,
+                          "max_width": 161,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Design%20sem%20nome%20(36).png",
+                          "width": 161
+                        },
+                        "partner_logo_link": {
+                          "href": "",
+                          "type": "EXTERNAL"
+                        }
+                      }
+                    ],
+                    "schema_version": 2,
+                    "show_content": true,
+                    "slider_settings": {
+                      "change_navigation_icons": false,
+                      "enable_slider_dots": false,
+                      "enable_slider_navigations": false,
+                      "items_on_desktop_view": 2,
+                      "items_on_mobile_view": 1,
+                      "items_on_tablet_view": 2,
+                      "next_icon": {
+                        "name": "arrow-right",
+                        "type": "SOLID",
+                        "unicode": "f061"
+                      },
+                      "previous_icon": {
+                        "name": "arrow-left",
+                        "type": "SOLID",
+                        "unicode": "f060"
+                      }
+                    },
+                    "style": {
+                      "alignment": {
+                        "alignment": "left"
+                      },
+                      "background_color": {
+                        "background_color": {
+                          "color": "#f4f4f4",
+                          "opacity": 100
+                        },
+                        "overwrite": true
+                      },
+                      "corner": {
+                        "overwrite": false,
+                        "radius": 8
+                      },
+                      "inner_spacing": {
+                        "horizontal": 15,
+                        "inner_spacing": 20
+                      },
+                      "slider": {
+                        "arrow": {
+                          "background_color": {
+                            "color": "#f4f4f4",
+                            "opacity": 100
+                          },
+                          "hover": {
+                            "background_color_on_hover": {
+                              "color": "#2B4EFF",
+                              "opacity": 100
+                            },
+                            "icon_color_on_hover": {
+                              "color": "#F3F4F8",
+                              "opacity": 100
+                            }
+                          },
+                          "icon_color": {
+                            "color": "#f4f4f4",
+                            "opacity": 100
+                          }
+                        },
+                        "dots": {
+                          "active_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          },
+                          "inactive_color": {
+                            "color": "#F3F4F8",
+                            "opacity": 100
+                          }
+                        },
+                        "overwrite_style": true
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Custom Button",
+                  "name": "module_1709589791839",
+                  "params": {
+                    "button": {
+                      "link": {
+                        "href": "https://pages.cortex-intelligence.com/go-to-market-intelligence#form",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_dark",
+                      "text": "Fale com a gente >"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 158738614384,
+                    "schema_version": 2,
+                    "style": {
+                      "alignment": {
+                        "alignment_desktop_": "center",
+                        "alignment_mobile_": "center"
+                      },
+                      "customize_button_settings": {
+                        "background_color": {
+                          "color": "#801245",
+                          "opacity": 100
+                        },
+                        "border": {
+                          "border_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          },
+                          "border_radius": 8,
+                          "border_width": 1
+                        },
+                        "on_hover": {
+                          "background_color": {
+                            "color": "#ffffff",
+                            "opacity": 100
+                          },
+                          "border_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          },
+                          "overwrite_style": false,
+                          "text_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          }
+                        },
+                        "overwrite_style": true,
+                        "text_color": {
+                          "color": "#ffffff",
+                          "opacity": 100
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17096735649723",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "left": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    },
+                    "mobile": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "left": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Vídeo",
+                  "name": "module_17096735649729",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "embed_field": {
+                      "embed_html": "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/6fgWM6Mp5Ow?si=vmnWUQb4fMraA42z\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe>",
+                      "height": 113,
+                      "max_height": 113,
+                      "max_width": 200,
+                      "oembed_response": {
+                        "author_name": "Cortex",
+                        "author_url": "https://www.youtube.com/@cortexintelligence",
+                        "height": "113",
+                        "html": "<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/6fgWM6Mp5Ow?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen title=\"Como a Strattner usa a Cortex para tomar melhores decisões e criar novos negócios.\"></iframe>",
+                        "provider_name": "YouTube",
+                        "provider_url": "https://www.youtube.com/",
+                        "thumbnail_height": "360",
+                        "thumbnail_url": "https://i.ytimg.com/vi/6fgWM6Mp5Ow/hqdefault.jpg",
+                        "thumbnail_width": "480",
+                        "title": "Como a Strattner usa a Cortex para tomar melhores decisões e criar novos negócios.",
+                        "type": "video",
+                        "version": "1.0",
+                        "width": "200"
+                      },
+                      "oembed_url": "https://www.youtube.com/watch?v=6fgWM6Mp5Ow",
+                      "size_type": "auto_full_width",
+                      "source_type": "html",
+                      "width": 200
+                    },
+                    "hubspot_video": "",
+                    "module_id": 35056501883,
+                    "oembed_thumbnail": {
+                      "loading": "disabled",
+                      "src": ""
+                    },
+                    "schema_version": 2,
+                    "style_options": {
+                      "oembed_thumbnail_play_button_color": {
+                        "color": "#ffffff"
+                      }
+                    },
+                    "video_type": "embed"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17096735649722",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "left": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    },
+                    "mobile": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 30
+                        },
+                        "left": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Custom Rich Text",
+                  "name": "module_1709674915463",
+                  "params": {
+                    "alignment": "left",
+                    "content": "<h4><span style=\"color: #741e91;\">\"Em um ano com a Cortex, a gente pulou de quase 0% para 70% a qualificação de leads\"</span></h4>\n<p><strong>Felipe Mendes,<br>Gerente de BI e Data Analytics</strong><br>Strattner</p>",
+                    "css_class": "dnd-module",
+                    "form": {
+                      "enabled": false,
+                      "selector": {
+                        "message": "Thanks for submitting the form.",
+                        "response_type": "inline"
+                      }
+                    },
+                    "max_width": {
+                      "enabled": false,
+                      "value": 680
+                    },
+                    "module_id": 124378998273,
+                    "preheader": "",
+                    "preheader_color": {
+                      "color": {
+                        "color": "#4678EE",
+                        "opacity": 100
+                      },
+                      "overwrite": false
+                    },
+                    "primary_cta": {
+                      "anchor": {
+                        "href": "#",
+                        "link": {
+                          "href": "",
+                          "type": "EXTERNAL"
+                        },
+                        "type": "href"
+                      },
+                      "background": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "background_hover": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "border": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "border_hover": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "style": "filled",
+                      "text": "GET STARTED",
+                      "text_color": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "text_hover_color": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "type": "none"
+                    },
+                    "schema_version": 2,
+                    "secondary_cta": {
+                      "anchor": {
+                        "href": "#",
+                        "link": {
+                          "href": "",
+                          "type": "EXTERNAL"
+                        },
+                        "type": "href"
+                      },
+                      "background": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "background_hover": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "border": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "border_hover": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "style": "filled",
+                      "text": "LEARN MORE",
+                      "text_color": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "text_hover_color": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "type": "none"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Custom Button",
+                  "name": "module_1709675076254",
+                  "params": {
+                    "button": {
+                      "link": {
+                        "href": "https://pages.cortex-intelligence.com/go-to-market-intelligence#form",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_dark",
+                      "text": "Fale com a gente >"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 158738614384,
+                    "schema_version": 2,
+                    "style": {
+                      "alignment": {
+                        "alignment_desktop_": "left",
+                        "alignment_mobile_": "center"
+                      },
+                      "customize_button_settings": {
+                        "background_color": {
+                          "color": "#801245",
+                          "opacity": 100
+                        },
+                        "border": {
+                          "border_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          },
+                          "border_radius": 8,
+                          "border_width": 1
+                        },
+                        "on_hover": {
+                          "background_color": {
+                            "color": "#ffffff",
+                            "opacity": 100
+                          },
+                          "border_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          },
+                          "overwrite_style": false,
+                          "text_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          }
+                        },
+                        "overwrite_style": true,
+                        "text_color": {
+                          "color": "#ffffff",
+                          "opacity": 100
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_17096735649727",
+                  "params": {
+                    "content": "<h2>Our teacher are the best & highly qualified</h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Elementum, egestas rutrum pellentesque malesuada imperdiet. Integer fermentum imperdiet id magna nunc augue. Varius vel maecenas nec dictum interdum tortor.</p>",
+                    "css_class": "dnd-module",
+                    "module_id": 158737034146,
+                    "overrideable": true,
+                    "path": "/Academia-copy/modules/title-content",
+                    "primary_cta": {
+                      "style": "filled_dark",
+                      "text": "View More",
+                      "type": "btn"
+                    },
+                    "schema_version": 2,
+                    "secondary_cta": {
+                      "style": "",
+                      "text": "",
+                      "type": "none"
+                    },
+                    "style": {
+                      "subtitle": {
+                        "overwrite_style": true
+                      }
+                    },
+                    "subtitle": "Why to enroll?"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17096746233832",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "left": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    },
+                    "mobile": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 30
+                        },
+                        "left": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Custom Rich Text",
+                  "name": "module_17096735649726",
+                  "params": {
+                    "alignment": "left",
+                    "content": "<h4><span style=\"color: #741e91;\">\"Buscamos a Cortex para ter uma visão melhor sobre o mercado e onde deveríamos atacar mais\"</span></h4>\n<p><strong>Jeferson Santos,<br>Gerente de Geração de Demanda</strong><br>Flash Benefícios</p>",
+                    "css_class": "dnd-module",
+                    "form": {
+                      "enabled": false,
+                      "selector": {
+                        "message": "Thanks for submitting the form.",
+                        "response_type": "inline"
+                      }
+                    },
+                    "max_width": {
+                      "enabled": false,
+                      "value": 680
+                    },
+                    "module_id": 124378998273,
+                    "preheader": "",
+                    "preheader_color": {
+                      "color": {
+                        "color": "#4678EE",
+                        "opacity": 100
+                      },
+                      "overwrite": false
+                    },
+                    "primary_cta": {
+                      "anchor": {
+                        "href": "#",
+                        "link": {
+                          "href": "",
+                          "type": "EXTERNAL"
+                        },
+                        "type": "href"
+                      },
+                      "background": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "background_hover": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "border": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "border_hover": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "style": "filled",
+                      "text": "GET STARTED",
+                      "text_color": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "text_hover_color": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "type": "none"
+                    },
+                    "schema_version": 2,
+                    "secondary_cta": {
+                      "anchor": {
+                        "href": "#",
+                        "link": {
+                          "href": "",
+                          "type": "EXTERNAL"
+                        },
+                        "type": "href"
+                      },
+                      "background": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "background_hover": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "border": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "border_hover": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "style": "filled",
+                      "text": "LEARN MORE",
+                      "text_color": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "text_hover_color": {
+                        "color": {
+                          "color": "#4678EE",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "type": "none"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Custom Button",
+                  "name": "module_1709675099203",
+                  "params": {
+                    "button": {
+                      "link": {
+                        "href": "https://pages.cortex-intelligence.com/go-to-market-intelligence#form",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_dark",
+                      "text": "Fale com a gente >"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 158738614384,
+                    "schema_version": 2,
+                    "style": {
+                      "alignment": {
+                        "alignment_desktop_": "left",
+                        "alignment_mobile_": "center"
+                      },
+                      "customize_button_settings": {
+                        "background_color": {
+                          "color": "#801245",
+                          "opacity": 100
+                        },
+                        "border": {
+                          "border_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          },
+                          "border_radius": 8,
+                          "border_width": 1
+                        },
+                        "on_hover": {
+                          "background_color": {
+                            "color": "#ffffff",
+                            "opacity": 100
+                          },
+                          "border_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          },
+                          "overwrite_style": false,
+                          "text_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          }
+                        },
+                        "overwrite_style": true,
+                        "text_color": {
+                          "color": "#ffffff",
+                          "opacity": 100
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_1709674623384",
+                  "params": {
+                    "content": "<h2>Our teacher are the best & highly qualified</h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Elementum, egestas rutrum pellentesque malesuada imperdiet. Integer fermentum imperdiet id magna nunc augue. Varius vel maecenas nec dictum interdum tortor.</p>",
+                    "css_class": "dnd-module",
+                    "module_id": 158737034146,
+                    "overrideable": true,
+                    "path": "/Academia-copy/modules/title-content",
+                    "primary_cta": {
+                      "style": "filled_dark",
+                      "text": "View More",
+                      "type": "btn"
+                    },
+                    "schema_version": 2,
+                    "secondary_cta": {
+                      "style": "",
+                      "text": "",
+                      "type": "none"
+                    },
+                    "style": {
+                      "subtitle": {
+                        "overwrite_style": true
+                      }
+                    },
+                    "subtitle": "Why to enroll?"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17096746233833",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "left": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    },
+                    "mobile": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "left": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Vídeo",
+                  "name": "module_17096746233843",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "embed_field": {
+                      "embed_html": "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/VldRUN9eOHs?si=fZM3qQAElhTjaqK3\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe>",
+                      "height": 113,
+                      "max_height": 113,
+                      "max_width": 200,
+                      "oembed_response": {
+                        "author_name": "Cortex",
+                        "author_url": "https://www.youtube.com/@cortexintelligence",
+                        "height": "113",
+                        "html": "<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/6fgWM6Mp5Ow?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen title=\"Como a Strattner usa a Cortex para tomar melhores decisões e criar novos negócios.\"></iframe>",
+                        "provider_name": "YouTube",
+                        "provider_url": "https://www.youtube.com/",
+                        "thumbnail_height": "360",
+                        "thumbnail_url": "https://i.ytimg.com/vi/6fgWM6Mp5Ow/hqdefault.jpg",
+                        "thumbnail_width": "480",
+                        "title": "Como a Strattner usa a Cortex para tomar melhores decisões e criar novos negócios.",
+                        "type": "video",
+                        "version": "1.0",
+                        "width": "200"
+                      },
+                      "oembed_url": "https://www.youtube.com/watch?v=6fgWM6Mp5Ow",
+                      "size_type": "auto_full_width",
+                      "source_type": "html",
+                      "width": 200
+                    },
+                    "hubspot_video": "",
+                    "module_id": 35056501883,
+                    "oembed_thumbnail": {
+                      "loading": "disabled",
+                      "src": ""
+                    },
+                    "schema_version": 2,
+                    "style_options": {
+                      "oembed_thumbnail_play_button_color": {
+                        "color": "#ffffff"
+                      }
+                    },
+                    "video_type": "embed"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17090619339416",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_170906193394110",
+                  "params": {
+                    "content": "<a id=\"form\" data-hs-anchor=\"true\"></a>\n<h2><span style=\"color: #ffffff;\">Vamos aprimorar seus processos e gestão de ida ao mercado?</span></h2>\n<p><span style=\"color: #f3f1f4;\">Preencha o formulário e peça para falar com um de nossos especialistas em Go-to-Market Intelligence!</span></p>",
+                    "css_class": "dnd-module",
+                    "module_id": 158462567036,
+                    "overrideable": true,
+                    "path": "@marketplace/MakeWebBetter/Academia/modules/title-content",
+                    "primary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_dark",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "schema_version": 2,
+                    "secondary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_light",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "style": {
+                      "alignment": {
+                        "alignment_choice": "left",
+                        "alignment_choice_mobile_": "center"
+                      },
+                      "bottom_spacing": {
+                        "description": {
+                          "margin_bottom_desktop_": 25,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "subtitle": {
+                          "margin_bottom_desktop_": 0,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "title": {
+                          "margin_bottom_desktop_": 25,
+                          "margin_bottom_mobile_": 15
+                        }
+                      },
+                      "description": {
+                        "overwrite_style": false,
+                        "text": {
+                          "color": "#535353",
+                          "opacity": 100
+                        }
+                      },
+                      "max_width": {
+                        "enable": true,
+                        "value": 500
+                      },
+                      "subtitle": {
+                        "font_field": {
+                          "color": "#ff9f0d",
+                          "fallback": "cursive",
+                          "font": "Caveat",
+                          "font_set": "GOOGLE",
+                          "size": 32,
+                          "styles": {},
+                          "variant": "700"
+                        },
+                        "line_height": 40,
+                        "overwrite_style": true
+                      },
+                      "title": {
+                        "overwrite_style": false,
+                        "text": {
+                          "color": "#111111",
+                          "opacity": 100
+                        }
+                      }
+                    },
+                    "subtitle": ""
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_170906193394111",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 158447726639,
+                    "overrideable": true,
+                    "path": "@marketplace/MakeWebBetter/Academia/modules/spacer",
+                    "schema_version": 2,
+                    "style": {
+                      "background_color": {
+                        "color": "#ffffff",
+                        "opacity": 100
+                      },
+                      "height_desktop_": 0,
+                      "height_mobile_": 30,
+                      "height_tablet_": 30
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 5,
+            "x": 0
+          },
+          "5": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17090619339417",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_170906193394113",
+                  "params": {
+                    "button": {
+                      "choice_field": "filled_dark",
+                      "overwrite": false
+                    },
+                    "css_class": "dnd-module",
+                    "enable_form_box_shadow": true,
+                    "enable_input_field_box_shadow": false,
+                    "form_box_shadow": {
+                      "shades": [
+                        {
+                          "blur": 4,
+                          "color": {
+                            "color": "#515151",
+                            "opacity": 4
+                          },
+                          "horizontal_value": 0,
+                          "inset": false,
+                          "spread": 0,
+                          "vertical_value": 4
+                        },
+                        {
+                          "blur": 16,
+                          "color": {
+                            "color": "#515151",
+                            "opacity": 8
+                          },
+                          "horizontal_value": 0,
+                          "inset": false,
+                          "spread": 0,
+                          "vertical_value": 4
+                        }
+                      ]
+                    },
+                    "form_layouts_choice": {
+                      "form_layouts": "multiple_field_form"
+                    },
+                    "form_title": "",
+                    "input_field_box_shadow": {
+                      "shades": [
+                        {
+                          "blur": 7,
+                          "color": {
+                            "color": "#333333",
+                            "opacity": 30
+                          },
+                          "horizontal_value": 0,
+                          "inset": false,
+                          "spread": 0,
+                          "vertical_value": 6
+                        }
+                      ]
+                    },
+                    "module_id": 158447726640,
+                    "module_id_group": {
+                      "enable_module_id": false,
+                      "enter_module_id": "ac-form"
+                    },
+                    "multiple_field_form": {
+                      "form_id": "1bde6606-cb42-4965-af12-26ab3753adb9",
+                      "form_type": "HUBSPOT",
+                      "message": "Thanks for submitting the form.",
+                      "redirect_url": "https://pages.cortex-intelligence.com/obrigado-go-to-market-intelligence",
+                      "response_type": "redirect"
+                    },
+                    "overrideable": true,
+                    "path": "@marketplace/MakeWebBetter/Academia/modules/form",
+                    "schema_version": 2,
+                    "single_field_inline_button": {
+                      "form_id": "",
+                      "form_type": "HUBSPOT",
+                      "message": "Thanks for submitting the form.",
+                      "response_type": "inline"
+                    },
+                    "style": {
+                      "button_full_width": true,
+                      "form_alignment": {
+                        "form_horizontal_alignment_choice": {
+                          "form_horizontal_alignment": "center"
+                        }
+                      },
+                      "form_background_color": {
+                        "color": {
+                          "color": "#FCF9F5",
+                          "opacity": 100
+                        },
+                        "enable": false
+                      },
+                      "form_corners": {
+                        "overwrite": false,
+                        "radius": 8
+                      },
+                      "form_max_width": {
+                        "enable": true,
+                        "form_max_width": 600
+                      },
+                      "form_spacing": {
+                        "desktop": {
+                          "overwrite": false,
+                          "spacing": {
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 30
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 10
+                              }
+                            }
+                          }
+                        },
+                        "mobile": {
+                          "overwrite": false,
+                          "spacing_mobile_": {
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 30
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 30
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "form_title": {
+                        "alignment": {
+                          "form_horizontal_alignment_choice": {
+                            "form_horizontal_alignment": "left"
+                          }
+                        },
+                        "border": {
+                          "border_field": {
+                            "bottom": {
+                              "color": "#f1f1f1",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            }
+                          },
+                          "enable": true
+                        },
+                        "color": {
+                          "color_field": {
+                            "color": "#ffffff",
+                            "opacity": 100
+                          },
+                          "overwrite": false
+                        }
+                      },
+                      "gdpr_text": {
+                        "overwrite_style": false,
+                        "text_color": {
+                          "color": "#666666",
+                          "opacity": 100
+                        }
+                      },
+                      "input_fields": {
+                        "background_color": {
+                          "color": {
+                            "color": "#FCF9F5",
+                            "opacity": 100
+                          },
+                          "overwrite": true
+                        },
+                        "border": {
+                          "enable": false
+                        }
+                      },
+                      "side_btn_form_alignment": {
+                        "desktop": {
+                          "form_horizontal_alignment": "center"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 7,
+            "x": 5
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17095892446892",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Divisor",
+                  "name": "widget_1709589244398",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 8247500,
+                    "schema_version": 2,
+                    "styles": {
+                      "alignment": {
+                        "alignment": {
+                          "horizontal_align": "CENTER"
+                        }
+                      },
+                      "line": {
+                        "color": {
+                          "color": "#f6f7fc",
+                          "opacity": 100
+                        },
+                        "style": "solid",
+                        "thickness": 3
+                      },
+                      "size": {
+                        "width": 100
+                      },
+                      "spacing": {
+                        "spacing": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": "10"
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": "10"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-column-17",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Spacer",
+                  "name": "widget_1709589184223",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 158736876608,
+                    "schema_version": 2,
+                    "style": {
+                      "background_color": {
+                        "color": "#ffffff",
+                        "opacity": 100
+                      },
+                      "height_desktop_": 0,
+                      "height_mobile_": 0,
+                      "height_tablet_": 0
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "footer": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Footer",
+      "name": "footer",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 80
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "footer-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "left": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "left": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Logo",
+                  "name": "footer-module-2",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "logo": {
+                      "logo": {
+                        "alt": "academia-logo",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 203,
+                        "size_type": "auto",
+                        "src": "//8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/raw_assets/public/@marketplace/MakeWebBetter/Academia/images/icons/academia-logo-white.svg",
+                        "width": 203
+                      }
+                    },
+                    "path": "@marketplace/MakeWebBetter/modules/logo",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Address",
+                  "name": "footer-module-3",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div>\n<p>Academia is one of the best educational theme with which you can create astounding websites. It is easy to use, highly customizable, and built with the modern approach.</p>\n</div>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Social-links",
+                  "name": "footer-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "flexbox_positioning": "TOP_LEFT",
+                    "path": "@marketplace/MakeWebBetter/modules/social-follow",
+                    "schema_version": 2,
+                    "social_links": [
+                      {
+                        "social_account": "facebook"
+                      },
+                      {
+                        "social_account": "instagram"
+                      },
+                      {
+                        "social_account": "linkedin"
+                      },
+                      {
+                        "social_account": "youtube"
+                      },
+                      {
+                        "social_account": "twitter"
+                      }
+                    ]
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 4,
+            "x": 0
+          },
+          "4": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "footer-column-5",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "footer-column-6",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Footer Nav",
+                        "name": "footer-module-7",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "path": "@marketplace/MakeWebBetter/modules/footer-nav",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "footer-column-8",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Footer Nav",
+                        "name": "footer-module-9",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "path": "@marketplace/MakeWebBetter/modules/footer-nav",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 5,
+            "x": 4
+          },
+          "9": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "footer-column-10",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Menu-Title",
+                  "name": "footer-module-11",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div class=\"ac-footer__menu-heading ac-footer__menu-icon-heading\">\n<h6>Get In Touch</h6>\n</div>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "footer-module-12",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "icon_box_repeater": [
+                      {
+                        "content": "<p>(209) 555-0104</p>",
+                        "icon": {
+                          "name": "Cube",
+                          "type": "SOLID",
+                          "unicode": "f1b2"
+                        },
+                        "image": {
+                          "alt": "contact",
+                          "height": 20,
+                          "loading": "lazy",
+                          "max_height": 20,
+                          "max_width": 20,
+                          "size_type": "auto",
+                          "src": "//8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/raw_assets/public/@marketplace/MakeWebBetter/Academia/images/icons/phone-blue.svg",
+                          "width": 20
+                        }
+                      },
+                      {
+                        "content": "<p>deanna.curtis@example.com</p>",
+                        "icon": {
+                          "name": "Cube",
+                          "type": "SOLID",
+                          "unicode": "f1b2"
+                        },
+                        "image": {
+                          "alt": "Envelope",
+                          "height": 24,
+                          "loading": "lazy",
+                          "max_height": 24,
+                          "max_width": 24,
+                          "size_type": "auto",
+                          "src": "//8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/raw_assets/public/@marketplace/MakeWebBetter/Academia/images/icons/envelope-blue.svg",
+                          "width": 24
+                        }
+                      },
+                      {
+                        "content": "<p>4140 Parker Rd. Allentown, New Mexico 31134</p>",
+                        "icon": {
+                          "name": "Cube",
+                          "type": "SOLID",
+                          "unicode": "f1b2"
+                        },
+                        "image": {
+                          "alt": "map",
+                          "height": 25,
+                          "loading": "lazy",
+                          "max_height": 25,
+                          "max_width": 25,
+                          "size_type": "auto",
+                          "src": "//8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/raw_assets/public/@marketplace/MakeWebBetter/Academia/images/icons/location-blue.svg",
+                          "width": 25
+                        }
+                      }
+                    ],
+                    "icon_image_selection": "image",
+                    "path": "@marketplace/MakeWebBetter/modules/icon-box",
+                    "schema_version": 2,
+                    "style": {
+                      "icon_box_spacing": {
+                        "spacing_desktop_": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 20
+                            },
+                            "top": {}
+                          },
+                          "padding": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "left": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "right": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 0
+                            }
+                          }
+                        },
+                        "spacing_mobile_": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 20
+                            },
+                            "top": {}
+                          },
+                          "padding": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "left": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "right": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 0
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 3,
+            "x": 9
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "footer-column-13",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "footer-copyright",
+                  "name": "footer-module-14",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "path": "@marketplace/MakeWebBetter/modules/footer-copyright",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "name": "[GROWTH] [LP] [Levantada] Campanha GTM [Inbound] [Mercado]",
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2024-02-27T18:34:27Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "go-to-market-intelligence",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "Academy-copy/templates/homepage-one.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T22:08:09.046Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/go-to-market-intelligence",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

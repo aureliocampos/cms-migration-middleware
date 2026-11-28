@@ -1,0 +1,1789 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2024-07-31T21:26:53.692Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "id": "228742038186",
+  "layoutSections": {
+    "dnd-bottom-footer": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Bottom dnd footer",
+      "name": "dnd-bottom-footer",
+      "params": {},
+      "rowMetaData": [],
+      "rows": [],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "dnd-top-footer": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Top dnd footer",
+      "name": "dnd-top-footer",
+      "params": {},
+      "rowMetaData": [],
+      "rows": [],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": true
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 40
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 10
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 10
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "dnd-column",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {}
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "dnd-module",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-module-2",
+                  "params": {
+                    "banner_content": {
+                      "content": "<h1>We are Hiring</h1><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Leo nec felis at pellentesque. Sed amet dolor penatibus sed at posuere justo, lacinia neque.</p>",
+                      "primary_cta": {
+                        "link": {
+                          "href": "https://www.hubspot.com/",
+                          "type": "EXTERNAL"
+                        },
+                        "style": "filled_dark",
+                        "text": "Discover More",
+                        "type": "btn"
+                      },
+                      "secondary_cta": {
+                        "link": {
+                          "href": "https://www.hubspot.com/",
+                          "type": "EXTERNAL"
+                        },
+                        "style": "outline_dark",
+                        "text": "Get Started",
+                        "type": "btn"
+                      },
+                      "subtitle": "Join us"
+                    },
+                    "banner_img": {
+                      "image": {
+                        "alt": "Girl with books",
+                        "height": 498,
+                        "loading": "lazy",
+                        "max_height": 498,
+                        "max_width": 404,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent10.net/hubfs/19956213/academia/banner-one.png",
+                        "width": 404
+                      }
+                    },
+                    "banner_layouts_choice": {
+                      "banner_layouts": "background_color"
+                    },
+                    "banner_slider": [
+                      {
+                        "content": "<h1>Better education for Better World</h1>\n<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Amet adipiscing nam suspendisse et lobortis. Adipiscing auctor lobortis in lorem cursus cursus eget duis massa. Diam sem volutpat turpis condimentum.</p>",
+                        "content_alignment": {
+                          "desktop": {
+                            "alignment_choice": "center"
+                          }
+                        },
+                        "image": {
+                          "alt": "Banner-two",
+                          "height": 622,
+                          "loading": "lazy",
+                          "max_height": 622,
+                          "max_width": 1366,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/Banner-two.jpg",
+                          "width": 1366
+                        },
+                        "primary_cta": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "style": "filled_dark",
+                          "text": "Discover More",
+                          "type": "btn"
+                        },
+                        "secondary_cta": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "style": "outline_dark",
+                          "text": "Get Started",
+                          "type": "none"
+                        },
+                        "subtitle": "Ready to Learn"
+                      },
+                      {
+                        "content": "<h1>Better education for Better World</h1>\n<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Amet adipiscing nam suspendisse et lobortis. Adipiscing auctor lobortis in lorem cursus cursus eget duis massa. Diam sem volutpat turpis condimentum.</p>",
+                        "content_alignment": {
+                          "desktop": {
+                            "alignment_choice": "center"
+                          }
+                        },
+                        "image": {
+                          "alt": "Banner-two",
+                          "height": 622,
+                          "loading": "lazy",
+                          "max_height": 622,
+                          "max_width": 1366,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/Banner-two.jpg",
+                          "width": 1366
+                        },
+                        "primary_cta": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "style": "filled_dark",
+                          "text": "Discover More",
+                          "type": "btn"
+                        },
+                        "secondary_cta": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "style": "outline_dark",
+                          "text": "Get Started",
+                          "type": "none"
+                        },
+                        "subtitle": "Ready to Learn"
+                      },
+                      {
+                        "content": "<h1>Better education for Better World</h1>\n<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Amet adipiscing nam suspendisse et lobortis. Adipiscing auctor lobortis in lorem cursus cursus eget duis massa. Diam sem volutpat turpis condimentum.</p>",
+                        "content_alignment": {
+                          "desktop": {
+                            "alignment_choice": "center"
+                          }
+                        },
+                        "image": {
+                          "alt": "Banner-two",
+                          "height": 622,
+                          "loading": "lazy",
+                          "max_height": 622,
+                          "max_width": 1366,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/Banner-two.jpg",
+                          "width": 1366
+                        },
+                        "primary_cta": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "style": "filled_dark",
+                          "text": "Discover More",
+                          "type": "btn"
+                        },
+                        "secondary_cta": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "style": "outline_dark",
+                          "text": "Get Started",
+                          "type": "none"
+                        },
+                        "subtitle": "Ready to Learn"
+                      },
+                      {
+                        "content": "<h1>Better education for Better World</h1>\n<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Amet adipiscing nam suspendisse et lobortis. Adipiscing auctor lobortis in lorem cursus cursus eget duis massa. Diam sem volutpat turpis condimentum.</p>",
+                        "content_alignment": {
+                          "desktop": {
+                            "alignment_choice": "center"
+                          }
+                        },
+                        "image": {
+                          "alt": "Banner-two",
+                          "height": 622,
+                          "loading": "lazy",
+                          "max_height": 622,
+                          "max_width": 1366,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/Banner-two.jpg",
+                          "width": 1366
+                        },
+                        "primary_cta": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "style": "filled_dark",
+                          "text": "Discover More",
+                          "type": "btn"
+                        },
+                        "secondary_cta": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "style": "outline_dark",
+                          "text": "Get Started",
+                          "type": "none"
+                        },
+                        "subtitle": "Ready to Learn"
+                      }
+                    ],
+                    "breadcrumb": {
+                      "breadcrumb": {
+                        "current": {
+                          "current_page": "About Us"
+                        },
+                        "parent": [
+                          {
+                            "parent_name": "Home",
+                            "parent_page_link": {
+                              "href": "https://www.hubspot.com/",
+                              "type": "EXTERNAL"
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    "button_breadcrumb_choice": {
+                      "select_actions": "button"
+                    },
+                    "css_class": "dnd-module",
+                    "enable_reverse_order": false,
+                    "module_id_group": {
+                      "enable_module_id": false,
+                      "enter_module_id": "ac-banner"
+                    },
+                    "parent_widget_container": "dnd_area",
+                    "path": "../modules/banner-layouts",
+                    "schema_version": 2,
+                    "slider_settings": {
+                      "next_icon": {
+                        "name": "angle-right",
+                        "type": "SOLID",
+                        "unicode": "f105"
+                      },
+                      "next_navigation_img": {
+                        "alt": "next",
+                        "height": 18,
+                        "loading": "lazy",
+                        "max_height": 18,
+                        "max_width": 10,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent10.net/hubfs/19956213/next.svg",
+                        "width": 10
+                      },
+                      "previous_icon": {
+                        "name": "angle-left",
+                        "type": "SOLID",
+                        "unicode": "f104"
+                      },
+                      "previous_navigation_img": {
+                        "alt": "previous",
+                        "height": 18,
+                        "loading": "lazy",
+                        "max_height": 18,
+                        "max_width": 10,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent10.net/hubfs/19956213/previous.svg",
+                        "width": 10
+                      },
+                      "select_image_icon": "img"
+                    },
+                    "style": {
+                      "background_color": {
+                        "background_color": {
+                          "color": "#FFFFFF",
+                          "opacity": 100
+                        }
+                      },
+                      "background_image": {
+                        "image": {
+                          "alt": "Library",
+                          "height": 482,
+                          "loading": "lazy",
+                          "max_height": 482,
+                          "max_width": 1366,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/academia/banner-three.png",
+                          "width": 1366
+                        }
+                      },
+                      "banner_content_alignment": {
+                        "banner_content_alignment_desktop_": {
+                          "alignment_choice": "center"
+                        },
+                        "banner_content_alignment_mobile_": {
+                          "alignment_choice": "center"
+                        }
+                      },
+                      "breadcrumb": {
+                        "breadcrumb_text": {
+                          "color": {
+                            "color": "#FFFFFF",
+                            "opacity": 100
+                          }
+                        },
+                        "overwrite_color": false
+                      },
+                      "content_color": {
+                        "content_color_on_mobile": {
+                          "description_color": {
+                            "color": "#666666",
+                            "opacity": 100
+                          },
+                          "sub_title_color": {
+                            "color": "#FF9F0D",
+                            "opacity": 100
+                          },
+                          "title_color": {
+                            "color": "#0e1133",
+                            "opacity": 100
+                          }
+                        },
+                        "heading": {
+                          "enable_heading_color": false,
+                          "heading_color": {
+                            "color": "#ffffff",
+                            "opacity": 100
+                          }
+                        },
+                        "subtitle": {
+                          "font_field": {
+                            "color": "#ff9f0d",
+                            "fallback": "cursive",
+                            "font": "Caveat",
+                            "font_set": "GOOGLE",
+                            "size": 32,
+                            "styles": {},
+                            "variant": "700"
+                          },
+                          "line_height": 40,
+                          "overwrite_style": false
+                        },
+                        "text": {
+                          "content_color": {
+                            "color": "#FFFFFF",
+                            "opacity": 100
+                          },
+                          "enable_content_color": false
+                        }
+                      },
+                      "max_width": {
+                        "enable": false,
+                        "value": 600
+                      },
+                      "overlay": {
+                        "enable_banner_overlay": false,
+                        "overlay_color": {
+                          "color": "#000000",
+                          "opacity": 40
+                        }
+                      },
+                      "slider": {
+                        "icon_color": {
+                          "color": "#00FF03",
+                          "opacity": 100
+                        }
+                      },
+                      "spacing": {
+                        "desktop": {
+                          "spacing": {
+                            "margin": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 0
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 0
+                              }
+                            },
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 100
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 0
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 0
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 100
+                              }
+                            }
+                          }
+                        },
+                        "mobile": {
+                          "spacing_mobile_": {
+                            "margin": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 0
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 0
+                              }
+                            },
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 50
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 0
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 0
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 50
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "video_url": "https://f.hubspotusercontent10.net/hubfs/19956213/academia/video.mp4"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "styles": {},
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "styles": {
+              "breakpointStyles": {
+                "default": {
+                  "padding": {
+                    "bottom": {
+                      "units": "px",
+                      "value": 0
+                    },
+                    "left": {
+                      "units": "px",
+                      "value": 0
+                    },
+                    "right": {
+                      "units": "px",
+                      "value": 0
+                    },
+                    "top": {
+                      "units": "px",
+                      "value": 0
+                    }
+                  }
+                },
+                "mobile": {
+                  "padding": {
+                    "bottom": {
+                      "units": "px",
+                      "value": 0
+                    },
+                    "left": {
+                      "units": "px",
+                      "value": 0
+                    },
+                    "right": {
+                      "units": "px",
+                      "value": 0
+                    },
+                    "top": {
+                      "units": "px",
+                      "value": 0
+                    }
+                  }
+                }
+              }
+            },
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "dnd-module",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-module-3",
+            "params": {
+              "box_shadow": {
+                "shades": [
+                  {
+                    "blur": 20,
+                    "color": {
+                      "color": "#08002A",
+                      "opacity": 8
+                    },
+                    "horizontal_value": 0,
+                    "inset": false,
+                    "spread": 0,
+                    "vertical_value": 10
+                  }
+                ]
+              },
+              "column_count_choice": {
+                "column_count": "three_column"
+              },
+              "css_class": "dnd-module",
+              "enable_box_shadow": true,
+              "enable_button": true,
+              "enable_description": true,
+              "enable_tabs": true,
+              "listing_content": [
+                {
+                  "button": {
+                    "link": {
+                      "href": "https://www.hubspot.com/",
+                      "type": "EXTERNAL"
+                    },
+                    "text": "Apply Now"
+                  },
+                  "date": {
+                    "date": 1637902800000,
+                    "enable_date": false
+                  },
+                  "date_field": {
+                    "date_field_1": 1644987600000,
+                    "icon": {
+                      "name": "Calendar",
+                      "type": "REGULAR",
+                      "unicode": "f133"
+                    }
+                  },
+                  "description": "<p>Come together live everyday to chat, interact and make Entertainment Together. Come together live everyday to chat, interact and make Entertainment Together.</p>",
+                  "duration": {
+                    "icon": {
+                      "name": "Clock",
+                      "type": "REGULAR",
+                      "unicode": "f017"
+                    },
+                    "text": "12hours"
+                  },
+                  "grid_item_class": "*,hire",
+                  "subtitle": {
+                    "enable_subtitle": true,
+                    "subtitle": "4 months ago"
+                  },
+                  "tag": {
+                    "enable_tag": true,
+                    "tag": "development"
+                  },
+                  "title": "Learn AngularJS with Live projects in 4 weeks...",
+                  "user_name": {
+                    "icon": {
+                      "name": "User Tie",
+                      "type": "SOLID",
+                      "unicode": "f508"
+                    },
+                    "text": "Devon Lane"
+                  }
+                },
+                {
+                  "button": {
+                    "link": {
+                      "href": "https://www.hubspot.com/",
+                      "type": "EXTERNAL"
+                    },
+                    "text": "Apply Now"
+                  },
+                  "date": {
+                    "date": 1637902800000,
+                    "enable_date": false
+                  },
+                  "date_field": {
+                    "date_field_1": 1644987600000,
+                    "icon": {
+                      "name": "Calendar",
+                      "type": "REGULAR",
+                      "unicode": "f133"
+                    }
+                  },
+                  "description": "<p>Come together live everyday to chat, interact and make Entertainment Together. Come together live everyday to chat, interact and make Entertainment Together.</p>",
+                  "duration": {
+                    "icon": {
+                      "name": "Clock",
+                      "type": "REGULAR",
+                      "unicode": "f017"
+                    },
+                    "text": "12hours"
+                  },
+                  "grid_item_class": "*,job",
+                  "subtitle": {
+                    "enable_subtitle": true,
+                    "subtitle": "4 months ago"
+                  },
+                  "tag": {
+                    "enable_tag": true,
+                    "tag": "development"
+                  },
+                  "title": "Learn AngularJS with Live projects in 4 weeks...",
+                  "user_name": {
+                    "icon": {
+                      "name": "User Tie",
+                      "type": "SOLID",
+                      "unicode": "f508"
+                    },
+                    "text": "Devon Lane"
+                  }
+                },
+                {
+                  "button": {
+                    "link": {
+                      "href": "https://www.hubspot.com/",
+                      "type": "EXTERNAL"
+                    },
+                    "text": "Apply Now"
+                  },
+                  "date": {
+                    "date": 1637902800000,
+                    "enable_date": false
+                  },
+                  "date_field": {
+                    "date_field_1": 1644987600000,
+                    "icon": {
+                      "name": "Calendar",
+                      "type": "REGULAR",
+                      "unicode": "f133"
+                    }
+                  },
+                  "description": "<p>Come together live everyday to chat, interact and make Entertainment Together. Come together live everyday to chat, interact and make Entertainment Together.</p>",
+                  "duration": {
+                    "icon": {
+                      "name": "Clock",
+                      "type": "REGULAR",
+                      "unicode": "f017"
+                    },
+                    "text": "12hours"
+                  },
+                  "grid_item_class": "*,state",
+                  "subtitle": {
+                    "enable_subtitle": true,
+                    "subtitle": "4 months ago"
+                  },
+                  "tag": {
+                    "enable_tag": true,
+                    "tag": "development"
+                  },
+                  "title": "Learn AngularJS with Live projects in 4 weeks...",
+                  "user_name": {
+                    "icon": {
+                      "name": "User Tie",
+                      "type": "SOLID",
+                      "unicode": "f508"
+                    },
+                    "text": "Devon Lane"
+                  }
+                },
+                {
+                  "button": {
+                    "link": {
+                      "href": "https://www.hubspot.com/",
+                      "type": "EXTERNAL"
+                    },
+                    "text": "Apply Now"
+                  },
+                  "date": {
+                    "date": 1637902800000,
+                    "enable_date": false
+                  },
+                  "date_field": {
+                    "date_field_1": 1644987600000,
+                    "icon": {
+                      "name": "Calendar",
+                      "type": "REGULAR",
+                      "unicode": "f133"
+                    }
+                  },
+                  "description": "<p>Come together live everyday to chat, interact and make Entertainment Together. Come together live everyday to chat, interact and make Entertainment Together.</p>",
+                  "duration": {
+                    "icon": {
+                      "name": "Clock",
+                      "type": "REGULAR",
+                      "unicode": "f017"
+                    },
+                    "text": "12hours"
+                  },
+                  "grid_item_class": "*,city",
+                  "subtitle": {
+                    "enable_subtitle": true,
+                    "subtitle": "4 months ago"
+                  },
+                  "tag": {
+                    "enable_tag": true,
+                    "tag": "development"
+                  },
+                  "title": "Learn AngularJS with Live projects in 4 weeks...",
+                  "user_name": {
+                    "icon": {
+                      "name": "User Tie",
+                      "type": "SOLID",
+                      "unicode": "f508"
+                    },
+                    "text": "Devon Lane"
+                  }
+                },
+                {
+                  "button": {
+                    "link": {
+                      "href": "https://www.hubspot.com/",
+                      "type": "EXTERNAL"
+                    },
+                    "text": "Apply Now"
+                  },
+                  "date": {
+                    "date": 1637902800000,
+                    "enable_date": false
+                  },
+                  "date_field": {
+                    "date_field_1": 1644987600000,
+                    "icon": {
+                      "name": "Calendar",
+                      "type": "REGULAR",
+                      "unicode": "f133"
+                    }
+                  },
+                  "description": "<p>Come together live everyday to chat, interact and make Entertainment Together. Come together live everyday to chat, interact and make Entertainment Together.</p>",
+                  "duration": {
+                    "icon": {
+                      "name": "Clock",
+                      "type": "REGULAR",
+                      "unicode": "f017"
+                    },
+                    "text": "12hours"
+                  },
+                  "grid_item_class": "*,job",
+                  "subtitle": {
+                    "enable_subtitle": true,
+                    "subtitle": "4 months ago"
+                  },
+                  "tag": {
+                    "enable_tag": true,
+                    "tag": "development"
+                  },
+                  "title": "Learn AngularJS with Live projects in 4 weeks...",
+                  "user_name": {
+                    "icon": {
+                      "name": "User Tie",
+                      "type": "SOLID",
+                      "unicode": "f508"
+                    },
+                    "text": "Devon Lane"
+                  }
+                },
+                {
+                  "button": {
+                    "link": {
+                      "href": "https://www.hubspot.com/",
+                      "type": "EXTERNAL"
+                    },
+                    "text": "Apply Now"
+                  },
+                  "date": {
+                    "date": 1637902800000,
+                    "enable_date": false
+                  },
+                  "date_field": {
+                    "date_field_1": 1644987600000,
+                    "icon": {
+                      "name": "Calendar",
+                      "type": "REGULAR",
+                      "unicode": "f133"
+                    }
+                  },
+                  "description": "<p>Come together live everyday to chat, interact and make Entertainment Together. Come together live everyday to chat, interact and make Entertainment Together.</p>",
+                  "duration": {
+                    "icon": {
+                      "name": "Clock",
+                      "type": "REGULAR",
+                      "unicode": "f017"
+                    },
+                    "text": "12hours"
+                  },
+                  "grid_item_class": "*,city",
+                  "subtitle": {
+                    "enable_subtitle": true,
+                    "subtitle": "4 months ago"
+                  },
+                  "tag": {
+                    "enable_tag": true,
+                    "tag": "development"
+                  },
+                  "title": "Learn AngularJS with Live projects in 4 weeks...",
+                  "user_name": {
+                    "icon": {
+                      "name": "User Tie",
+                      "type": "SOLID",
+                      "unicode": "f508"
+                    },
+                    "text": "Devon Lane"
+                  }
+                }
+              ],
+              "listing_layout_choice": {
+                "listing_layouts": "filter_layout"
+              },
+              "module_id_group": {
+                "enable_module_id": false,
+                "enter_module_id": "ac-listing-layout"
+              },
+              "parent_widget_container": "dnd_area",
+              "path": "../modules/listing-layouts",
+              "schema_version": 2,
+              "style": {
+                "background": {
+                  "background_color": {
+                    "color": "#FFFFFF",
+                    "opacity": 100
+                  }
+                },
+                "border_radius": {
+                  "card": {
+                    "border_radius": 16,
+                    "override_border_radius": false
+                  },
+                  "image": {
+                    "override_border_radius": false
+                  }
+                },
+                "card_border": {
+                  "color": {
+                    "color": "#ffffff",
+                    "opacity": 100
+                  },
+                  "overwrite": false
+                },
+                "card_button": {
+                  "overwrite": false,
+                  "text_and_border": {
+                    "color": "#ffffff",
+                    "opacity": 100
+                  }
+                },
+                "card_inner_sapcing": {
+                  "spacing_field": {
+                    "margin": {
+                      "bottom": {
+                        "units": "px",
+                        "value": 0
+                      },
+                      "top": {
+                        "units": "px",
+                        "value": 0
+                      }
+                    },
+                    "padding": {
+                      "bottom": {
+                        "units": "px",
+                        "value": 40
+                      },
+                      "left": {
+                        "units": "px",
+                        "value": 40
+                      },
+                      "right": {
+                        "units": "px",
+                        "value": 40
+                      },
+                      "top": {
+                        "units": "px",
+                        "value": 40
+                      }
+                    }
+                  },
+                  "spacing_mobile": {
+                    "margin": {
+                      "bottom": {
+                        "units": "px",
+                        "value": 0
+                      },
+                      "top": {
+                        "units": "px",
+                        "value": 0
+                      }
+                    },
+                    "padding": {
+                      "bottom": {
+                        "units": "px",
+                        "value": 40
+                      },
+                      "left": {
+                        "units": "px",
+                        "value": 20
+                      },
+                      "right": {
+                        "units": "px",
+                        "value": 20
+                      },
+                      "top": {
+                        "units": "px",
+                        "value": 40
+                      }
+                    }
+                  }
+                },
+                "content_alignment": {
+                  "desktop": {
+                    "alignment_choice_desktop_": "left"
+                  }
+                },
+                "icon_setting": {
+                  "icon_color": {
+                    "color": "#6E41E2",
+                    "opacity": 100
+                  },
+                  "override_icon_color": false
+                },
+                "subtitle": {
+                  "color_field": {
+                    "color": "#6D6E75",
+                    "opacity": 100
+                  },
+                  "overwrite_color": false
+                },
+                "tag": {
+                  "background": {
+                    "color": {
+                      "color": "#FF9F0D",
+                      "opacity": 100
+                    }
+                  },
+                  "text": {
+                    "color": {
+                      "color": "#ffffff",
+                      "opacity": 100
+                    }
+                  }
+                },
+                "text_color": {
+                  "color": {
+                    "color": "#ffffff",
+                    "opacity": 100
+                  },
+                  "override_text_color": false
+                },
+                "title": {
+                  "color": {
+                    "color": "#ffffff",
+                    "opacity": 100
+                  },
+                  "override_title_color": false
+                }
+              },
+              "tab_links_repeater": [
+                {
+                  "set_initial_filter": true,
+                  "tab_id": "*",
+                  "tab_links": "All"
+                },
+                {
+                  "set_initial_filter": false,
+                  "tab_id": "state",
+                  "tab_links": "State"
+                },
+                {
+                  "set_initial_filter": false,
+                  "tab_id": "city",
+                  "tab_links": "City"
+                },
+                {
+                  "set_initial_filter": false,
+                  "tab_id": "job",
+                  "tab_links": "Job Category"
+                },
+                {
+                  "set_initial_filter": false,
+                  "tab_id": "hire",
+                  "tab_links": "Hire Type"
+                }
+              ]
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "styles": {},
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "footer": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Footer",
+      "name": "footer",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 80
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "footer-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "left": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {}
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "left": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Logo",
+                  "name": "footer-module-2",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "logo": {
+                      "logo": {
+                        "alt": "academia-logo",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 203,
+                        "size_type": "auto",
+                        "src": "//52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/raw_assets/public/@marketplace/MakeWebBetter/Academia/images/icons/academia-logo-white.svg",
+                        "width": 203
+                      }
+                    },
+                    "parent_widget_container": "footer",
+                    "path": "../../modules/logo",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "styles": {},
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Address",
+                  "name": "footer-module-3",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div>\n<p>Academia is one of the best educational theme with which you can create astounding websites. It is easy to use, highly customizable, and built with the modern approach.</p>\n</div>",
+                    "parent_widget_container": "footer",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "styles": {},
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Social-links",
+                  "name": "footer-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "flexbox_positioning": "TOP_LEFT",
+                    "parent_widget_container": "footer",
+                    "path": "../../modules/social-follow",
+                    "schema_version": 2,
+                    "social_links": [
+                      {
+                        "social_account": "facebook"
+                      },
+                      {
+                        "social_account": "instagram"
+                      },
+                      {
+                        "social_account": "linkedin"
+                      },
+                      {
+                        "social_account": "youtube"
+                      },
+                      {
+                        "social_account": "twitter"
+                      }
+                    ]
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "styles": {
+                    "flexboxPositioning": "TOP_LEFT"
+                  },
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "styles": {
+              "breakpointStyles": {
+                "default": {
+                  "padding": {
+                    "bottom": {
+                      "units": "px",
+                      "value": 0
+                    },
+                    "left": {
+                      "units": "px",
+                      "value": 0
+                    },
+                    "right": {
+                      "units": "px",
+                      "value": 0
+                    },
+                    "top": {
+                      "units": "px",
+                      "value": 0
+                    }
+                  }
+                }
+              },
+              "verticalAlignment": "TOP"
+            },
+            "type": "cell",
+            "w": 4,
+            "x": 0
+          },
+          "4": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "footer-column-5",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {}
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "footer-column-6",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row",
+                      "styles": {}
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Footer Nav",
+                        "name": "footer-module-7",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "parent_widget_container": "footer",
+                          "path": "../../modules/footer-nav",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "styles": {},
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "styles": {},
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "footer-column-8",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row",
+                      "styles": {}
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Footer Nav",
+                        "name": "footer-module-9",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "parent_widget_container": "footer",
+                          "path": "../../modules/footer-nav",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "styles": {},
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "styles": {},
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "styles": {
+              "verticalAlignment": "TOP"
+            },
+            "type": "cell",
+            "w": 5,
+            "x": 4
+          },
+          "9": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "footer-column-10",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {}
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {}
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Menu-Title",
+                  "name": "footer-module-11",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div class=\"ac-footer__menu-heading ac-footer__menu-icon-heading\">\n<h6>Get In Touch</h6>\n</div>",
+                    "parent_widget_container": "footer",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "styles": {},
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "footer-module-12",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "icon_box_repeater": [
+                      {
+                        "content": "<p>(209) 555-0104</p>",
+                        "icon": {
+                          "name": "Cube",
+                          "type": "SOLID",
+                          "unicode": "f1b2"
+                        },
+                        "image": {
+                          "alt": "contact",
+                          "height": 20,
+                          "loading": "lazy",
+                          "max_height": 20,
+                          "max_width": 20,
+                          "size_type": "auto",
+                          "src": "//52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/raw_assets/public/@marketplace/MakeWebBetter/Academia/images/icons/phone-blue.svg",
+                          "width": 20
+                        }
+                      },
+                      {
+                        "content": "<p>deanna.curtis@example.com</p>",
+                        "icon": {
+                          "name": "Cube",
+                          "type": "SOLID",
+                          "unicode": "f1b2"
+                        },
+                        "image": {
+                          "alt": "Envelope",
+                          "height": 24,
+                          "loading": "lazy",
+                          "max_height": 24,
+                          "max_width": 24,
+                          "size_type": "auto",
+                          "src": "//52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/raw_assets/public/@marketplace/MakeWebBetter/Academia/images/icons/envelope-blue.svg",
+                          "width": 24
+                        }
+                      },
+                      {
+                        "content": "<p>4140 Parker Rd. Allentown, New Mexico 31134</p>",
+                        "icon": {
+                          "name": "Cube",
+                          "type": "SOLID",
+                          "unicode": "f1b2"
+                        },
+                        "image": {
+                          "alt": "map",
+                          "height": 25,
+                          "loading": "lazy",
+                          "max_height": 25,
+                          "max_width": 25,
+                          "size_type": "auto",
+                          "src": "//52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/raw_assets/public/@marketplace/MakeWebBetter/Academia/images/icons/location-blue.svg",
+                          "width": 25
+                        }
+                      }
+                    ],
+                    "icon_image_selection": "image",
+                    "parent_widget_container": "footer",
+                    "path": "../../modules/icon-box",
+                    "schema_version": 2,
+                    "style": {
+                      "icon_box_spacing": {
+                        "spacing_desktop_": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 20
+                            },
+                            "top": {}
+                          },
+                          "padding": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "left": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "right": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 0
+                            }
+                          }
+                        },
+                        "spacing_mobile_": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 20
+                            },
+                            "top": {}
+                          },
+                          "padding": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "left": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "right": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 0
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "styles": {},
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "styles": {
+              "verticalAlignment": "TOP"
+            },
+            "type": "cell",
+            "w": 3,
+            "x": 9
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "footer-column-13",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {}
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "footer-copyright",
+                  "name": "footer-module-14",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "parent_widget_container": "footer",
+                    "path": "../../modules/footer-copyright",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "styles": {},
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "styles": {},
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "name": "testes",
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "1970-01-01T00:00:00Z",
+  "published": false,
+  "slug": "-temporary-slug-1e771dad-66ad-4b14-bac0-60488fd629a4",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "@marketplace/MakeWebBetter/Academia/templates/career-listing.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:25:37.462Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/-temporary-slug-1e771dad-66ad-4b14-bac0-60488fd629a4",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

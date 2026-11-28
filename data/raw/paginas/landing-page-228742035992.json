@@ -1,0 +1,1251 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-05-27T02:45:34.549Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "[eBook] Guia completo da análise de dados - eletroeletrônicos",
+  "id": "228742035992",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://pages.cortex-intelligence.com/hubfs/SI-eBook-guia-completo-de-analise-de-dados-header-lp-1.png"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1030
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1030
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 255,
+              "g": 240,
+              "r": 220
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1030
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 149,
+              "g": 53,
+              "r": 0
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 50
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 227,
+              "g": 116,
+              "r": 53
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1000
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "margin": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 30
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 10
+                        }
+                      },
+                      "padding": {
+                        "left": {
+                          "units": "px",
+                          "value": 25
+                        }
+                      }
+                    },
+                    "mobile": {
+                      "padding": {
+                        "left": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-2",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "path": "/",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 4,
+                  "x": 0
+                },
+                "4": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-3",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "horizontal_alignment": "LEFT",
+                    "img": {
+                      "alt": "placeholder_29x23, Imagem ilustrativa para marca.",
+                      "max_height": 21,
+                      "max_width": 120,
+                      "size_type": "auto_custom_max",
+                      "src": "https://pages.cortex-intelligence.com/hubfs/Cortex/Logos%20Cortex/logo%20negativo.png"
+                    },
+                    "margin": {
+                      "left": 6
+                    },
+                    "path": "@hubspot/linked_image",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 8,
+                  "x": 4
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-4",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-5",
+                        "params": {
+                          "css": {},
+                          "css_class": "dnd-module",
+                          "horizontal_alignment": "CENTER",
+                          "img": {
+                            "alt": "EBOOK_LP_TEMPLATE",
+                            "height": 1339,
+                            "max_height": 1339,
+                            "max_width": 1069,
+                            "size_type": "auto",
+                            "src": "https://pages.cortex-intelligence.com/hubfs/EBOOK_LP_TEMPLATE.png",
+                            "width": 1069
+                          },
+                          "path": "@hubspot/linked_image",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 4,
+                  "x": 0
+                },
+                "4": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-6",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row",
+                      "styles": {
+                        "breakpointStyles": {
+                          "default": {
+                            "margin": {
+                              "top": {
+                                "units": "px",
+                                "value": 20
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-7",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h1><span style=\"color: #ffebf5;\">Guia de análise de dados para o setor Eletroeletrônicos</span></h1>\n<h3><span style=\"color: #ffebf5;\">Aquisição de leads, identificação de oportunidades e inteligência competitiva em um mercado que só cresce!&nbsp;</span></h3>\n<p><span style=\"color: #ffebf5;\">Descubra no que consiste a análise de dados, quais são suas principais vantagens e as melhores práticas para se destacar no setor de Eletroeletrônicos.</span></p>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-8",
+                        "params": {
+                          "button_text": "BAIXAR",
+                          "css": {
+                            "background-color": "#FFA028",
+                            "padding-bottom": "15px",
+                            "padding-left": "30px",
+                            "padding-right": "30px",
+                            "padding-top": "15px"
+                          },
+                          "css_class": "dnd-module",
+                          "link": {
+                            "no_follow": false,
+                            "open_in_new_tab": false,
+                            "url": {
+                              "href": "#formulario",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          "path": "@hubspot/button",
+                          "schema_version": 2,
+                          "style": {
+                            "button_color": {
+                              "color": "#FFA028",
+                              "css": "#FFA028",
+                              "opacity": 100
+                            },
+                            "button_font": {
+                              "color": "#FFFFFF",
+                              "font_set": "DEFAULT",
+                              "size_unit": "18px",
+                              "styles": {
+                                "font-style": "normal",
+                                "font-weight": "bold",
+                                "text-decoration": "none"
+                              }
+                            },
+                            "button_hover_color": {
+                              "color": "#FFA028",
+                              "css": "#FFA028",
+                              "opacity": 100
+                            },
+                            "override_default_style": true,
+                            "text_hover_color": {
+                              "color": "#FFFFFF",
+                              "css": "#FFFFFF",
+                              "opacity": 100
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 8,
+                  "x": 4
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-9",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-10",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-11",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "header_tag": "h2",
+                          "path": "@hubspot/header",
+                          "schema_version": 2,
+                          "value": "Sabia que..."
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 6,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-12",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-13",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p>Nos últimos anos, a <span style=\"font-weight: bold; color: #47cccb;\">transformação digital </span>e a cultura data driven contribuíram para uma verdadeira revolução dentro do universo empresarial.</p>\n<p>Processos e estratégias já consolidados foram impactados por novos métodos de gestão que entraram em cena para contribuir com o crescimento dos negócios.</p>\n<p>O mercado de <span style=\"font-weight: bold; color: #47cccb;\">eletroeletrônicos</span>, apesar dos impactos da pandemia na economia brasileira, conseguiu encerrar 2020 com indicadores próximos da estabilidade, segundo a Associação Brasileira da Indústria Elétrica e Eletrônica. E as <span style=\"font-weight: bold; color: #47cccb;\">previsões de crescimento</span> do setor para 2021 são otimistas!</p>\n<p><span>&nbsp;</span></p>\n<p><span>&nbsp;</span></p>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-14",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-15",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p>Com tantas <span style=\"font-weight: bold; color: #47cccb;\">oportunidades</span> se abrindo para este segmento, principalmente em vendas B2B, a análise de dados se faz necessária para acompanhar o movimento do mercado.</p>\n<p>Muito mais do que coletar informações, <span style=\"font-weight: bold; color: #47cccb;\">é preciso aprender a interpretá-las e transformá-las em oportunidades</span>. <br><br>Isso é possível com a análise de dados, um processo que demanda atenção e equipes qualificadas para executá-lo.<br><br>Para te ajudar a se situar diante desse desafio de se tornar data driven, preparamos este eBook!&nbsp;</p>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-16",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "margin": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 30
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 30
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-17",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-18",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h2 style=\"font-size: 36px; color: #642d96;\"><span style=\"color: #3574e3;\">O que você vai encontrar nesse conteúdo?</span></h2>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-19",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-20",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 72px; color: #642d96; font-weight: 800; margin: 0;\"><span style=\"color: #3574e3;\">1</span></p>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 3,
+                        "x": 0
+                      },
+                      "3": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-21",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h2 style=\"font-size: 24px; color: #4b475a; font-weight: 400;\">Qual o propósito de se analisar dados do setor eletroeletrônico</h2>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 9,
+                        "x": 3
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 4,
+                  "x": 0
+                },
+                "4": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-22",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-23",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 72px; color: #642d96; font-weight: 800; margin: 0;\"><span style=\"color: #3574e3;\">2</span></p>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 3,
+                        "x": 0
+                      },
+                      "3": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-24",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h2 style=\"font-size: 24px; color: #4b475a; font-weight: 400;\">Os principais tipos de análises de dados que favorecem o setor</h2>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 9,
+                        "x": 3
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 4,
+                  "x": 4
+                },
+                "8": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-25",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-26",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 72px; color: #642d96; font-weight: 800; margin: 0;\"><span style=\"color: #3574e3;\">3</span></p>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 3,
+                        "x": 0
+                      },
+                      "3": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-27",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h2 style=\"font-size: 24px; color: #4b475a; font-weight: 400;\">Como aprimorar resultados em diferentes canais&nbsp; analisando dados&nbsp;</h2>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 9,
+                        "x": 3
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 4,
+                  "x": 8
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-module-37",
+            "params": {
+              "css_class": "dnd-module",
+              "html": "<a id=\"formulario\" data-hs-anchor=\"true\"></a>\n<h2><span style=\"color: #ffffff;\"><span style=\"font-size: 36px;\">Preencha o formulário para baixar o eBook</span></span></h2>",
+              "path": "@hubspot/rich_text",
+              "schema_version": 2
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-module-38",
+            "params": {
+              "css_class": "dnd-module",
+              "follow_up_type_automation": true,
+              "form": {
+                "form_id": "63e1f4df-51ec-4e37-be5c-9b5c24960c23",
+                "form_type": "HUBSPOT",
+                "message": "Obrigado por enviar o formulário.",
+                "redirect_id": 47964382532,
+                "response_type": "redirect"
+              },
+              "form_follow_ups_workflow_id": 26024033,
+              "path": "@hubspot/form",
+              "schema_version": 2,
+              "title": ""
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-39",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-40",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<h2 style=\"text-align: center;\"><span style=\"color: #28c8ff;\"><em>Lidere seu mercado com inteligência de vendas B2B<br></em></span><span style=\"color: #28c8ff;\"><em>Identifique oportunidades no mercado, mantenha seus leads engajados e acelere a geração de novos negócios</em></span><span style=\"color: #ff3c82;\"></span></h2>\n<p>&nbsp;</p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Botão",
+                  "name": "widget_1618415090144",
+                  "params": {
+                    "button_text": "QUERO CONHECER",
+                    "css": {
+                      "border-color": "#FFFFFF",
+                      "border-style": "solid",
+                      "border-width": "1px",
+                      "padding-bottom": "14px",
+                      "padding-left": "35px",
+                      "padding-right": "35px",
+                      "padding-top": "14px"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 8243667,
+                    "schema_version": 2,
+                    "style": {
+                      "button_color": {
+                        "color": "#000000",
+                        "opacity": 0
+                      },
+                      "button_hover_color": {
+                        "color": "#CCCCCC",
+                        "opacity": 0
+                      },
+                      "override_default_style": true,
+                      "text_hover_color": {
+                        "color": "#FFFFFF",
+                        "opacity": 100
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Conheça os principais tipos de análises de dados, quais são as vantagens de realizar esse processo e como conquistar bons resultados para o setor de eletroeletrônicos!",
+  "name": "[SI] eBook ABM - LP - Eletro - Guia completo de análise de dados",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-05-27T17:26:51Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "guia-completo-analise-de-dados-eletroeletronicos",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/ebook.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:32:36.480Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/guia-completo-analise-de-dados-eletroeletronicos",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_mi"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1666381876279,
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16407979092019": {
+      "body": {
+        "button_cta": {
+          "text_field": "Baixar eBook"
+        },
+        "escolha_o_tipo_de_imagem": "ebook",
+        "image_field": {
+          "alt": "image 556 (1)-1",
+          "height": 1571,
+          "loading": "lazy",
+          "max_height": 1571,
+          "max_width": 1380,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/image%20556%20(1)-1.png",
+          "width": 1380
+        },
+        "module_id": 62820439703,
+        "tag": "eBook",
+        "title_h1": "<strong>Guia de Análise de Dados</strong> para o Setor Eletroeletrônico"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16407979092019",
+      "label": "Main Landing Page",
+      "module_id": 62820439703,
+      "name": "module_16407979092019",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408033469389": {
+      "body": {
+        "item": [
+          {
+            "image_field": {
+              "height": 350,
+              "max_height": 350,
+              "max_width": 630,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Sales-stack_-o-que-e-e-como-definir-as-ferramentas-de-vendas-do-seu-time_-1.jpg",
+              "width": 630
+            },
+            "text_field": "",
+            "title": "Qual o propósito de se analisar dados do setor eletroeletrônico"
+          },
+          {
+            "image_field": {
+              "alt": "Sales-stack_-o-que-e-e-como-definir-as-ferramentas-de-vendas-do-seu-time_-1",
+              "height": 350,
+              "max_height": 350,
+              "max_width": 630,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Sales-stack_-o-que-e-e-como-definir-as-ferramentas-de-vendas-do-seu-time_-1.jpg",
+              "width": 630
+            },
+            "text_field": "",
+            "title": "Os principais tipos de análises de dados que favorecem o setor"
+          },
+          {
+            "image_field": {
+              "alt": "Sales-stack_-o-que-e-e-como-definir-as-ferramentas-de-vendas-do-seu-time_-1",
+              "height": 350,
+              "max_height": 350,
+              "max_width": 630,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Sales-stack_-o-que-e-e-como-definir-as-ferramentas-de-vendas-do-seu-time_-1.jpg",
+              "width": 630
+            },
+            "text_field": "",
+            "title": "Como aprimorar resultados em diferentes canais  analisando dados "
+          }
+        ],
+        "module_id": 62827009652,
+        "title_h2": "O que você vai encontrar nesse material:"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408033469389",
+      "label": "Slide de conteúdo do material",
+      "module_id": 62827009652,
+      "name": "module_16408033469389",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408200462891": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": true,
+          "form": {
+            "form_id": "89fdc313-280f-4a22-8020-f5a0c8447e55",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_id": 47964382532,
+            "response_type": "redirect"
+          },
+          "notifications_are_overridden": false,
+          "notifications_override_email_addresses": "",
+          "sfdc_campaign": "",
+          "simple_email_for_live_id": 111529813879,
+          "title": "Preencha para receber gratuitamente nosso eBook!"
+        },
+        "module_id": 62838101512,
+        "richtext_field": "<p>Processos e estratégias já consolidados foram impactados por novos métodos de gestão que entraram em cena para contribuir com o crescimento dos negócios.</p>\n<p>O mercado de eletroeletrônicos, apesar dos impactos da pandemia na economia brasileira, conseguiu encerrar 2020 com indicadores próximos da estabilidade, segundo a Associação Brasileira da Indústria Elétrica e Eletrônica. E as previsões de crescimento do setor para 2021 são otimistas!</p>\n<p>Com tantas oportunidades se abrindo para este segmento, principalmente em vendas B2B, a análise de dados se faz necessária para acompanhar o movimento do mercado.</p>\n<p>Muito mais do que coletar informações, é preciso aprender a interpretá-las e transformá-las em oportunidades.</p>\n<p>Isso é possível com a análise de dados, um processo que demanda atenção e equipes qualificadas para executá-lo.</p>\n<p>Para te ajudar a se situar diante desse desafio de se tornar data driven, preparamos este eBook!</p>\n<p><strong>Preencha o formulário para baixá-lo gratuitamente!</strong></p>",
+        "style": {
+          "change_section_custom_form": false,
+          "cor_da_fonte": "black",
+          "form_color": "black",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {},
+            "types": ""
+          }
+        },
+        "title": "Nos últimos anos, a transformação digital e a cultura data driven contribuíram para uma verdadeira revolução dentro do universo empresarial"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408200462891",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16408200462891",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_color_3",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415189198955",
+      "label": "Configurar tema de cores",
+      "module_id": 63321694364,
+      "name": "module_16415189198955",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    }
+  }
+}

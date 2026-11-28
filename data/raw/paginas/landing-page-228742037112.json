@@ -1,0 +1,541 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "campaign": "d7f29253-f017-4076-93c6-f457fb906d35",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2023-02-13T18:46:41.080Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/Devices-Dark%20-%20iPad%20Pro%2012.9_-1.png",
+  "featuredImageAltText": "Panorama B2B: Relatório Cortex com os índices demográficos de todas as empresas do Brasil em 2023",
+  "htmlTitle": "[Relatório] Panorama B2B: índices demográficos de todas as empresas do Brasil em 2023",
+  "id": "228742037112",
+  "language": "pt-br",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 100
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 100
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1140
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-2",
+                  "params": {
+                    "banner_background": {
+                      "imagem_de_fundo": {
+                        "alt": "MI-header-ebook-sales-intelligence-1",
+                        "height": 720,
+                        "max_height": 720,
+                        "max_width": 2158,
+                        "src": "https://f.hubspotusercontent30.net/hubfs/8917234/MI-header-ebook-sales-intelligence-1.png",
+                        "width": 2158
+                      },
+                      "tipo_de_fundo": "background-image"
+                    },
+                    "css_class": "dnd-module",
+                    "logotipo_field": [
+                      {
+                        "alt": "Logo Cortex Branca",
+                        "height": 118,
+                        "loading": "lazy",
+                        "max_height": 118,
+                        "max_width": 581,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent40.net/hub/9391197/hubfs/Marca_Branca.png?width=580&quality=high",
+                        "width": 581
+                      }
+                    ],
+                    "path": "../modules/banners/banner-primary",
+                    "schema_version": 2,
+                    "texto_do_banner": "<h1 style=\"text-align: center;\"><strong><span>eBook</span><span></span></strong></h1>\n<h1 style=\"text-align: center;\"><strong>Sales Intelligence: o que é e como utilizar para aumentar sua receita</strong></h1>\n<p class=\"banner__text\" style=\"text-align: center;\">Preencha o formulário e baixe gratuitamente o eBook</p>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<h3><span style=\"color: #285fc3;\"><strong>Agora, vender é uma ciência</strong></span></h3>\n<p><span>Você sabia que está </span><span style=\"color: #3574e3;\"><strong>40% mais difícil conseguir uma resposta positiva de um cliente se comparado a alguns anos atrás</strong></span><span>, segundo o Hubspot</span><span>?</span></p>\n<p><span>Partindo desse ponto, fica claro que </span><span style=\"color: #3574e3;\"><strong>vender deixou de ser uma tarefa que depende apenas do poder de argumentação</strong></span><span>.</span></p>\n<p><span>Nesse cenário, empresas e gestores que buscam evoluir a performance das equipes comerciais devem entender o papel da </span><span style=\"color: #3574e3;\"><strong>Sales Intelligence (SI) </strong></span><span>nesse processo.</span></p>\n<p><span>Por isso, preparamos um eBook que vai te ajudar a:</span></p>\n<p><span>✅Compreender o que é Sales Intelligence;</span></p>\n<p><span>✅</span><span>Saber qual é o papel dos dados no desenvolvimento de times orientados a resultados;</span></p>\n<p><span>✅Aplicar a SI com foco em aumento de receita.</span></p>\n<p><span>Para baixar, basta preencher o formulário!</span></p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-5",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "follow_up_type_automation": true,
+                    "follow_up_type_simple": false,
+                    "form": {
+                      "form_id": "2f634c8a-098c-421f-8b4b-cf8f84504389",
+                      "form_type": "HUBSPOT",
+                      "message": "Thanks for submitting the form.",
+                      "redirect_id": 41964749537,
+                      "response_type": "redirect"
+                    },
+                    "form_follow_ups_workflow_id": 22575070,
+                    "path": "@hubspot/form",
+                    "schema_version": 2,
+                    "title": "Preencha para baixar gratuitamente o eBook"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Seção de depoimento com vídeo",
+            "name": "widget_1614103854815",
+            "params": {
+              "css_class": "dnd-module",
+              "module_id": 41859806533,
+              "schema_version": 2
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-8",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "section-brand-cta",
+                  "name": "dnd_area-main-module-9",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "logo": {
+                      "alt": "logotipo-cortex-mi",
+                      "height": 289,
+                      "loading": "lazy",
+                      "max_height": 289,
+                      "max_width": 513,
+                      "size_type": "auto",
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/logotipo-mi-branco-512px-8.png",
+                      "width": 513
+                    },
+                    "path": "/hs-cortex-theme/modules/components-section/section-brand-cta",
+                    "schema_version": 2,
+                    "texto": "<p style=\"font-size: 24px; text-align: center;\"><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Transforme dados em inteligência de vendas</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Obtenha respostas preditivas</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Lidere o</em> crescimento</span></p>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Confira dados das empresas nos últimos 10 anos, como abertura, porte, faturamento, maturidade digital e tecnológica, e mais! ",
+  "name": "[SI] Relatório - LP - Panorama B2B: índices demográficos de todas as empresas do Brasil em 2023",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2023-02-14T11:15:30Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "relatorio-panorama-b2b",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/ebook.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:36:45.467Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/relatorio-panorama-b2b",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_mi"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1648045342562,
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16407979092019": {
+      "body": {
+        "button_cta": {
+          "text_field": "Baixar relatório"
+        },
+        "escolha_o_tipo_de_imagem": "ebook",
+        "image_field": {
+          "alt": "Devices-Dark - iPad Pro 12.9_",
+          "height": 974,
+          "loading": "lazy",
+          "max_height": 974,
+          "max_width": 1200,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Devices-Dark%20-%20iPad%20Pro%2012.9_",
+          "width": 1200
+        },
+        "module_id": 62820439703,
+        "tag": "Relatório",
+        "title_h1": "<p><strong>Panorama B2B</strong> <br>Índices demográficos de todas as empresas do Brasil em 2023</p>"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16407979092019",
+      "label": "Main Landing Page",
+      "module_id": 62820439703,
+      "name": "module_16407979092019",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408033469389": {
+      "body": {
+        "item": [
+          {
+            "image_field": {
+              "alt": "tendência de abertura de empresas no Brasil",
+              "height": 548,
+              "max_height": 548,
+              "max_width": 1000,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Como%20encontrar%20empresas%20para%20prospectar_.jpg",
+              "width": 1000
+            },
+            "text_field": "",
+            "title": "Tendência de abertura de empresas no Brasil"
+          },
+          {
+            "image_field": {
+              "alt": "TOP 10 cidades com mais empresas abertas",
+              "height": 350,
+              "max_height": 350,
+              "max_width": 630,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/mapeamento%20da%20jornada%20do%20cliente.jpg",
+              "width": 630
+            },
+            "text_field": "",
+            "title": "TOP 10 cidades com mais empresas abertas"
+          },
+          {
+            "image_field": {
+              "alt": "Índice de adoção tecnológica e de presença digital",
+              "height": 548,
+              "max_height": 548,
+              "max_width": 1000,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/%5BTecnologia%5D%20Como%20uma%20grande%20empresa%20de%20software%20regularizou%20o%20uso%20de%20seus%20produtos%20e%20fechou%20mais%20neg%C3%B3cios%20com%20a%20intelig%C3%AAncia%20de%20Vendas.png",
+              "width": 1000
+            },
+            "text_field": "",
+            "title": "Índice de adoção tecnológica e de presença digital"
+          }
+        ],
+        "module_id": 62827009652,
+        "title_h2": "O que você vai encontrar nesse material:"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408033469389",
+      "label": "Slide de conteúdo do material",
+      "module_id": 62827009652,
+      "name": "module_16408033469389",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408200462891": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": true,
+          "follow_up_type_simple": true,
+          "form": {
+            "form_id": "89fdc313-280f-4a22-8020-f5a0c8447e55",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_id": 102357518616,
+            "response_type": "redirect"
+          },
+          "notifications_are_overridden": false,
+          "simple_email_for_live_id": 102360427083,
+          "title": "Cadastre-se para receber o relatório!"
+        },
+        "module_id": 62838101512,
+        "richtext_field": "<p>Preparamos um relatório completo com dados de empresas dos últimos 10 anos, contendo informações sobre abertura, porte, faturamento, CNAE, além de índices como presença digital e adoção de tecnologia.&nbsp;<br><br>O Panorama B2B é resultado de um trabalho minucioso de pesquisa e análise de informações do banco de dados proprietário da nossa solução de Inteligência de Vendas B2B. &nbsp;O estudo considera matrizes, filiais e microempreendedores individuais (MEI).</p>\n<p>Você vai ter acesso a dados como:</p>\n<p>👉 Tendência de abertura de empresas no Brasil;<br>👉 Empresas abertas e fechadas no país nos últimos 10 anos;<br>👉 Top 10 cidades com mais empresas abertas;<br>👉 Top 10 CNAEs que concentram mais empresas;<br>👉 Maturidade digital e tecnológica;<br>👉 e muito mais!&nbsp;</p>\n<p>Você não pode deixar de conferir o relatório! Preencha o formulário e receba gratuitamente o conteúdo!&nbsp;</p>",
+        "style": {
+          "change_section_custom_form": false,
+          "cor_da_fonte": "black",
+          "form_color": "black",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {}
+          }
+        },
+        "title": "Sabe quantas empresas ativas têm no Brasil hoje? Os setores que se destacam e a maturidade digital e tecnológica delas? "
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408200462891",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16408200462891",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_color_3",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415189198955",
+      "label": "Configurar tema de cores",
+      "module_id": 63321694364,
+      "name": "module_16415189198955",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": true,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "logo-cortex-intelligence-1-1",
+          "height": 119,
+          "loading": "disabled",
+          "max_height": 119,
+          "max_width": 238,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cortex-intelligence-1-1.png",
+          "width": 238
+        },
+        "module_id": 101084289897,
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415250535541",
+      "label": "Header",
+      "module_id": 101084289897,
+      "name": "module_16415250535541",
+      "order": 1,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

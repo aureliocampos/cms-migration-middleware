@@ -1,0 +1,396 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 4,
+  "createdAt": "2022-12-22T17:10:11.164Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/destaque-caso-de-uso-tecnologia-cloud.png",
+  "featuredImageAltText": "",
+  "htmlTitle": "B2B Sales Intelligence for Cloud Technology Providers",
+  "id": "228742037051",
+  "language": "en",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Main",
+            "name": "dnd_area-module-1",
+            "params": {
+              "button": {
+                "link_field": {
+                  "href": "#section-form",
+                  "type": "EXTERNAL"
+                },
+                "texto_do_link": "I want to talk to an expert!"
+              },
+              "css_class": "dnd-module",
+              "image_field": {
+                "alt": "header-casodeuso-tecnologiacloud",
+                "height": 418,
+                "loading": "disabled",
+                "max_height": 418,
+                "max_width": 540,
+                "size_type": "auto",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/header-casodeuso-tecnologiacloud.png",
+                "width": 540
+              },
+              "path": "/cortex-intelligence/sections/pages/use-case/main-case",
+              "schema_version": 2,
+              "smart_type": "NOT_SMART",
+              "style": {
+                "backgroundimage_field": {
+                  "background_position": "MIDDLE_CENTER",
+                  "background_size": "cover",
+                  "src": ""
+                }
+              },
+              "subtitle_2": "Our solution offers a technological overview of the companies that need Cloud technology to run their businesses",
+              "tag": "Cloud Technology",
+              "title": "Get a complete diagnosis of the companies' technology profile to close more Cloud deals",
+              "usar_imagem_como_plano_de_fundo": false,
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "metaDescription": "Find companies ready for cloud adoption. Identify businesses with the right tech stack and maturity for your cloud and SaaS solutions using Cortex data.",
+  "name": "[SI] Por Caso de uso - Tecnologia Cloud",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-12-22T17:18:47Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "en/b2b-sales-intelligence/cloud-technology",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "site_page",
+  "templatePath": "cortex-intelligence/templates/use-case.html",
+  "translatedFromId": "228742036534",
+  "translations": {
+    "pt-br": {
+      "archivedInDashboard": false,
+      "createdAt": "2022-06-17T19:41:35.740Z",
+      "id": 228742036534,
+      "name": "[SI] Por Caso de uso - Tecnolgia Cloud",
+      "publicAccessRules": [],
+      "publicAccessRulesEnabled": false,
+      "publishDate": "2022-06-27T20:11:17Z",
+      "slug": "inteligencia-de-vendas-b2b/tecnologia-cloud",
+      "state": "PUBLISHED_OR_SCHEDULED",
+      "updatedAt": "2026-11-26T21:44:39.037Z"
+    }
+  },
+  "updatedAt": "2026-11-26T22:04:44.368Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/en/b2b-sales-intelligence/cloud-technology",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_163171835946125": {
+      "body": {
+        "depoimentos": [
+          {
+            "cargo": "Head of Marketing Analytics",
+            "imagem": {
+              "alt": "Flavio Godinho conta como a Microsoft aumentou a acuracidade dos dados com a solução da Cortex",
+              "height": 1252,
+              "loading": "lazy",
+              "max_height": 1252,
+              "max_width": 1310,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-microsoft.png",
+              "width": 1310
+            },
+            "nome": "Flavio Godinho",
+            "texto": "<p>\"From the moment we started using Cortex's services, we noticed a very big improvement in data quality. We reached 90% accuracy of the data received, which directly impacted the results of our campaigns.\"<br><br></p>"
+          },
+          {
+            "cargo": "Product Marketing Coordinator",
+            "imagem": {
+              "alt": "Irving Prochnow explica como a solução da Cortex ajudou a Neogrid a aumentar sua escala na operação de dados",
+              "height": 1252,
+              "loading": "lazy",
+              "max_height": 1252,
+              "max_width": 1310,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-neogrid.png",
+              "width": 1310
+            },
+            "nome": "Irving Prochnow",
+            "texto": "<p>\"We are managing to gain a lot of scale in our data operation. We've been working with data for 10 years, but we only got this level of scale after starting to work with the Cortex solution.\"<br><br></p>"
+          },
+          {
+            "cargo": "Head of Sales",
+            "imagem": {
+              "alt": "José Carlos Yazbek conta como a Autodesk ampliou a conversão de leads graças à solução da Cortex",
+              "height": 1252,
+              "loading": "lazy",
+              "max_height": 1252,
+              "max_width": 1310,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-autodesk.png",
+              "width": 1310
+            },
+            "nome": "José Carlos Yazbek",
+            "texto": "<p>\"We noticed that lead conversion rates increased significantly after the specific recommendations generated for our market.\"<br><br></p>"
+          }
+        ],
+        "lista_de_logos_dos_clientes": "inteligencia_de_vendas_b2b",
+        "module_id": 55312780327
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_163171835946125",
+      "label": "Depoimentos dos Clientes",
+      "module_id": 55312780327,
+      "name": "module_163171835946125",
+      "order": 10,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408200462891": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": false,
+          "form": {
+            "form_id": "38cb8df4-aeba-4a7d-a678-332a1ac569b0",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_url": "https://pages.cortex-intelligence.com/obrigado-solucao-sales-intelligence-b2b",
+            "response_type": "redirect"
+          },
+          "notifications_are_overridden": false,
+          "notifications_override_email_addresses": "",
+          "sfdc_campaign": "",
+          "simple_email_for_live_id": "",
+          "title": "Fill out the form below and talk to a specialist"
+        },
+        "module_id": 62838101512,
+        "richtext_field": "",
+        "style": {
+          "change_section_custom_form": false,
+          "cor_da_fonte": "black",
+          "form_color": "black",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {},
+            "types": ""
+          }
+        },
+        "title": "Want to know the platform that is the main reference in Analytics and Artificial Intelligence in Latin America?"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408200462891",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16408200462891",
+      "order": 12,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16557416269253": {
+      "body": {
+        "color_theming": "brand_color_3",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16557416269253",
+      "label": "color-theme-config",
+      "module_id": 63321694364,
+      "name": "module_16557416269253",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_165575221356411": {
+      "body": {
+        "intro": "Mapping companies that use Cloud technologies to get new customers can be easier with B2B sales intelligence. You'll find out why this is a game changer for increasing revenue and market share in a varied, extensive, and challenging market.",
+        "item": [
+          {
+            "icon": {
+              "alt": "icone-link-quebrado",
+              "height": 58,
+              "loading": "lazy",
+              "max_height": 58,
+              "max_width": 48,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone-link-quebrado.png",
+              "width": 48
+            },
+            "texto_do_item": "<p>Difficulty in obtaining information regarding technology profile, level of technology adoption, area of operation, location and many other data from the companies to be prospected.<br><br></p>"
+          },
+          {
+            "icon": {
+              "alt": "icone-erro",
+              "height": 50,
+              "max_height": 50,
+              "max_width": 50,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone-erro.png",
+              "width": 50
+            },
+            "texto_do_item": "<p>Errors and inaccuracies in the contact data of decision-makers to close deals make prospecting need to be done manually.<br><br></p>"
+          },
+          {
+            "icon": {
+              "alt": "icone-lupa",
+              "height": 48,
+              "loading": "lazy",
+              "max_height": 48,
+              "max_width": 48,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone-lupa.png",
+              "width": 48
+            },
+            "texto_do_item": "<p>Lack of flexibility in the selection of search parameters.<br><br></p>"
+          }
+        ],
+        "module_id": 76935915816,
+        "texto": "Essa é a realidade da sua empresa? Então você precisa saber como uma solução de inteligência de vendas B2B vai trazer muito mais qualidade e precisão para a sua análise.",
+        "title": "Here are some challenges to mapping technology data:"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_165575221356411",
+      "label": "Desafios",
+      "module_id": 76935915816,
+      "name": "module_165575221356411",
+      "order": 7,
+      "styles": {},
+      "type": "module"
+    },
+    "module_165575257626612": {
+      "body": {
+        "file_field": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/caso_de_%20uso_cloud.mp4",
+        "image_field": {
+          "alt": "Tendências de mídia (573 × 363 px)",
+          "height": 362,
+          "loading": "lazy",
+          "max_height": 362,
+          "max_width": 572,
+          "size_type": "auto",
+          "src": "https://pages.cortex-intelligence.com/hubfs/Tend%C3%AAncias%20de%20m%C3%ADdia%20(573%C2%A0%C3%97%C2%A0363%C2%A0px).gif",
+          "width": 572
+        },
+        "item": [
+          {
+            "icon": {
+              "alt": "icone-painel",
+              "height": 80,
+              "loading": "lazy",
+              "max_height": 80,
+              "max_width": 80,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone-painel.png",
+              "width": 80
+            },
+            "texto": "<p>Check out the graphical representation of all data collected by the platform and customize your analysis. Select filters such as technology adoption level, company location, main verticals of activity, number of employees, revenues and technologies on the rise.<br><br></p>",
+            "title": "Analytics dashboard with technology overview"
+          },
+          {
+            "icon": {
+              "alt": "icone-lista",
+              "height": 80,
+              "loading": "lazy",
+              "max_height": 80,
+              "max_width": 80,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone-lista.png",
+              "width": 80
+            },
+            "texto": "<p>Discover the contact of decision makers at Cloud contracting companies across the country.<br><br></p>",
+            "title": "B2B professional contacts export"
+          },
+          {
+            "icon": {
+              "alt": "icone-dados",
+              "height": 80,
+              "max_height": 80,
+              "max_width": 80,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone-dados.png",
+              "width": 80
+            },
+            "texto": "<p>Get access to detailed information from companies using Cloud technology.<br><br></p>",
+            "title": "Export of company data"
+          },
+          {
+            "icon": {
+              "alt": "icone-disseminacao",
+              "height": 80,
+              "loading": "lazy",
+              "max_height": 80,
+              "max_width": 80,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone-disseminacao.png",
+              "width": 80
+            },
+            "texto": "<p>Integrate your data and track the result in real time, get insights from flexible dashboards and trigger improvement actions. All in one place.<br><br></p>",
+            "title": "Integration with CRM and internal data sources with API"
+          }
+        ],
+        "module_id": 76939244401,
+        "resultados": {
+          "texto": [
+            "<h3 style=\"font-size: 16px;\">Customer base growth<br><br></h3>\n<p style=\"font-size: 16px;\">By identifying potential customers that fit with your company, prospecting has to be more assertive, which tends to result in negotiations with a higher propensity to buy.<br><br></p>\n<h3 style=\"font-size: 16px;\">Greater market share<br><br></h3>\n<p style=\"font-size: 16px;\">By making it easier to reach your potential customer, your company can get ahead of the competition and capture a larger share of the market.<br><br></p>\n<h3 style=\"font-size: 16px;\">Increased revenue<br><br></h3>\n<p style=\"font-size: 16px;\">With a greater number of deals closed, it is natural that profits grow at the same pace.<br><br></p>"
+          ],
+          "title": "See how we make it simple for you to grow:"
+        },
+        "title": "Understand how Cortex helps to solve these challenges:",
+        "videoplayer_field": {
+          "height": 362,
+          "player_id": 77571635835,
+          "player_type": "hsvideo2",
+          "width": 572
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_165575257626612",
+      "label": "Como a Cortex",
+      "module_id": 76939244401,
+      "name": "module_165575257626612",
+      "order": 9,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

@@ -1,0 +1,752 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-04-14T17:06:59.480Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "id": "228743873055",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1240
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1240
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1240
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1240
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-module-1",
+            "params": {
+              "css_class": "dnd-module",
+              "horizontal_alignment": "CENTER",
+              "img": {
+                "alt": "Logotipo Cortex",
+                "max_height": 48,
+                "max_width": 150,
+                "size_type": "auto_custom_max",
+                "src": "https://pages.cortex-intelligence.com/hubfs/Cortex/Logos%20Cortex/novos-ees-cortex-logo-1.png"
+              },
+              "path": "@hubspot/linked_image",
+              "schema_version": 2
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-2",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "margin": {
+                        "top": {
+                          "units": "px",
+                          "value": 30
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-3",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "horizontal_alignment": "CENTER",
+                    "img": {
+                      "alt": "placeholder_200x200, Imagem ilustrativa para marca.",
+                      "max_height": 200,
+                      "max_width": 200,
+                      "size_type": "auto_custom_max",
+                      "src": "https://pages.cortex-intelligence.com/hubfs/Placeholders/placeholder_200x200.png"
+                    },
+                    "path": "@hubspot/linked_image",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "horizontal_alignment": "CENTER",
+                    "html": "<p style=\"color:#ffffff;font-size: 40px; font-weight:bold;text-align:center;margin-bottom:10px;\"> Obrigada! </p>\n<p style=\"color:#ffffff;\">Faça o download do seu material.</p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-5",
+                  "params": {
+                    "button_text": "BAIXAR",
+                    "css_class": "dnd-module",
+                    "horizontal_alignment": "CENTER",
+                    "link": {
+                      "no_follow": false,
+                      "open_in_new_tab": false,
+                      "url": {
+                        "href": "www.cortex.com",
+                        "type": "EXTERNAL"
+                      }
+                    },
+                    "path": "@hubspot/button",
+                    "schema_version": 2,
+                    "style": {
+                      "button_color": {
+                        "color": "#FFA028",
+                        "css": "#FFA028",
+                        "opacity": 100
+                      },
+                      "button_font": {
+                        "color": "#FFFFFF",
+                        "font_set": "DEFAULT",
+                        "size_unit": "18px"
+                      },
+                      "button_hover_color": {
+                        "color": "#FFA028",
+                        "css": "#FFA028",
+                        "opacity": 100
+                      },
+                      "override_default_style": true,
+                      "text_hover_color": {
+                        "color": "#FFFFFF",
+                        "css": "#FFFFFF",
+                        "opacity": 100
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-6",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "margin": {
+                        "top": {
+                          "units": "px",
+                          "value": 30
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-7",
+                  "params": {
+                    "css": {
+                      "padding-top": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "horizontal_alignment": "CENTER",
+                    "html": "<p style=\"color: #642d96; font-size: 40px; font-weight: bold; text-align: center; margin-bottom: 10px;\">Aproveite e...</p>\n<p style=\"color: #642d96; text-align: center;\">- Tire duvidas com nossos especialistas<br>- Marque uma conversa para conhecer melhor nossas soluções</p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-8",
+                  "params": {
+                    "button_text": "AGENDAR CONVERSA",
+                    "css": {
+                      "border-color": "#FF9902",
+                      "border-style": "solid",
+                      "border-width": "3px",
+                      "padding-bottom": "12px",
+                      "padding-top": "12px"
+                    },
+                    "css_class": "dnd-module",
+                    "horizontal_alignment": "CENTER",
+                    "link": "{ \n              \"url\": { \n                \"type\": \"EXTERNAL\", \n                \"href\": \"https://pages.cortex-intelligence.com/agendar-conversa-com-especialistas-cortex\", \n                \"content_id\": null \n                }, \n              \"open_in_new_tab\": false, \n              \"no_follow\": false \n            }",
+                    "path": "@hubspot/button",
+                    "schema_version": 2,
+                    "style": {
+                      "button_color": {
+                        "color": "#FFEBF5",
+                        "opacity": 100
+                      },
+                      "button_font": {
+                        "color": "#642D96",
+                        "size_unit": "18px",
+                        "styles": {
+                          "font-style": "normal",
+                          "font-weight": "bold",
+                          "text-decoration": "none"
+                        }
+                      },
+                      "button_hover_color": {
+                        "color": "#FFEBF5",
+                        "opacity": 100
+                      },
+                      "override_default_style": true,
+                      "text_hover_color": {
+                        "color": "#642D96",
+                        "opacity": 100
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-9",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-10",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "horizontal_alignment": "CENTER",
+                    "img": {
+                      "alt": "placeholder_100x50",
+                      "size_type": "auto_custom_max",
+                      "src": "https://f.hubspotusercontent40.net/hubfs/9391197/placeholders/image-placeholder__500x350.png"
+                    },
+                    "path": "@hubspot/linked_image",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-11",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row",
+                      "styles": {
+                        "breakpointStyles": {
+                          "default": {
+                            "margin": {
+                              "top": {
+                                "units": "px",
+                                "value": 60
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-12",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "horizontal_alignment": "LEFT",
+                          "html": "<h2 style=\"color:#ffffff;font-size: 40px; font-weight:bold;\">eBook</h2>\n<p style=\"color:#ffffff;\">Baixe o mais recente ebook Novas métricas da comunicação.</p>\n<br>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Botão",
+                        "name": "widget_1618416612058",
+                        "params": {
+                          "button_text": "BAIXAR",
+                          "css_class": "dnd-module",
+                          "module_id": 8243667,
+                          "schema_version": 2,
+                          "style": {
+                            "button_color": {
+                              "color": "#FFA028",
+                              "opacity": 100
+                            },
+                            "button_font": {
+                              "color": "#FFFFFF",
+                              "font_set": "DEFAULT",
+                              "size": 18,
+                              "size_unit": "px"
+                            },
+                            "button_hover_color": {
+                              "color": "#FFA028",
+                              "opacity": 100
+                            },
+                            "override_default_style": true,
+                            "text_hover_color": {
+                              "color": "#FFFFFF",
+                              "opacity": 100
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-14",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-15",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-16",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": "{ \n                \"src\": \"https://f.hubspotusercontent40.net/hubfs/9391197/placeholders/Rectangle%2045.png\", \n                \"alt\": \"placeholder_200x200\",\n                \"size_type\": \"auto_custom_max\", \n                \"max_width\": 100, \n                \"max_height\": 100 \n                }",
+                          "path": "@hubspot/linked_image",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 2,
+                  "x": 0
+                },
+                "2": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-17",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-18",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h2 style=\"color:#642D96;font-size: 40px; font-weight:bold;\">Notícias em primeira mão?</h2>\n<p style=\"color:#642D96;\">Participe do nosso grupo no Whatsapp.</p>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 7,
+                  "x": 2
+                },
+                "9": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-19",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Botão",
+                        "name": "widget_1618416698400",
+                        "params": {
+                          "button_text": "PARTICIPAR",
+                          "css": {
+                            "border-color": "#FFA028",
+                            "border-style": "solid",
+                            "border-width": "2px",
+                            "padding-bottom": "14px",
+                            "padding-top": "14px"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 8243667,
+                          "schema_version": 2,
+                          "style": {
+                            "button_color": {
+                              "color": "#ffebf5",
+                              "opacity": 100
+                            },
+                            "button_font": {
+                              "color": "#6E3D9C",
+                              "font_set": "DEFAULT",
+                              "size_unit": "px",
+                              "styles": {
+                                "font-style": "normal",
+                                "font-weight": "bold",
+                                "text-decoration": "none"
+                              }
+                            },
+                            "button_hover_color": {
+                              "color": "#ffebf5",
+                              "opacity": 100
+                            },
+                            "override_default_style": true,
+                            "text_hover_color": {
+                              "color": "#6E3D9C",
+                              "opacity": 100
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 3,
+                  "x": 9
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "name": "[SI] Tipo do Material - TY - Nome do Material",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "1970-01-01T00:00:00Z",
+  "published": false,
+  "slug": "-temporary-slug-ad853509-21e5-4098-a3af-9a66df9a5d5c",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/thank-you-page_v2.html",
+  "translations": {},
+  "updatedAt": "2022-06-21T21:33:35.560Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/-temporary-slug-ad853509-21e5-4098-a3af-9a66df9a5d5c",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

@@ -1,0 +1,605 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2026-09-23T15:54:56.906Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "id": "228742469174",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 252,
+              "g": 250,
+              "r": 248
+            },
+            "breakpointStyles": {
+              "default": {}
+            },
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 255,
+              "g": 255,
+              "r": 255
+            },
+            "breakpointStyles": {
+              "default": {}
+            },
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17901789087742",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "CX — Acordeão",
+                  "name": "widget_1790178908472",
+                  "params": {
+                    "aberto": false,
+                    "botao": {
+                      "cta_text": "Falar com o time",
+                      "link": {
+                        "href": "",
+                        "type": "EXTERNAL"
+                      },
+                      "mostrar": false
+                    },
+                    "conteudo": "<p>Explique aqui, em uma ou duas frases, o que a pessoa precisa saber.</p>",
+                    "css_class": "dnd-module",
+                    "module_id": 222619104587,
+                    "schema_version": 2,
+                    "styles": {
+                      "cta_style": {
+                        "tamanho": "sm",
+                        "variante": "secondary"
+                      },
+                      "heading": {
+                        "color": {
+                          "color": "#241330"
+                        },
+                        "size": "md",
+                        "weight": "600"
+                      },
+                      "icon": {
+                        "color": {
+                          "color": "#949494"
+                        },
+                        "shape": "chevron"
+                      },
+                      "resposta": {
+                        "color": {
+                          "color": "#4D4D4D"
+                        },
+                        "size": "md"
+                      },
+                      "spacing": {
+                        "densidade": "default"
+                      },
+                      "surface": {
+                        "bg_color": {
+                          "color": "#FFFFFF",
+                          "opacity": 100
+                        },
+                        "border": {
+                          "bottom": {
+                            "color": "#DBDBDB",
+                            "opacity": 100,
+                            "style": "solid",
+                            "width": {
+                              "units": "px",
+                              "value": 2
+                            }
+                          },
+                          "left": {
+                            "color": "#DBDBDB",
+                            "opacity": 100,
+                            "style": "solid",
+                            "width": {
+                              "units": "px",
+                              "value": 2
+                            }
+                          },
+                          "right": {
+                            "color": "#DBDBDB",
+                            "opacity": 100,
+                            "style": "solid",
+                            "width": {
+                              "units": "px",
+                              "value": 2
+                            }
+                          },
+                          "top": {
+                            "color": "#DBDBDB",
+                            "opacity": 100,
+                            "style": "solid",
+                            "width": {
+                              "units": "px",
+                              "value": 2
+                            }
+                          }
+                        },
+                        "radius": "md",
+                        "shadow": "none"
+                      }
+                    },
+                    "titulo": "Como funciona a instalação do conector?"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-dnd_partial-1-module-1",
+            "params": {
+              "child_css": {},
+              "css": {},
+              "css_class": "dnd-module",
+              "extra_classes": "widget-type-linked_image",
+              "img": {
+                "alt": "Stock placeholder image with grayscale geometrical\nmountain landscape",
+                "height": 200,
+                "loading": "disabled",
+                "max_height": 451,
+                "max_width": 605,
+                "size_type": "auto_custom_max",
+                "src": "",
+                "width": 200
+              },
+              "link": "",
+              "module_id": 1155231,
+              "path": "@hubspot/linked_image",
+              "schema_version": 2,
+              "smart_objects": [],
+              "smart_type": "NOT_SMART",
+              "target": false,
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-dnd_partial-1-column-2",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-dnd_partial-1-module-3",
+                  "params": {
+                    "child_css": {},
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "extra_classes": "widget-type-rich_text",
+                    "html": "<h1>Download your free eBook</h1>\n<p>Use this space to tell everyone what your eBook is all about.</p>",
+                    "module_id": 1155639,
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-dnd_partial-1-module-4",
+                  "params": {
+                    "child_css": {},
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "extra_classes": "widget-type-form",
+                    "follow_up_type_automation": false,
+                    "follow_up_type_simple": false,
+                    "form": {
+                      "form_id": "",
+                      "message": "Thanks for submitting the form.",
+                      "redirect_url": "http://www.google.com",
+                      "response_type": "redirect"
+                    },
+                    "form_follow_ups_workflow_id": "",
+                    "module_id": 1155238,
+                    "notifications_are_overridden": false,
+                    "notifications_override_email_addresses": "",
+                    "path": "@hubspot/form",
+                    "schema_version": 2,
+                    "sfdc_campaign": "",
+                    "simple_email_for_live_id": "",
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "title": "",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-dnd_partial-2-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-dnd_partial-2-module-2",
+                  "params": {
+                    "child_css": {},
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "extra_classes": "widget-type-linked_image",
+                    "img": {
+                      "alt": "Stock placeholder image with grayscale\ngeometrical mountain landscape",
+                      "height": 200,
+                      "loading": "lazy",
+                      "max_height": 451,
+                      "max_width": 605,
+                      "size_type": "auto_custom_max",
+                      "src": "",
+                      "width": 200
+                    },
+                    "link": "",
+                    "module_id": 1155231,
+                    "path": "@hubspot/linked_image",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "target": false,
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-dnd_partial-2-module-3",
+                  "params": {
+                    "child_css": {},
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "extra_classes": "widget-type-rich_text",
+                    "html": "<h3>Feature one</h3>\n<p>\nUse text and images to tell your company’s story. Explain what makes your\nproduct or service extraordinary.\n</p>",
+                    "module_id": 1155639,
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 4,
+            "x": 0
+          },
+          "4": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-dnd_partial-2-column-4",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-dnd_partial-2-module-5",
+                  "params": {
+                    "child_css": {},
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "extra_classes": "widget-type-linked_image",
+                    "img": {
+                      "alt": "Stock placeholder image with grayscale geometrical mountain landscape",
+                      "height": 200,
+                      "loading": "lazy",
+                      "max_height": 451,
+                      "max_width": 605,
+                      "size_type": "auto_custom_max",
+                      "src": "",
+                      "width": 200
+                    },
+                    "link": "",
+                    "module_id": 1155231,
+                    "path": "@hubspot/linked_image",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "target": false,
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-dnd_partial-2-module-6",
+                  "params": {
+                    "child_css": {},
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "extra_classes": "widget-type-rich_text",
+                    "html": "<h3>Feature two</h3>\n<p>\nUse text and images to tell your company’s story. Explain what makes your\nproduct or service extraordinary.\n</p>",
+                    "module_id": 1155639,
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 4,
+            "x": 4
+          },
+          "8": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-dnd_partial-2-column-7",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-dnd_partial-2-module-8",
+                  "params": {
+                    "child_css": {},
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "extra_classes": "widget-type-linked_image",
+                    "img": {
+                      "alt": "Stock placeholder image with grayscale geometrical mountain landscape",
+                      "height": 200,
+                      "loading": "lazy",
+                      "max_height": 451,
+                      "max_width": 605,
+                      "size_type": "auto_custom_max",
+                      "src": "",
+                      "width": 200
+                    },
+                    "link": "",
+                    "module_id": 1155231,
+                    "path": "@hubspot/linked_image",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "target": false,
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-dnd_partial-2-module-9",
+                  "params": {
+                    "child_css": {},
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "extra_classes": "widget-type-rich_text",
+                    "html": "<h3>Feature three</h3>\n<p>\nUse text and images to tell your company’s story. Explain what makes your\nproduct or service extraordinary.\n</p>",
+                    "module_id": 1155639,
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 4,
+            "x": 8
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "name": "Sem título",
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "1970-01-01T00:00:00Z",
+  "published": false,
+  "slug": "-temporary-slug-68e65119-6ae3-4ae3-b3b9-fd67540e591a",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "cortex/templates/landing-page.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T22:22:32.541Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/-temporary-slug-68e65119-6ae3-4ae3-b3b9-fd67540e591a",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

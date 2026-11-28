@@ -1,0 +1,426 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-03-15T17:29:58.452Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/imagem-destaque-pr-ebook-comportamento-consumidor-varejo.png",
+  "featuredImageAltText": "Baixe o ebook Comportamento do consumidor no varejo",
+  "htmlTitle": "Ebook - Comportamento do consumidor no varejo | Cortex",
+  "id": "228743872886",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://pages.cortex-intelligence.com/hubfs/Banner-PR-ebook-LP-comportamento-consumidor-varejo.png"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 500
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 100
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 100
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1140
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16158317661422",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Logotipo",
+                  "name": "widget_1615831765700",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "50px"
+                    },
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "logo negativo-2",
+                      "height": 20,
+                      "override_inherited_src": true,
+                      "src": "https://pages.cortex-intelligence.com/hubfs/Cortex/Logos%20Cortex/logo%20negativo-2.png",
+                      "width": 120
+                    },
+                    "module_id": 1155232,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Button",
+                  "name": "widget_1615831832673",
+                  "params": {
+                    "button_text": "Baixar",
+                    "css": {
+                      "background-color": "#ffa028",
+                      "padding-bottom": "15px",
+                      "padding-left": "40px",
+                      "padding-right": "40px",
+                      "padding-top": "15px"
+                    },
+                    "css_class": "dnd-module",
+                    "link": {
+                      "no_follow": false,
+                      "open_in_new_tab": false,
+                      "url": {
+                        "href": "#hs_cos_wrapper_dnd_area-main-module-5",
+                        "type": "EXTERNAL"
+                      }
+                    },
+                    "module_id": 8243667,
+                    "schema_version": 2,
+                    "style": {
+                      "button_color": {
+                        "color": "#ffa028",
+                        "opacity": 100
+                      },
+                      "button_font": {
+                        "color": "#FFFFFF",
+                        "fallback": "sans-serif",
+                        "font": "Open Sans",
+                        "font_set": "GOOGLE",
+                        "size": 18,
+                        "size_unit": "px",
+                        "styles": {},
+                        "variant": "regular"
+                      },
+                      "button_hover_color": {
+                        "color": "#ffa028",
+                        "opacity": 100
+                      },
+                      "override_default_style": true,
+                      "text_hover_color": {
+                        "color": "#FFFFFF",
+                        "opacity": 100
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p><strong>O ano de 2020 foi desafiador para o varejo em diversos sentidos. </strong></p>\n<p><span>Porém, mesmo com os obstáculos impostos pela pandemia da Covid-19, surgiram oportunidades para</span><strong>&nbsp;</strong><strong>as empresas que analisaram o comportamento do consumidor aliado à cobertura midiática</strong><strong>.</strong><span> Neste eBook, você entenderá melhor como fazer isso.</span></p>\n<p><span>Afinal, esses dados são fundamentais para que as áreas de </span><strong>Comunicação e Marketing</strong><span> trilhem um caminho estratégico por meio de:</span></p>\n<p><span>👉 </span><span>rastros digitais;<br></span><span>👉 </span><span>Inbound PR;<br></span><span style=\"font-size: 1rem;\">👉 </span><span style=\"font-size: 1rem;\">funil de vendas mais assertivo.</span></p>\n<p><strong>Quer ter&nbsp;acesso a dados exclusivos&nbsp;sobre a performance de vários segmentos do varejo no ano passado? E o que acha de também ter uma&nbsp;previsão do que esperar em 2021 através de insights estratégicos?</strong></p>\n<p><span>Tudo isso está presente neste material da Cortex com a Social Miner.</span></p>\n<p><strong>Preencha o formulário ao lado para baixar o conteúdo!</strong></p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-5",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "follow_up_type_automation": true,
+                    "follow_up_type_simple": false,
+                    "form": {
+                      "form_id": "2f634c8a-098c-421f-8b4b-cf8f84504389",
+                      "form_type": "HUBSPOT",
+                      "message": "Thanks for submitting the form.",
+                      "redirect_id": 43140367948,
+                      "response_type": "redirect"
+                    },
+                    "form_follow_ups_workflow_id": 23327669,
+                    "path": "@hubspot/form",
+                    "schema_version": 2,
+                    "title": "Preencha para baixar gratuitamente o eBook"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-6",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-7",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "path": "../modules/components-section/section-video-testimony",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-8",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "section-brand-cta",
+                  "name": "dnd_area-main-module-9",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "path": "/hs-cortex-theme/modules/components-section/section-brand-cta",
+                    "schema_version": 2,
+                    "texto": "<p style=\"font-size: 24px; text-align: center;\"><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Transforme seu impacto de mídia em inteligência</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Monitore o retorno estratégico da comunicação</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Lidere o crescimento</em></span></p>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Baixe o nosso ebook e descubra insights sobre o Comportamento do Consumidor no Varejo.",
+  "name": "[PR] eBook - LP - Comportamento do consumidor no varejo (ebook-comportamento-do-consumidor-no-varejo)",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-03-15T17:39:11Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "ebook-comportamento-do-consumidor-no-varejo",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/landing-page--ebook.html",
+  "translations": {},
+  "updatedAt": "2023-12-08T13:06:40.358Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/ebook-comportamento-do-consumidor-no-varejo",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_pr"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

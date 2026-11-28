@@ -1,0 +1,557 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2024-08-30T03:51:31.431Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "headHtml": "<style>\n  .header--with-navigation {\n    display: none !important;\n  }\n</style>",
+  "htmlTitle": "Cortex Summit",
+  "id": "228742468174",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": true
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-module-2",
+                  "params": {
+                    "banner_content": {
+                      "content": "<h1><img src=\"https://pages.cortex-intelligence.com/hubfs/Cortex%20sumit%20logo.png\" width=\"507\" height=\"320\" loading=\"lazy\" alt=\"Cortex sumit logo\" style=\"height: auto; max-width: 100%; width: 507px;\"></h1>\n<p style=\"font-size: 20px; line-height: 1.5;\"><span style=\"color: #ffffff;\">Obrigado!&nbsp;<br>Recebemos sua manifestação de interesse e em breve você receberá um e-mail informando os próximos passos.</span></p>",
+                      "primary_cta": {
+                        "link": {
+                          "href": "https://www.hubspot.com/",
+                          "type": "EXTERNAL"
+                        },
+                        "style": "filled_light",
+                        "text": "Fazer pré-inscrição",
+                        "type": "none"
+                      },
+                      "secondary_cta": {
+                        "link": {
+                          "href": "https://www.hubspot.com/",
+                          "type": "EXTERNAL"
+                        },
+                        "style": "outline_light",
+                        "text": "Quero saber mais",
+                        "type": "none"
+                      },
+                      "subtitle": ""
+                    },
+                    "banner_img": {
+                      "image": {
+                        "alt": "Girl with books",
+                        "height": 498,
+                        "loading": "lazy",
+                        "max_height": 498,
+                        "max_width": 404,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent10.net/hubfs/19956213/academia/banner-one.png",
+                        "width": 404
+                      }
+                    },
+                    "banner_layouts_choice": {
+                      "banner_layouts": "background_image"
+                    },
+                    "banner_slider": [
+                      {
+                        "content": "<h1>Better education for Better World</h1>\n<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Amet adipiscing nam suspendisse et lobortis. Adipiscing auctor lobortis in lorem cursus cursus eget duis massa. Diam sem volutpat turpis condimentum.</p>",
+                        "content_alignment": {
+                          "desktop": {
+                            "alignment_choice": "center"
+                          }
+                        },
+                        "image": {
+                          "alt": "Banner-two",
+                          "height": 622,
+                          "loading": "lazy",
+                          "max_height": 622,
+                          "max_width": 1366,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/Banner-two.jpg",
+                          "width": 1366
+                        },
+                        "primary_cta": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "style": "filled_dark",
+                          "text": "Discover More",
+                          "type": "btn"
+                        },
+                        "secondary_cta": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "style": "outline_dark",
+                          "text": "Get Started",
+                          "type": "none"
+                        },
+                        "subtitle": "Ready to Learn"
+                      },
+                      {
+                        "content": "<h1>Better education for Better World</h1>\n<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Amet adipiscing nam suspendisse et lobortis. Adipiscing auctor lobortis in lorem cursus cursus eget duis massa. Diam sem volutpat turpis condimentum.</p>",
+                        "content_alignment": {
+                          "desktop": {
+                            "alignment_choice": "center"
+                          }
+                        },
+                        "image": {
+                          "alt": "Banner-two",
+                          "height": 622,
+                          "loading": "lazy",
+                          "max_height": 622,
+                          "max_width": 1366,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/Banner-two.jpg",
+                          "width": 1366
+                        },
+                        "primary_cta": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "style": "filled_dark",
+                          "text": "Discover More",
+                          "type": "btn"
+                        },
+                        "secondary_cta": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "style": "outline_dark",
+                          "text": "Get Started",
+                          "type": "none"
+                        },
+                        "subtitle": "Ready to Learn"
+                      },
+                      {
+                        "content": "<h1>Better education for Better World</h1>\n<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Amet adipiscing nam suspendisse et lobortis. Adipiscing auctor lobortis in lorem cursus cursus eget duis massa. Diam sem volutpat turpis condimentum.</p>",
+                        "content_alignment": {
+                          "desktop": {
+                            "alignment_choice": "center"
+                          }
+                        },
+                        "image": {
+                          "alt": "Banner-two",
+                          "height": 622,
+                          "loading": "lazy",
+                          "max_height": 622,
+                          "max_width": 1366,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/Banner-two.jpg",
+                          "width": 1366
+                        },
+                        "primary_cta": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "style": "filled_dark",
+                          "text": "Discover More",
+                          "type": "btn"
+                        },
+                        "secondary_cta": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "style": "outline_dark",
+                          "text": "Get Started",
+                          "type": "none"
+                        },
+                        "subtitle": "Ready to Learn"
+                      },
+                      {
+                        "content": "<h1>Better education for Better World</h1>\n<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Amet adipiscing nam suspendisse et lobortis. Adipiscing auctor lobortis in lorem cursus cursus eget duis massa. Diam sem volutpat turpis condimentum.</p>",
+                        "content_alignment": {
+                          "desktop": {
+                            "alignment_choice": "center"
+                          }
+                        },
+                        "image": {
+                          "alt": "Banner-two",
+                          "height": 622,
+                          "loading": "lazy",
+                          "max_height": 622,
+                          "max_width": 1366,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/Banner-two.jpg",
+                          "width": 1366
+                        },
+                        "primary_cta": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "style": "filled_dark",
+                          "text": "Discover More",
+                          "type": "btn"
+                        },
+                        "secondary_cta": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          },
+                          "style": "outline_dark",
+                          "text": "Get Started",
+                          "type": "none"
+                        },
+                        "subtitle": "Ready to Learn"
+                      }
+                    ],
+                    "breadcrumb": {
+                      "breadcrumb": {
+                        "current": {
+                          "current_page": "About Us"
+                        },
+                        "parent": [
+                          {
+                            "parent_name": "Home",
+                            "parent_page_link": {
+                              "href": "https://www.hubspot.com/",
+                              "type": "EXTERNAL"
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    "button_breadcrumb_choice": {
+                      "select_actions": "button"
+                    },
+                    "child_css": {},
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "enable_reverse_order": false,
+                    "module_id_group": {
+                      "enable_module_id": false,
+                      "enter_module_id": "ac-banner"
+                    },
+                    "path": "../modules/banner-layouts",
+                    "schema_version": 2,
+                    "slider_settings": {
+                      "next_icon": {
+                        "name": "angle-right",
+                        "type": "SOLID",
+                        "unicode": "f105"
+                      },
+                      "next_navigation_img": {
+                        "alt": "next",
+                        "height": 18,
+                        "loading": "lazy",
+                        "max_height": 18,
+                        "max_width": 10,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent10.net/hubfs/19956213/next.svg",
+                        "width": 10
+                      },
+                      "previous_icon": {
+                        "name": "angle-left",
+                        "type": "SOLID",
+                        "unicode": "f104"
+                      },
+                      "previous_navigation_img": {
+                        "alt": "previous",
+                        "height": 18,
+                        "loading": "lazy",
+                        "max_height": 18,
+                        "max_width": 10,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent10.net/hubfs/19956213/previous.svg",
+                        "width": 10
+                      },
+                      "select_image_icon": "img"
+                    },
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "style": {
+                      "background_color": {
+                        "background_color": {
+                          "color": "#FFFFFF",
+                          "opacity": 100
+                        }
+                      },
+                      "background_image": {
+                        "image": {
+                          "alt": "LP - sessao 1",
+                          "height": 2048,
+                          "loading": "lazy",
+                          "max_height": 1421.7285664699757,
+                          "max_width": 2000,
+                          "size_type": "auto_custom_max",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/LP%20-%20sessao%201.png",
+                          "width": 2881
+                        }
+                      },
+                      "banner_content_alignment": {
+                        "banner_content_alignment_desktop_": {
+                          "alignment_choice": "center"
+                        },
+                        "banner_content_alignment_mobile_": {
+                          "alignment_choice": "center"
+                        }
+                      },
+                      "breadcrumb": {
+                        "breadcrumb_text": {
+                          "color": {
+                            "color": "#FFFFFF",
+                            "opacity": 100
+                          }
+                        },
+                        "overwrite_color": false
+                      },
+                      "content_color": {
+                        "content_color_on_mobile": {
+                          "description_color": {
+                            "color": "#666666",
+                            "opacity": 100
+                          },
+                          "sub_title_color": {
+                            "color": "#FF9F0D",
+                            "opacity": 100
+                          },
+                          "title_color": {
+                            "color": "#0e1133",
+                            "opacity": 100
+                          }
+                        },
+                        "heading": {
+                          "enable_heading_color": false,
+                          "heading_color": {
+                            "color": "#ffffff",
+                            "opacity": 100
+                          }
+                        },
+                        "subtitle": {
+                          "font_field": {
+                            "color": "#ff9f0d",
+                            "fallback": "cursive",
+                            "font": "Caveat",
+                            "font_set": "GOOGLE",
+                            "size": 32,
+                            "styles": {},
+                            "variant": "700"
+                          },
+                          "line_height": 40,
+                          "overwrite_style": false
+                        },
+                        "text": {
+                          "content_color": {
+                            "color": "#FFFFFF",
+                            "opacity": 100
+                          },
+                          "enable_content_color": false
+                        }
+                      },
+                      "max_width": {
+                        "enable": false,
+                        "value": 600
+                      },
+                      "overlay": {
+                        "enable_banner_overlay": false,
+                        "overlay_color": {
+                          "color": "#000000",
+                          "opacity": 40
+                        }
+                      },
+                      "slider": {
+                        "icon_color": {
+                          "color": "#00FF03",
+                          "opacity": 100
+                        }
+                      },
+                      "spacing": {
+                        "desktop": {
+                          "spacing": {
+                            "margin": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 0
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 0
+                              }
+                            },
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 60
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 0
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 0
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 50
+                              }
+                            }
+                          }
+                        },
+                        "mobile": {
+                          "spacing_mobile_": {
+                            "margin": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 0
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 0
+                              }
+                            },
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 50
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 0
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 0
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 50
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "video_url": "https://f.hubspotusercontent10.net/hubfs/19956213/academia/video.mp4",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "name": "[Cortex Summit] LP Agradecimento",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2024-08-30T03:57:51Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "evento-cortex-summit-agradecimento",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "@marketplace/MakeWebBetter/Academia/templates/notice.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:50:44.871Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/evento-cortex-summit-agradecimento",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

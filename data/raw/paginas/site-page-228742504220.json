@@ -1,0 +1,1063 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 4,
+  "createdAt": "2025-10-24T11:40:56.095Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "footerHtml": "",
+  "headHtml": "<style>\n  #whatsapp-float-button {\n    display:none;\n  }\n  #slide-casos-de-uso {\n    display: none;\n  }\n  h2.content__item-title span {\n    color: var(--purple_official) !important;\n}\n  .button--main-solutions,\n  .button--main-solutions:hover{\n    background-color: var(--darkest) ;\n    color: var(--white) ;\n  }\n  .button--main-solutions span:before,\n  .button--main-solutions:hover span:before {\n    color: currentColor ;\n  }\n:root{--brand_official:var(--purple_official);--brand_spotlight:var(--purple_spotlight);--brand_light:var(--purple_light);--brand_lightest:var(--purple_lightest)}\n  \n  .customer-testimonial{--brand_official:var(--purple_official);--brand_spotlight:var(--purple_spotlight);--brand_light:var(--purple_light);--brand_lightest:var(--purple_lightest)}\n</style>",
+  "htmlTitle": "Analise sua reputação e dos concorrentes em todas as mídias",
+  "id": "228742504220",
+  "language": "en-us",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section"
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17613058618924",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Test Translation",
+                  "name": "widget_1761305869384",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 198143989074,
+                    "schema_version": 2,
+                    "text_field": "Teste EN"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "footer": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Footer",
+      "name": "footer",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "footer-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "footer",
+                  "name": "footer-module-2",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "path": "/cortex/modules/footer",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "metaDescription": "Monitore o volume de publicações online,offline e mídias sociais em tempo real e analise sua reputação e dos concorrentes em todas as mídias. Traga sua estratégia de comunicação para a Era dos Dados",
+  "name": "Test Translation",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "1970-01-01T00:00:00Z",
+  "published": false,
+  "slug": "en-us/-temporary-slug-ff60bfbf-4f29-4dac-90fa-b56e8d7f9898",
+  "state": "DRAFT",
+  "subcategory": "site_page",
+  "templatePath": "cortex/templates/solutions.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T22:29:40.956Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/en-us/-temporary-slug-ff60bfbf-4f29-4dac-90fa-b56e8d7f9898",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "16220712136603": {
+      "body": {
+        "button_text": "Fale com um especialista",
+        "choice_button": "secondary",
+        "link": {
+          "no_follow": false,
+          "open_in_new_tab": false,
+          "url": {
+            "href": "https://pages.cortex-intelligence.com/agendar-conversa-com-especialistas-cortex",
+            "type": "EXTERNAL"
+          }
+        },
+        "module_id": 49567828637,
+        "style_secondary": {
+          "button_color": {
+            "color": "#000000",
+            "opacity": 0
+          },
+          "button_font": {
+            "color": "#FFFFFF",
+            "fallback": "sans-serif",
+            "font": "Open Sans",
+            "font_set": "GOOGLE",
+            "size": 1,
+            "size_unit": "em",
+            "styles": {},
+            "variant": "regular"
+          },
+          "button_hover_color": {
+            "color": "#FFFFFF",
+            "opacity": 100
+          },
+          "override_default_style": true,
+          "text_hover_color": {
+            "color": "#37324b",
+            "opacity": 100
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1631633200961,
+      "id": "16220712136603",
+      "label": "Seção Main Solução - CTA",
+      "module_id": 49567828637,
+      "name": "16220712136603",
+      "order": 5,
+      "styles": {},
+      "type": "module"
+    },
+    "162207121366031": {
+      "body": {
+        "button_text": "Quero conhecer",
+        "choice_button": "secondary",
+        "link": {
+          "no_follow": false,
+          "open_in_new_tab": false,
+          "url": {
+            "href": "https://pages.cortex-intelligence.com/agendar-conversa-com-especialistas-cortex",
+            "type": "EXTERNAL"
+          }
+        },
+        "module_id": 49567828637,
+        "style_secondary": {
+          "button_font": {
+            "color": "#37324B",
+            "fallback": "sans-serif",
+            "font": "Open Sans",
+            "font_set": "GOOGLE",
+            "size": 1,
+            "size_unit": "em",
+            "styles": {},
+            "variant": "600"
+          },
+          "button_hover_color": {
+            "color": "#37324b",
+            "opacity": 100
+          },
+          "override_default_style": true,
+          "text_hover_color": {
+            "color": "#FFFFFF",
+            "opacity": 100
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1631633200961,
+      "id": "162207121366031",
+      "label": "Seção CTA - Button",
+      "module_id": 49567828637,
+      "name": "162207121366031",
+      "order": 11,
+      "styles": {},
+      "type": "module"
+    },
+    "main_background_image": {
+      "body": {
+        "src": "https://pages.cortex-intelligence.com/hubfs/XXXL.png"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1631633200961,
+      "id": "main_background_image",
+      "label": "Seção Apresentação Solução - Background Image",
+      "name": "main_background_image",
+      "order": 2,
+      "styles": {},
+      "type": "image_src"
+    },
+    "module_162335586161529": {
+      "body": {
+        "card": [
+          {
+            "color_field": {
+              "color": "#3574E3",
+              "opacity": 100
+            },
+            "link_field": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 49568857932,
+                "type": "CONTENT"
+              }
+            },
+            "text": "Transforme dados em inteligência de vendas. Venda mais e atinja suas metas",
+            "title": "Inteligência de Vendas B2B"
+          },
+          {
+            "color_field": {
+              "color": "#1E9B50",
+              "opacity": 100
+            },
+            "link_field": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 49568805459,
+                "type": "CONTENT"
+              }
+            },
+            "text": "Modelagem customizada para o seu desafio de inteligência de dados",
+            "title": "Inteligência de Mercado"
+          }
+        ],
+        "module_id": 49567764898
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1631633200961,
+      "id": "module_162335586161529",
+      "label": "Outras Soluções",
+      "module_id": 49567764898,
+      "name": "module_162335586161529",
+      "order": 13,
+      "styles": {},
+      "type": "module"
+    },
+    "module_162367810713715": {
+      "body": {
+        "clientes": {
+          "image_field": [
+            {
+              "alt": "clientes_loreal_112px",
+              "height": 112,
+              "max_height": 112,
+              "max_width": 112,
+              "src": "https://pages.cortex-intelligence.com/hubfs/clientes_loreal_112px.png",
+              "width": 112
+            },
+            {
+              "alt": "clientes_ifood_112px",
+              "height": 112,
+              "max_height": 112,
+              "max_width": 112,
+              "src": "https://pages.cortex-intelligence.com/hubfs/clientes_ifood_112px.png",
+              "width": 112
+            },
+            {
+              "alt": "clientes_cpfl-energia_112px",
+              "height": 112,
+              "max_height": 112,
+              "max_width": 112,
+              "src": "https://pages.cortex-intelligence.com/hubfs/clientes_cpfl-energia_112px.png",
+              "width": 112
+            },
+            {
+              "alt": "clientes_btg-pactual_112px",
+              "height": 112,
+              "max_height": 112,
+              "max_width": 112,
+              "src": "https://pages.cortex-intelligence.com/hubfs/clientes_btg-pactual_112px.png",
+              "width": 112
+            },
+            {
+              "alt": "clientes_bradesco_112px",
+              "height": 112,
+              "max_height": 112,
+              "max_width": 112,
+              "src": "https://pages.cortex-intelligence.com/hubfs/clientes_bradesco_112px.png",
+              "width": 112
+            }
+          ]
+        },
+        "module_id": 49567718470,
+        "quotes": {
+          "quotes_text": [
+            "<p><span style=\"color: #7a7589;\">\"Até hoje não conhecia nenhum serviço que conseguisse medir em tempo real o resultado de uma ação. É fundamental para o valor da marca agir a tempo de reverter cenários de baixo impacto na mídia caso eles aconteçam”.</span></p>\n<p>Gestor de Comunicação Corporativa <br><strong>Setor automobilístico</strong></p>",
+            "<p><span style=\"color: #7a7589;\">\"Foi uma bela surpresa. Estávamos acomodados ao que nossos antigos fornecedores entregavam. Cortex PR é a plataforma dos sonhos da comunicação. Com o trabalho da assessoria e da área num único lugar a gente tem um melhor controle e relacionamento com a imprensa e influenciadores”.</span><span></span></p>\n<p>Gerente de Comunicação Corporativa &amp; Marketing de Eventos<br><strong>Setor de bens de consumo</strong></p>",
+            "<p><span style=\"color: #7a7589;\">\"Percebemos um novo patamar de reconhecimento da área de comunicação na empresa com esta nova abordagem de mensuração. Hoje é um reconhecimento muito mais executivo e estratégico do papel da comunicação\".</span><span></span></p>\n<p>Gerente de Relações Públicas e Comunicação Corporativa<br><strong>Setor de ecommerce</strong></p>"
+          ]
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1631633200961,
+      "id": "module_162367810713715",
+      "label": "quotes",
+      "module_id": 49567718470,
+      "name": "module_162367810713715",
+      "order": 9,
+      "styles": {},
+      "type": "module"
+    },
+    "module_162392626326815": {
+      "body": {
+        "imagem_do_workflow": {
+          "alt": "workflows-solucoes-pr-v3",
+          "height": 595,
+          "loading": "lazy",
+          "max_height": 595,
+          "max_width": 2000,
+          "size_type": "auto",
+          "src": "https://pages.cortex-intelligence.com/hubfs/workflows-solucoes-pr-v3.webp",
+          "width": 2000
+        },
+        "images_responsives": {
+          "imagem_desktop": {
+            "alt": "drag-and-drop",
+            "height": 901,
+            "max_height": 901,
+            "max_width": 1440,
+            "size_type": "auto",
+            "src": "https://pages.cortex-intelligence.com/hubfs/drag-and-drop.gif",
+            "width": 1440
+          }
+        },
+        "module_id": 49567765117,
+        "section_part_1": "Nossa solução foi pensada para resolver os principais desafios de Comunicação Integrada existentes no mercado. Por isso, a plataforma pode ser personalizada de acordo com o propósito, as necessidades e as métricas específicas de cada empresa.",
+        "section_title": "Implantação rápida em uma plataforma interativa e fácil de usar",
+        "texto_part_ii": "Além disso, já está pré-configurada, o que garante uma rápida implantação para os nossos clientes, e possui design intuitivo com drag and drop para qualquer usuário poder usá-la."
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1631633200961,
+      "id": "module_162392626326815",
+      "label": "Seção de Workflow",
+      "module_id": 49567765117,
+      "name": "module_162392626326815",
+      "order": 8,
+      "styles": {},
+      "type": "module"
+    },
+    "module_162403400543611": {
+      "body": {
+        "funcionalidades": [
+          {
+            "grupo_de_funcionalidades": [
+              {
+                "func_text": "Monitoramento de mídias de RP",
+                "func_title": "Monitore todas as mídias (digital, impressa, redes sociais, rádio e TV) de forma integrada e reconheça os assuntos mais emergentes em tempo real"
+              },
+              {
+                "func_text": "Análise do ROI das ações",
+                "func_title": "Avalie o resultado das ações por meio de filtros variados e comprove os resultados do seu time"
+              },
+              {
+                "func_text": "Índices de reputação",
+                "func_title": "Meça e acompanhe a reputação da sua marca com métricas próprias para os desafios e particularidades da sua empresa"
+              },
+              {
+                "func_text": "Gestão por pilar estratégico",
+                "func_title": "Monitore os pilares estratégicos e saiba como cada um deles impacta na reputação da marca"
+              }
+            ],
+            "image": {
+              "alt": "Frame 2421",
+              "height": 742,
+              "max_height": 742,
+              "max_width": 2228,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Frame%202421.png",
+              "width": 2228
+            },
+            "image_desktop": {
+              "alt": "Frame 2421",
+              "height": 742,
+              "loading": "lazy",
+              "max_height": 742,
+              "max_width": 2228,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/Frame%202421.png",
+              "width": 2228
+            },
+            "imagem_desktop": {
+              "alt": "Frame 2421",
+              "height": 742,
+              "loading": "lazy",
+              "max_height": 742,
+              "max_width": 2228,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/Frame%202421.png",
+              "width": 2228
+            },
+            "subtitle": "Leve a estratégia da empresa para o dia a dia da Comunicação e do Marketing e garanta que as ações da área estão impactando os resultados do negócio",
+            "title": "Planeje ações alinhadas aos objetivos do negócio"
+          },
+          {
+            "grupo_de_funcionalidades": [
+              {
+                "func_text": "Monitoramento de mídias de RP",
+                "func_title": "Monitore todas as mídias (digital, impressa, redes sociais, rádio e TV) de forma integrada e reconheça os assuntos mais emergentes em tempo real"
+              },
+              {
+                "func_text": "Análise de concorrentes",
+                "func_title": "Entenda como seus concorrentes estão posicionados e crie estratégias para sair na frente"
+              },
+              {
+                "func_text": "Relatórios periódicos",
+                "func_title": "Crie relatórios que falam a linguagem dos negócios e os distribua com a periodicidade ideal para a sua equipe"
+              },
+              {
+                "func_text": "Agendamento temático",
+                "func_title": "Descubra os temas que estão em alta na mídia e identifique oportunidades de pauta"
+              },
+              {
+                "func_text": "Dashboards customizáveis",
+                "func_title": "Tenha acesso a dashboards operacionais, analíticos e estratégicos desenvolvidos de acordo com as necessidades do negócio"
+              }
+            ],
+            "image": {
+              "src": ""
+            },
+            "image_desktop": {
+              "alt": "Antecipe tendências e monitore concorrentes",
+              "height": 1484,
+              "max_height": 1484,
+              "max_width": 4456,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Antecipe%20tend%C3%AAncias%20e%20monitore%20concorrentes.png",
+              "width": 4456
+            },
+            "imagem_desktop": {
+              "alt": "image 66",
+              "height": 704,
+              "max_height": 704,
+              "max_width": 2138,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/image%2066.png",
+              "width": 2138
+            },
+            "subtitle": "Reconheça os assuntos mais emergentes em tempo real e identifique oportunidades de pauta. Entenda também como se comportam seus concorrentes e saia na frente",
+            "title": "Antecipe tendências e monitore seus concorrentes"
+          },
+          {
+            "grupo_de_funcionalidades": [
+              {
+                "func_text": "Monitoramento de mídias de RP",
+                "func_title": "Monitore todas as mídias (digital, impressa, redes sociais, rádio e TV) de forma integrada e reconheça os assuntos mais emergentes em tempo real"
+              },
+              {
+                "func_text": "Índices de reputação",
+                "func_title": "Meça e acompanhe a reputação da sua marca com métricas próprias para os desafios e particularidades da sua empresa"
+              },
+              {
+                "func_text": "Análise do ROI das ações",
+                "func_title": "Avalie o resultado das ações por meio de filtros variados e comprove os resultados do seu time"
+              },
+              {
+                "func_text": "ROI das ações das agências",
+                "func_title": "Acompanhe diariamente o retorno das ações e eventos realizados pela sua agência"
+              }
+            ],
+            "image": {
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": ""
+            },
+            "image_desktop": {
+              "alt": "Frame 2422",
+              "height": 742,
+              "loading": "lazy",
+              "max_height": 742,
+              "max_width": 2228,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/Frame%202422.png",
+              "width": 2228
+            },
+            "subtitle": "Prove o retorno da área e faça mais com menos: invista seus esforços de maneira eficiente",
+            "title": "Comprove o ROI das suas ações"
+          },
+          {
+            "grupo_de_funcionalidades": [
+              {
+                "func_text": "Monitoramento de mídias de RP",
+                "func_title": "Monitore todas as mídias (digital, impressa, redes sociais, rádio e TV) de forma integrada e reconheça os assuntos mais emergentes em tempo real"
+              },
+              {
+                "func_text": "Índices de reputação",
+                "func_title": "Meça e acompanhe a reputação da sua marca com métricas próprias para os desafios e particularidades da sua empresa"
+              },
+              {
+                "func_text": "Gestão por pilar estratégico",
+                "func_title": "Monitore os pilares estratégicos e saiba como cada um deles impacta na reputação da marca"
+              },
+              {
+                "func_text": "Ranking de veículos e especialistas",
+                "func_title": "Descubra como a imprensa e os profissionais da mídia abordam sua marca e explore o perfil completo de cada um para melhorar a gestão de relacionamento"
+              },
+              {
+                "func_text": "Mídias integradas",
+                "func_title": "Centralize as informações estratégicas de todos os canais de comunicação e marketing (imprensa, canais próprios, canais pagos e redes sociais)"
+              }
+            ],
+            "image": {
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": ""
+            },
+            "image_desktop": {
+              "alt": "Frame 2423",
+              "height": 742,
+              "loading": "lazy",
+              "max_height": 742,
+              "max_width": 2228,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/Frame%202423.png",
+              "width": 2228
+            },
+            "subtitle": "Meça e acompanhe a reputação da sua marca com métricas próprias e construídas a partir dos temas e mensagens estratégicos para a sua empresa",
+            "title": "Entenda o valor da sua marca"
+          },
+          {
+            "grupo_de_funcionalidades": [
+              {
+                "func_text": "Mídias integradas",
+                "func_title": "Centralize as informações estratégicas de todos os canais de comunicação e marketing (imprensa, canais próprios, canais pagos e redes sociais)"
+              },
+              {
+                "func_text": "Integração com ferramentas internas",
+                "func_title": "Integre dados e ferramentas internas à plataforma da Cortex de modo fácil e rápido"
+              },
+              {
+                "func_text": "Monitoramento de mídias de RP",
+                "func_title": "Monitore todas as mídias (digital, impressa, redes sociais, rádio e TV) de forma integrada e reconheça os assuntos mais emergentes em tempo real"
+              },
+              {
+                "func_text": "Análise do ROI das ações",
+                "func_title": "Avalie o resultado das ações por meio de filtros variados e comprove os resultados do seu time"
+              },
+              {
+                "func_text": "Dashboards customizáveis",
+                "func_title": "Tenha acesso a dashboards operacionais, analíticos e estratégicos desenvolvidos de acordo com as necessidades do negócio"
+              },
+              {
+                "func_text": "Ranking de veículos e especialistas",
+                "func_title": "Descubra como a imprensa e os profissionais da mídia abordam sua marca e explore o perfil completo de cada um para melhorar a gestão de relacionamento"
+              }
+            ],
+            "image": {
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": ""
+            },
+            "image_desktop": {
+              "alt": "Frame 2424",
+              "height": 742,
+              "loading": "lazy",
+              "max_height": 742,
+              "max_width": 2228,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/Frame%202424.png",
+              "width": 2228
+            },
+            "subtitle": "Centralize as informações estratégicas de todos os canais de comunicação e marketing (imprensa, canais próprios, canais pagos e redes sociais) em um único lugar, integre dados internos e externos na plataforma e conte com o apoio de especialistas em comunicação e dados no seu dia a dia",
+            "title": "Simplifique suas análises"
+          }
+        ],
+        "module_id": 49567718464
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1631633200961,
+      "id": "module_162403400543611",
+      "label": "Seção de Funcionalidades",
+      "module_id": 49567718464,
+      "name": "module_162403400543611",
+      "order": 7,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163163287185410": {
+      "body": {
+        "image_field": {
+          "alt": "main-solucao-comunicacao-e-marketing",
+          "height": 422,
+          "loading": "lazy",
+          "max_height": 422,
+          "max_width": 542,
+          "size_type": "auto",
+          "src": "https://pages.cortex-intelligence.com/hubfs/main-solucao-comunicacao-e-marketing.jpg",
+          "width": 542
+        },
+        "module_id": 55234796827,
+        "solution": "Comunicação & Marketing",
+        "texto": "<p>Gerencie as ações de comunicação num só lugar e meça o seu impacto na estratégia de negócio. Descubra a nossa plataforma inovadora, altamente customizável e conte com o apoio do nosso timaço de especialistas.</p>",
+        "title": "Sua comunicação estratégica mais inteligente e integrada"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1631717601256,
+      "id": "module_163163287185410",
+      "label": "main-solutions",
+      "module_id": 55234796827,
+      "name": "module_163163287185410",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163165255557618": {
+      "body": {
+        "escolha_a_cor_da_marca": "brand_color_3",
+        "module_id": 55259586214
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1631717601256,
+      "id": "module_163165255557618",
+      "label": "style-solutions",
+      "module_id": 55259586214,
+      "name": "module_163165255557618",
+      "order": 5,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163171798122020": {
+      "body": {
+        "escolha_a_cor_da_marca": "brand_color_2",
+        "module_id": 55259586214
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1761071167179,
+      "id": "module_163171798122020",
+      "label": "Definir Cores da Marca",
+      "module_id": 55259586214,
+      "name": "module_163171798122020",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163171799481621": {
+      "body": {
+        "image_field": {
+          "alt": "Cortex Brand (1)",
+          "height": 925,
+          "max_height": 925,
+          "max_width": 1003,
+          "src": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/Cortex%20Brand%20(1).png",
+          "width": 1003
+        },
+        "link_field": {
+          "no_follow": false,
+          "open_in_new_tab": false,
+          "url": {
+            "href": "https://www.cortex-intelligence.com/solicitar-apresentacao-comunicacao-estrategica-e-reputacao",
+            "type": "EXTERNAL"
+          }
+        },
+        "module_id": 55234796827,
+        "solution": "Cortex Brand",
+        "texto": "<div>\n<div data-qa=\"message_content\" role=\"presentation\">\n<div>\n<div data-qa=\"message-text\">\n<div data-qa=\"block-kit-renderer\">\n<div>\n<div dir=\"auto\">\n<div>Monitore a contribuição da comunicação para os indicadores estratégicos do seu negócio, como reputação e desempenho das ações. Esteja à frente dos seus concorrentes, acompanhe tendências e apresente resultados concretos, na língua da alta gestão.</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>",
+        "texto_do_link": "Peça uma demonstração",
+        "title": "Seus resultados com mais impacto no negócio e visibilidade"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1761071167179,
+      "id": "module_163171799481621",
+      "label": "Main Soluções",
+      "module_id": 55234796827,
+      "name": "module_163171799481621",
+      "order": 5,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163171835946125": {
+      "body": {
+        "depoimentos": [
+          {
+            "cargo": "Diretor Global de Estratégia, Planejamento e Performance",
+            "imagem": {
+              "alt": "Fernão Silveira fala sobre a experiência e resultados obtidos pela Stellantis com a solução da Cortex",
+              "height": 1252,
+              "max_height": 1252,
+              "max_width": 1310,
+              "src": "https://pages.cortex-intelligence.com/hubfs/website-cortex/paginas/comunicacao-e-marketing/testemunho-stellantis.png",
+              "width": 1310
+            },
+            "nome": "Fernão Silveira",
+            "texto": "<p><span>“Trabalhamos muito próximos da Cortex e fazemos um monitoramento bastante aprofundado. Efetivamente usamos os insights e as informações geradas para criar e guiar as estratégias de comunicação, tanto em temas corporativos quanto de produto. </span><span>E para nossos diferentes stakeholders, sejam eles jornalistas, influenciadores e até mesmo o cliente final.”</span></p>"
+          },
+          {
+            "cargo": "Superintendente de Marketing e Comunicação",
+            "imagem": {
+              "alt": "Thais Arruda explica como a solução da Cortex ajudou a sua equipe da SulAmerica a atingir melhores resultados em Comunicação",
+              "height": 1252,
+              "max_height": 1252,
+              "max_width": 1310,
+              "src": "https://pages.cortex-intelligence.com/hubfs/website-cortex/paginas/comunicacao-e-marketing/testemunho-sulamerica.png",
+              "width": 1310
+            },
+            "nome": "Thais Arruda",
+            "texto": "<p><span>“Construímos junto com a Cortex três indicadores de reputação para medir os nossos resultados: NPS da marca, pilares temáticos e presença em veículos estratégicos.</span></p>\n<p><span> Com a plataforma, a gente consegue consultar o impacto do nosso trabalho a qualquer momento. Assim, temos tempo de rever e atualizar as ações para atingir os resultados planejados.”</span></p>"
+          },
+          {
+            "cargo": "Gerente de Relações Públicas e Gestão de Risco",
+            "imagem": {
+              "alt": "Manuela Cherobim conta como o Ifood conseguiu mapear e monitorar assuntos de interesse com a Cortex",
+              "height": 1252,
+              "max_height": 1252,
+              "max_width": 1310,
+              "src": "https://pages.cortex-intelligence.com/hubfs/website-cortex/paginas/comunicacao-e-marketing/testemunho-ifood.png",
+              "width": 1310
+            },
+            "nome": "Manuela Cherobim",
+            "texto": "<p><span>“Mapeamos o interesse do assunto pela mídia como um indicador de antecipação sobre o potencial de intensidade das conversas nas redes.&nbsp; </span><span>A informação se torna mais confiável e permanente quando diversos líderes de opinião se engajam. </span>Com o painel de bolhas, conseguimos ver as pautas que ficam mais intensas em função dos influenciadores e audiências.”</p>"
+          }
+        ],
+        "lista_de_logos_dos_clientes": "comunicacao_e_marketing",
+        "module_id": 55312780327
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1761071167179,
+      "id": "module_163171835946125",
+      "label": "Depoimentos dos Clientes",
+      "module_id": 55312780327,
+      "name": "module_163171835946125",
+      "order": 8,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163171836850828": {
+      "body": {
+        "button_cta": {
+          "link_field": {
+            "no_follow": false,
+            "open_in_new_tab": false,
+            "url": {
+              "href": "https://www.cortex-intelligence.com/planos/comunicacao-estrategica",
+              "type": "EXTERNAL"
+            }
+          },
+          "link_text": "Veja os planos"
+        },
+        "link_field": {
+          "no_follow": false,
+          "open_in_new_tab": true,
+          "url": {
+            "href": "https://pages.cortex-intelligence.com/solicitar-apresentacao-comunicacao-e-marketing",
+            "type": "EXTERNAL"
+          }
+        },
+        "module_id": 55258324833,
+        "style": {
+          "brand_light": {
+            "color": "#f6f6fb",
+            "opacity": 100
+          },
+          "brand_spotlight": {
+            "color": "#7a7589",
+            "opacity": 100
+          },
+          "button_style_primary": false,
+          "custom_colors": false
+        },
+        "text_field": ""
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1761071167179,
+      "id": "module_163171836850828",
+      "label": "Call to Action",
+      "module_id": 55258324833,
+      "name": "module_163171836850828",
+      "order": 9,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16325089753409": {
+      "body": {
+        "card_de_conte_do": [
+          {
+            "image": {
+              "alt": "Mask Group-Aug-29-2025-12-37-26-9168-PM",
+              "height": 800,
+              "loading": "lazy",
+              "max_height": 800,
+              "max_width": 840,
+              "size_type": "auto",
+              "src": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/Mask%20Group-Aug-29-2025-12-37-26-9168-PM.png",
+              "width": 840
+            },
+            "link_field": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 80390642288,
+                "type": "CONTENT"
+              }
+            },
+            "texto": "<p>Monitore em tempo real a exposição das suas marcas e de seus concorrentes nas mídias e na imprensa.</p>",
+            "title": "Exposição de marca"
+          },
+          {
+            "image": {
+              "alt": "Mask Group (1)-1",
+              "height": 800,
+              "max_height": 800,
+              "max_width": 840,
+              "src": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/Mask%20Group%20(1)-1.png",
+              "width": 840
+            },
+            "link_field": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 80565777762,
+                "type": "CONTENT"
+              }
+            },
+            "texto": "<p>Acompanhe a reputação diária da sua marca e identifique oportunidades e potenciais riscos de imagem. Entenda como cada pilar estratégico, veículo ou líder de opinião impacta na sua reputação.</p>",
+            "title": "Reputação nas mídias"
+          },
+          {
+            "image": {
+              "alt": "Mask Group (2)-1",
+              "height": 800,
+              "max_height": 800,
+              "max_width": 840,
+              "src": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/Mask%20Group%20(2)-1.png",
+              "width": 840
+            },
+            "link_field": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 80753118096,
+                "type": "CONTENT"
+              }
+            },
+            "texto": "<div data-qa=\"message_content\" role=\"presentation\">\n<div data-qa=\"block-kit-renderer\">\n<div>Meça e comprove os resultados das ações e eventos realizados pela sua área de comunicação e invista recursos com eficiência.</div>\n</div>\n</div>",
+            "title": "Desempenho das ações"
+          },
+          {
+            "image": {
+              "alt": "Mask Group (3)-1",
+              "height": 800,
+              "max_height": 800,
+              "max_width": 840,
+              "src": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/Mask%20Group%20(3)-1.png",
+              "width": 840
+            },
+            "link_field": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 80742651792,
+                "type": "CONTENT"
+              }
+            },
+            "texto": "<p>Compare-se com seus concorrentes. Faça benchmarks por meio de uma visão qualificada da exposição e da reputação das marcas pela lente da imprensa e dos principais formadores de opinião no seu setor.</p>",
+            "title": "Benchmark do setor"
+          }
+        ],
+        "module_id": 55999581707,
+        "title": "Confira como te ajudamos a superar estes desafios"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1761071167179,
+      "id": "module_16325089753409",
+      "label": "Conteúdo da Solução",
+      "module_id": 55999581707,
+      "name": "module_16325089753409",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163284130774212": {
+      "body": {
+        "materiais": [
+          {
+            "categorias": [
+              "inteligência-de-mercado"
+            ],
+            "material": 62149405249,
+            "tag_field": "eBook",
+            "tamanho_do_arquivo": "587 kb"
+          },
+          {
+            "categorias": [
+              "comunicação",
+              "inteligência-de-mercado"
+            ],
+            "material": 61824535823,
+            "tag_field": "Caso de Sucesso",
+            "tamanho_do_arquivo": "1.5 mb"
+          },
+          {
+            "categorias": [
+              "comunicação"
+            ],
+            "material": 47076710485,
+            "tag_field": "eBook",
+            "tamanho_do_arquivo": "429 kb"
+          }
+        ],
+        "material": [
+          62149405249,
+          61824535823,
+          47076710485
+        ],
+        "module_id": 56260690508
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1761071167179,
+      "id": "module_163284130774212",
+      "label": "Materiais Relacionados",
+      "module_id": 56260690508,
+      "name": "module_163284130774212",
+      "order": 10,
+      "styles": {},
+      "type": "module"
+    },
+    "module_17302238521304": {
+      "body": {
+        "column_hidden": false
+      },
+      "module_id": 182687749665,
+      "type": "module"
+    },
+    "section_apresent_solutions": {
+      "body": {
+        "html": "<p>A Cortex possui a única solução feita para a <strong>nova era da Comunicação Integrada</strong>. Leve a estratégia do negócio para o dia a dia do seu time e acompanhe os indicadores da área de forma personalizada para a sua empresa.</p>"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1631633200961,
+      "id": "section_apresent_solutions",
+      "label": "Seção Apresentação Solução - Texto",
+      "name": "section_apresent_solutions",
+      "order": 6,
+      "styles": {},
+      "type": "rich_text"
+    },
+    "section_cta": {
+      "body": {
+        "html": "<h2>Vamos juntos tornar sua marca a <strong>líder</strong> <strong>do mercado</strong>?</h2>\n<p>Nossa solução é usada pelas empresas mais relevantes do Brasil. Não fique para trás!</p>\n<p>Converse com nossos especialistas e veja como empoderar o trabalho de comunicação e marketing dentro da sua companhia!</p>"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1631633200961,
+      "id": "section_cta",
+      "label": "Seção CTA - Texto",
+      "name": "section_cta",
+      "order": 10,
+      "styles": {},
+      "type": "rich_text"
+    },
+    "section_main_solutions": {
+      "body": {
+        "html": "<h2><span style=\"color: #ffffff;\">Comunicação e Marketing</span></h2>\n<p><span style=\"color: #ffffff;\">Gestão integrada da Comunicação: da estratégia do negócio à operação dos canais de RP e marketing</span></p>"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1631633200961,
+      "id": "section_main_solutions",
+      "label": "Seção Main Background - Texto",
+      "name": "section_main_solutions",
+      "order": 4,
+      "styles": {},
+      "type": "rich_text"
+    }
+  }
+}

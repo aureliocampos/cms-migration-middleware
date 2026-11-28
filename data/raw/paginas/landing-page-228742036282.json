@@ -1,0 +1,724 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-12-23T19:07:51.427Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/blogpost_kit-top-5-materiais-de-2021-comunicacao.jpg",
+  "featuredImageAltText": "Top 5 materiais de 2021: os melhores conteúdos sobre Comunicação",
+  "htmlTitle": "[PR] Kit - LP - Top 5 materiais de 2021: os melhores conteúdos sobre Comunicação",
+  "id": "228742036282",
+  "layoutSections": {
+    "dnd__banner": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Banner",
+      "name": "dnd__banner",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 150,
+              "g": 45,
+              "r": 100
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 80
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 80
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 940
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd__banner-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "dnd__banner-module-2",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "extra_classes": "widget-type-rich_text",
+                    "html": "<p id=\"register-now\" data-hs-anchor=\"true\"><span style=\"font-family: Arial, Helvetica, sans-serif;\">eBook</span></p>\n<h1><span>Top 5 materiais de 2021: os melhores conteúdos sobre Comunicação</span></h1>\n<div>\n<div>\n<div data-widget-type=\"custom_widget\" data-x=\"0\" data-w=\"12\">\n<p><span>Confira um kit com os nossos materiais de maior sucesso nesse ano!</span></p>\n</div>\n</div>\n</div>\n<div>\n<div>\n<div data-widget-type=\"custom_widget\" data-x=\"0\" data-w=\"12\">&nbsp;</div>\n</div>\n</div>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "styles": {},
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd__banner-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 20
+                        },
+                        "left": {
+                          "units": "px",
+                          "value": 20
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 20
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 20
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Form",
+                  "name": "dnd__banner-module-4",
+                  "params": {
+                    "child_css": {
+                      "button": {
+                        "background-color": "#FFA028",
+                        "border-radius": "35px",
+                        "font-family": "Arial, sans-serif",
+                        "font-size": "17px",
+                        "font-weight": "bold",
+                        "line-height": "25.1px",
+                        "padding-bottom": "13px"
+                      },
+                      "richText": {
+                        "font-family": "Helvetica, Trebuchet MS, sans-serif"
+                      }
+                    },
+                    "css": {
+                      "background-color": "#37324B",
+                      "border-radius": "15px",
+                      "margin-top": "30px",
+                      "padding-left": "25px",
+                      "padding-right": "25px",
+                      "padding-top": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "extra_classes": "widget-type-form",
+                    "follow_up_type_automation": false,
+                    "follow_up_type_simple": false,
+                    "form": {
+                      "form_id": "79c7e7c3-c931-4382-8de2-b35664c8f1ed",
+                      "form_type": "HUBSPOT",
+                      "message": "Obrigado por enviar o formulário.",
+                      "redirect_id": 62693634127,
+                      "response_type": "redirect"
+                    },
+                    "form_follow_ups_workflow_id": "",
+                    "horizontal_alignment": "RIGHT",
+                    "notifications_are_overridden": false,
+                    "notifications_override_email_addresses": "",
+                    "path": "@hubspot/form",
+                    "schema_version": 2,
+                    "sfdc_campaign": "",
+                    "simple_email_for_live_id": "",
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "styles": {},
+                    "title": "Preencha para baixar gratuitamente o eBook",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "dnd__checklist": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Checklist",
+      "name": "dnd__checklist",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 40
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 940
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd__checklist-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "right": {
+                          "units": "px",
+                          "value": 50
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 10
+                        }
+                      }
+                    },
+                    "mobile": {
+                      "padding": {
+                        "right": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "top": {
+                          "units": "px",
+                          "value": 20
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "dnd__checklist-module-2",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "extra_classes": "widget-type-rich_text",
+                    "html": "<h2 style=\"margin-bottom: 1.3rem;\"><span style=\"font-family: Arial, Helvetica, sans-serif; color: #444444;\">O que voce vai encontrar</span></h2>\n<p><span>Se em 2020 a alta gestão de várias empresas passou a valorizar mais a Comunicação&nbsp;</span><span>por conta da gestão da reputação que foi necessária em meio à crise causada pela pandemia, em 2021, essa posição precisou ser preservada. Ou melhor, superada.</span></p>\n<p>Por isso, os gestores da área buscaram formas de atingir seus objetivos por meio de novas estratégias com base em tecnologia e dados.</p>\n<p>Prova disso foi a procura pelos nossos materiais, que reunimos em um kit com os top 5 dos mais acessados do ano.</p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "styles": {},
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "dnd__checklist-module-3",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "extra_classes": "widget-type-rich_text",
+                    "html": "<p style=\"font-weight: normal;\">🏆Guia completo sobre Inbound PR</p>\n<p style=\"font-weight: normal;\">🏆Gestão de reputação e crise: Saiba como usar dados para fortalecer a imagem da sua empresa</p>\n<p style=\"font-weight: normal;\">🏆Do clipping tradicional à inteligência de comunicação</p>\n<p style=\"font-weight: normal;\">🏆ESG: como trabalhar esse conceito a favor da reputação corporativa</p>\n<p style=\"font-weight: normal;\">🏆Gestão de relacionamento com stakeholders: como usar dados para estabelecer relações eficazes com públicos de interesse?</p>\n<p>Você não pode deixar de ler se quiser começar 2022 com informações valiosas para cumprir!</p>\n<p><span style=\"font-weight: bold;\">Preencha o formulário para baixar gratuitamente o material!</span></p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "styles": {},
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {}
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "dnd__experts": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Experts",
+      "name": "dnd__experts",
+      "params": {},
+      "rowMetaData": [],
+      "rows": [],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "dnd__footer": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Footer",
+      "name": "dnd__footer",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 251,
+              "g": 246,
+              "r": 246
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 15
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 940
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd__footer-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1640284566777",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Copyright",
+                        "name": "dnd__footer-module-2",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "extra_classes": "widget-type-rich_text",
+                          "horizontal_alignment": "CENTER",
+                          "html": "<span style=\"font-family: Arial, Helvetica, sans-serif;\">Cortex @ Copyright 2021</span>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2,
+                          "smart_objects": [],
+                          "smart_type": "NOT_SMART",
+                          "styles": {},
+                          "wrap_field_tag": "div"
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16402845667782",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Follow Me",
+                        "name": "dnd__footer-module-3",
+                        "params": {
+                          "alignment": "right",
+                          "color_scheme": "custom",
+                          "css_class": "dnd-module",
+                          "custom_color": "#3E5CD2",
+                          "display": "icon",
+                          "font_style": {
+                            "color": "#2696be",
+                            "font": "helvetica",
+                            "size": {
+                              "units": "px",
+                              "value": 14
+                            },
+                            "styles": {
+                              "bold": false,
+                              "italic": false,
+                              "underline": false
+                            }
+                          },
+                          "icon_shape": "square",
+                          "path": "@hubspot/follow_me_lp",
+                          "scale": 34,
+                          "schema_version": 2,
+                          "smart_objects": [],
+                          "smart_type": "NOT_SMART",
+                          "social": [],
+                          "spacing": 1,
+                          "styles": {},
+                          "wrap_field_tag": "div"
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "dnd__header": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Header",
+      "name": "dnd__header",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 251,
+              "g": 246,
+              "r": 246
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 14
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 14
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 940
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Logo",
+            "name": "dnd__header-module-1",
+            "params": {
+              "css": {
+                "border-radius": "9px",
+                "margin-bottom": "20px",
+                "margin-top": "25px",
+                "padding-bottom": "0px",
+                "padding-top": "0px"
+              },
+              "css_class": "dnd-module",
+              "extra_classes": "widget-type-logo",
+              "heading_level": "h1",
+              "img": {
+                "alt": "Logo cortex principal",
+                "height": 23,
+                "loading": "disabled",
+                "override_inherited_src": true,
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+                "width": 134
+              },
+              "link": "",
+              "open_in_new_tab": false,
+              "path": "@hubspot/logo",
+              "schema_version": 2,
+              "smart_objects": [],
+              "smart_type": "NOT_SMART",
+              "styles": {},
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Confira um kit com os nossos materiais de maior sucesso nesse ano!",
+  "name": "[PR] Kit - LP - Top 5 materiais de 2021: os melhores conteúdos sobre Comunicação",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-12-23T19:09:04Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "kit-top-5-materiais-de-2021-comunicacao",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "@hubspot/compass_theme/templates/compass_-_event.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T20:58:25.613Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/kit-top-5-materiais-de-2021-comunicacao",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {}
+}

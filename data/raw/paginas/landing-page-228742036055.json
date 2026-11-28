@@ -1,0 +1,569 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-08-12T17:04:49.003Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "[Meetup Cortex + Fieldlink]  Times de vendas desburocratizados: a tecnologia em favor dos resultados",
+  "id": "228742036055",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 227,
+              "g": 116,
+              "r": 53
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 70
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 70
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "maxWidthSectionCentering": 1280
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": true
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1614607582158",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1614622485236",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Logotipo",
+                        "name": "widget_1614607656828",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "logo negativo-2",
+                            "height": 20,
+                            "override_inherited_src": true,
+                            "src": "https://f.hubspotusercontent30.net/hubfs/8917234/logo%20negativo-2.png",
+                            "width": 120
+                          },
+                          "module_id": 1155232,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 7,
+                  "x": 0
+                },
+                "7": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1614622485241",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Logotipo",
+                        "name": "widget_1614622485033",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "override_inherited_src": true,
+                            "suppress_company_name": true
+                          },
+                          "module_id": 1155232,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 5,
+                  "x": 7
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1614607581941",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div style=\"text-align: center; font-size: 20px;\"><span>&nbsp;</span></div>\n<div style=\"text-align: center; font-size: 20px;\"><span style=\"color: #ffffff;\"><strong>Meetup gravado - 12/08/2021</strong></span></div>\n<div style=\"text-align: center;\">&nbsp;</div>\n<div style=\"text-align: center; font-size: 40px;\"><span style=\"color: #ffffff;\">Times de vendas desburocratizados: a tecnologia em favor dos resultados</span></div>\n<div style=\"text-align: center; font-size: 40px;\">&nbsp;</div>\n<div style=\"text-align: center;\">&nbsp;</div>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16146078992232",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Video",
+                  "name": "widget_1614607899222",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "embed_field": {
+                      "height": 113,
+                      "max_height": 113,
+                      "max_width": 200,
+                      "oembed_response": {
+                        "author_name": "Cortex",
+                        "author_url": "https://www.youtube.com/c/CORTEXINTELLIGENCE",
+                        "height": "113",
+                        "html": "<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/ntpkBk7S_3k?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>",
+                        "provider_name": "YouTube",
+                        "provider_url": "https://www.youtube.com/",
+                        "thumbnail_height": "360",
+                        "thumbnail_url": "https://i.ytimg.com/vi/ntpkBk7S_3k/hqdefault.jpg",
+                        "thumbnail_width": "480",
+                        "title": "Meetup - Times de vendas desburocratizados: a tecnologia em favor dos resultados",
+                        "type": "video",
+                        "version": "1.0",
+                        "width": "200"
+                      },
+                      "oembed_url": "https://youtu.be/ntpkBk7S_3k",
+                      "size_type": "auto_full_width",
+                      "source_type": "oembed",
+                      "width": 200
+                    },
+                    "module_id": 35056501883,
+                    "oembed_thumbnail": {
+                      "src": ""
+                    },
+                    "schema_version": 2,
+                    "video_type": "embed"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-5",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-6",
+                  "params": {
+                    "coluna_de_texto_1": "<div id=\"rd-text-jwatg4ye\">\n<h2><span style=\"color: #003383;\"><strong>Sobre o meetup</strong></span></h2>\n<div data-widget-type=\"cell\" data-x=\"0\" data-w=\"6\">\n<div data-widget-type=\"custom_widget\" data-x=\"0\" data-w=\"12\">\n<p>Os times comerciais já são acostumados a lidar com metas altas de vendas em variados segmentos. Mas isso não quer dizer que essas equipes estão aptas ou têm em mãos as ferramentas necessárias para alcançá-las — e o preparo técnico para executar esse tipo de tecnologia.</p>\n<p>Isso é um sintoma dos<span>&nbsp;</span><span>processos desatualizados e burocráticos</span><span>&nbsp;</span>que ainda são muito presentes na área de Vendas. A virada de chave para melhorá-los e, consequentemente, aumentar as vendas, é aprender a trabalhar com inteligência.</p>\n<p>&nbsp;</p>\n</div>\n</div>\n</div>",
+                    "coluna_de_texto_2": "<p>Ou seja,<span>&nbsp;</span><span>a tecnologia atua para além da quantificação dos prospects, contribuindo para a qualificação deles</span>.</p>\n<p>Dessa forma, ocorre uma redução de esforço e otimização do tempo do vendedor ao mesmo tempo em que as companhias conseguem melhorar seus resultados de vendas ao abordar potenciais clientes que, de fato, tem fit com a marca.</p>\n<p>Para discutir esse tema em um meetup imperdível, convidamos o<span>&nbsp;Diego Cueva, CEO da Fieldlink</span>, e<span>&nbsp;</span><span>Patricia Romancini, head de Professional Services na Cortex</span>.</p>",
+                    "css_class": "dnd-module",
+                    "path": "../modules/two-column-text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Convidados",
+            "name": "widget_1614612395833",
+            "params": {
+              "css_class": "dnd-module",
+              "grupo_de_convidados": [
+                {
+                  "border_color": {
+                    "color": "#6E3D9C",
+                    "opacity": 100
+                  },
+                  "border_radius": 100,
+                  "border_size": 5,
+                  "cargo": "CEO na Fieldlink",
+                  "image_field": {
+                    "alt": "diego-cueva-fieldlink-1",
+                    "height": 200,
+                    "loading": "lazy",
+                    "max_height": 3459,
+                    "max_width": 3456,
+                    "size_type": "exact",
+                    "src": "https://pages.cortex-intelligence.com/hubfs/diego-cueva-fieldlink-1.jpg",
+                    "width": 200
+                  },
+                  "nome": "Diego Cueva"
+                },
+                {
+                  "border_color": {
+                    "color": "#6E3D9C",
+                    "opacity": 100
+                  },
+                  "border_radius": 100,
+                  "border_size": 5,
+                  "cargo": "Head de Professional Services na Cortex",
+                  "image_field": {
+                    "alt": "convidada-patricia",
+                    "height": 600,
+                    "loading": "lazy",
+                    "max_height": 200,
+                    "max_width": 200,
+                    "size_type": "auto_custom_max",
+                    "src": "https://pages.cortex-intelligence.com/hubfs/Materiais%20de%20Convers%C3%A3o/Palestrantes/convidada-patricia.jpg",
+                    "width": 600
+                  },
+                  "nome": "Patrícia Romancini"
+                },
+                {
+                  "border_color": {
+                    "color": "#6E3D9C",
+                    "opacity": 100
+                  },
+                  "border_radius": 100,
+                  "border_size": 5,
+                  "cargo": "Product Marketing Manager na Cortex",
+                  "image_field": {
+                    "alt": "meetup-inbound-pr-lucas-rangel",
+                    "height": 200,
+                    "loading": "lazy",
+                    "max_height": 378,
+                    "max_width": 378,
+                    "size_type": "exact",
+                    "src": "https://pages.cortex-intelligence.com/hubfs/Materiais%20de%20Convers%C3%A3o/Palestrantes/meetup-inbound-pr-lucas-rangel.jpg",
+                    "width": 200
+                  },
+                  "nome": "Lucas Rangel (mediação)"
+                }
+              ],
+              "module_id": 41931357770,
+              "schema_version": 2
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Saiba como reduzir o esforço e otimizar o tempo do vendedor ao mesmo tempo em que os resultados de vendas melhoram",
+  "name": "[SI] Meetup - TR - 12/08/2021 - Times de vendas desburocratizados: a tecnologia em favor dos resultados",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-08-12T17:10:15Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "meetup-times-de-vendas-desburocratizados-a-tecnologia-em-favor-dos-resultados-transmissao",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/meetup-transmission.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:32:20.893Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/meetup-times-de-vendas-desburocratizados-a-tecnologia-em-favor-dos-resultados-transmissao",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_mi"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1666808203742,
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16407979092019": {
+      "body": {
+        "button_cta": {
+          "text_field": "Assistir à gravação"
+        },
+        "escolha_o_tipo_de_imagem": "meetup",
+        "image_field": {
+          "alt": "MEETUP_SI_LANDING_PAGE",
+          "height": 875,
+          "loading": "lazy",
+          "max_height": 875,
+          "max_width": 1400,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/MEETUP_SI_LANDING_PAGE.png",
+          "width": 1400
+        },
+        "tag": "Meetup",
+        "title_h1": "Times de vendas desburocratizados: a tecnologia em favor dos resultados"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16407979092019",
+      "label": "Main Landing Page",
+      "module_id": 62820439703,
+      "name": "module_16407979092019",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_neutral"
+      },
+      "module_id": 63321694364,
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    },
+    "module_16425300801322": {
+      "body": {
+        "embed_field": {
+          "embed_html": "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/ntpkBk7S_3k?start=1\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>",
+          "source_type": "html"
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16425300801322",
+      "label": "embed-video",
+      "module_id": 64178372718,
+      "name": "module_16425300801322",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

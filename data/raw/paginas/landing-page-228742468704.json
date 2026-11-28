@@ -1,0 +1,601 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2026-02-04T20:34:02.500Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Obrigado por seu interesse na Cortex!",
+  "id": "228742468704",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Body",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section"
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17684999684742",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Footer",
+                  "name": "footer-module-1",
+                  "params": {
+                    "child_css": {},
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "link_field": {
+                      "href": "https://pages.cortex-intelligence.com/politica-de-privacidade-cortex",
+                      "type": "EXTERNAL"
+                    },
+                    "path": "/cortex-intelligence/modules/landing-pages-footer",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "text_field": "Política de privacidade",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "footer": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Footer",
+      "name": "footer",
+      "params": {},
+      "rowMetaData": [],
+      "rows": [],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "header": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Header",
+      "name": "header",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 255,
+              "g": 255,
+              "r": 255
+            },
+            "breakpointStyles": {
+              "default": {}
+            },
+            "forceFullWidthSection": true
+          }
+        },
+        {
+          "cssClass": "dnd-section main-banner__levantada-de-mao",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/bg%20lp-1.jpg"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 64
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 64
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1147
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "header-module-1",
+            "params": {
+              "add_menu": false,
+              "adicionar_logo_do_cliente": false,
+              "button_cta": {
+                "link": {
+                  "href": "",
+                  "type": "EXTERNAL"
+                }
+              },
+              "child_css": {},
+              "css": {},
+              "css_class": "dnd-module",
+              "link_field": {
+                "href": "https://www.cortex-intelligence.com/",
+                "type": "EXTERNAL"
+              },
+              "link_logo_do_cliente": {
+                "href": "",
+                "type": "EXTERNAL"
+              },
+              "logo_cliente": [
+                {
+                  "alt": "logo-cliente-ploomes",
+                  "height": 39,
+                  "max_height": 39,
+                  "max_width": 220,
+                  "size_type": "auto",
+                  "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+                  "width": 220
+                }
+              ],
+              "logo_cortex": {
+                "alt": "logo-cortex",
+                "height": 60,
+                "loading": "disabled",
+                "max_height": 60,
+                "max_width": 300,
+                "size_type": "auto",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cortex.svg",
+                "width": 300
+              },
+              "path": "/cortex-intelligence/modules/landing-pages-header",
+              "schema_version": 2,
+              "simplemenu_field": [
+                {
+                  "children": [],
+                  "isPublished": false,
+                  "linkLabel": "Sobre o evento",
+                  "linkUrl": "#sobre-o-evento",
+                  "type": "URL_LINK"
+                },
+                {
+                  "children": [],
+                  "isPublished": false,
+                  "linkLabel": "Programação",
+                  "linkUrl": "#programacao",
+                  "type": "URL_LINK"
+                }
+              ],
+              "smart_objects": [],
+              "smart_type": "NOT_SMART",
+              "style": {
+                "alignment_field": {
+                  "horizontal_align": "CENTER",
+                  "vertical_align": "MIDDLE"
+                }
+              },
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1718131035950",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_17181310359504",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row",
+                      "styles": {
+                        "breakpointStyles": {
+                          "default": {
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 0
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": " Título",
+                        "name": "widget_1718131106346",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "module_id": 149768458122,
+                          "schema_version": 2,
+                          "style": {
+                            "backgrounds": {
+                              "background_type": "none",
+                              "backgroundimage_field": {
+                                "background_position": "MIDDLE_CENTER",
+                                "background_size": "cover",
+                                "src": ""
+                              },
+                              "color_field": {},
+                              "gradient_field": {}
+                            },
+                            "border": {
+                              "border": {
+                                "bottom": {
+                                  "style": "none"
+                                },
+                                "left": {
+                                  "style": "none"
+                                },
+                                "right": {
+                                  "style": "none"
+                                },
+                                "top": {
+                                  "style": "none"
+                                }
+                              },
+                              "edit_radius": false
+                            },
+                            "mobile": {
+                              "spacing": {
+                                "spacing_mobile": {}
+                              },
+                              "typography": {
+                                "font_field": {
+                                  "color": "#27213D",
+                                  "fallback": "sans-serif",
+                                  "font": "REM",
+                                  "font_set": "GOOGLE",
+                                  "styles": {},
+                                  "variant": "600"
+                                }
+                              }
+                            },
+                            "spacing": {
+                              "spacing_desktop": {}
+                            },
+                            "typography": {
+                              "advanced": {
+                                "text_shadow": {
+                                  "color": {
+                                    "opacity": 100
+                                  }
+                                },
+                                "text_stroke": {
+                                  "color": {
+                                    "opacity": 100
+                                  }
+                                },
+                                "text_transform": "none",
+                                "wrap": "initial"
+                              },
+                              "decoration": "",
+                              "font": {
+                                "color": "#ffffff",
+                                "fallback": "sans-serif",
+                                "font": "REM",
+                                "font_set": "GOOGLE",
+                                "size": 48,
+                                "styles": {},
+                                "variant": "regular"
+                              },
+                              "line_height": 42,
+                              "text_align": {}
+                            }
+                          },
+                          "tag_html": "h1",
+                          "title": "Vai ser um prazer te atender novamente!"
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Subtítulo",
+                        "name": "module_171813103595013",
+                        "params": {
+                          "atomic__text_group": {
+                            "choice_format": "default",
+                            "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                            "editor_default": "<div>\n<div>\n<p><span style=\"color: #ffffff;\">Já recebemos sua solicitação e em breve um dos nossos especialistas entrará em contato.</span></p>\n</div>\n</div>",
+                            "editor_full": "<p style=\"font-size: 24px;\"><span style=\"color: #433e59;\">Use nossa solução para ter detalhes sobre os leads mais propensos a comprar</span></p>"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 143175829004,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicRichText",
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__text_group": {
+                              "atomic_style__overwrite": true,
+                              "font": {
+                                "color": "#27213d",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "font_size": 20,
+                              "spacing": {
+                                "margin": {
+                                  "bottom": {},
+                                  "top": {
+                                    "units": "px",
+                                    "value": 0
+                                  }
+                                }
+                              },
+                              "text_alignment": {
+                                "text_align": "LEFT"
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17181310359503",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem de destaque",
+                  "name": "module_17181310359506",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "Group 3977-1",
+                      "height": 568,
+                      "loading": "disabled",
+                      "max_height": 624,
+                      "max_width": 550,
+                      "size_type": "exact",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%203977-1.png",
+                      "width": 501
+                    },
+                    "link": "",
+                    "module_id": 143175828917,
+                    "overrideable": true,
+                    "path": "/cortex-intelligence/components/AtomicFeaturedImage",
+                    "schema_version": 2,
+                    "style": {
+                      "alinhamento": "flex-start",
+                      "override_styles": false
+                    },
+                    "target": false
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17181328976292",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "HTML",
+                  "name": "widget_1718132862880",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div id=\"form\"></div>",
+                    "module_id": 162979925019,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "name": "[GEO] [TY] [Levantada] Fluxo de retomada",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2026-02-04T20:35:05Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "obrigado-retomada-geofusion",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/landing-page.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T20:34:07.284Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/obrigado-retomada-geofusion",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

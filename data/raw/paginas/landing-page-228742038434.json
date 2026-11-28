@@ -1,0 +1,4481 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2025-06-12T13:15:38.097Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "enableDomainStylesheets": false,
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/Gif-lp-bau3-2-1.gif",
+  "featuredImageAltText": "Software de Geomarketing Para Expansão | Geofusion",
+  "headHtml": "<!-- Meta Pixel Code -->\n<script>\n!function(f,b,e,v,n,t,s)\n{if(f.fbq)return;n=f.fbq=function(){n.callMethod?\nn.callMethod.apply(n,arguments):n.queue.push(arguments)};\nif(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';\nn.queue=[];t=b.createElement(e);t.async=!0;\nt.src=v;s=b.getElementsByTagName(e)[0];\ns.parentNode.insertBefore(t,s)}(window, document,'script',\n'https://connect.facebook.net/en_US/fbevents.js');\nfbq('init', '395466634901700');\nfbq('track', 'PageView');\n</script>\n<noscript><img height=\"1\" width=\"1\" style=\"display:none\"\nsrc=\"https://www.facebook.com/tr?id=395466634901700&ev=PageView&noscript=1\"\n/></noscript>\n<!-- End Meta Pixel Code -->\n\n<style>\n  img.featured-image {\n    border-radius: 10px;\n    box-shadow: 3px 9px 20px 0 hsla(273,9%,77%,.3);\n}\n</style>",
+  "htmlTitle": "Módulo Comparador de Localizações | Geofusion Intelligence",
+  "id": "228742038434",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Body",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section main-banner__levantada-de-mao",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 255,
+              "g": 255,
+              "r": 255
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 64
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1100
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 94,
+              "g": 8,
+              "r": 72
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 50
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "hidden": true,
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 40
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "hidden": true
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17023133440883",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_17023133440886",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "🆕 Título",
+                        "name": "widget_1702998304027",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "module_id": 149768458122,
+                          "schema_version": 2,
+                          "style": {
+                            "backgrounds": {
+                              "background_type": "none",
+                              "backgroundimage_field": {
+                                "background_position": "MIDDLE_CENTER",
+                                "background_size": "cover",
+                                "src": ""
+                              },
+                              "color_field": {},
+                              "gradient_field": {}
+                            },
+                            "border": {
+                              "border": {
+                                "bottom": {
+                                  "style": "none"
+                                },
+                                "left": {
+                                  "style": "none"
+                                },
+                                "right": {
+                                  "style": "none"
+                                },
+                                "top": {
+                                  "style": "none"
+                                }
+                              },
+                              "edit_radius": false
+                            },
+                            "mobile": {
+                              "spacing": {
+                                "spacing_mobile": {}
+                              },
+                              "typography": {
+                                "font_field": {
+                                  "color": "#27213D",
+                                  "fallback": "sans-serif",
+                                  "font": "Anek Latin",
+                                  "font_set": "GOOGLE",
+                                  "size": 2,
+                                  "styles": {},
+                                  "variant": "600"
+                                }
+                              }
+                            },
+                            "spacing": {
+                              "spacing_desktop": {}
+                            },
+                            "typography": {
+                              "advanced": {
+                                "text_shadow": {
+                                  "color": {
+                                    "opacity": 100
+                                  }
+                                },
+                                "text_stroke": {
+                                  "color": {
+                                    "opacity": 100
+                                  }
+                                },
+                                "text_transform": "none",
+                                "wrap": "initial"
+                              },
+                              "decoration": "",
+                              "font": {
+                                "color": "#741e91",
+                                "fallback": "sans-serif",
+                                "font": "REM",
+                                "font_set": "GOOGLE",
+                                "size": 36,
+                                "styles": {},
+                                "variant": "regular"
+                              },
+                              "line_height": 42,
+                              "text_align": {
+                                "text_align": "CENTER"
+                              }
+                            }
+                          },
+                          "tag_html": "h1",
+                          "title": "Entenda a similaridade entre as suas lojas e compare com novos pontos para melhorar sua expansão"
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "cell_1749759879203",
+                        "params": {
+                          "css_class": "dnd-column"
+                        },
+                        "rowMetaData": [
+                          {
+                            "cssClass": "dnd-row"
+                          }
+                        ],
+                        "rows": [
+                          {
+                            "0": {
+                              "cells": [],
+                              "cssClass": "",
+                              "cssId": "",
+                              "cssStyle": "",
+                              "label": "Subtítulo",
+                              "name": "module_170231334408815",
+                              "params": {
+                                "atomic__text_group": {
+                                  "choice_format": "full",
+                                  "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                                  "editor_default": "<p>Seus vendedores vêm se queixando da qualidade dos leads que recebem? Fuja das tradicionais listas e comece a trabalhar com mapas inteligentes na prospecção de clientes.<br><br>Somos um software especializado em revelar áreas potenciais que seu time ainda não cobre, somente com as melhores oportunidades comerciais em todo o Brasil!<br><br>O mapeamento mais qualificado de empresas do mercado nacional vai levar sua equipe a bater todas as metas.</p>",
+                                  "editor_full": "<p style=\"font-size: 24px; line-height: 1.5; text-align: left;\"><span style=\"font-size: 24px;\"><span style=\"color: #000000;\">Com o novo Comparador de Similaridade Geofusion, analise o potencial de expansão para novas regiões do país usando a inteligência das suas unidades de maior sucesso.&nbsp;</span></span></p>"
+                                },
+                                "css_class": "dnd-module",
+                                "module_id": 143175829004,
+                                "overrideable": true,
+                                "path": "/cortex-intelligence/components/AtomicRichText",
+                                "schema_version": 2,
+                                "style": {
+                                  "atomic_style__text_group": {
+                                    "atomic_style__overwrite": true,
+                                    "font": {
+                                      "color": "#27213d",
+                                      "styles": {
+                                        "font-style": "normal",
+                                        "font-weight": "normal",
+                                        "text-decoration": "none"
+                                      }
+                                    },
+                                    "font_size": 16,
+                                    "spacing": {
+                                      "margin": {
+                                        "bottom": {
+                                          "units": "px",
+                                          "value": 40
+                                        },
+                                        "top": {
+                                          "units": "px",
+                                          "value": 40
+                                        }
+                                      }
+                                    },
+                                    "text_alignment": {
+                                      "text_align": "CENTER"
+                                    }
+                                  }
+                                }
+                              },
+                              "rowMetaData": [],
+                              "rows": [],
+                              "type": "custom_widget",
+                              "w": 12,
+                              "x": 0
+                            }
+                          }
+                        ],
+                        "type": "cell",
+                        "w": 6,
+                        "x": 0
+                      },
+                      "6": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "cell_17497598792042",
+                        "params": {
+                          "css_class": "dnd-column"
+                        },
+                        "rowMetaData": [
+                          {
+                            "cssClass": "dnd-row"
+                          }
+                        ],
+                        "rows": [
+                          {
+                            "0": {
+                              "cells": [],
+                              "cssClass": "",
+                              "cssId": "",
+                              "cssStyle": "",
+                              "label": "Imagem de destaque",
+                              "name": "module_17023133440888",
+                              "params": {
+                                "css_class": "dnd-module",
+                                "img": {
+                                  "alt": "ComparadordeSimilaridades-gif (1)",
+                                  "height": 318,
+                                  "loading": "lazy",
+                                  "max_height": 318,
+                                  "max_width": 800,
+                                  "size_type": "auto",
+                                  "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/ComparadordeSimilaridades-gif%20(1).gif",
+                                  "width": 800
+                                },
+                                "link": "",
+                                "module_id": 143175828917,
+                                "overrideable": true,
+                                "path": "/cortex-intelligence/components/AtomicFeaturedImage",
+                                "schema_version": 2,
+                                "style": {
+                                  "alinhamento": "flex-start",
+                                  "override_styles": false
+                                },
+                                "target": false
+                              },
+                              "rowMetaData": [],
+                              "rows": [],
+                              "type": "custom_widget",
+                              "w": 12,
+                              "x": 0
+                            }
+                          }
+                        ],
+                        "type": "cell",
+                        "w": 6,
+                        "x": 6
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Botão Link",
+                  "name": "widget_1702313396556",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "label_field": "Solicitar uma demonstração",
+                    "link": {
+                      "href": "#page-form",
+                      "type": "EXTERNAL"
+                    },
+                    "module_id": 143175829011,
+                    "schema_version": 2,
+                    "settings": {
+                      "show_icon": true
+                    },
+                    "style": {
+                      "alignment_and_spacing": {
+                        "alignment": {
+                          "horizontal_align": "CENTER"
+                        },
+                        "spacing": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 40
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 40
+                            }
+                          }
+                        }
+                      },
+                      "colors": {
+                        "choice_type": "secondary",
+                        "preset_colors": "neutral",
+                        "secondary_choice_type": "orange"
+                      },
+                      "width_full_mobile": false
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1724799659089",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto comum",
+                  "name": "module_1724799715683",
+                  "params": {
+                    "atomic__text_group": {
+                      "choice_format": "full",
+                      "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_default": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_full": "<div style=\"text-align: left;\"><span style=\"font-size: 18px; color: #fea931;\"><strong><span style=\"font-size: 30px;\"><span style=\"font-size: 18px;\"><span style=\"font-size: 30px;\">Dados do mercado:</span></span></span></strong></span></div>\n<div style=\"text-align: left;\"><span style=\"font-size: 18px;\"><span style=\"color: #f05384;\"><span style=\"font-size: 30px;\"><span style=\"font-size: 18px;\"><span style=\"font-size: 30px;\">&nbsp;</span></span></span></span></span></div>\n<div style=\"text-align: left;\"><span style=\"color: #ffffff;\"><span style=\"font-size: 18px;\"><strong><span style=\"font-size: 30px;\">48%</span>&nbsp;</strong></span><span style=\"font-size: 18px;\">das lojas do Brasil fecham em até 3 anos&nbsp;</span></span></div>\n<div style=\"text-align: center;\"><span style=\"font-size: 18px; color: #ffffff;\">&nbsp;</span></div>\n<div style=\"text-align: left;\"><span style=\"font-size: 18px; color: #ffffff;\">&nbsp;</span></div>\n<div style=\"text-align: left;\"><span style=\"color: #ffffff;\"><span style=\"font-size: 18px;\">&nbsp;</span><span style=\"font-size: 18px;\"><strong><span style=\"font-size: 30px;\">37%</span>&nbsp;</strong></span><span style=\"font-size: 18px;\">das lojas fecham por má&nbsp;localização</span></span></div>\n<div style=\"text-align: left;\"><span style=\"font-size: 18px; color: #ffffff;\">&nbsp;</span></div>\n<div style=\"text-align: left;\"><span style=\"font-size: 18px; color: #ffffff;\">&nbsp;</span></div>\n<div style=\"text-align: left;\"><span style=\"color: #ffffff;\"><span style=\"font-size: 30px;\"><strong>A solução? </strong></span><span style=\"font-size: 18px;\">Empresas que usam dados geográficos <strong>melhoram sua taxa de sucesso em 20%</strong></span><strong><span style=\"font-size: 18px;\">&nbsp;</span></strong></span></div>"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143175829004,
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__text_group": {
+                        "atomic_style__overwrite": false,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "spacing": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 50
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 50
+                            }
+                          }
+                        },
+                        "text_alignment": {
+                          "text_align": "LEFT"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17247996590892",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto comum",
+                  "name": "module_17247998319753",
+                  "params": {
+                    "atomic__text_group": {
+                      "choice_format": "full",
+                      "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_default": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_full": "<div style=\"text-align: left;\"><span style=\"font-size: 30px; color: #fea931;\"><strong>Nós ajudamos com seus desafios:</strong></span></div>\n<div style=\"text-align: center;\"><span style=\"font-size: 18px; color: #eeeeee;\">&nbsp;</span></div>\n<div style=\"text-align: left;\"><span style=\"color: #ffffff;\"><span style=\"font-size: 18px;\">• </span><span style=\"font-size: 18px;\">Encontrar locais tão bons quanto suas melhores lojas.</span></span></div>\n<div style=\"text-align: left;\"><span style=\"color: #ffffff; font-size: 18px;\">&nbsp;</span></div>\n<span style=\"font-size: 18px; color: #ffffff;\">• Comparar unidades da rede de forma justa.</span><br><span style=\"font-size: 18px; color: #ffffff;\"></span><br><span style=\"font-size: 18px; color: #ffffff;\">• Acelerar análises sem perder precisão.</span><br><span style=\"font-size: 18px; color: #ffffff;\"></span><br><span style=\"font-size: 18px; color: #ffffff;\">• Diferenciar o potencial da região de problemas operacionais.</span>"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143175829004,
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__text_group": {
+                        "atomic_style__overwrite": false,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "spacing": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 50
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 50
+                            }
+                          }
+                        },
+                        "text_alignment": {
+                          "text_align": "LEFT"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17023138736772",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "top": {
+                          "units": "px",
+                          "value": 32
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto comum",
+                  "name": "module_1702313885022",
+                  "params": {
+                    "atomic__text_group": {
+                      "choice_format": "default",
+                      "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_default": "<p><span>conheça mais sobre o software</span><span></span></p>",
+                      "editor_full": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143175829004,
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__text_group": {
+                        "atomic_style__overwrite": true,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "spacing": {},
+                        "text_alignment": {
+                          "text_align": "CENTER"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Título",
+                  "name": "module_1702313823638",
+                  "params": {
+                    "atomic__title_group": {
+                      "choice_format": "simple",
+                      "header_tag": "h2",
+                      "title_rich_text": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "title_simple": "A Geofusion é ideal para\nvocê que precisa:"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143161589426,
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__title_group": {
+                        "atomic_style__overwrite": true,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "spacing": {},
+                        "text_alignment": {
+                          "text_align": "CENTER"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_17023137151974",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem de destaque",
+                        "name": "widget_1702313721134",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "Leads mais quentes Mapa",
+                            "height": 601,
+                            "loading": "disabled",
+                            "max_height": 601,
+                            "max_width": 1046,
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Leads%20mais%20quentes%20Mapa.webp",
+                            "width": 1046
+                          },
+                          "link": "",
+                          "module_id": 143175828917,
+                          "schema_version": 2,
+                          "style": {
+                            "alinhamento": "flex-start",
+                            "override_styles": true
+                          },
+                          "target": false
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Título",
+                        "name": "module_1702313587835",
+                        "params": {
+                          "atomic__title_group": {
+                            "choice_format": "simple",
+                            "header_tag": "h3",
+                            "title_rich_text": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                            "title_simple": "Abrir novas lojas"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 143161589426,
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__title_group": {
+                              "atomic_style__overwrite": false,
+                              "font": {
+                                "color": "#27213d",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "spacing": {
+                                "margin": {
+                                  "bottom": {
+                                    "units": "px",
+                                    "value": 16
+                                  },
+                                  "top": {
+                                    "units": "px",
+                                    "value": 16
+                                  }
+                                }
+                              },
+                              "text_alignment": {
+                                "text_align": "LEFT"
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto comum",
+                        "name": "module_1702313732564",
+                        "params": {
+                          "atomic__text_group": {
+                            "choice_format": "default",
+                            "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                            "editor_default": "<p>Acesse mapas inteligentes, carregados de informações reais, confiáveis e 100% atualizadas no detalhe de quarteirão:</p>\n<p>✔ Potencial de consumo da população para mais de 100 categorias e subcategorias de produtos</p>\n<p>✔ Perfil da população, como renda média, faixa etária, nível de instrução e muito mais</p>\n<p>✔Áreas com alto fluxo de pessoas e de grande atividade comercial</p>",
+                            "editor_full": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 143175829004,
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__text_group": {
+                              "atomic_style__overwrite": false,
+                              "font": {
+                                "color": "#27213d",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "spacing": {
+                                "margin": {
+                                  "bottom": {},
+                                  "top": {
+                                    "units": "px",
+                                    "value": 0
+                                  }
+                                }
+                              },
+                              "text_alignment": {
+                                "text_align": "LEFT"
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1702316483877",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem de destaque",
+                        "name": "module_17023164838775",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "Qualificadores Mapa",
+                            "height": 601,
+                            "loading": "disabled",
+                            "max_height": 601,
+                            "max_width": 1046,
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Qualificadores%20Mapa.webp",
+                            "width": 1046
+                          },
+                          "link": "",
+                          "module_id": 143175828917,
+                          "schema_version": 2,
+                          "style": {
+                            "alinhamento": "flex-start",
+                            "override_styles": true
+                          },
+                          "target": false
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Título",
+                        "name": "module_17023164838776",
+                        "params": {
+                          "atomic__title_group": {
+                            "choice_format": "simple",
+                            "header_tag": "h3",
+                            "title_rich_text": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                            "title_simple": "Aumentar vendas\n"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 143161589426,
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__title_group": {
+                              "atomic_style__overwrite": false,
+                              "font": {
+                                "color": "#27213d",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "spacing": {
+                                "margin": {
+                                  "bottom": {
+                                    "units": "px",
+                                    "value": 16
+                                  },
+                                  "top": {
+                                    "units": "px",
+                                    "value": 16
+                                  }
+                                }
+                              },
+                              "text_alignment": {
+                                "text_align": "LEFT"
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto comum",
+                        "name": "module_17023164838777",
+                        "params": {
+                          "atomic__text_group": {
+                            "choice_format": "default",
+                            "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                            "editor_default": "<div>\n<p>Otimize as operações das suas lojas e melhore a performance de acordo com cada região:</p>\n<p>✔ Mapeie seu público-alvo em qualquer município do país, até o nível de quarteirão</p>\n<p>✔ Identifique lojas da sua própria rede que passam por canibalização</p>\n<p>✔ Importe bases internas com dados de vendas e de clientes</p>\n</div>\n<div>\n<div>\n<div>&nbsp;</div>\n</div>\n</div>",
+                            "editor_full": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 143175829004,
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__text_group": {
+                              "atomic_style__overwrite": false,
+                              "font": {
+                                "color": "#27213d",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "spacing": {},
+                              "text_alignment": {
+                                "text_align": "LEFT"
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1702316440942",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem de destaque",
+                  "name": "module_17023164409425",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "Metas por Região Mapa",
+                      "height": 601,
+                      "loading": "disabled",
+                      "max_height": 601,
+                      "max_width": 1046,
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Metas%20por%20Regi%C3%A3o%20Mapa.webp",
+                      "width": 1046
+                    },
+                    "link": "",
+                    "module_id": 143175828917,
+                    "schema_version": 2,
+                    "style": {
+                      "alinhamento": "flex-start",
+                      "override_styles": true
+                    },
+                    "target": false
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Título",
+                  "name": "module_17023164409426",
+                  "params": {
+                    "atomic__title_group": {
+                      "choice_format": "simple",
+                      "header_tag": "h3",
+                      "title_rich_text": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "title_simple": "Aprimorar e-commerce e delivery"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143161589426,
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__title_group": {
+                        "atomic_style__overwrite": false,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "spacing": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 16
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 16
+                            }
+                          }
+                        },
+                        "text_alignment": {
+                          "text_align": "LEFT"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto comum",
+                  "name": "module_17023164409427",
+                  "params": {
+                    "atomic__text_group": {
+                      "choice_format": "default",
+                      "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_default": "<p>Garanta a eficiência das suas entregas de produtos, traçando roteiros estratégicos:<br><br>✔ Mensure a área de cobertura e de influência das suas unidades</p>\n<p>✔ Trace o tempo e o raio de deslocamento para sua frota</p>\n<p>✔ Descubra oportunidades de abertura de dark stores, CDs e lockers</p>",
+                      "editor_full": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143175829004,
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__text_group": {
+                        "atomic_style__overwrite": false,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "spacing": {},
+                        "text_alignment": {
+                          "text_align": "LEFT"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1702316554108",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem de destaque",
+                  "name": "module_17023165541085",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "Gestão de Territórios",
+                      "height": 601,
+                      "loading": "disabled",
+                      "max_height": 601,
+                      "max_width": 1046,
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Gest%C3%A3o%20de%20Territ%C3%B3rios.webp",
+                      "width": 1046
+                    },
+                    "link": "",
+                    "module_id": 143175828917,
+                    "schema_version": 2,
+                    "style": {
+                      "alinhamento": "flex-start",
+                      "override_styles": true
+                    },
+                    "target": false
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Título",
+                  "name": "module_17023165541086",
+                  "params": {
+                    "atomic__title_group": {
+                      "choice_format": "simple",
+                      "header_tag": "h3",
+                      "title_rich_text": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "title_simple": "Monitorar a concorrência"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143161589426,
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__title_group": {
+                        "atomic_style__overwrite": false,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "spacing": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 16
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 16
+                            }
+                          }
+                        },
+                        "text_alignment": {
+                          "text_align": "LEFT"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto comum",
+                  "name": "module_17023165541087",
+                  "params": {
+                    "atomic__text_group": {
+                      "choice_format": "default",
+                      "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_default": "<div data-widget-type=\"cell\" data-x=\"0\" data-w=\"12\">\n<div data-widget-type=\"custom_widget\" data-x=\"0\" data-w=\"12\">\n<div id=\"module_16926328718907\">\n<p>Obtenha vantagem competitiva no seu mercado de atuação a partir de dados precisos de mercado:</p>\n<p>✔ Saiba onde estão seus concorrentes de grande, médio e pequeno porte</p>\n<p>✔ Descubra regiões que possuem lojas do seu segmento de mercado</p>\n<p>✔ Faça análises por CNAE, &nbsp;dados Mastercard, faturamento presumido e mais</p>\n<p>&nbsp;</p>\n</div>\n</div>\n</div>",
+                      "editor_full": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143175829004,
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__text_group": {
+                        "atomic_style__overwrite": false,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "spacing": {},
+                        "text_alignment": {
+                          "text_align": "LEFT"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "footer": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Footer",
+      "name": "footer",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 255,
+              "g": 255,
+              "r": 255
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section main-banner__levantada-de-mao",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 255,
+              "g": 255,
+              "r": 255
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 64
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1147
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": true
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1100
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 250,
+              "g": 246,
+              "r": 244
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1100
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 250,
+              "g": 246,
+              "r": 244
+            },
+            "breakpointStyles": {
+              "default": {}
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1200
+          }
+        },
+        {
+          "cssClass": "dnd-section form__content-sticky",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 64
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 64
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 40
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1150
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 255,
+              "g": 255,
+              "r": 255
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 16
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 16
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 24
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1114
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": true
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17310708520902",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Título",
+                  "name": "module_17310708520904",
+                  "params": {
+                    "atomic__title_group": {
+                      "choice_format": "simple",
+                      "header_tag": "h2",
+                      "title_rich_text": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "title_simple": "Menos achismo, mais segurança nas suas decisões"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143161589426,
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__title_group": {
+                        "atomic_style__overwrite": true,
+                        "font": {
+                          "color": "#741e91",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "spacing": {},
+                        "text_alignment": {
+                          "text_align": "CENTER"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17310698481963",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem de destaque",
+                  "name": "widget_1731071495020",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "AutoScore-GoogleChrome2024-11-0715-36-10-ezgif.com-video-to-gif-converter",
+                      "height": 274,
+                      "loading": "disabled",
+                      "max_height": 274,
+                      "max_width": 600,
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/AutoScore-GoogleChrome2024-11-0715-36-10-ezgif.com-video-to-gif-converter.gif",
+                      "width": 600
+                    },
+                    "link": "",
+                    "module_id": 143175828917,
+                    "schema_version": 2,
+                    "style": {
+                      "alinhamento": "flex-start",
+                      "override_styles": false
+                    },
+                    "target": false
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17310698481964",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_17310698481968",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row",
+                      "styles": {
+                        "breakpointStyles": {
+                          "default": {
+                            "hidden": true,
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 0
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row",
+                      "styles": {
+                        "breakpointStyles": {
+                          "default": {
+                            "hidden": true,
+                            "padding": {
+                              "top": {
+                                "units": "px",
+                                "value": 20
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Pré título (UpperTitle)",
+                        "name": "module_173106984819613",
+                        "params": {
+                          "atomic__text_group": {
+                            "choice_format": "full",
+                            "editor_basic": "<p>Plataforma de #1 de Sales Inteligence da América Latina</p>",
+                            "editor_default": "<p><span style=\"color: #6a667c;\">Resultados esperados</span></p>",
+                            "editor_full": ""
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 143175829004,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicRichText",
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__text_group": {
+                              "atomic_style__overwrite": true,
+                              "font": {
+                                "color": "#27213d",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "font_size": 18,
+                              "spacing": {},
+                              "text_alignment": {
+                                "text_align": "LEFT"
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {},
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Subtítulo",
+                        "name": "module_173106984819614",
+                        "params": {
+                          "atomic__text_group": {
+                            "choice_format": "full",
+                            "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                            "editor_default": "<p style=\"font-size: 16px; line-height: 1.5;\"><span>Avalie como cada pilar estratégico, veículo ou líder de opinião impacta na sua reputação. Antecipe crises de imagem e oportunidades.</span></p>\n<p style=\"font-size: 16px; line-height: 1.5;\">&nbsp;</p>",
+                            "editor_full": "<p style=\"line-height: 1.5; font-size: 18px;\">O <strong>Comparador de Similaridade da Geofusion Intelligence</strong> permite que você compare novas localizações&nbsp;com suas melhores lojas&nbsp;</p>\n<p style=\"line-height: 1.5; font-size: 18px;\">Assim, consegue planejar a expansão com base em dados, <strong>achando locais com característica similares</strong> com os pontos que já tem, mas em regiões diferentes. O objetivo é&nbsp;ter&nbsp;<strong>clareza e confiança para suas decisões de expansão</strong> e operação.</p>"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 143175829004,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicRichText",
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__text_group": {
+                              "atomic_style__overwrite": true,
+                              "font": {
+                                "color": "#27213d",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "font_size": 30,
+                              "spacing": {},
+                              "text_alignment": {
+                                "text_align": "LEFT"
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {}
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17247988211092",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "🆕 Título",
+                  "name": "widget_1702998887511",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 149768458122,
+                    "schema_version": 2,
+                    "style": {
+                      "backgrounds": {
+                        "background_type": "none",
+                        "backgroundimage_field": {
+                          "background_position": "MIDDLE_CENTER",
+                          "background_size": "cover",
+                          "src": ""
+                        },
+                        "color_field": {},
+                        "gradient_field": {}
+                      },
+                      "border": {
+                        "border": {
+                          "bottom": {
+                            "style": "none"
+                          },
+                          "left": {
+                            "style": "none"
+                          },
+                          "right": {
+                            "style": "none"
+                          },
+                          "top": {
+                            "style": "none"
+                          }
+                        },
+                        "edit_radius": false
+                      },
+                      "mobile": {
+                        "spacing": {
+                          "spacing_mobile": {}
+                        },
+                        "typography": {
+                          "font_field": {
+                            "color": "#27213D",
+                            "fallback": "sans-serif",
+                            "font": "REM",
+                            "font_set": "GOOGLE",
+                            "styles": {},
+                            "variant": "600"
+                          }
+                        }
+                      },
+                      "spacing": {
+                        "spacing_desktop": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "top": {}
+                          }
+                        }
+                      },
+                      "typography": {
+                        "advanced": {
+                          "text_shadow": {
+                            "color": {
+                              "opacity": 100
+                            }
+                          },
+                          "text_stroke": {
+                            "color": {
+                              "opacity": 100
+                            }
+                          },
+                          "text_transform": "none",
+                          "wrap": "initial"
+                        },
+                        "decoration": "",
+                        "font": {
+                          "color": "#741e91",
+                          "fallback": "sans-serif",
+                          "font": "REM",
+                          "font_set": "GOOGLE",
+                          "size": 32,
+                          "styles": {},
+                          "variant": "regular"
+                        },
+                        "text_align": {
+                          "text_align": "CENTER"
+                        }
+                      }
+                    },
+                    "tag_html": "h2",
+                    "title": "Transforme seus dados em resultados concretos com o Comparador de Similaridade:"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17497507389512",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem de destaque",
+                  "name": "widget_1749750738724",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "image (40) (1)",
+                      "height": 544,
+                      "loading": "disabled",
+                      "max_height": 544,
+                      "max_width": 1365,
+                      "size_type": "auto_custom_max",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/image%20(40)%20(1).png",
+                      "width": 1365
+                    },
+                    "link": "",
+                    "module_id": 143175828917,
+                    "schema_version": 2,
+                    "style": {
+                      "alinhamento": "flex-start",
+                      "override_styles": false
+                    },
+                    "target": false
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1749750756050",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem de destaque",
+                  "name": "module_17497507560503",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "image (42) (1)",
+                      "height": 515,
+                      "loading": "disabled",
+                      "max_height": 515,
+                      "max_width": 1365,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/image%20(42)%20(1).png",
+                      "width": 1365
+                    },
+                    "link": "",
+                    "module_id": 143175828917,
+                    "schema_version": 2,
+                    "style": {
+                      "alinhamento": "flex-start",
+                      "override_styles": false
+                    },
+                    "target": false
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17247985120212",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto comum",
+                  "name": "module_17072273577985",
+                  "params": {
+                    "atomic__text_group": {
+                      "choice_format": "full",
+                      "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_default": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_full": "<div><span style=\"color: #741e91;\"><strong style=\"font-size: 24px;\">Para expansão assertiva:</strong></span></div>\n<div>\n<p>🡺 Compare novos pontos com suas unidades de sucesso.</p>\n<p>🡺 Avalie o faturamento do novo ponto em comparação com suas lojas (com seus dados de performance).</p>\n<p>🡺 Valide oportunidades com dados, não intuição.</p>\n</div>"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143175829004,
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__text_group": {
+                        "atomic_style__overwrite": false,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "spacing": {},
+                        "text_alignment": {
+                          "text_align": "LEFT"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1724799235103",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto comum",
+                  "name": "module_17247992351033",
+                  "params": {
+                    "atomic__text_group": {
+                      "choice_format": "full",
+                      "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_default": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_full": "<div><span style=\"color: #741e91;\"><strong style=\"font-size: 23px;\">Para uma Operação Eficiente:</strong></span></div>\n<div>&nbsp;</div>\n<div>🡺 Identifique unidades com perfis de regiões similares para benchmarking justo.</div>\n<div>&nbsp;</div>\n<div>🡺 Avalie se o desempenho da loja condiz com o potencial da região.</div>\n<div>&nbsp;</div>\n<div>🡺 Analise se a baixa performance é regional ou operacional.</div>\n<div>&nbsp;</div>"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143175829004,
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__text_group": {
+                        "atomic_style__overwrite": false,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "spacing": {},
+                        "text_alignment": {
+                          "text_align": "LEFT"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17310695641912",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Botão Link",
+                  "name": "module_17310695211904",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "label_field": "Solicitar uma demonstração",
+                    "link": {
+                      "href": "#page-form",
+                      "type": "EXTERNAL"
+                    },
+                    "module_id": 143175829011,
+                    "schema_version": 2,
+                    "settings": {
+                      "show_icon": false
+                    },
+                    "style": {
+                      "alignment_and_spacing": {
+                        "alignment": {
+                          "horizontal_align": "CENTER"
+                        },
+                        "spacing": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 30
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 0
+                            }
+                          }
+                        }
+                      },
+                      "colors": {
+                        "choice_type": "secondary",
+                        "preset_colors": "neutral",
+                        "secondary_choice_type": "orange"
+                      },
+                      "width_full_mobile": false
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17310694981562",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "🆕 Título",
+                  "name": "module_17310694981564",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 149768458122,
+                    "schema_version": 2,
+                    "style": {
+                      "backgrounds": {
+                        "background_type": "none",
+                        "backgroundimage_field": {
+                          "background_position": "MIDDLE_CENTER",
+                          "background_size": "cover",
+                          "src": ""
+                        },
+                        "color_field": {},
+                        "gradient_field": {}
+                      },
+                      "border": {
+                        "border": {
+                          "bottom": {
+                            "style": "none"
+                          },
+                          "left": {
+                            "style": "none"
+                          },
+                          "right": {
+                            "style": "none"
+                          },
+                          "top": {
+                            "style": "none"
+                          }
+                        },
+                        "edit_radius": false
+                      },
+                      "mobile": {
+                        "spacing": {
+                          "spacing_mobile": {}
+                        },
+                        "typography": {
+                          "font_field": {
+                            "color": "#27213D",
+                            "fallback": "sans-serif",
+                            "font": "REM",
+                            "font_set": "GOOGLE",
+                            "styles": {},
+                            "variant": "600"
+                          }
+                        }
+                      },
+                      "spacing": {
+                        "spacing_desktop": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "top": {}
+                          }
+                        }
+                      },
+                      "typography": {
+                        "advanced": {
+                          "text_shadow": {
+                            "color": {
+                              "opacity": 100
+                            }
+                          },
+                          "text_stroke": {
+                            "color": {
+                              "opacity": 100
+                            }
+                          },
+                          "text_transform": "none",
+                          "wrap": "initial"
+                        },
+                        "decoration": "",
+                        "font": {
+                          "color": "#741e91",
+                          "fallback": "sans-serif",
+                          "font": "REM",
+                          "font_set": "GOOGLE",
+                          "size": 32,
+                          "styles": {},
+                          "variant": "regular"
+                        },
+                        "text_align": {
+                          "text_align": "CENTER"
+                        }
+                      }
+                    },
+                    "tag_html": "h2",
+                    "title": "Simples, rápido e poderoso: análises complexas, resultados imediatos"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1749755401969",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto comum",
+                  "name": "module_17497554019693",
+                  "params": {
+                    "atomic__text_group": {
+                      "choice_format": "full",
+                      "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_default": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_full": "<div><img src=\"https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/Assets-LPs-13.png\" width=\"65\" height=\"65\" loading=\"lazy\" alt=\"Assets-LPs-13\" style=\"height: auto; max-width: 100%; width: 65px;\"></div>\n<div>\n<h3><span><span style=\"font-size: 24px;\"><strong>Visão Completa do Mercado</strong></span></span></h3>\n<p>Selecione qualquer ponto de interesse e defina raios de influência precisos para análises consistentes. A plataforma revela instantaneamente localizações similares em sua rede de lojas. Seja certeiro nas decisões.</p>\n</div>"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143175829004,
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__text_group": {
+                        "atomic_style__overwrite": false,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "spacing": {},
+                        "text_alignment": {
+                          "text_align": "LEFT"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 3,
+            "x": 0
+          },
+          "3": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17310695076612",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto comum",
+                  "name": "module_17310695076617",
+                  "params": {
+                    "atomic__text_group": {
+                      "choice_format": "full",
+                      "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_default": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_full": "<div><img src=\"https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/Assets-LPs-14.png\" width=\"65\" height=\"65\" loading=\"lazy\" alt=\"Assets-LPs-14\" style=\"height: auto; max-width: 100%; width: 65px;\"></div>\n<div>\n<h3><span><span style=\"font-size: 24px;\"><strong>Seus dados no comando</strong></span></span><span style=\"color: #000000; font-family: Arial, Helvetica, sans-serif;\"></span></h3>\n<p>Suba sua base de lojas e assuma o controle total da análise. Defina e pondere os critérios que realmente importam para o seu negócio, garantindo que cada comparação reflita fielmente sua estratégia.</p>\n</div>"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143175829004,
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__text_group": {
+                        "atomic_style__overwrite": false,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "spacing": {},
+                        "text_alignment": {
+                          "text_align": "LEFT"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 3,
+            "x": 3
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17310695076613",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto comum",
+                  "name": "module_17310695076619",
+                  "params": {
+                    "atomic__text_group": {
+                      "choice_format": "full",
+                      "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_default": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_full": "<div><img src=\"https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/Assets-LPs-15.png\" width=\"65\" height=\"65\" loading=\"lazy\" alt=\"Assets-LPs-15\" style=\"height: auto; max-width: 100%; width: 65px;\"></div>\n<div>\n<h3><span><span style=\"font-size: 24px;\"><strong>Comparação Inteligente<br></strong></span></span></h3>\n<p>Cruzamos seus dados internos de performance com nosso rico acervo sociodemográfico e de mercado para gerar um diagnóstico completo e uma visão 360º da oportunidade.</p>\n</div>"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143175829004,
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__text_group": {
+                        "atomic_style__overwrite": false,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "spacing": {},
+                        "text_alignment": {
+                          "text_align": "LEFT"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 3,
+            "x": 6
+          },
+          "9": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1749755841874",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto comum",
+                  "name": "module_17310695076615",
+                  "params": {
+                    "atomic__text_group": {
+                      "choice_format": "full",
+                      "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_default": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_full": "<div><strong style=\"font-size: 24px; text-align: center;\"><img src=\"https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/Assets-LPs-18.png\" width=\"65\" height=\"65\" loading=\"lazy\" alt=\"Assets-LPs-18\" style=\"height: auto; max-width: 100%; width: 65px;\"></strong></div>\n<div><strong style=\"font-size: 24px; text-align: center;\">Uma Solução Geofusion</strong></div>\n<div><span style=\"text-align: center;\">&nbsp;</span></div>\n<div><span style=\"text-align: center;\">O Comparador de Localizações adiciona ainda mais inteligência à suas estratégia de Geomarketing, gerando relatórios automáticos e detalhados do local (fluxo, entorno, demografia), </span><span style=\"text-align: center;\">modelos preditivos, APIs, e IA embarcada.&nbsp;</span></div>"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143175829004,
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__text_group": {
+                        "atomic_style__overwrite": false,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "spacing": {},
+                        "text_alignment": {
+                          "text_align": "LEFT"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 3,
+            "x": 9
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17310697871312",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Botão Link",
+                  "name": "module_1731069787132",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "label_field": "Solicitar uma demonstração",
+                    "link": {
+                      "href": "#page-form",
+                      "type": "EXTERNAL"
+                    },
+                    "module_id": 143175829011,
+                    "schema_version": 2,
+                    "settings": {
+                      "show_icon": false
+                    },
+                    "style": {
+                      "alignment_and_spacing": {
+                        "alignment": {
+                          "horizontal_align": "CENTER"
+                        },
+                        "spacing": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 30
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 0
+                            }
+                          }
+                        }
+                      },
+                      "colors": {
+                        "choice_type": "secondary",
+                        "preset_colors": "neutral",
+                        "secondary_choice_type": "orange"
+                      },
+                      "width_full_mobile": false
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17310718521942",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto comum",
+                  "name": "widget_1731071851958",
+                  "params": {
+                    "atomic__text_group": {
+                      "choice_format": "default",
+                      "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_default": "",
+                      "editor_full": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143175829004,
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__text_group": {
+                        "atomic_style__overwrite": false,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "spacing": {},
+                        "text_alignment": {
+                          "text_align": "LEFT"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17497567573593",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 24
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "🆕 Título",
+                  "name": "module_17497567573597",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 149768458122,
+                    "overrideable": true,
+                    "schema_version": 2,
+                    "style": {
+                      "backgrounds": {
+                        "background_type": "none",
+                        "backgroundimage_field": {
+                          "background_position": "MIDDLE_CENTER",
+                          "background_size": "cover",
+                          "src": ""
+                        },
+                        "color_field": {},
+                        "gradient_field": {}
+                      },
+                      "border": {
+                        "border": {
+                          "bottom": {
+                            "style": "none"
+                          },
+                          "left": {
+                            "style": "none"
+                          },
+                          "right": {
+                            "style": "none"
+                          },
+                          "top": {
+                            "style": "none"
+                          }
+                        },
+                        "edit_radius": false
+                      },
+                      "mobile": {
+                        "spacing": {
+                          "spacing_mobile": {}
+                        },
+                        "typography": {
+                          "font_field": {
+                            "color": "#27213D",
+                            "fallback": "sans-serif",
+                            "font": "Anek Latin",
+                            "font_set": "GOOGLE",
+                            "size": 20,
+                            "styles": {},
+                            "variant": "600"
+                          }
+                        }
+                      },
+                      "spacing": {
+                        "spacing_desktop": {}
+                      },
+                      "typography": {
+                        "advanced": {
+                          "text_shadow": {
+                            "color": {
+                              "opacity": 100
+                            }
+                          },
+                          "text_stroke": {
+                            "color": {
+                              "opacity": 100
+                            }
+                          },
+                          "text_transform": "none",
+                          "wrap": "initial"
+                        },
+                        "decoration": "",
+                        "font": {
+                          "color": "#27213D",
+                          "fallback": "sans-serif",
+                          "font": "Anek Latin",
+                          "font_set": "GOOGLE",
+                          "size": 36,
+                          "styles": {},
+                          "variant": "600"
+                        },
+                        "text_align": {
+                          "text_align": "CENTER"
+                        }
+                      }
+                    },
+                    "tag_html": "h2",
+                    "title": "Quem confia na Cortex Geofusion"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_17497567573598",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem de destaque",
+                        "name": "module_1749756757360",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "logoDesign_sem_nome__31_-removebg-preview (1)",
+                            "height": 166,
+                            "loading": "disabled",
+                            "max_height": 200,
+                            "max_width": 200,
+                            "size_type": "exact",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logoDesign_sem_nome__31_-removebg-preview%20(1).webp",
+                            "width": 166
+                          },
+                          "link": "",
+                          "module_id": 143175828917,
+                          "overrideable": true,
+                          "schema_version": 2,
+                          "style": {
+                            "alinhamento": "center",
+                            "override_styles": true
+                          },
+                          "target": false
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 2,
+                  "x": 0
+                },
+                "2": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_17497567573599",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem de destaque",
+                        "name": "module_17497567573603",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "Design sem nome (86)",
+                            "height": 166,
+                            "loading": "disabled",
+                            "max_height": 122,
+                            "max_width": 540,
+                            "size_type": "exact",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Design%20sem%20nome%20(86).webp",
+                            "width": 735
+                          },
+                          "link": "",
+                          "module_id": 143175828917,
+                          "overrideable": true,
+                          "schema_version": 2,
+                          "style": {
+                            "alinhamento": "flex-start",
+                            "override_styles": false
+                          },
+                          "target": false
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 2,
+                  "x": 2
+                },
+                "4": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_174975675735910",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem de destaque",
+                        "name": "module_17497567573605",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "Design sem nome - 2023-05-18T154127.893",
+                            "height": 166,
+                            "loading": "disabled",
+                            "max_height": 166,
+                            "max_width": 540,
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Design%20sem%20nome%20-%202023-05-18T154127.893",
+                            "width": 540
+                          },
+                          "link": "",
+                          "module_id": 143175828917,
+                          "overrideable": true,
+                          "schema_version": 2,
+                          "style": {
+                            "alinhamento": "flex-start",
+                            "override_styles": false
+                          },
+                          "target": false
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 2,
+                  "x": 4
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_174975675735911",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem de destaque",
+                        "name": "module_17497567573607",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "arezzo-logo-0",
+                            "height": 166,
+                            "loading": "disabled",
+                            "max_height": 2000,
+                            "max_width": 2000,
+                            "size_type": "exact",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/arezzo-logo-0.png",
+                            "width": 166
+                          },
+                          "link": "",
+                          "module_id": 143175828917,
+                          "overrideable": true,
+                          "schema_version": 2,
+                          "style": {
+                            "alinhamento": "flex-start",
+                            "override_styles": false
+                          },
+                          "target": false
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 2,
+                  "x": 6
+                },
+                "8": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_174975675735912",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem de destaque",
+                        "name": "module_17497567573609",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "Design sem nome - 2023-05-18T160008",
+                            "height": 166,
+                            "loading": "disabled",
+                            "max_height": 166,
+                            "max_width": 540,
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Design%20sem%20nome%20-%202023-05-18T160008.webp",
+                            "width": 540
+                          },
+                          "link": "",
+                          "module_id": 143175828917,
+                          "overrideable": true,
+                          "schema_version": 2,
+                          "style": {
+                            "alinhamento": "flex-start",
+                            "override_styles": false
+                          },
+                          "target": false
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 2,
+                  "x": 8
+                },
+                "10": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_174975675735913",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem de destaque",
+                        "name": "module_174975675736011",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "Design sem nome - 2023-05-18T160008",
+                            "height": 166,
+                            "loading": "disabled",
+                            "max_height": 166,
+                            "max_width": 540,
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Design%20sem%20nome%20-%202023-05-18T160008.webp",
+                            "width": 540
+                          },
+                          "link": "",
+                          "module_id": 143175828917,
+                          "overrideable": true,
+                          "schema_version": 2,
+                          "style": {
+                            "alinhamento": "flex-start",
+                            "override_styles": false
+                          },
+                          "target": false
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 2,
+                  "x": 10
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_174975675736012",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem de destaque",
+                        "name": "module_174975675736019",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "Design sem nome - 2023-05-19T122828-1",
+                            "height": 607,
+                            "loading": "disabled",
+                            "max_height": 607,
+                            "max_width": 1080,
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Design%20sem%20nome%20-%202023-05-19T122828-1.webp",
+                            "width": 1080
+                          },
+                          "link": "",
+                          "module_id": 143175828917,
+                          "overrideable": true,
+                          "schema_version": 2,
+                          "style": {
+                            "alinhamento": "flex-start",
+                            "override_styles": false
+                          },
+                          "target": false
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 2,
+                  "x": 0
+                },
+                "2": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_174975675736013",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem de destaque",
+                        "name": "module_174975675736021",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "Design sem nome - 2023-05-18T155417.194",
+                            "height": 607,
+                            "loading": "disabled",
+                            "max_height": 607,
+                            "max_width": 1080,
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Design%20sem%20nome%20-%202023-05-18T155417-1.194",
+                            "width": 1080
+                          },
+                          "link": "",
+                          "module_id": 143175828917,
+                          "overrideable": true,
+                          "schema_version": 2,
+                          "style": {
+                            "alinhamento": "flex-start",
+                            "override_styles": false
+                          },
+                          "target": false
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 2,
+                  "x": 2
+                },
+                "4": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_174975675736014",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem de destaque",
+                        "name": "module_174975675736023",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "Design sem nome - 2023-05-18T155629.976",
+                            "height": 607,
+                            "loading": "disabled",
+                            "max_height": 607,
+                            "max_width": 1080,
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Design%20sem%20nome%20-%202023-05-18T155629.976",
+                            "width": 1080
+                          },
+                          "link": "",
+                          "module_id": 143175828917,
+                          "overrideable": true,
+                          "schema_version": 2,
+                          "style": {
+                            "alinhamento": "flex-start",
+                            "override_styles": false
+                          },
+                          "target": false
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 2,
+                  "x": 4
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_174975675736015",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem de destaque",
+                        "name": "module_174975675736025",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "Design sem nome - 2023-05-18T154919",
+                            "height": 607,
+                            "loading": "disabled",
+                            "max_height": 607,
+                            "max_width": 1080,
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Design%20sem%20nome%20-%202023-05-18T154919.webp",
+                            "width": 1080
+                          },
+                          "link": "",
+                          "module_id": 143175828917,
+                          "overrideable": true,
+                          "schema_version": 2,
+                          "style": {
+                            "alinhamento": "flex-start",
+                            "override_styles": false
+                          },
+                          "target": false
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 2,
+                  "x": 6
+                },
+                "8": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_174975675736016",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem de destaque",
+                        "name": "module_174975675736027",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "lp-inteira-oracle_03",
+                            "height": 172,
+                            "loading": "disabled",
+                            "max_height": 172,
+                            "max_width": 600,
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/lp-inteira-oracle_03.webp",
+                            "width": 600
+                          },
+                          "link": "",
+                          "module_id": 143175828917,
+                          "overrideable": true,
+                          "schema_version": 2,
+                          "style": {
+                            "alinhamento": "flex-start",
+                            "override_styles": false
+                          },
+                          "target": false
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 2,
+                  "x": 8
+                },
+                "10": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_174975675736017",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem de destaque",
+                        "name": "module_174975675736029",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "Design sem nome - 2023-05-18T160008",
+                            "height": 166,
+                            "loading": "disabled",
+                            "max_height": 166,
+                            "max_width": 540,
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Design%20sem%20nome%20-%202023-05-18T160008.webp",
+                            "width": 540
+                          },
+                          "link": "",
+                          "module_id": 143175828917,
+                          "overrideable": true,
+                          "schema_version": 2,
+                          "style": {
+                            "alinhamento": "flex-start",
+                            "override_styles": false
+                          },
+                          "target": false
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 2,
+                  "x": 10
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17030042411353",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_17030042411356",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Subtítulo",
+                        "name": "module_1703004241136",
+                        "params": {
+                          "atomic__text_group": {
+                            "choice_format": "full",
+                            "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                            "editor_default": "",
+                            "editor_full": "<h2 style=\"line-height: 1.25;\"><span style=\"color: #741e91;\"><strong>Solicite uma demonstração para um especialista agora mesmo</strong></span></h2>\n<p><span style=\"color: #741e91;\">Revolucione sua análise</span><br><span style=\"color: #741e91;\">geográfica com inteligência.</span></p>"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 143175829004,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicRichText",
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__text_group": {
+                              "atomic_style__overwrite": true,
+                              "font": {
+                                "color": "#27213d",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "font_size": 18,
+                              "spacing": {},
+                              "text_alignment": {
+                                "text_align": "LEFT"
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17030042411354",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Formulário",
+                  "name": "module_17030042411363",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "form_settings": {
+                      "follow_up_type_simple": false,
+                      "form": {
+                        "form_id": "337a05b6-f80e-461a-be6e-97e2d788cd23",
+                        "form_type": "HUBSPOT",
+                        "message": "Obrigado por enviar o formulário.",
+                        "redirect_id": 191341521974,
+                        "response_type": "redirect"
+                      },
+                      "notifications_are_overridden": false,
+                      "title": "Preencha o formulário para pedir uma demonstração"
+                    },
+                    "module_id": 143175829015,
+                    "overrideable": true,
+                    "path": "/cortex-intelligence/components/Form",
+                    "schema_version": 2,
+                    "style": {
+                      "form_style_custom": {
+                        "background": {
+                          "background_type": "color",
+                          "color": {
+                            "color": "#741e91",
+                            "opacity": 100
+                          },
+                          "gradient": {},
+                          "image": {
+                            "background_position": "MIDDLE_CENTER",
+                            "background_size": "cover",
+                            "src": ""
+                          }
+                        },
+                        "border": {
+                          "border": {}
+                        },
+                        "input_background": {
+                          "color_field": {
+                            "color": "#ffffff",
+                            "opacity": 100
+                          }
+                        },
+                        "label_field": {
+                          "color_field": {
+                            "color": "#ffffff",
+                            "opacity": 100
+                          }
+                        },
+                        "text_field": {
+                          "color_field": {
+                            "color": "#ffffff",
+                            "opacity": 100
+                          }
+                        },
+                        "title": {
+                          "color_field": {
+                            "color": "#ffffff",
+                            "opacity": 100
+                          }
+                        }
+                      },
+                      "form_theme_type": "custom"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17030991534882",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1703099181962",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Redes Sociais",
+                        "name": "widget_1703099153285",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "module_id": 150605876224,
+                          "schema_version": 2,
+                          "social_media": [
+                            {
+                              "icon_field": {
+                                "name": "LinkedIn In",
+                                "type": "REGULAR",
+                                "unicode": "f0e1"
+                              },
+                              "url_field": {
+                                "href": "https://www.linkedin.com/company/geofusion/",
+                                "type": "EXTERNAL"
+                              }
+                            },
+                            {
+                              "icon_field": {
+                                "name": "Facebook F",
+                                "type": "REGULAR",
+                                "unicode": "f39e"
+                              },
+                              "url_field": {
+                                "href": "https://www.facebook.com/geofusiongeomarketing",
+                                "type": "EXTERNAL"
+                              }
+                            },
+                            {
+                              "icon_field": {
+                                "name": "Instagram",
+                                "type": "REGULAR",
+                                "unicode": "f16d"
+                              },
+                              "url_field": {
+                                "href": "https://www.instagram.com/geofusion_/",
+                                "type": "EXTERNAL"
+                              }
+                            },
+                            {
+                              "icon_field": {
+                                "name": "YouTube",
+                                "type": "REGULAR",
+                                "unicode": "f167"
+                              },
+                              "url_field": {
+                                "href": "https://www.youtube.com/user/geofusionvideos",
+                                "type": "EXTERNAL"
+                              }
+                            }
+                          ],
+                          "style": {
+                            "backgrounds": {
+                              "background_type": "color",
+                              "color_field": {
+                                "color": "#F6F7FC",
+                                "opacity": 100
+                              },
+                              "gradient_field": {
+                                "colors": [
+                                  {
+                                    "color": {
+                                      "a": 1,
+                                      "b": 252,
+                                      "g": 247,
+                                      "r": 246
+                                    }
+                                  },
+                                  {
+                                    "color": {
+                                      "a": 1,
+                                      "b": 236,
+                                      "g": 221,
+                                      "r": 219
+                                    }
+                                  }
+                                ]
+                              }
+                            },
+                            "border": {
+                              "border": {
+                                "bottom": {
+                                  "style": "none"
+                                },
+                                "left": {
+                                  "style": "none"
+                                },
+                                "right": {
+                                  "style": "none"
+                                },
+                                "top": {
+                                  "style": "none"
+                                }
+                              },
+                              "edit_radius": false,
+                              "radius": 100
+                            },
+                            "icon": {
+                              "color": {
+                                "color": "#27213D",
+                                "opacity": 100
+                              },
+                              "size": 22
+                            },
+                            "layout": {
+                              "alignment": {
+                                "horizontal_align": "CENTER"
+                              },
+                              "direction": "row",
+                              "gap": 16
+                            },
+                            "mobile": {
+                              "icon": {
+                                "color": {
+                                  "color": "#27213D",
+                                  "opacity": 100
+                                },
+                                "size": 22
+                              },
+                              "layout": {
+                                "alignment": {
+                                  "horizontal_align": "CENTER"
+                                },
+                                "direction": "row",
+                                "gap": 16
+                              },
+                              "spacing": {
+                                "spacing_mobile": {}
+                              }
+                            },
+                            "spacing": {
+                              "spacing_desktop": {}
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 3,
+                  "x": 0
+                },
+                "3": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1703099181964",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto comum",
+                        "name": "widget_1703099169269",
+                        "params": {
+                          "atomic__text_group": {
+                            "choice_format": "default",
+                            "editor_basic": "<p>Política de privacidade</p>",
+                            "editor_default": "<p><span style=\"color: #ffffff;\"><span style=\"color: #372c3a;\"><a href=\"https://pages.cortex-intelligence.com/politica-de-privacidade-cortex?hsLang=pt-br\" style=\"color: #372c3a;\">Política de privacidade</a></span></span></p>",
+                            "editor_full": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 143175829004,
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__text_group": {
+                              "atomic_style__overwrite": true,
+                              "font": {
+                                "color": "#27213d",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "spacing": {},
+                              "text_alignment": {
+                                "text_align": "CENTER"
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 7,
+                  "x": 3
+                },
+                "10": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1703099187491",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem de destaque",
+                        "name": "widget_1703099187288",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "logo-cortex",
+                            "height": 60,
+                            "loading": "disabled",
+                            "max_height": 60,
+                            "max_width": 300,
+                            "size_type": "auto_custom_max",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cortex.svg",
+                            "width": 300
+                          },
+                          "link": "",
+                          "module_id": 143175828917,
+                          "schema_version": 2,
+                          "style": {
+                            "alinhamento": "flex-start",
+                            "override_styles": false
+                          },
+                          "target": false
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 2,
+                  "x": 10
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Footer",
+            "name": "footer-module-1",
+            "params": {
+              "css_class": "dnd-module",
+              "link_field": {
+                "href": "https://pages.cortex-intelligence.com/politica-de-privacidade-cortex",
+                "type": "EXTERNAL"
+              },
+              "path": "/cortex-intelligence/modules/landing-pages-footer",
+              "schema_version": 2,
+              "text_field": "Política de privacidade"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "header": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Header",
+      "name": "header",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": true
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "module_17703121688563",
+            "params": {
+              "add_menu": false,
+              "adicionar_logo_do_cliente": true,
+              "button_cta": {
+                "link": {
+                  "href": "",
+                  "type": "EXTERNAL"
+                }
+              },
+              "child_css": {},
+              "css": {},
+              "css_class": "dnd-module",
+              "link_field": {
+                "href": "https://www.cortex-intelligence.com/",
+                "type": "EXTERNAL"
+              },
+              "link_logo_do_cliente": {
+                "href": "",
+                "type": "EXTERNAL"
+              },
+              "logo_cliente": [
+                {
+                  "src": ""
+                }
+              ],
+              "logo_cortex": {
+                "alt": "logo-Cortex_colorido",
+                "height": 30,
+                "loading": "disabled",
+                "max_height": 30,
+                "max_width": 145,
+                "size_type": "auto_custom_max",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-Cortex_colorido.svg",
+                "width": 145
+              },
+              "module_id": 149599921075,
+              "overrideable": true,
+              "path": "/cortex-intelligence/modules/landing-pages-header",
+              "schema_version": 2,
+              "simplemenu_field": [
+                {
+                  "children": [],
+                  "isPublished": false,
+                  "linkLabel": "Sobre o evento",
+                  "linkUrl": "#sobre-o-evento",
+                  "type": "URL_LINK"
+                },
+                {
+                  "children": [],
+                  "isPublished": false,
+                  "linkLabel": "Programação",
+                  "linkUrl": "#programacao",
+                  "type": "URL_LINK"
+                }
+              ],
+              "smart_objects": [],
+              "smart_type": "NOT_SMART",
+              "style": {
+                "alignment_field": {
+                  "horizontal_align": "CENTER",
+                  "vertical_align": "MIDDLE"
+                }
+              },
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "metaDescription": "Descubra a localização ideal para sua marca com a Geofusion Intelligence. Analise dados de mercado e maximize suas decisões estratégicas em minutos. Solicite uma demonstração.",
+  "name": "[LP Produto] Comparador - CLIENTES",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2025-06-12T13:17:11Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "comparador-de-localizacao-geo",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/landing-page.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T22:23:18.452Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/comparador-de-localizacao-geo",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16415250535541": {
+      "body": {
+        "logo_cortex": {
+          "alt": "GEOFUSION LOGO",
+          "height": 186,
+          "loading": "disabled",
+          "max_height": 186,
+          "max_width": 828,
+          "size_type": "auto",
+          "src": "https://pages.cortex-intelligence.com/hubfs/GEOFUSION%20LOGO.svg",
+          "width": 828
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1702398295539,
+      "id": "module_16415250535541",
+      "label": "Header",
+      "module_id": 101084289897,
+      "name": "module_16415250535541",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

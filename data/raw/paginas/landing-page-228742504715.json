@@ -1,0 +1,1363 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "campaign": "9d2d7117-8faf-4758-8e1f-82a00478e09b",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2026-07-06T13:12:17.016Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "enableDomainStylesheets": false,
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/post%20blog%20%281%29.png",
+  "featuredImageAltText": "",
+  "htmlTitle": "[eBook] Comunicação como Infraestrutura",
+  "id": "228742504715",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Seções da página",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/banner%20hero-3.png"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 32
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 64
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1147
+          }
+        },
+        {
+          "cssClass": "dnd-section content-slides__stage-card--light",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 40
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1114
+          }
+        },
+        {
+          "cssClass": "dnd-section form__content-sticky",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/Bg-Webinar-081025.png"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 64
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 64
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 40
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1150
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16988697387484",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16988697387486",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row",
+                      "styles": {
+                        "breakpointStyles": {
+                          "default": {
+                            "padding": {
+                              "top": {
+                                "units": "px",
+                                "value": 16
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Título",
+                        "name": "module_1760465980954",
+                        "params": {
+                          "atomic__title_group": {
+                            "choice_format": "simple",
+                            "header_tag": "h1",
+                            "title_rich_text": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                            "title_simple": "Comunicação como infraestrutura"
+                          },
+                          "css_class": "dnd-module",
+                          "field_types": {
+                            "atomic__title_group": "group",
+                            "seo_props": "group",
+                            "style": "group"
+                          },
+                          "module_id": 143161589426,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicTitle",
+                          "schema_version": 2,
+                          "smart_objects": [],
+                          "smart_type": "NOT_SMART",
+                          "style": {
+                            "atomic_style__title_group": {
+                              "atomic_style__overwrite": true,
+                              "font": {
+                                "color": "#FFFFFF",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "spacing": {
+                                "margin": {
+                                  "bottom": {
+                                    "units": "px",
+                                    "value": 22
+                                  },
+                                  "top": {
+                                    "units": "px",
+                                    "value": 3
+                                  }
+                                }
+                              },
+                              "text_alignment": {
+                                "text_align": "LEFT"
+                              }
+                            }
+                          },
+                          "tag": "module",
+                          "type": "module",
+                          "wrap_field_tag": "div"
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": " Título",
+                        "name": "widget_1764770984139",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "module_id": 149768458122,
+                          "schema_version": 2,
+                          "style": {
+                            "backgrounds": {
+                              "background_type": "none",
+                              "backgroundimage_field": {
+                                "background_position": "MIDDLE_CENTER",
+                                "background_size": "cover",
+                                "src": ""
+                              },
+                              "color_field": {},
+                              "gradient_field": {}
+                            },
+                            "border": {
+                              "border": {
+                                "bottom": {
+                                  "style": "none"
+                                },
+                                "left": {
+                                  "style": "none"
+                                },
+                                "right": {
+                                  "style": "none"
+                                },
+                                "top": {
+                                  "style": "none"
+                                }
+                              },
+                              "edit_radius": false
+                            },
+                            "mobile": {
+                              "spacing": {
+                                "spacing_mobile": {}
+                              },
+                              "typography": {
+                                "font_field": {
+                                  "color": "#27213D",
+                                  "fallback": "sans-serif",
+                                  "font": "REM",
+                                  "font_set": "GOOGLE",
+                                  "styles": {},
+                                  "variant": "600"
+                                }
+                              }
+                            },
+                            "spacing": {
+                              "spacing_desktop": {}
+                            },
+                            "typography": {
+                              "advanced": {
+                                "text_shadow": {
+                                  "color": {
+                                    "opacity": 100
+                                  }
+                                },
+                                "text_stroke": {
+                                  "color": {
+                                    "opacity": 100
+                                  }
+                                },
+                                "text_transform": "none",
+                                "wrap": "initial"
+                              },
+                              "decoration": "",
+                              "font": {
+                                "color": "#FFFFFF",
+                                "fallback": "sans-serif",
+                                "font": "REM",
+                                "font_set": "GOOGLE",
+                                "size": 20,
+                                "styles": {},
+                                "variant": "600"
+                              },
+                              "text_align": {}
+                            }
+                          },
+                          "tag_html": "h2",
+                          "title": "Os sinais do Aberje Trends 2026: 7 painéis, 4 teses estratégicas e o que muda para quem lidera comunicação, reputação e PR no Brasil hoje."
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": " Título",
+                        "name": "widget_1760460312024",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "module_id": 149768458122,
+                          "schema_version": 2,
+                          "style": {
+                            "backgrounds": {
+                              "background_type": "none",
+                              "backgroundimage_field": {
+                                "background_position": "MIDDLE_CENTER",
+                                "background_size": "cover",
+                                "src": ""
+                              },
+                              "color_field": {},
+                              "gradient_field": {}
+                            },
+                            "border": {
+                              "border": {
+                                "bottom": {
+                                  "style": "none"
+                                },
+                                "left": {
+                                  "style": "none"
+                                },
+                                "right": {
+                                  "style": "none"
+                                },
+                                "top": {
+                                  "style": "none"
+                                }
+                              },
+                              "edit_radius": false
+                            },
+                            "mobile": {
+                              "spacing": {
+                                "spacing_mobile": {}
+                              },
+                              "typography": {
+                                "font_field": {
+                                  "color": "#27213D",
+                                  "fallback": "sans-serif",
+                                  "font": "REM",
+                                  "font_set": "GOOGLE",
+                                  "styles": {},
+                                  "variant": "600"
+                                }
+                              }
+                            },
+                            "spacing": {
+                              "spacing_desktop": {
+                                "margin": {
+                                  "bottom": {
+                                    "units": "px",
+                                    "value": 57
+                                  },
+                                  "top": {}
+                                }
+                              }
+                            },
+                            "typography": {
+                              "advanced": {
+                                "text_shadow": {
+                                  "color": {
+                                    "opacity": 100
+                                  }
+                                },
+                                "text_stroke": {
+                                  "color": {
+                                    "opacity": 100
+                                  }
+                                },
+                                "text_transform": "none",
+                                "wrap": "initial"
+                              },
+                              "decoration": "",
+                              "font": {
+                                "color": "#d0c5d3",
+                                "fallback": "sans-serif",
+                                "font": "REM",
+                                "font_set": "GOOGLE",
+                                "size": 20,
+                                "styles": {},
+                                "variant": "600"
+                              },
+                              "text_align": {}
+                            }
+                          },
+                          "tag_html": "h2",
+                          "title": ""
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Subtítulo",
+                        "name": "module_169886973874816",
+                        "params": {
+                          "atomic__text_group": {
+                            "choice_format": "default",
+                            "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                            "editor_default": "",
+                            "editor_full": "<p style=\"font-size: 24px;\"><span style=\"color: #433e59;\">Use nossa solução para ter detalhes sobre os leads mais propensos a comprar</span></p>"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 143175829004,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicRichText",
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__text_group": {
+                              "atomic_style__overwrite": true,
+                              "font": {
+                                "color": "#27213d",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "font_size": 24,
+                              "spacing": {},
+                              "text_alignment": {
+                                "text_align": "LEFT"
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Botão (cta)",
+                        "name": "module_169886973874817",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "label_field": "Baixar eBook",
+                          "link": {
+                            "href": "https://brand.cortex-intelligence.com/comunicacao-como-infraestrutura#page-form",
+                            "type": "EXTERNAL"
+                          },
+                          "module_id": 143175829011,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/ButtonLink",
+                          "schema_version": 2,
+                          "settings": {
+                            "show_icon": true
+                          },
+                          "style": {
+                            "alignment_and_spacing": {
+                              "alignment": {
+                                "css": "",
+                                "horizontal_align": "LEFT"
+                              },
+                              "spacing": {}
+                            },
+                            "colors": {
+                              "choice_type": "primary",
+                              "preset_colors": "neutral",
+                              "secondary_choice_type": "orange"
+                            },
+                            "width_full_mobile": true
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16988697387487",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem de destaque",
+                        "name": "module_169886973874819",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "Mockup de Tablet - LP -  (2)-2",
+                            "height": 1515,
+                            "loading": "disabled",
+                            "max_height": 1515,
+                            "max_width": 1464,
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Mockup%20de%20Tablet%20-%20LP%20-%20%20(2)-2.png",
+                            "width": 1464
+                          },
+                          "link": "",
+                          "module_id": 143175828917,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicFeaturedImage",
+                          "schema_version": 2,
+                          "style": {
+                            "alinhamento": "center",
+                            "override_styles": true
+                          },
+                          "target": false
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16988704274984",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "margin": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 40
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "margin": {
+                        "top": {
+                          "units": "px",
+                          "value": 24
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Título da seção",
+                  "name": "module_16988704274988",
+                  "params": {
+                    "atomic__title_group": {
+                      "choice_format": "simple",
+                      "header_tag": "h2",
+                      "title_rich_text": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "title_simple": "O que você vai encontrar neste material"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143161589426,
+                    "overrideable": true,
+                    "path": "/cortex-intelligence/components/AtomicTitle",
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__title_group": {
+                        "atomic_style__overwrite": true,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "spacing": {},
+                        "text_alignment": {
+                          "text_align": "CENTER"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_16988704274989",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "extra_classes": "cortex-stage-card",
+                    "field_types": {
+                      "slides_settings": "group",
+                      "stage_card": "group",
+                      "styles": "group"
+                    },
+                    "module_id": 143181369487,
+                    "overrideable": true,
+                    "path": "/cortex-intelligence/components/StageCard",
+                    "schema_version": 2,
+                    "slides_settings": {
+                      "autoplay": false,
+                      "loop": true,
+                      "navigation": true,
+                      "navigation_style": {
+                        "navigation_color": {
+                          "color": "#9692A3",
+                          "opacity": 100
+                        }
+                      },
+                      "pagination": true,
+                      "pagination_styles": {
+                        "bullet_active_color": {
+                          "color": "#6A667C",
+                          "opacity": 100
+                        },
+                        "bullet_inative_color": {
+                          "color": "#B4B6C8",
+                          "opacity": 100
+                        }
+                      }
+                    },
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "stage_card": [
+                      {
+                        "featured_image_group": {
+                          "image_field": {
+                            "alt": "imagens-lps-cortex-04",
+                            "height": 500,
+                            "loading": "lazy",
+                            "size_type": "exact",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/imagens-lps-cortex-04.png",
+                            "width": 500
+                          }
+                        },
+                        "settings": {
+                          "show_date": false,
+                          "show_image": true,
+                          "show_text": true,
+                          "show_title": true
+                        },
+                        "text_group": {
+                          "choice_format": "full",
+                          "editor_basic": "<p>Para se adaptar às atuais condições macroeconômicas, 93% das empresas estão focando em eficiência nas suas estratégias de crescimento em 2023.</p>",
+                          "editor_default": "<p>Inteligência de dados: como usá-la para potencializar seus resultados em 2024?</p>",
+                          "editor_full": "O mapeamento dos pilares fundamentais para mitigar riscos corporativos e blindar marcas em ambientes altamente polarizados.&nbsp;"
+                        },
+                        "title_group": {
+                          "choice_format": "simple",
+                          "title_rich_text": "<p><strong>Conheça outras histórias</strong></p>",
+                          "title_simple": "As 4 teses reputacionais:"
+                        }
+                      },
+                      {
+                        "featured_image_group": {
+                          "image_field": {
+                            "alt": "imagens-lps-cortex-02",
+                            "height": 500,
+                            "loading": "lazy",
+                            "size_type": "exact",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/imagens-lps-cortex-02.png",
+                            "width": 500
+                          }
+                        },
+                        "settings": {
+                          "show_date": false,
+                          "show_image": true,
+                          "show_text": true,
+                          "show_title": true
+                        },
+                        "text_group": {
+                          "choice_format": "full",
+                          "editor_basic": "<p>Para se adaptar às atuais condições macroeconômicas, 93% das empresas estão focando em eficiência nas suas estratégias de crescimento em 2023.</p>",
+                          "editor_default": "<p>Inteligência de dados: como usá-la para potencializar seus resultados em 2024?</p>",
+                          "editor_full": "Entenda o papel dos comunicadores diante da ascensão do conteúdo automatizado e saiba como treinar os algoritmos que filtram a presença da sua marca.&nbsp;"
+                        },
+                        "title_group": {
+                          "choice_format": "simple",
+                          "title_rich_text": "<p><strong>Conheça outras histórias</strong></p>",
+                          "title_simple": "Inteligência Artificial e algoritmos:"
+                        }
+                      },
+                      {
+                        "featured_image_group": {
+                          "image_field": {
+                            "alt": "imagens-lps-cortex-05",
+                            "height": 500,
+                            "loading": "lazy",
+                            "size_type": "exact",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/imagens-lps-cortex-05.png",
+                            "width": 500
+                          }
+                        },
+                        "settings": {
+                          "show_date": false,
+                          "show_image": true,
+                          "show_text": true,
+                          "show_title": true
+                        },
+                        "text_group": {
+                          "choice_format": "full",
+                          "editor_basic": "<p>Para se adaptar às atuais condições macroeconômicas, 93% das empresas estão focando em eficiência nas suas estratégias de crescimento em 2023.</p>",
+                          "editor_default": "<p>Inteligência de dados: como usá-la para potencializar seus resultados em 2024?</p>",
+                          "editor_full": "Como aplicar os Princípios de Barcelona 4.0 na prática e migrar de clipagens estáticas para modelos avançados de <i>Brand Operations</i> e NPS de marca.&nbsp;"
+                        },
+                        "title_group": {
+                          "choice_format": "simple",
+                          "title_rich_text": "<p><strong>Conheça outras histórias</strong></p>",
+                          "title_simple": "Métricas da próxima geração:"
+                        }
+                      },
+                      {
+                        "featured_image_group": {
+                          "image_field": {
+                            "alt": "Thumb [BP] Plano de Expansão Comercial o que é e 10 dicas essenciais (UNIFICAÇÃO)",
+                            "height": 502,
+                            "loading": "lazy",
+                            "size_type": "exact",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Thumb%20%5BBP%5D%20Plano%20de%20Expans%C3%A3o%20Comercial%20o%20que%20%C3%A9%20e%2010%20dicas%20essenciais%20(UNIFICA%C3%87%C3%83O).png",
+                            "width": 502
+                          }
+                        },
+                        "settings": {
+                          "show_date": false,
+                          "show_image": true,
+                          "show_text": true,
+                          "show_title": true
+                        },
+                        "text_group": {
+                          "choice_format": "default",
+                          "editor_basic": "<p>Para se adaptar às atuais condições macroeconômicas, 93% das empresas estão focando em eficiência nas suas estratégias de crescimento em 2023.</p>",
+                          "editor_default": "Como grandes organizações estão convertendo confiança, legitimidade e credibilidade em desempenho de negócio mensurável.",
+                          "editor_full": "<p>Para se adaptar às atuais condições macroeconômicas, 93% das empresas estão focando em eficiência nas suas estratégias de crescimento em 2023.</p>"
+                        },
+                        "title_group": {
+                          "choice_format": "simple",
+                          "title_rich_text": "<p><strong>Conheça outras histórias</strong></p>",
+                          "title_simple": "Benchmarks do mercado nacional"
+                        }
+                      }
+                    ],
+                    "styles": {
+                      "card": {
+                        "align_and_spacing": {
+                          "alignment_field": {},
+                          "spacing_field": {}
+                        },
+                        "background": {
+                          "background_type": "none",
+                          "color": {},
+                          "gradient": {},
+                          "image": {
+                            "background_position": "MIDDLE_CENTER",
+                            "background_size": "cover",
+                            "src": ""
+                          }
+                        },
+                        "border": {
+                          "border": {
+                            "bottom": {
+                              "color": "#666666",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 2
+                              }
+                            },
+                            "left": {
+                              "color": "#666666",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 2
+                              }
+                            },
+                            "right": {
+                              "color": "#666666",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 2
+                              }
+                            },
+                            "top": {
+                              "color": "#666666",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 2
+                              }
+                            }
+                          }
+                        },
+                        "corner": {
+                          "radius": 8
+                        }
+                      },
+                      "overwirte_styles": true,
+                      "text": {
+                        "font": {}
+                      },
+                      "title": {
+                        "font": {}
+                      }
+                    },
+                    "tag": "module",
+                    "type": "module",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Botão (cta)",
+                  "name": "module_169887042749810",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "label_field": "Baixar eBook",
+                    "link": {
+                      "href": "https://brand.cortex-intelligence.com/ebook-da-matriz-bcg-a-mensuracao-em-pr#page-form",
+                      "type": "EXTERNAL"
+                    },
+                    "module_id": 143175829011,
+                    "overrideable": true,
+                    "path": "/cortex-intelligence/components/ButtonLink",
+                    "schema_version": 2,
+                    "settings": {
+                      "show_icon": true
+                    },
+                    "style": {
+                      "alignment_and_spacing": {
+                        "alignment": {},
+                        "spacing": {}
+                      },
+                      "colors": {
+                        "choice_type": "secondary",
+                        "preset_colors": "neutral",
+                        "secondary_choice_type": "orange"
+                      },
+                      "width_full_mobile": true
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1699551790000",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16995517900004",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Subtítulo",
+                        "name": "module_16995517900008",
+                        "params": {
+                          "atomic__text_group": {
+                            "choice_format": "full",
+                            "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                            "editor_default": "<p><span style=\"color: #ffffff;\">No ano que vem, as companhias seguirão enfrentando desafios como taxas de juros crescentes e pressões inflacionárias. Paralelamente, terão que ser ágeis na adaptação às mudanças nas condições mercadológicas e de regulamentação, como demonstrou um estudo global da Deloitte.&nbsp;</span></p>\n<p><span style=\"color: #ffffff;\">Teremos um ano marcado por recuperação econômica lenta, maior necessidade de geração de valor para o cliente. Além disso, veremos a ascensão da Inteligência Artificial nos mais variados campos de negócios se expandir ainda mais, entre outros aspectos destacados pela Forrester Research.</span></p>\n<p><span style=\"color: #ffffff;\">É com isso tudo em mente que trazemos até você uma nova edição do nosso tradicional guia de planejamento estratégico. Nele ampliaremos sua visão sobre o tema destacando estudos e fornecendo dicas valiosas.</span></p>\n<p><span style=\"color: #ffffff;\">Você vai ver:</span><br><span style=\"color: #ffffff;\">➡️ por que sua empresa precisa de um planejamento estratégico bem definido;</span><br><span style=\"color: #ffffff;\">➡️ por onde começar para alcançá-lo e quais erros evitar;</span><br><span style=\"color: #ffffff;\">➡️ como a inteligência de dados fará a diferença, no desenho e na execução;</span><br><span style=\"color: #ffffff;\">➡️ quais passos dar para colocar seu planejamento estratégico no papel — e alcançar a viabilidade de sua implementação;</span><br><span style=\"color: #ffffff;\">➡️ e muito mais.</span></p>\n<p><span style=\"color: #ffffff;\"><strong>Preencha o formulário e faça o download gratuito agora mesmo!</strong></span></p>",
+                            "editor_full": "<a id=\"page-form\" data-hs-anchor=\"true\"></a>\n<h2><span style=\"color: #ffffff;\">A comunicação corporativa mudou radicalmente. </span></h2>\n<p><span style=\"color: #ffffff;\">Hoje, os desafios de marca ultrapassaram o monitoramento de mídia tradicional.</span></p>\n<p><span style=\"color: #ffffff;\"> Gerenciar uma reputação corporativa exige inteligência analítica profunda, resposta ágil em cenários de hipertransparência e a habilidade inédita de <strong>escrever para pessoas e educar algoritmos</strong> simultaneamente.</span></p>\n<p><span style=\"color: #ffffff;\">Como comprovar o real ROI de relações públicas e comunicação para a liderança? De que forma a Inteligência Artificial Generativa e a curadoria algorítmica impactam a credibilidade da sua empresa?</span></p>\n<p><span style=\"color: #ffffff;\">Para responder a essas perguntas cruciais, a <strong>Cortex</strong> reuniu os principais insights de líderes e especialistas do setor que estiveram presentes no <strong>Aberje Trends 2026</strong> em um report exclusivo. </span></p>\n<p><span style=\"color: #ffffff;\">Baixe já e prepare sua marca para liderar os processos do futuro!</span></p>"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 143175829004,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicRichText",
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__text_group": {
+                              "atomic_style__overwrite": true,
+                              "font": {
+                                "color": "#27213d",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "font_size": 18,
+                              "spacing": {},
+                              "text_alignment": {
+                                "text_align": "LEFT"
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16995517900002",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Formulário",
+                  "name": "module_169955179000010",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "form_settings": {
+                      "follow_up_type_simple": false,
+                      "form": {
+                        "followup_email_id": 216575163218,
+                        "form_id": "2f634c8a-098c-421f-8b4b-cf8f84504389",
+                        "form_type": "HUBSPOT",
+                        "message": "Obrigado por enviar o formulário.",
+                        "redirect_id": 216596357134,
+                        "response_type": "redirect"
+                      },
+                      "notifications_are_overridden": false,
+                      "title": "Cadastre-se para receber o material!"
+                    },
+                    "module_id": 143175829015,
+                    "overrideable": true,
+                    "path": "/cortex-intelligence/components/Form",
+                    "schema_version": 2,
+                    "style": {
+                      "form_style_custom": {
+                        "background": {
+                          "background_type": "none",
+                          "color": {},
+                          "gradient": {},
+                          "image": {
+                            "background_position": "MIDDLE_CENTER",
+                            "background_size": "cover",
+                            "src": ""
+                          }
+                        },
+                        "border": {
+                          "border": {}
+                        },
+                        "input_background": {
+                          "color_field": {}
+                        },
+                        "label_field": {
+                          "color_field": {}
+                        },
+                        "text_field": {
+                          "color_field": {}
+                        },
+                        "title": {
+                          "color_field": {}
+                        }
+                      },
+                      "form_theme_type": "light"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "header": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Header",
+      "name": "header",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": true
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "header-module-1",
+            "params": {
+              "add_menu": false,
+              "adicionar_logo_do_cliente": false,
+              "button_cta": {
+                "link": {
+                  "href": "https://otimifica.com.br/",
+                  "type": "EXTERNAL"
+                }
+              },
+              "child_css": {},
+              "css": {},
+              "css_class": "dnd-module",
+              "link_field": {
+                "href": "https://www.cortex-intelligence.com/",
+                "type": "EXTERNAL"
+              },
+              "link_logo_do_cliente": {
+                "href": "https://otimifica.com.br/",
+                "type": "EXTERNAL"
+              },
+              "logo_cliente": [
+                {
+                  "0": {
+                    "alt": "logo-cliente-ploomes",
+                    "height": 39,
+                    "max_height": 39,
+                    "max_width": 220,
+                    "size_type": "auto",
+                    "src": "https://pages.cortex-intelligence.com/hubfs/logo-cliente-ploomes.png",
+                    "width": 220
+                  },
+                  "alt": "aberje-logo",
+                  "height": 81,
+                  "max_height": 81,
+                  "max_width": 108,
+                  "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/aberje-logo.svg",
+                  "width": 108
+                }
+              ],
+              "logo_cortex": {
+                "alt": "logo-cortex",
+                "height": 60,
+                "loading": "disabled",
+                "max_height": 60,
+                "max_width": 300,
+                "size_type": "auto",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cortex.svg",
+                "width": 300
+              },
+              "path": "/cortex-intelligence/modules/landing-pages-header",
+              "schema_version": 2,
+              "simplemenu_field": [
+                {
+                  "children": [],
+                  "isPublished": false,
+                  "linkLabel": "Sobre o evento",
+                  "linkUrl": "#sobre-o-evento",
+                  "type": "URL_LINK"
+                },
+                {
+                  "children": [],
+                  "isPublished": false,
+                  "linkLabel": "Programação",
+                  "linkUrl": "#programacao",
+                  "type": "URL_LINK"
+                }
+              ],
+              "smart_objects": [],
+              "smart_type": "NOT_SMART",
+              "style": {
+                "alignment_field": {
+                  "horizontal_align": "CENTER",
+                  "vertical_align": "MIDDLE"
+                }
+              },
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "metaDescription": "Conheça os principais insights compartilhados no Aberje Trends 2026!",
+  "name": "[BRAND] LP - eBook - Comunicação como Infraestrutura",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2026-07-06T17:51:46Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "comunicacao-como-infraestrutura",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/ebook-v2.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T22:09:07.658Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/comunicacao-como-infraestrutura",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16415250535541": {
+      "body": {
+        "adicionar_logo_do_cliente": true,
+        "logo_cliente": {
+          "alt": "HubSpot-Logo",
+          "height": 2160,
+          "max_height": 1125,
+          "max_width": 2000,
+          "size_type": "auto_custom_max",
+          "src": "https://pages.cortex-intelligence.com/hubfs/HubSpot-Logo.png",
+          "width": 3840
+        },
+        "logo_cortex": {
+          "alt": "logotipo cortex",
+          "height": 59,
+          "loading": "disabled",
+          "max_height": 59,
+          "max_width": 339,
+          "size_type": "auto",
+          "src": "https://pages.cortex-intelligence.com/hubfs/group.webp",
+          "width": 339
+        },
+        "module_id": 101084289897
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1703009185154,
+      "id": "module_16415250535541",
+      "label": "Header",
+      "module_id": 101084289897,
+      "name": "module_16415250535541",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

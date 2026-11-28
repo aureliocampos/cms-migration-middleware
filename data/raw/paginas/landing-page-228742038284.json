@@ -1,0 +1,594 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2024-09-02T21:58:01.504Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Cortex Summit",
+  "id": "228742038284",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://pages.cortex-intelligence.com/hs-fs/hubfs/Cortex%20Summit%202024/LP%20-%20sessao%201.png?width=2000&height=1421.7285664699757"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "top": {
+                    "units": "px",
+                    "value": 70
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundGradient": {
+              "colors": [
+                {
+                  "color": {
+                    "a": 1,
+                    "b": 91,
+                    "g": 25,
+                    "r": 235
+                  }
+                },
+                {
+                  "color": {
+                    "a": 1,
+                    "b": 216,
+                    "g": 27,
+                    "r": 133
+                  }
+                }
+              ],
+              "sideOrCorner": {
+                "horizontalSide": "RIGHT"
+              }
+            },
+            "breakpointStyles": {
+              "default": {
+                "hidden": true,
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 10
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 10
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1725297287290",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1725297398162",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Custome Image",
+                        "name": "widget_1725296619940",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "image": {
+                            "alt": "logo + slogan",
+                            "height": 1153,
+                            "loading": "lazy",
+                            "max_height": 400,
+                            "max_width": 735,
+                            "size_type": "auto_custom_max",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo%20%2B%20slogan-1.png",
+                            "width": 2118
+                          },
+                          "module_id": 158462458801,
+                          "schema_version": 2,
+                          "style": {
+                            "image_alignment": {
+                              "desktop": "left",
+                              "mobile": "center"
+                            },
+                            "image_border_radius": {
+                              "overwrite": false,
+                              "value": 8
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1725297424281",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p style=\"font-size: 24px; font-weight: bold;\"><span style=\"color: #ffffff; font-family: Verdana, Geneva, sans-serif;\">08 e 09 <br>de outubro</span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_1725314473236",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p style=\"font-size: 20px; font-weight: bold;\"><span style=\"color: #ffffff; font-family: Verdana, Geneva, sans-serif;\"><span style=\"font-size: 24px;\">Casa Bisutti</span><br><span style=\"font-weight: normal;\">Vila Olímpia - São Paulo</span></span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1725314339516",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_172487322226914",
+                  "params": {
+                    "button": {
+                      "choice_field": "filled_dark",
+                      "overwrite": true
+                    },
+                    "css_class": "dnd-module",
+                    "enable_form_box_shadow": true,
+                    "enable_input_field_box_shadow": false,
+                    "form_box_shadow": {
+                      "shades": [
+                        {
+                          "blur": 4,
+                          "color": {
+                            "color": "#515151",
+                            "opacity": 4
+                          },
+                          "horizontal_value": 0,
+                          "inset": false,
+                          "spread": 0,
+                          "vertical_value": 4
+                        },
+                        {
+                          "blur": 16,
+                          "color": {
+                            "color": "#515151",
+                            "opacity": 8
+                          },
+                          "horizontal_value": 0,
+                          "inset": false,
+                          "spread": 0,
+                          "vertical_value": 4
+                        }
+                      ]
+                    },
+                    "form_layouts_choice": {
+                      "form_layouts": "multiple_field_form"
+                    },
+                    "form_title": "",
+                    "input_field_box_shadow": {
+                      "shades": [
+                        {
+                          "blur": 7,
+                          "color": {
+                            "color": "#333333",
+                            "opacity": 30
+                          },
+                          "horizontal_value": 0,
+                          "inset": false,
+                          "spread": 0,
+                          "vertical_value": 6
+                        }
+                      ]
+                    },
+                    "module_id": 158447726640,
+                    "module_id_group": {
+                      "enable_module_id": false,
+                      "enter_module_id": "ac-form"
+                    },
+                    "multiple_field_form": {
+                      "form_id": "c92c2479-a1bd-46e0-93d6-98e9301337f5",
+                      "form_type": "HUBSPOT",
+                      "message": "Obrigado por enviar o formulário.",
+                      "redirect_id": 177127323292,
+                      "response_type": "redirect"
+                    },
+                    "overrideable": true,
+                    "path": "@marketplace/MakeWebBetter/Academia/modules/form",
+                    "schema_version": 2,
+                    "single_field_inline_button": {
+                      "form_id": "",
+                      "form_type": "HUBSPOT",
+                      "message": "Thanks for submitting the form.",
+                      "response_type": "inline"
+                    },
+                    "style": {
+                      "button_full_width": true,
+                      "form_alignment": {
+                        "form_horizontal_alignment_choice": {
+                          "form_horizontal_alignment": "center"
+                        }
+                      },
+                      "form_background_color": {
+                        "color": {
+                          "color": "#FCF9F5",
+                          "opacity": 100
+                        },
+                        "enable": false
+                      },
+                      "form_corners": {
+                        "overwrite": false,
+                        "radius": 8
+                      },
+                      "form_max_width": {
+                        "enable": true,
+                        "form_max_width": 600
+                      },
+                      "form_spacing": {
+                        "desktop": {
+                          "overwrite": false,
+                          "spacing": {
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 30
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 10
+                              }
+                            }
+                          }
+                        },
+                        "mobile": {
+                          "overwrite": false,
+                          "spacing_mobile_": {
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 30
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 30
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "form_title": {
+                        "alignment": {
+                          "form_horizontal_alignment_choice": {
+                            "form_horizontal_alignment": "left"
+                          }
+                        },
+                        "border": {
+                          "border_field": {
+                            "bottom": {
+                              "color": "#f1f1f1",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            }
+                          },
+                          "enable": true
+                        },
+                        "color": {
+                          "color_field": {
+                            "color": "#ffffff",
+                            "opacity": 100
+                          },
+                          "overwrite": false
+                        }
+                      },
+                      "gdpr_text": {
+                        "overwrite_style": false,
+                        "text_color": {
+                          "color": "#666666",
+                          "opacity": 100
+                        }
+                      },
+                      "input_fields": {
+                        "background_color": {
+                          "color": {
+                            "color": "#FCF9F5",
+                            "opacity": 100
+                          },
+                          "overwrite": true
+                        },
+                        "border": {
+                          "enable": false
+                        }
+                      },
+                      "side_btn_form_alignment": {
+                        "desktop": {
+                          "form_horizontal_alignment": "center"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17237594288882",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Grid do logotipo",
+                  "name": "widget_1723759428535",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "field_types": {
+                      "group_logos": "group",
+                      "styles": "group"
+                    },
+                    "group_logos": [
+                      {
+                        "logo": {
+                          "alt": "SNO-SnowflakeLogo_white",
+                          "height": 130,
+                          "loading": "lazy",
+                          "max_height": 130,
+                          "max_width": 546,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/SNO-SnowflakeLogo_white.png",
+                          "width": 546
+                        }
+                      },
+                      {
+                        "logo": {
+                          "alt": "hubspotlogo-web-white",
+                          "height": 261,
+                          "loading": "lazy",
+                          "max_height": 261,
+                          "max_width": 672,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/hubspotlogo-web-white.webp",
+                          "width": 672
+                        }
+                      },
+                      {
+                        "logo": {
+                          "alt": "logo-sb-white",
+                          "height": 73,
+                          "loading": "lazy",
+                          "max_height": 73,
+                          "max_width": 500,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-sb-white.png",
+                          "width": 500
+                        }
+                      }
+                    ],
+                    "module_id": 130792639785,
+                    "path": "@hubspot/logo_grid",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "styles": {
+                      "group_logo": {
+                        "group_background": {
+                          "aspect_ratio": "",
+                          "background_color": {}
+                        },
+                        "group_spacing": {
+                          "padding": {
+                            "padding": {
+                              "bottom": {
+                                "value": 0
+                              },
+                              "left": {
+                                "value": 0
+                              },
+                              "right": {
+                                "value": 0
+                              },
+                              "top": {
+                                "value": 0
+                              }
+                            }
+                          }
+                        },
+                        "max_logo_height": 50
+                      },
+                      "group_logo_grid": {
+                        "column_count": 4,
+                        "grid_gap": 20
+                      }
+                    },
+                    "tag": "module",
+                    "type": "module",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "name": "[Cortex Summit] LP Pré-Inscrição - Evento 03/09",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2024-09-02T22:03:55Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "inscricao-cortex-summit",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "@marketplace/MakeWebBetter/Academia/templates/notice.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:48:35.660Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/inscricao-cortex-summit",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

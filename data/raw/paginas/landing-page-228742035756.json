@@ -1,0 +1,521 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "campaign": "f746f715-335d-4fd6-9155-cd9018ee4dc2",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-03-17T14:26:59.159Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/MI-destaque-cartilha-da-previsao-a-performance-como-usar-dados-na-jornada-de-crescimento-1.png",
+  "featuredImageAltText": "Da previsão à performance: como aprimorar jornadas de vendas usando dados",
+  "headHtml": "<style>\n  .figure__logo .image__logo:first-of-type {\n    margin-top: 30px;\n}\n</style>",
+  "htmlTitle": "[Cartilha] Da previsão à performance: como aprimorar jornadas de Vendas usando dados",
+  "id": "228742035756",
+  "language": "pt-br",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 100
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 100
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1140
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-2",
+                  "params": {
+                    "banner_background": {
+                      "imagem_de_fundo": {
+                        "alt": "MI-header-cartilha-da-previsao-a-performance-como-usar-dados-na-jornada-de-crescimento",
+                        "height": 720,
+                        "max_height": 720,
+                        "max_width": 2158,
+                        "src": "https://pages.cortex-intelligence.com/hubfs/MI-header-cartilha-da-previsao-a-performance-como-usar-dados-na-jornada-de-crescimento.png",
+                        "width": 2158
+                      },
+                      "tipo_de_fundo": "background-image"
+                    },
+                    "css_class": "dnd-module",
+                    "logotipo_field": [
+                      {
+                        "alt": "logo negativo-3",
+                        "height": 147,
+                        "loading": "lazy",
+                        "max_height": 147,
+                        "max_width": 867,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent30.net/hubfs/8917234/Cortex/Logos%20Cortex/logo%20negativo-3.png",
+                        "width": 867
+                      }
+                    ],
+                    "path": "../modules/banners/banner-primary",
+                    "schema_version": 2,
+                    "texto_do_banner": "<p style=\"text-align: center;\"><strong><span>Cartilha</span><span></span></strong></p>\n<h1><strong>Da previsão à performance:<br>como aprimorar jornadas de vendas usando dados</strong></h1>\n<p class=\"banner__text\" style=\"text-align: center;\">Preencha o formulário e baixe gratuitamente</p>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p>A cada dia que passa, <strong><span style=\"color: #2d73e1;\">vender se torna uma atividade mais complexa</span></strong>, uma verdadeira ciência.</p>\n<p>Isso significa que lançar produtos ou serviços no mercado, sem a devida base de conhecimentos, e esperar que eles se vendam sozinhos não é eficaz.<span></span></p>\n<p>Empresas que desejam <strong><span style=\"color: #2d73e1;\">impulsionar sua receita</span></strong> precisam analisar o mercado continuamente e se alinhar com as demandas de consumo, trazendo o cliente para o centro de suas tomadas de decisão.<span></span></p>\n<p><span style=\"color: #28354a;\">Nesse contexto, os dados vêm se mostrando fundamentais para orientar diversos tipos de ações corporativas, inclusive aquelas com objetivo de aumentar as vendas. <br><br>Para ilustrar esse cenário, apresentaremos </span><strong><span style=\"color: #2d73e1;\">nesta cartilha algumas possibilidades de uso deste mindset nos 5 momentos de uma jornada de vendas:</span></strong></p>\n<p><span>✅ Previsão de demanda;<br></span><span>✅ Planejamento das vendas;<br></span><span>✅ Otimização do desempenho;<br>✅ Monitoramento dos resultados;<br>✅ Evolução contínua da performance.</span><span></span><span></span></p>\n<p><strong>Preencha o formulário ao lado para baixar o material!</strong></p>\n<p>&nbsp;</p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-5",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "follow_up_type_automation": true,
+                    "follow_up_type_simple": false,
+                    "form": {
+                      "form_id": "2f634c8a-098c-421f-8b4b-cf8f84504389",
+                      "form_type": "HUBSPOT",
+                      "message": "Thanks for submitting the form.",
+                      "redirect_id": 43281202521,
+                      "response_type": "redirect"
+                    },
+                    "form_follow_ups_workflow_id": 23404207,
+                    "path": "@hubspot/form",
+                    "schema_version": 2,
+                    "title": "Preencha para baixar gratuitamente a cartilha"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Seção de depoimento com vídeo",
+            "name": "widget_1614103854815",
+            "params": {
+              "css_class": "dnd-module",
+              "module_id": 41859806533,
+              "schema_version": 2
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-8",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "section-brand-cta",
+                  "name": "dnd_area-main-module-9",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "logo": {
+                      "alt": "logotipo-cortex-mi",
+                      "height": 289,
+                      "loading": "lazy",
+                      "max_height": 289,
+                      "max_width": 513,
+                      "size_type": "auto",
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/logotipo-mi-branco-512px-8.png",
+                      "width": 513
+                    },
+                    "path": "/hs-cortex-theme/modules/components-section/section-brand-cta",
+                    "schema_version": 2,
+                    "texto": "<p style=\"font-size: 24px; text-align: center;\"><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Transforme dados em inteligência de vendas</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Obtenha respostas preditivas</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Lidere o</em> crescimento</span></p>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Saiba como usar dados para aprimorar toda a sua jornada de vendas, desde a previsão de demanda até a evolução da performance.",
+  "name": "[MI] Cartilha - LP - Da previsão à performance: como aprimorar jornadas de vendas usando dados (cartilha-da-previsao-a-performance)",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-03-17T16:26:31Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "cartilha-da-previsao-a-performance",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/ebook.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:11:04.488Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/cartilha-da-previsao-a-performance",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_mi"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1683722753750,
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16407979092019": {
+      "body": {
+        "button_cta": {
+          "text_field": "Baixar Cartilha"
+        },
+        "escolha_o_tipo_de_imagem": "ebook",
+        "image_field": {
+          "alt": "Mockup LP-case-de-sucesso-fechado (13)",
+          "height": 1265,
+          "loading": "lazy",
+          "max_height": 1265,
+          "max_width": 1631,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Mockup%20LP-case-de-sucesso-fechado%20(13).png",
+          "width": 1631
+        },
+        "tag": "Cartilha",
+        "title_h1": "<strong>Da previsão à performance:</strong> como aprimorar jornadas de Vendas usando dados"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16407979092019",
+      "label": "Main Landing Page",
+      "module_id": 62820439703,
+      "name": "module_16407979092019",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408033469389": {
+      "body": {
+        "item": [
+          {
+            "image_field": {
+              "height": 350,
+              "max_height": 350,
+              "max_width": 630,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Sales-stack_-o-que-e-e-como-definir-as-ferramentas-de-vendas-do-seu-time_-1.jpg",
+              "width": 630
+            },
+            "text_field": "",
+            "title": "Previsão e planejamento"
+          },
+          {
+            "image_field": {
+              "alt": "Monitoramento de performance de vendas_ aprenda a fazê-lo com 5 dicas",
+              "height": 548,
+              "max_height": 548,
+              "max_width": 1000,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Monitoramento%20de%20performance%20de%20vendas_%20aprenda%20a%20faz%C3%AA-lo%20com%205%20dicas.png",
+              "width": 1000
+            },
+            "text_field": "",
+            "title": "Otimização e monitoramento"
+          },
+          {
+            "image_field": {
+              "alt": "Como o Banco Carrefour criou um hub de inteligência para a tomada de decisões assertivas",
+              "height": 548,
+              "max_height": 548,
+              "max_width": 1000,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Como%20o%20Banco%20Carrefour%20criou%20um%20hub%20de%20intelig%C3%AAncia%20para%20a%20tomada%20de%20decis%C3%B5es%20assertivas.png",
+              "width": 1000
+            },
+            "text_field": "",
+            "title": "Evolução"
+          }
+        ],
+        "title_h2": "O que você vai encontrar nesse material"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408033469389",
+      "label": "Slide de conteúdo do material",
+      "module_id": 62827009652,
+      "name": "module_16408033469389",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408200462891": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": true,
+          "form": {
+            "form_id": "89fdc313-280f-4a22-8020-f5a0c8447e55",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_id": 115143123468,
+            "response_type": "redirect"
+          },
+          "notifications_are_overridden": false,
+          "simple_email_for_live_id": 115143556722,
+          "title": "Cadastre-se para receber a cartilha gratuitamente"
+        },
+        "richtext_field": "<p>Isso significa que lançar produtos ou serviços no mercado, sem a devida base de conhecimentos, e esperar que eles se vendam sozinhos não é eficaz.<span></span></p>\n<p>Empresas que desejam<span>&nbsp;</span><strong><span>impulsionar sua receita</span></strong><span>&nbsp;</span>precisam analisar o mercado continuamente e se alinhar com as demandas de consumo, trazendo o cliente para o centro de suas tomadas de decisão.<span></span></p>\n<p><span>Nesse contexto, os dados vêm se mostrando fundamentais para orientar diversos tipos de ações corporativas, inclusive aquelas com objetivo de aumentar as vendas.<br><br>Para ilustrar esse cenário, apresentaremos&nbsp;</span><strong><span>nesta cartilha algumas possibilidades de uso deste mindset nos 5 momentos de uma jornada de vendas:</span></strong></p>\n<p><span>✅ Previsão de demanda;<br></span><span>✅ Planejamento das vendas;<br></span><span>✅ Otimização do desempenho;<br>✅ Monitoramento dos resultados;<br>✅ Evolução contínua da performance.</span><span></span><span></span></p>\n<p><strong>Preencha o formulário para baixar o material gratuitamente!</strong></p>",
+        "style": {
+          "change_section_custom_form": false,
+          "cor_da_fonte": "black",
+          "form_color": "black",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {}
+          }
+        },
+        "title": "A cada dia que passa, vender se torna uma atividade mais complexa, uma verdadeira ciência."
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408200462891",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16408200462891",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_neutral"
+      },
+      "module_id": 63321694364,
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    }
+  }
+}

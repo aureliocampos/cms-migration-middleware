@@ -1,0 +1,373 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-03-11T21:32:52.550Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "https://f.hubspotusercontent30.net/hubfs/8917234/Banner-PR-meetup-ty-Cultura%20%C3%A1gil%20na%20comunica%C3%A7%C3%A3o%20corporativa-2.jfif",
+  "featuredImageAltText": "",
+  "htmlTitle": "Meetup: Cultura ágil na comunicação corporativa | Cortex",
+  "id": "228742035737",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://f.hubspotusercontent30.net/hubfs/8917234/Banner-PR-meetup-ty-Cultura%20%C3%A1gil%20na%20comunica%C3%A7%C3%A3o%20corporativa-1.jfif"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 70
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 70
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1614607582158",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Logotipo",
+                  "name": "widget_1614607656828",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "logo negativo-2",
+                      "height": 20,
+                      "override_inherited_src": true,
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/logo%20negativo-2.png",
+                      "width": 120
+                    },
+                    "module_id": 1155232,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1614607581941",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div style=\"text-align: center; font-size: 20px;\"><span>&nbsp;</span></div>\n<div style=\"text-align: center; font-size: 20px;\"><span style=\"color: #ffffff;\">Meetup gravado</span></div>\n<div style=\"text-align: center;\">&nbsp;</div>\n<div style=\"text-align: center; font-size: 40px;\"><span style=\"color: #ffffff;\"><strong>Cultura ágil na comunicação corporativa<br><span style=\"font-size: 30px;\">OKRs, frameworks, dados e muito mais!</span></strong></span></div>\n<div style=\"text-align: center; font-size: 20px;\">&nbsp;</div>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16146078992232",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Video",
+                  "name": "widget_1614607899222",
+                  "params": {
+                    "css": {
+                      "padding-left": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "embed_field": {
+                      "oembed_response": {},
+                      "oembed_url": "",
+                      "size_type": "auto",
+                      "source_type": "oembed"
+                    },
+                    "module_id": 35056501883,
+                    "schema_version": 2,
+                    "video_type": "embed"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-5",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-6",
+                  "params": {
+                    "coluna_de_texto_1": "<h2>Sobre o meetup</h2>\n<p>Não é de hoje que as áreas de comunicação são pressionadas a gerar e reportar resultados de forma rápida. Com a crise da Covid-19, essa questão ficou ainda mais evidente. Por conta disso, temas como a cultura ágil, que pode aumentar a produtividade e acelerar entregas de valor, têm estado no radar da área.<br><br>Para oferecer insights e relatos sobre o dia a dia de uma empresa estruturada dentro desse mindset, convidamos nosso Product Manager, Otavio Ventura, para bater um papo com nosso diretor de Marketing, Leandro Jardim.</p>",
+                    "coluna_de_texto_2": "<p>Otavio possui 13 anos de experiência no mercado de RP e percebeu, na sua vivência com a cultura ágil, oportunidades de melhorias que muitas grandes empresas não aproveitam por não adotarem ainda esse método de gestão.</p>\n<p>Nesse meetup, Otavio e Leandro vão debater sobre:</p>\n<ul>\n<li><span>Os princípios da cultura ágil;</span></li>\n<li><span>O que são OKRs e como adotar essa estratégia;</span></li>\n<li><span>Como frameworks dão mais agilidade nos projetos de comunicação;</span></li>\n<li><span>Como trabalhar com hipóteses e validá-las com dados;</span></li>\n<li><span>Como resiliência e dados caminham juntos;</span></li>\n<li><span>Dúvidas dos espectadores e muito mais!</span></li>\n</ul>",
+                    "css_class": "dnd-module",
+                    "path": "../modules/two-column-text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "grupo_de_convidados": [
+                      {
+                        "border_color": {
+                          "color": "#6E3D9C",
+                          "opacity": 100
+                        },
+                        "border_radius": 100,
+                        "border_size": 5,
+                        "cargo": "Product Manager da Cortex",
+                        "image_field": {
+                          "alt": "palestrante-otavio-ventura-cortex",
+                          "height": 200,
+                          "loading": "lazy",
+                          "max_height": 705,
+                          "max_width": 705,
+                          "size_type": "exact",
+                          "src": "https://f.hubspotusercontent30.net/hubfs/8917234/palestrante-otavio-ventura-cortex.jfif",
+                          "width": 200
+                        },
+                        "nome": "Otavio Ventura"
+                      },
+                      {
+                        "border_color": {
+                          "color": "#6E3D9C",
+                          "opacity": 100
+                        },
+                        "border_radius": 100,
+                        "border_size": 5,
+                        "cargo": "Diretor de Marketing da Cortex",
+                        "image_field": {
+                          "alt": "palestrante-leandro-jardim-cortex",
+                          "height": 500,
+                          "loading": "lazy",
+                          "max_height": 200,
+                          "max_width": 200,
+                          "size_type": "auto_custom_max",
+                          "src": "https://f.hubspotusercontent30.net/hubfs/8917234/palestrante-leandro-jardim-cortex.jfif",
+                          "width": 500
+                        },
+                        "nome": "Leandro Jardim"
+                      }
+                    ],
+                    "path": "../modules/components/cards-people",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Meetup sobre Cultura ágil na comunicação corporativa. OKRs, frameworks, dados e muito mais!\n",
+  "name": "[PR] Meetup - TR - 20/08/2020 - Cultura ágil na comunicação corporativa (obrigado-meetup-culturaagil-20-agosto)",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-03-11T21:49:23Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "obrigado-meetup-culturaagil-20-agosto",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/landing-page--meetup.html",
+  "translations": {},
+  "updatedAt": "2023-12-08T12:08:53.238Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/obrigado-meetup-culturaagil-20-agosto",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_pr"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

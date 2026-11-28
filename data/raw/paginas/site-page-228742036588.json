@@ -1,0 +1,401 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 4,
+  "createdAt": "2022-07-18T18:49:05.448Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Portal de Conteúdo Cortex: Blog, eBooks e Materiais",
+  "id": "228742036588",
+  "layoutSections": {
+    "main_portal": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "",
+      "name": "main_portal",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section"
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Portal Banner",
+            "name": "main_portal-module-1",
+            "params": {
+              "css_class": "dnd-module",
+              "image_field": {
+                "alt": "Design sem nome (7)-2",
+                "height": 418,
+                "loading": "eager",
+                "max_height": 418,
+                "max_width": 476,
+                "size_type": "auto",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Design%20sem%20nome%20(7)-2.png",
+                "width": 476
+              },
+              "path": "/cortex-intelligence/modules/portal-banner",
+              "pre_header": "Portal de Conteúdo da Cortex",
+              "schema_version": 2,
+              "smart_type": "NOT_SMART",
+              "style": {
+                "background": {
+                  "color": "#741e91",
+                  "opacity": 100
+                },
+                "cor_da_tarja_pre_header": {
+                  "color": "#71bda3",
+                  "opacity": 100
+                }
+              },
+              "subtitle": "IA e Go-to-Market Intelligence para Vendas, Marketing, Expansão e Comunicação.",
+              "title": "<strong>Made for humans, powered by AI</strong>",
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Portal Destaques",
+            "name": "main_portal-module-2",
+            "params": {
+              "css_class": "dnd-module",
+              "page_field_slides": [
+                201995780994,
+                202352274091,
+                201751679244
+              ],
+              "pages_field_grid": [
+                199212416143,
+                195942881591,
+                196857611177
+              ],
+              "path": "/cortex-intelligence/modules/portal-destaques-v1",
+              "schema_version": 2,
+              "section_title": "Destaques",
+              "smart_type": "NOT_SMART",
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16613721639882",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "portal-tabs",
+                  "name": "widget_1661372163970",
+                  "params": {
+                    "blog_field": [
+                      62335526329,
+                      62335526329
+                    ],
+                    "css_class": "dnd-module",
+                    "module_id": 82930830171,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Call to Action",
+                  "name": "widget_1661867283001",
+                  "params": {
+                    "button_cta": {
+                      "link_field": {
+                        "href": "#form-newsletter",
+                        "type": "EXTERNAL"
+                      },
+                      "link_text": "Assine o portal"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 55258324833,
+                    "schema_version": 2,
+                    "style": {
+                      "brand_light": {
+                        "color": "#f6f6fb",
+                        "opacity": 100
+                      },
+                      "brand_official": {
+                        "color": "#27213D",
+                        "opacity": 100
+                      },
+                      "brand_spotlight": {
+                        "color": "#7a7589",
+                        "opacity": 100
+                      },
+                      "button_style_primary": false,
+                      "custom_colors": true,
+                      "esconder_elementos": true
+                    },
+                    "text_field": "Aprofunde seus conhecimentos profissionais com nossos artigos ricos e gratuitos",
+                    "title_field": "Cresça com a gente!"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Cards de conteúdo (background)",
+                  "name": "widget_1661808555303",
+                  "params": {
+                    "blog_field": 62335526329,
+                    "css_class": "dnd-module",
+                    "cta": {
+                      "link_field": {
+                        "content_id": 62335526329,
+                        "type": "BLOG"
+                      },
+                      "text_field": " Mais destaques do Blog"
+                    },
+                    "module_id": 83358852272,
+                    "schema_version": 2,
+                    "selecionar_categoria": true,
+                    "tag_field": "vendas",
+                    "title": "Blog"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Cards de conteúdo v2",
+                  "name": "widget_1662063440167",
+                  "params": {
+                    "blog_field": 79208177479,
+                    "css_class": "dnd-module",
+                    "cta": {
+                      "link_field": {
+                        "href": "https://www.cortex-intelligence.com/intelligence-review",
+                        "type": "EXTERNAL"
+                      },
+                      "text_field": " Mais destaques do Intelligence Review"
+                    },
+                    "module_id": 83432221801,
+                    "schema_version": 2,
+                    "selecionar_categoria": false,
+                    "title": "Intelligence Review"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1661867332079",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Formulário",
+                  "name": "widget_1661867345564",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "follow_up_type_automation": false,
+                    "follow_up_type_simple": false,
+                    "form": {
+                      "form_id": "e6d612c9-ff1c-4847-ab97-6cf97f17db85",
+                      "form_type": "HUBSPOT",
+                      "message": "Obrigado por enviar o formulário.",
+                      "response_type": "inline"
+                    },
+                    "module_id": 64446222628,
+                    "notifications_are_overridden": false,
+                    "notifications_override_email_addresses": "",
+                    "schema_version": 2,
+                    "sfdc_campaign": "",
+                    "simple_email_for_live_id": "",
+                    "title": "Cadastre-se para receber nossos conteúdos do Portal de Conteúdo"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "metaDescription": "Seu hub de conhecimento de inteligência de dados. Acesse artigos e materiais sobre Vendas B2B, Geomarketing, Indústria, Comunicação Corporativa e Inovação.",
+  "name": "Portal de conteúdo",
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-09-01T18:57:39Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "portal-de-conteudo",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "site_page",
+  "templatePath": "cortex-intelligence/templates/portal.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T20:41:37.957Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/portal-de-conteudo",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16581751850151": {
+      "body": {
+        "cta_header": {
+          "link_field": {
+            "href": "#form-newsletter",
+            "type": "EXTERNAL"
+          },
+          "text_field": "Assine o Portal"
+        },
+        "input_search": {
+          "content_types": {
+            "blog_posts": true,
+            "knowledge_articles": false,
+            "landing_pages": false,
+            "website_pages": true
+          },
+          "include_search_button": true,
+          "placeholder": "Buscar"
+        },
+        "menu_field": 228744025759,
+        "module_id": 79501193399,
+        "subname": "Portal"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16581751850151",
+      "label": "Header",
+      "module_id": 79501193399,
+      "name": "module_16581751850151",
+      "order": 1,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

@@ -1,0 +1,958 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2022-10-21T17:12:37.964Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "headHtml": "<style>\n  .profiles__items {\n    gap: 32px;\n  }\n  @media (min-width: 1024px){\n      .section__clients--lp {\n      padding: 2em 0 0;\n  }\n  }\n\n</style>",
+  "htmlTitle": "Nosso WhatsApp está à sua disposição",
+  "id": "228742036915",
+  "layoutSections": {
+    "casos_de_sucesso": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "",
+      "name": "casos_de_sucesso",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 250,
+              "g": 241,
+              "r": 241
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section"
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16662882755552",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "main-case-primary",
+                  "name": "widget_1666288275341",
+                  "params": {
+                    "button": {
+                      "link_field": {
+                        "href": "#section-form",
+                        "type": "EXTERNAL"
+                      },
+                      "texto_do_link": "Quero conhecer a Cortex"
+                    },
+                    "css_class": "dnd-module",
+                    "image_field": {
+                      "alt": "dsfsdf",
+                      "height": 1057,
+                      "loading": "disabled",
+                      "max_height": 2000,
+                      "max_width": 2995,
+                      "size_type": "auto_custom_max",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/dsfsdf.png",
+                      "width": 1583
+                    },
+                    "module_id": 64599988751,
+                    "schema_version": 2,
+                    "style": {
+                      "backgroundimage_field": {
+                        "background_position": "MIDDLE_CENTER",
+                        "background_size": "cover",
+                        "src": ""
+                      },
+                      "estilo_do_cta": "button--lp-cta",
+                      "herdar_estilo_do_template": false
+                    },
+                    "subtitle_1": "",
+                    "subtitle_2": "Estaremos no maior evento de Marketing e Vendas da América Latina para te mostrar como a nossa solução da Inteligência de Vendas B2B te ajuda a encontrar empresas realmente interessadas em comprar o seu produto ou serviço",
+                    "title": "Aproveite o RD Summit e conheça a Cortex para gerar mais oportunidades de negócios B2B",
+                    "usar_imagem_como_plano_de_fundo": false
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16662884550542",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Perfis de pessoa",
+                  "name": "widget_1666288454822",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 63326703285,
+                    "perfil": [
+                      {
+                        "cargo": {
+                          "cargo_descritivo": "Sales Rep",
+                          "empresa": "na Cortex"
+                        },
+                        "foto": {
+                          "alt": "Alexsandra Santos",
+                          "height": 512,
+                          "loading": "lazy",
+                          "max_height": 512,
+                          "max_width": 512,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/T0Q3KKQ6A-U03ARQNS86B-c1a704e746ba-512.jpg",
+                          "width": 512
+                        },
+                        "nome": "Alexsandra Santos",
+                        "redes_sociais": {
+                          "facebook": {
+                            "deseja_adicionar": false,
+                            "url_field": {
+                              "href": "",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          "instagram": {
+                            "deseja_adicionar": false,
+                            "url_field": {
+                              "href": "",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          "linkedin": {
+                            "deseja_adicionar": true,
+                            "url_field": {
+                              "href": "https://www.linkedin.com/in/alexsandra-vieira-dos-santos-65068386/",
+                              "type": "EXTERNAL"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "cargo": {
+                          "cargo_descritivo": "Sales Director",
+                          "empresa": "na Cortex"
+                        },
+                        "foto": {
+                          "alt": "T0Q3KKQ6A-U01MHFCT970-15f94fabac7c-512",
+                          "height": 512,
+                          "loading": "lazy",
+                          "max_height": 512,
+                          "max_width": 512,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/T0Q3KKQ6A-U01MHFCT970-15f94fabac7c-512.jpg",
+                          "width": 512
+                        },
+                        "nome": "Francielly Feijó",
+                        "redes_sociais": {
+                          "facebook": {
+                            "deseja_adicionar": false,
+                            "url_field": {
+                              "href": "",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          "instagram": {
+                            "deseja_adicionar": false,
+                            "url_field": {
+                              "href": "",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          "linkedin": {
+                            "deseja_adicionar": true,
+                            "url_field": {
+                              "href": "https://www.linkedin.com/in/franciellyfeijo/",
+                              "type": "EXTERNAL"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "cargo": {
+                          "cargo_descritivo": "Account Executive",
+                          "empresa": "na Cortex"
+                        },
+                        "foto": {
+                          "alt": "Ana Pamplona",
+                          "height": 512,
+                          "loading": "lazy",
+                          "max_height": 512,
+                          "max_width": 512,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/T0Q3KKQ6A-U02LGGYU72A-d8a5ab4ae473-512.jpg",
+                          "width": 512
+                        },
+                        "nome": "Ana Pamplona",
+                        "redes_sociais": {
+                          "facebook": {
+                            "deseja_adicionar": false,
+                            "url_field": {
+                              "href": "",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          "instagram": {
+                            "deseja_adicionar": false,
+                            "url_field": {
+                              "href": "",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          "linkedin": {
+                            "deseja_adicionar": true,
+                            "url_field": {
+                              "href": "https://www.linkedin.com/in/ana-pamplona-516b4612a/",
+                              "type": "EXTERNAL"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "cargo": {
+                          "cargo_descritivo": "Sales Director",
+                          "empresa": "na Cortex"
+                        },
+                        "foto": {
+                          "alt": "Ricardo Vasco",
+                          "height": 512,
+                          "loading": "lazy",
+                          "max_height": 512,
+                          "max_width": 512,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/T0Q3KKQ6A-U026TCJEYCB-01aea3c7dddf-512.jpg",
+                          "width": 512
+                        },
+                        "nome": "Ricardo Vasco",
+                        "redes_sociais": {
+                          "facebook": {
+                            "deseja_adicionar": false,
+                            "url_field": {
+                              "href": "",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          "instagram": {
+                            "deseja_adicionar": false,
+                            "url_field": {
+                              "href": "",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          "linkedin": {
+                            "deseja_adicionar": true,
+                            "url_field": {
+                              "href": "https://www.linkedin.com/in/ricardo-vasco/",
+                              "type": "EXTERNAL"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "cargo": {
+                          "cargo_descritivo": "Account Executive",
+                          "empresa": "na Cortex"
+                        },
+                        "foto": {
+                          "alt": "Fiamma Cardoso",
+                          "height": 512,
+                          "loading": "lazy",
+                          "max_height": 512,
+                          "max_width": 512,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/T0Q3KKQ6A-U03QNCH21K2-6a852847c2b2-512.jpg",
+                          "width": 512
+                        },
+                        "nome": "Fiamma Cardoso",
+                        "redes_sociais": {
+                          "facebook": {
+                            "deseja_adicionar": false,
+                            "url_field": {
+                              "href": "",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          "instagram": {
+                            "deseja_adicionar": false,
+                            "url_field": {
+                              "href": "",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          "linkedin": {
+                            "deseja_adicionar": true,
+                            "url_field": {
+                              "href": "https://www.linkedin.com/in/fiamma-cardoso-897934157/",
+                              "type": "EXTERNAL"
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "richtext_field": "<div style=\"text-align: center; font-size: 36px; line-height: 1.25;\">Conheça o time de especialistas em venda B2B que estarão presentes no stand da Cortex</div>",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Botão",
+                  "name": "widget_1666295966533",
+                  "params": {
+                    "button_text": "Quero fazer contato com os especialistas da Cortex",
+                    "css": {
+                      "background-color": "#FFA028",
+                      "border-color": "#FFA028",
+                      "border-radius": "26px",
+                      "border-style": "none",
+                      "border-width": "0px",
+                      "margin-top": "-100px",
+                      "padding-bottom": "12px",
+                      "padding-left": "20px",
+                      "padding-right": "20px",
+                      "padding-top": "12px"
+                    },
+                    "css_class": "dnd-module",
+                    "link": {
+                      "href": "https://www.hubspot.com",
+                      "type": "EXTERNAL"
+                    },
+                    "module_id": 8243667,
+                    "schema_version": 2,
+                    "style": {
+                      "button_color": {
+                        "color": "#FFA028",
+                        "opacity": 100
+                      },
+                      "button_font": {
+                        "color": "#FFFFFF",
+                        "fallback": "sans-serif",
+                        "font": "Open Sans",
+                        "font_set": "GOOGLE",
+                        "size": 16,
+                        "size_unit": "px",
+                        "styles": {},
+                        "variant": "600"
+                      },
+                      "button_hover_color": {
+                        "color": "#FFA028",
+                        "opacity": 100
+                      },
+                      "horizontal_padding": "",
+                      "override_default_style": true,
+                      "text_hover_color": {
+                        "color": "#FFA028",
+                        "opacity": 100
+                      },
+                      "vertical_padding": ""
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16662884868672",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "content-4-columns",
+                  "name": "widget_1666288486622",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "cta": {
+                      "link_field": {
+                        "href": "#section-form",
+                        "type": "EXTERNAL"
+                      },
+                      "texto_do_link": "QUERO GERAR MAIS OPORTUNIDADES"
+                    },
+                    "item": [
+                      {
+                        "icon": {
+                          "alt": "icon-map",
+                          "height": 98,
+                          "loading": "lazy",
+                          "max_height": 98,
+                          "max_width": 98,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icon-map.svg",
+                          "width": 98
+                        },
+                        "texto": "<p>Tenha acesso a dados precisos de mercado de mais de 179 milhões de empresas no mundo todo</p>\n<p>Descubra nichos até então inexplorados</p>\n<p>Calcule o seu potencial de mercado</p>",
+                        "title": "Identificação e dimensionamento de nichos de mercado"
+                      },
+                      {
+                        "icon": {
+                          "alt": "icon-lupa",
+                          "height": 98,
+                          "loading": "lazy",
+                          "max_height": 98,
+                          "max_width": 98,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icon-lupa.svg",
+                          "width": 98
+                        },
+                        "texto": "<p>Descubra quem são seus potenciais clientes e defina o perfil ideal</p>\n<p>Enriqueça a sua base com contatos nos cargos desejados</p>\n<p>Mantenha o seu CRM sempre atualizado ao integrá-lo com a Plataforma de Inteligência de Vendas</p>",
+                        "title": "Busca de contatos e enriquecimento de CRM"
+                      },
+                      {
+                        "icon": {
+                          "alt": "icon-finance",
+                          "height": 98,
+                          "loading": "lazy",
+                          "max_height": 98,
+                          "max_width": 98,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icon-finance.svg",
+                          "width": 98
+                        },
+                        "texto": "<p>Encontre os seus melhores leads com a nossa Inteligência Artificial própria</p>\n<p>Descubra quais deles priorizar na prospecção</p>\n<p>Calcule a possibilidade de fechamento de negócio e a receita que cada um deles pode gerar</p>",
+                        "title": "Propensão de compra e previsibilidade de receita"
+                      },
+                      {
+                        "icon": {
+                          "alt": "icon-graphic",
+                          "height": 98,
+                          "loading": "lazy",
+                          "max_height": 98,
+                          "max_width": 98,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icon-graphic.svg",
+                          "width": 98
+                        },
+                        "texto": "<p>Mensure e monitore a performance do seu time</p>\n<p>Identifique gargalos nos processos de vendas</p>\n<p>Descubra a probabilidade de alcançar suas metas</p>",
+                        "title": "Mensuração e monitoramento de performance"
+                      }
+                    ],
+                    "module_id": 65320189456,
+                    "schema_version": 2,
+                    "title_section": "Entenda o que faz a Cortex a solução de Vendas B2B mais completa do mercado:"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16662888530602",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "clients",
+                  "name": "widget_1666288852812",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "logos": [
+                      {
+                        "image_field": {
+                          "alt": "benner round",
+                          "height": 104,
+                          "loading": "lazy",
+                          "max_height": 104,
+                          "max_width": 104,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/benner%20round.png",
+                          "width": 104
+                        }
+                      },
+                      {
+                        "image_field": {
+                          "alt": "flash round",
+                          "height": 104,
+                          "loading": "lazy",
+                          "max_height": 104,
+                          "max_width": 104,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/flash%20round.png",
+                          "width": 104
+                        }
+                      },
+                      {
+                        "image_field": {
+                          "alt": "raizen round",
+                          "height": 104,
+                          "loading": "lazy",
+                          "max_height": 104,
+                          "max_width": 104,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/raizen%20round.png",
+                          "width": 104
+                        }
+                      },
+                      {
+                        "image_field": {
+                          "alt": "geek hunter round",
+                          "height": 104,
+                          "loading": "lazy",
+                          "max_height": 104,
+                          "max_width": 104,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/geek%20hunter%20round.png",
+                          "width": 104
+                        }
+                      },
+                      {
+                        "image_field": {
+                          "alt": "berry round",
+                          "height": 104,
+                          "loading": "lazy",
+                          "max_height": 104,
+                          "max_width": 104,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/berry%20round.png",
+                          "width": 104
+                        }
+                      }
+                    ],
+                    "module_id": 64729356082,
+                    "schema_version": 2,
+                    "style": {
+                      "background_color": {
+                        "color": "#FFFFFF",
+                        "opacity": 100
+                      },
+                      "cor_da_fonte": {
+                        "color": "#37324B",
+                        "opacity": 100
+                      },
+                      "gradient_field": {},
+                      "personalizar_cor_de_fundo": "color"
+                    },
+                    "text_field": "As melhores empresas trabalham com a Cortex"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16662890677942",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Depoimentos dos Clientes",
+                  "name": "widget_1666289067783",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "depoimentos": [
+                      {
+                        "cargo": "Head of Marketing Analytics",
+                        "imagem": {
+                          "alt": "testemunho-microsoft",
+                          "height": 1252,
+                          "loading": "lazy",
+                          "max_height": 1252,
+                          "max_width": 1310,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-microsoft.png",
+                          "width": 1310
+                        },
+                        "nome": "Flavio Godinho",
+                        "texto": "“A solução ponta-a-ponta que vocês estão trazendo é uma grande evolução em relação a tudo que é oferecido no mercado. Realmente game-changing! Estou bem animado com essa nova fase e por fazer parte de algo tão diferenciado”."
+                      },
+                      {
+                        "cargo": "Coordenador de Product Marketing",
+                        "imagem": {
+                          "alt": "testemunho-neogrid",
+                          "height": 1252,
+                          "loading": "lazy",
+                          "max_height": 1252,
+                          "max_width": 1310,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-neogrid.png",
+                          "width": 1310
+                        },
+                        "nome": "Irving Prochnow",
+                        "texto": "\"Estamos conseguindo ganhar muita escala na nossa operação de dados. Já trabalhamos com dados há 10 anos, mas somente conseguimos este nível de escala depois de começar a trabalhar com a solução Cortex\"."
+                      },
+                      {
+                        "cargo": "Head de Vendas",
+                        "imagem": {
+                          "alt": "testemunho-autodesk",
+                          "height": 1252,
+                          "loading": "lazy",
+                          "max_height": 1252,
+                          "max_width": 1310,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-autodesk.png",
+                          "width": 1310
+                        },
+                        "nome": "José Carlos Yazbek",
+                        "texto": "\"Percebemos que as taxas de conversão de leads aumentaram significativamente após o uso de filtros específicos gerados para o nosso mercado\"."
+                      }
+                    ],
+                    "lista_de_logos_dos_clientes": "",
+                    "module_id": 55312780327,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16662891484302",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "form-content-sticky",
+                  "name": "widget_1666289148211",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "form": {
+                      "follow_up_type_automation": false,
+                      "follow_up_type_simple": false,
+                      "form": {
+                        "form_id": "e6d612c9-ff1c-4847-ab97-6cf97f17db85",
+                        "form_type": "HUBSPOT",
+                        "message": "Obrigado por enviar o formulário.",
+                        "response_type": "inline"
+                      },
+                      "notifications_are_overridden": false,
+                      "notifications_override_email_addresses": "",
+                      "sfdc_campaign": "",
+                      "simple_email_for_live_id": "",
+                      "title": "Cadastre-se para falar com os nossos especialistas"
+                    },
+                    "module_id": 62838101512,
+                    "richtext_field": "",
+                    "schema_version": 2,
+                    "style": {
+                      "change_section_custom_form": true,
+                      "cor_da_fonte": "white",
+                      "form_color": "white",
+                      "plano_de_fundo": {
+                        "background_color": {},
+                        "gradient": {
+                          "colors": [
+                            {
+                              "color": {
+                                "a": 1,
+                                "b": 156,
+                                "g": 61,
+                                "r": 110
+                              }
+                            },
+                            {
+                              "color": {
+                                "a": 1,
+                                "b": 156,
+                                "g": 61,
+                                "r": 110
+                              }
+                            }
+                          ],
+                          "side_or_corner": {
+                            "horizontalSide": "LEFT"
+                          }
+                        },
+                        "types": "bg_gradient"
+                      }
+                    },
+                    "title": "Vamos bater um papo no RD Summit 2022? Basta preencher o nosso formulário!"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Podemos enviar via WhatsApp informações e atualizações importantes sobre inteligência de dados e nossas soluções de Comunicação e Vendas B2B. ",
+  "name": "[IVB/COM] TY - Levantada de Mão - RD Summit",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "1970-01-01T00:00:00Z",
+  "published": false,
+  "slug": "nosso-whatsapp-a-sua-disposicao-0-0",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/success-case-dd.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T20:21:48.442Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/nosso-whatsapp-a-sua-disposicao-0-0",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_color_3",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415189198955",
+      "label": "Configurar tema de cores",
+      "module_id": 63321694364,
+      "name": "module_16415189198955",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": true,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo_rd-summit",
+          "height": 160,
+          "max_height": 160,
+          "max_width": 708,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo_rd-summit.png",
+          "width": 708
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "module_id": 63326322746,
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415250535541",
+      "label": "Header",
+      "module_id": 63326322746,
+      "name": "module_16415250535541",
+      "order": 1,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-03-04T18:16:21.508Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "footerHtml": "",
+  "headHtml": "<style>\n  body {\n    background-image: linear-gradient(to bottom, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.55) 100%),url(https://f.hubspotusercontent30.net/hubfs/8917234/background-image-receba-nossa-newsletter.webp);\n    background-blend-mode: hard-light;\n    background-size: cover;\n    background-position: center center;\n    background-repeat: no-repeat;\n    background-attachment: fixed;\n  }\n  .widget-type-form {\n        background-image: linear-gradient(to bottom, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.55) 100%), url(https://f.hubspotusercontent30.net/hubfs/8917234/background-image-receba-nossa-newsletter.webp);\n    background-position: center;\n    background-repeat: no-repeat;\n    background-size: cover;\n    background-attachment: fixed;\n  }\n</style>",
+  "htmlTitle": "Receba nossa newsletter",
+  "id": "228742035595",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 80
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 80
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 255,
+              "g": 255,
+              "r": 255
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 100
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16148818923842",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Logotipo",
+                  "name": "widget_1614881891960",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "logo negativo-1",
+                      "height": 20,
+                      "override_inherited_src": true,
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/Cortex/Logos%20Cortex/logo%20negativo-1.png",
+                      "width": 120
+                    },
+                    "module_id": 1155232,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1614881897944",
+                  "params": {
+                    "css": {
+                      "padding-top": "50px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<p style=\"font-size: 24px;\"><span style=\"color: #ffffff;\"><strong>Escolha</strong> um ou mais assuntos e <strong>cadastre-se </strong>para receber nossos conteúdos do blog.</span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16148827447212",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1614882744354",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div id=\"rd-text-jsm1o9kj\">\n<p><strong>Comunicação</strong></p>\n<ul>\n<li><span>Leia sobre reputação, métricas para relações públicas, clipping 4.0, influenciadores, e outros conteúdos relativos à comunicação empresarial.</span></li>\n</ul>\n</div>\n<div id=\"rd-text-jyg0ohun\">\n<p><strong>Inteligência de mercado</strong></p>\n<ul>\n<li><span>Entre de vez na nova era da Inteligência de Mercado com conteúdos que abordam inovações e as principais tendências que estão impactando a área.</span></li>\n</ul>\n</div>\n<div id=\"rd-text-jyg0pbaa\">\n<p><strong>Vendas</strong></p>\n<ul>\n<li><span>Fique por dentro das dicas que vão te ajudar a superar seus concorrentes e bater metas com metade do esforço.</span></li>\n</ul>\n</div>\n<div id=\"rd-text-jyg0r024\">\n<p><strong>Marketing</strong></p>\n<ul>\n<li><span>Confira conteúdo com dicas sobre como medir retorno das campanhas, machine learning, automação, entre outros temas.</span></li>\n</ul>\n</div>\n<div id=\"rd-text-jyg0scp7\">\n<p><strong>Novidades Cortex</strong></p>\n<ul>\n<li><span>Acompanhe os últimos lançamentos e atualizações da plataforma Cortex</span></li>\n</ul>\n</div>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1614882749991",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Formulário",
+                  "name": "widget_1614882749631",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "form": {
+                      "form_id": "e6d612c9-ff1c-4847-ab97-6cf97f17db85",
+                      "form_type": "HUBSPOT",
+                      "message": "Obrigado por enviar o formulário.",
+                      "redirect_id": 42481698998,
+                      "response_type": "redirect"
+                    },
+                    "module_id": 1155238,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "name": "[Todas as audiências] Newsletter - LP - Assinatura (receba-nossa-newsletter)",
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-03-04T18:32:09Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "receba-nossa-newsletter",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/empty-template.html",
+  "translations": {},
+  "updatedAt": "2025-10-06T06:55:18.991Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/receba-nossa-newsletter",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

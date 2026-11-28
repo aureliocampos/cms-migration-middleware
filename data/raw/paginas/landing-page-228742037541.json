@@ -1,0 +1,934 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "campaign": "96c64ecc-63d4-4930-a472-18a6e1c4b905",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2023-11-07T18:15:59.449Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "[eBook] Planejamento Estratégico para 2024",
+  "id": "228742037541",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://pages.cortex-intelligence.com/hubfs/gradient-fill.png"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 32
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 64
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1147
+          }
+        },
+        {
+          "cssClass": "dnd-section content-slides__stage-card--light",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 40
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1114
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16988697387484",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16988697387486",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row",
+                      "styles": {
+                        "breakpointStyles": {
+                          "default": {
+                            "padding": {
+                              "top": {
+                                "units": "px",
+                                "value": 16
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Tag",
+                        "name": "module_169886973874813",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "module_id": 143181371244,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/Tag",
+                          "schema_version": 2,
+                          "styles": {
+                            "alignment_and_spacing": {
+                              "alignment_field": {}
+                            },
+                            "tag": {
+                              "background": {
+                                "background_type": "none",
+                                "color": {},
+                                "gradient": {},
+                                "image": {
+                                  "background_position": "MIDDLE_CENTER",
+                                  "background_size": "cover",
+                                  "src": ""
+                                }
+                              },
+                              "border": {
+                                "border": {}
+                              }
+                            },
+                            "text": {
+                              "font": {}
+                            },
+                            "theme_type_idv": "border border-solid"
+                          },
+                          "tag_group": {
+                            "tag_text": "eBook"
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Título",
+                        "name": "module_169886973874815",
+                        "params": {
+                          "atomic__title_group": {
+                            "choice_format": "simple",
+                            "header_tag": "h1",
+                            "title_rich_text": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                            "title_simple": "Planejamento Estratégico para 2024"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 143161589426,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicTitle",
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__title_group": {
+                              "atomic_style__overwrite": true,
+                              "font": {
+                                "color": "#F6F7FC",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "spacing": {},
+                              "text_alignment": {
+                                "text_align": "LEFT"
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Subtítulo",
+                        "name": "module_169886973874816",
+                        "params": {
+                          "atomic__text_group": {
+                            "choice_format": "default",
+                            "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                            "editor_default": "<p><span style=\"color: #ffffff;\">Potencialize seus resultados com inteligência de dados</span></p>",
+                            "editor_full": "<p style=\"font-size: 24px;\"><span style=\"color: #433e59;\">Use nossa solução para ter detalhes sobre os leads mais propensos a comprar</span></p>"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 143175829004,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicRichText",
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__text_group": {
+                              "atomic_style__overwrite": true,
+                              "font": {
+                                "color": "#27213d",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "font_size": 24,
+                              "spacing": {},
+                              "text_alignment": {
+                                "text_align": "LEFT"
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Botão (cta)",
+                        "name": "module_169886973874817",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "label_field": "Baixar eBook",
+                          "link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "module_id": 143175829011,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/ButtonLink",
+                          "schema_version": 2,
+                          "settings": {
+                            "show_icon": false
+                          },
+                          "style": {
+                            "alignment_and_spacing": {
+                              "alignment": {
+                                "css": "",
+                                "horizontal_align": "LEFT"
+                              },
+                              "spacing": {}
+                            },
+                            "colors": {
+                              "choice_type": "primary",
+                              "preset_colors": "aux",
+                              "secondary_choice_type": "orange"
+                            },
+                            "width_full_mobile": true
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 7,
+                  "x": 0
+                },
+                "7": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16988697387487",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem de destaque",
+                        "name": "module_169886973874819",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "Mockup de Tablet com capa do [eBook] Planejamento Estratégico B2B para 2024",
+                            "height": 1515,
+                            "loading": "disabled",
+                            "max_height": 1515,
+                            "max_width": 1464,
+                            "size_type": "auto_custom_max",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Mockup%20de%20Tablet%20com%20capa%20do%20%5BeBook%5D%20Planejamento%20Estrat%C3%A9gico%20B2B%20para%202024.png",
+                            "width": 1464
+                          },
+                          "link": "",
+                          "module_id": 143175828917,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicFeaturedImage",
+                          "schema_version": 2,
+                          "style": {
+                            "alinhamento": "flex-start",
+                            "override_styles": false
+                          },
+                          "target": false
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 5,
+                  "x": 7
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16988704274984",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "margin": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 40
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "margin": {
+                        "top": {
+                          "units": "px",
+                          "value": 24
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Título da seção",
+                  "name": "module_16988704274988",
+                  "params": {
+                    "atomic__title_group": {
+                      "choice_format": "simple",
+                      "header_tag": "h2",
+                      "title_rich_text": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "title_simple": "O que você vai encontrar neste material"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143161589426,
+                    "overrideable": true,
+                    "path": "/cortex-intelligence/components/AtomicTitle",
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__title_group": {
+                        "atomic_style__overwrite": true,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "spacing": {},
+                        "text_alignment": {
+                          "text_align": "CENTER"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_16988704274989",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "extra_classes": "cortex-stage-card",
+                    "field_types": {
+                      "slides_settings": "group",
+                      "stage_card": "group",
+                      "styles": "group"
+                    },
+                    "module_id": 143181369487,
+                    "overrideable": true,
+                    "path": "/cortex-intelligence/components/StageCard",
+                    "schema_version": 2,
+                    "slides_settings": {
+                      "autoplay": true,
+                      "loop": true,
+                      "navigation": true,
+                      "navigation_style": {
+                        "navigation_color": {
+                          "color": "#9692A3",
+                          "opacity": 100
+                        }
+                      },
+                      "pagination": true,
+                      "pagination_styles": {
+                        "bullet_active_color": {
+                          "color": "#6A667C",
+                          "opacity": 100
+                        },
+                        "bullet_inative_color": {
+                          "color": "#B4B6C8",
+                          "opacity": 100
+                        }
+                      }
+                    },
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "stage_card": [
+                      {
+                        "featured_image_group": {
+                          "image_field": {
+                            "alt": "NEWS_ Lead, Suspect e Prospect_ entenda as principais diferenças entre os termos",
+                            "height": 250,
+                            "loading": "lazy",
+                            "size_type": "exact",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/NEWS_%20Lead%2c%20Suspect%20e%20Prospect_%20entenda%20as%20principais%20diferen%C3%A7as%20entre%20os%20termos.png",
+                            "width": 250
+                          }
+                        },
+                        "settings": {
+                          "show_date": false,
+                          "show_image": true,
+                          "show_text": false,
+                          "show_title": true
+                        },
+                        "text_group": {
+                          "choice_format": "default",
+                          "editor_basic": "<p>Para se adaptar às atuais condições macroeconômicas, 93% das empresas estão focando em eficiência nas suas estratégias de crescimento em 2023.</p>",
+                          "editor_default": "<p>Para se adaptar às atuais condições macroeconômicas, 93% das empresas estão focando em eficiência nas suas estratégias de crescimento em 2023.</p>",
+                          "editor_full": "<p>Para se adaptar às atuais condições macroeconômicas, 93% das empresas estão focando em eficiência nas suas estratégias de crescimento em 2023.</p>"
+                        },
+                        "title_group": {
+                          "choice_format": "simple",
+                          "title_rich_text": "<p><strong>Conheça outras histórias</strong></p>",
+                          "title_simple": "Planejamento estratégico"
+                        }
+                      },
+                      {
+                        "featured_image_group": {
+                          "image_field": {
+                            "alt": "mockup-dia-1-frame",
+                            "height": 108,
+                            "loading": "lazy",
+                            "size_type": "exact",
+                            "src": "https://21650114.fs1.hubspotusercontent-na1.net/hubfs/21650114/CDN/mockups/mockup-dia-1-frame.svg",
+                            "width": 108
+                          }
+                        },
+                        "settings": {
+                          "show_date": true,
+                          "show_image": true,
+                          "show_text": true,
+                          "show_title": true
+                        },
+                        "text_group": {
+                          "choice_format": "default",
+                          "editor_basic": "<p>Para se adaptar às atuais condições macroeconômicas, 93% das empresas estão focando em eficiência nas suas estratégias de crescimento em 2023.</p>",
+                          "editor_default": "<p>Para se adaptar às atuais condições macroeconômicas, 93% das empresas estão focando em eficiência nas suas estratégias de crescimento em 2023.</p>",
+                          "editor_full": "<p>Para se adaptar às atuais condições macroeconômicas, 93% das empresas estão focando em eficiência nas suas estratégias de crescimento em 2023.</p>"
+                        },
+                        "title_group": {
+                          "choice_format": "simple",
+                          "title_rich_text": "<p><strong>Conheça outras histórias</strong></p>",
+                          "title_simple": "Planejamento estratégico"
+                        }
+                      },
+                      {
+                        "featured_image_group": {
+                          "image_field": {
+                            "alt": "mockup-dia-1-frame",
+                            "height": 108,
+                            "loading": "lazy",
+                            "size_type": "exact",
+                            "src": "https://21650114.fs1.hubspotusercontent-na1.net/hubfs/21650114/CDN/mockups/mockup-dia-1-frame.svg",
+                            "width": 108
+                          }
+                        },
+                        "settings": {
+                          "show_date": true,
+                          "show_image": true,
+                          "show_text": true,
+                          "show_title": true
+                        },
+                        "text_group": {
+                          "choice_format": "default",
+                          "editor_basic": "<p>Para se adaptar às atuais condições macroeconômicas, 93% das empresas estão focando em eficiência nas suas estratégias de crescimento em 2023.</p>",
+                          "editor_default": "<p>Para se adaptar às atuais condições macroeconômicas, 93% das empresas estão focando em eficiência nas suas estratégias de crescimento em 2023.</p>",
+                          "editor_full": "<p>Para se adaptar às atuais condições macroeconômicas, 93% das empresas estão focando em eficiência nas suas estratégias de crescimento em 2023.</p>"
+                        },
+                        "title_group": {
+                          "choice_format": "simple",
+                          "title_rich_text": "<p><strong>Conheça outras histórias</strong></p>",
+                          "title_simple": "Planejamento estratégico"
+                        }
+                      }
+                    ],
+                    "styles": {
+                      "card": {
+                        "align_and_spacing": {
+                          "alignment_field": {},
+                          "spacing_field": {}
+                        },
+                        "background": {
+                          "background_type": "none",
+                          "color": {},
+                          "gradient": {},
+                          "image": {
+                            "background_position": "MIDDLE_CENTER",
+                            "background_size": "cover",
+                            "src": ""
+                          }
+                        },
+                        "border": {
+                          "border": {
+                            "bottom": {
+                              "color": "#666666",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 2
+                              }
+                            },
+                            "left": {
+                              "color": "#666666",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 2
+                              }
+                            },
+                            "right": {
+                              "color": "#666666",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 2
+                              }
+                            },
+                            "top": {
+                              "color": "#666666",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 2
+                              }
+                            }
+                          }
+                        },
+                        "corner": {
+                          "radius": 8
+                        }
+                      },
+                      "overwirte_styles": true,
+                      "text": {
+                        "font": {}
+                      },
+                      "title": {
+                        "font": {}
+                      }
+                    },
+                    "tag": "module",
+                    "type": "module",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Botão (cta)",
+                  "name": "module_169887042749810",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "label_field": "Clique aqui",
+                    "link": {
+                      "href": "",
+                      "type": "EXTERNAL"
+                    },
+                    "module_id": 143175829011,
+                    "overrideable": true,
+                    "path": "/cortex-intelligence/components/ButtonLink",
+                    "schema_version": 2,
+                    "settings": {
+                      "show_icon": true
+                    },
+                    "style": {
+                      "alignment_and_spacing": {
+                        "alignment": {},
+                        "spacing": {}
+                      },
+                      "colors": {
+                        "choice_type": "primary",
+                        "preset_colors": "aux",
+                        "secondary_choice_type": "orange"
+                      },
+                      "width_full_mobile": true
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16990335692382",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Formulário",
+                  "name": "dnd_area-module-17",
+                  "params": {
+                    "child_css": {},
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "extra_classes": "widget-type-form",
+                    "form": {
+                      "follow_up_type_automation": false,
+                      "follow_up_type_simple": true,
+                      "form": {
+                        "form_id": "89fdc313-280f-4a22-8020-f5a0c8447e55",
+                        "form_type": "HUBSPOT",
+                        "message": "Obrigado por enviar o formulário.",
+                        "response_type": "redirect"
+                      },
+                      "notifications_are_overridden": false,
+                      "notifications_override_email_addresses": "",
+                      "sfdc_campaign": "",
+                      "simple_email_for_live_id": 144347785316,
+                      "title": "Cadastre-se para receber nosso eBook"
+                    },
+                    "path": "/cortex-intelligence/modules/form-content-sticky",
+                    "richtext_field": "<p>No ano que vem, as companhias seguirão enfrentando desafios como taxas de juros crescentes e pressões inflacionárias. Paralelamente, terão que ser ágeis na adaptação às mudanças nas condições mercadológicas e de regulamentação, como demonstrou um estudo global da Deloitte.&nbsp;</p>\n<p>Teremos um ano marcado por recuperação econômica lenta, maior necessidade de geração de valor para o cliente. Além disso, veremos a ascensão da Inteligência Artificial nos mais variados campos de negócios se expandir ainda mais, entre outros aspectos destacados pela Forrester Research.</p>\n<p>É com isso tudo em mente que trazemos até você uma nova edição do nosso tradicional guia de planejamento estratégico. Nele ampliaremos sua visão sobre o tema destacando estudos e fornecendo dicas valiosas.</p>\n<p>Você vai ver:</p>\n<p>👉 por que sua empresa precisa de um planejamento estratégico bem definido;<br>👉 por onde começar para alcançá-lo e quais erros evitar;<br>👉 como a inteligência de dados fará a diferença, no desenho e na execução;<br>👉 quais passos dar para colocar seu planejamento estratégico no papel — e alcançar a viabilidade de sua implementação;<br>👉 e muito mais.<br><br><strong>Preencha o formulário e faça o download gratuito agora mesmo!</strong></p>",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "style": {
+                      "change_section_custom_form": false,
+                      "cor_da_fonte": "black",
+                      "form_color": "black",
+                      "plano_de_fundo": {
+                        "background_color": {},
+                        "gradient": {},
+                        "types": ""
+                      }
+                    },
+                    "title": "Sabe como preparar seu planejamento estratégico para potencializar seus resultados em 2024?",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {}
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "name": "[SI] LP - Planejamento Estratégico para 2024: potencialize seus resultados com inteligência de dados",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "1970-01-01T00:00:00Z",
+  "published": false,
+  "slug": "planejamento-estrategico",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/abm.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T20:37:03.695Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/planejamento-estrategico",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_neutral"
+      },
+      "module_id": 63321694364,
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    }
+  }
+}

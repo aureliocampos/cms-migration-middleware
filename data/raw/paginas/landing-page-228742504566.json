@@ -1,0 +1,993 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [
+    {
+      "id": 52683125052,
+      "path": "cortex-intelligence/css/main.css",
+      "type": "cos_extension_resource"
+    }
+  ],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2026-04-23T13:57:47.869Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "headHtml": "",
+  "htmlTitle": "Cortex Growth | Prospecção B2B",
+  "id": "228742504566",
+  "layoutSections": {
+    "main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/Frame%203170%20(1).png"
+            },
+            "breakpointStyles": {
+              "default": {
+                "hidden": true
+              }
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section"
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17930350292712",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "LP de Produto · 01 Hero — sobretítulo, título H1, texto, lista com check, botão, prova e tela do produto",
+                  "name": "widget_1793035018948",
+                  "params": {
+                    "blobs": true,
+                    "botao": "Fale com um especialista",
+                    "botao_destino": "#form",
+                    "css_class": "dnd-module",
+                    "id_secao": "topo",
+                    "imagem": {
+                      "alt": "",
+                      "height": 800,
+                      "loading": "lazy",
+                      "size_type": "exact",
+                      "src": "",
+                      "width": 1200
+                    },
+                    "itens": [
+                      {
+                        "texto": "Agente Orquestrador que recomenda e explica"
+                      },
+                      {
+                        "texto": "Dossiê de contexto por conta"
+                      },
+                      {
+                        "texto": "Funciona no LinkedIn e no CRM pelo Plugin"
+                      }
+                    ],
+                    "midia": "tela",
+                    "module_id": 225318661683,
+                    "prova": "<b>+179M</b> de empresas na base · Integração com o CRM da operação",
+                    "schema_version": 2,
+                    "sobretitulo": "INTELIGÊNCIA DE GO-TO-MARKET",
+                    "tela": "orquestrador",
+                    "tela_alt": "Plataforma Cortex Growth com contas priorizadas",
+                    "texto": "A maioria das ferramentas de prospecção entrega dados. A Cortex Growth diz quem abordar, quando e com qual argumento.",
+                    "titulo": "Prospecção B2B com IA Agêntica: encontre o cliente ideal no momento certo de compra"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "LP de Produto · 02 Cartões — sobretítulo, título H2, texto e 3 cartões (problema, benefício ou passos numerados)",
+                  "name": "widget_1793036582758",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "cta": {
+                      "alinhamento": "centro",
+                      "destino": "#form",
+                      "estilo": "laranja",
+                      "mostrar": false,
+                      "nova_aba": false,
+                      "seta": true,
+                      "tamanho": "normal",
+                      "texto": "Fale com um especialista"
+                    },
+                    "estilo": "problema",
+                    "fundo": "neutro",
+                    "id_secao": "",
+                    "itens": [
+                      {
+                        "texto": "A ferramenta mostra milhões de empresas e deixa a escolha com o vendedor.",
+                        "titulo": "Dado sem decisão"
+                      },
+                      {
+                        "texto": "Mesmo com IA, a mensagem sai rasa porque falta contexto da conta.",
+                        "titulo": "Abordagem genérica"
+                      },
+                      {
+                        "texto": "O gestor só descobre que faltou pipeline no fim do ciclo.",
+                        "titulo": "Gestão no retrovisor"
+                      }
+                    ],
+                    "module_id": 225318661685,
+                    "schema_version": 2,
+                    "sobretitulo": "O problema",
+                    "texto": "O time já tem base, cadência e CRM. O que falta é decidir onde gastar o esforço.",
+                    "titulo": "Mais uma ferramenta não resolve prospecção"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "LP de Produto · 02 Cartões — sobretítulo, título H2, texto e 3 cartões (problema, benefício ou passos numerados)",
+                  "name": "widget_1793037726548",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "cta": {
+                      "alinhamento": "centro",
+                      "destino": "#form",
+                      "estilo": "laranja",
+                      "mostrar": false,
+                      "nova_aba": false,
+                      "seta": true,
+                      "tamanho": "normal",
+                      "texto": "Fale com um especialista"
+                    },
+                    "estilo": "passos",
+                    "fundo": "neutro",
+                    "id_secao": "",
+                    "itens": [
+                      {
+                        "texto": "Defina ICP, TAM/TRM e territórios com dados de mercado.",
+                        "titulo": "Planeje"
+                      },
+                      {
+                        "texto": "O Agente Orquestrador cruza propensão, contactabilidade e Sinais de Momento e recomenda as contas. O gestor aprova.",
+                        "titulo": "Priorize"
+                      },
+                      {
+                        "texto": "O Research AI gera um dossiê com momento, contatos e cadência sugerida para cada conta.",
+                        "titulo": "Aborde com contexto"
+                      }
+                    ],
+                    "module_id": 225318661685,
+                    "schema_version": 2,
+                    "sobretitulo": "Como funciona",
+                    "texto": "",
+                    "titulo": "Como o Cortex Growth funciona"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "LP de Produto · 02 Cartões — sobretítulo, título H2, texto e 3 cartões (problema, benefício ou passos numerados)",
+                  "name": "module_1793037831888",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "cta": {
+                      "alinhamento": "centro",
+                      "destino": "#form",
+                      "estilo": "laranja",
+                      "mostrar": false,
+                      "nova_aba": false,
+                      "seta": true,
+                      "tamanho": "normal",
+                      "texto": "Fale com um especialista"
+                    },
+                    "estilo": "beneficio",
+                    "fundo": "neutro",
+                    "id_secao": "",
+                    "itens": [
+                      {
+                        "texto": "Você sabe por que cada conta está na frente da fila.",
+                        "titulo": "Decisão, não só dado"
+                      },
+                      {
+                        "texto": "Explorer, Flow, Company Page e Plugin levam a inteligência para onde o time trabalha.",
+                        "titulo": "Prospecção outbound com contexto"
+                      },
+                      {
+                        "texto": "Performance Dashboard e alertas de cobertura mostram gargalos e falta de contas no meio do ciclo.",
+                        "titulo": "Execução acompanhada"
+                      }
+                    ],
+                    "module_id": 225318661685,
+                    "schema_version": 2,
+                    "sobretitulo": "O QUE MUDA",
+                    "texto": "",
+                    "titulo": "Por que escolher a Cortex para prospectar"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "LP de Produto · 03 Plataforma — sobretítulo, título H2, janela com a tela do produto e 4 abas (rótulo, título e texto)",
+                  "name": "widget_1793036474713",
+                  "params": {
+                    "abas": [
+                      {
+                        "alt": "As contas certas, no momento ideal",
+                        "rotulo": "Priorização",
+                        "tela": "momento",
+                        "texto": "Score de Propensão e Sinais de Momento (novo decisor, contratações, notícias) indicam quais contas o time deve abordar primeiro, e por quê.",
+                        "titulo": "As contas certas, no momento ideal"
+                      },
+                      {
+                        "alt": "Cada vendedor com a carteira certa",
+                        "rotulo": "Distribuição",
+                        "tela": "distribuicao",
+                        "texto": "O Agente Orquestrador recomenda a distribuição das contas por time e vendedor e explica o racional. O gestor aprova.",
+                        "titulo": "Cada vendedor com a carteira certa"
+                      },
+                      {
+                        "alt": "Sem falta de contas no meio do mês",
+                        "rotulo": "Abastecimento contínuo",
+                        "tela": "abastecimento",
+                        "texto": "Alertas de cobertura avisam quando o estoque de contas de um vendedor ou território está abaixo do mínimo.",
+                        "titulo": "Sem falta de contas no meio do mês"
+                      },
+                      {
+                        "alt": "Gestão durante o ciclo, não depois",
+                        "rotulo": "Performance",
+                        "tela": "ciclo",
+                        "texto": "Dashboards de performance mostram gargalos e desvios de conversão enquanto ainda dá tempo de corrigir a rota.",
+                        "titulo": "Gestão durante o ciclo, não depois"
+                      }
+                    ],
+                    "css_class": "dnd-module",
+                    "cta": {
+                      "alinhamento": "centro",
+                      "destino": "#form",
+                      "estilo": "laranja",
+                      "mostrar": false,
+                      "nova_aba": false,
+                      "seta": true,
+                      "tamanho": "normal",
+                      "texto": "Fale com um especialista"
+                    },
+                    "fundo": "neutro",
+                    "id_secao": "plataforma",
+                    "module_id": 225318185015,
+                    "schema_version": 2,
+                    "sobretitulo": "Veja a plataforma",
+                    "texto": "",
+                    "titulo": "Da estratégia à execução, na mesma plataforma"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "LP de Produto · 04 Tabela — sobretítulo, título H2 e tabela de 2 a 6 colunas (comparativo com a coluna da Cortex em destaque)",
+                  "name": "widget_1793038001492",
+                  "params": {
+                    "colunas": [
+                      {
+                        "texto": "O que você precisa"
+                      },
+                      {
+                        "texto": "Base de dados ou lista"
+                      },
+                      {
+                        "texto": "Cortex Growth"
+                      }
+                    ],
+                    "css_class": "dnd-module",
+                    "cta": {
+                      "alinhamento": "centro",
+                      "destino": "#form",
+                      "estilo": "laranja",
+                      "mostrar": false,
+                      "nova_aba": false,
+                      "seta": true,
+                      "tamanho": "normal",
+                      "texto": "Fale com um especialista"
+                    },
+                    "destaque": true,
+                    "fundo": "neutro",
+                    "id_secao": "",
+                    "linhas": [
+                      {
+                        "celulas": [
+                          {
+                            "texto": "Saber quem abordar"
+                          },
+                          {
+                            "texto": "Filtros manuais"
+                          },
+                          {
+                            "texto": "Contas priorizadas por propensão"
+                          }
+                        ]
+                      },
+                      {
+                        "celulas": [
+                          {
+                            "texto": "Saber quando abordar"
+                          },
+                          {
+                            "texto": "Não informa"
+                          },
+                          {
+                            "texto": "Sinais de Momento"
+                          }
+                        ]
+                      },
+                      {
+                        "celulas": [
+                          {
+                            "texto": "Saber o que dizer"
+                          },
+                          {
+                            "texto": "Dados cadastrais"
+                          },
+                          {
+                            "texto": "Dossiê com argumento e cadência"
+                          }
+                        ]
+                      },
+                      {
+                        "celulas": [
+                          {
+                            "texto": "Acompanhar a execução"
+                          },
+                          {
+                            "texto": "Fora da ferramenta"
+                          },
+                          {
+                            "texto": "Dashboard e alertas no ciclo"
+                          }
+                        ]
+                      }
+                    ],
+                    "module_id": 225319609883,
+                    "nota": "",
+                    "schema_version": 2,
+                    "sobretitulo": "Comparativo",
+                    "texto": "",
+                    "titulo": "Ferramentas de prospecção de clientes x Cortex Growth"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "LP de Produto · 05 Case — fundo escuro, sobretítulo, título H2, texto, 2 números e depoimento",
+                  "name": "widget_1793038020727",
+                  "params": {
+                    "blobs": true,
+                    "citacao": {
+                      "empresa": "Qive",
+                      "mostrar": true,
+                      "quem": "Especialista de Prospecção",
+                      "texto": "“O dossiê me deixa muito mais preparada para abordar a conta. Concentra informações que antes eu perdia tempo pesquisando em várias fontes externas.”"
+                    },
+                    "css_class": "dnd-module",
+                    "cta": {
+                      "alinhamento": "centro",
+                      "destino": "#form",
+                      "estilo": "laranja",
+                      "mostrar": false,
+                      "nova_aba": false,
+                      "seta": true,
+                      "tamanho": "normal",
+                      "texto": "Fale com um especialista"
+                    },
+                    "id_secao": "case",
+                    "module_id": 225318185017,
+                    "numeros": [
+                      {
+                        "destaque": "50% menos tempo",
+                        "texto": "de preparação antes da abordagem. O BDR foca em abrir novas oportunidades."
+                      },
+                      {
+                        "destaque": "De ~1 dia para ~20 min",
+                        "texto": "para montar e distribuir listas na operação de Growth Ops."
+                      }
+                    ],
+                    "schema_version": 2,
+                    "sobretitulo": "Caso de Sucesso Qive",
+                    "texto": "A Qive trocou listas estáticas por ICP dinâmico e sinais de momento. O BDR passou a receber contas validadas e contatos qualificados, e o tempo que ia para descarte manual virou conversa com cliente.",
+                    "titulo": "O impacto do Agente Orquestrador na operação da Qive"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17767117125663",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_17767126098073",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p style=\"text-align: center; font-size: 24px; font-weight: normal;\">&nbsp;</p>\n<p style=\"font-size: 24px; font-weight: bold; text-align: left;\"><span style=\"color: #ffffff; font-size: 30px;\">Perguntas frequentes</span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 5,
+            "x": 0
+          },
+          "5": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1776712661877",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Accordion",
+                  "name": "module_1776712645153",
+                  "params": {
+                    "accordion": [
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p>Times gastam semanas prospectando contas sem fit real ou que não estão no momento de compra. As contas ficam \"travadas\" porque o time não foca nos reais tomadores de decisão.</p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "Esforço desperdiçado"
+                      },
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p>Meses de queda na meta por falta de volume qualificado. Os gestores só percebem que o pipeline está fraco ou que os representantes precisam de apoio quando o ciclo já fechou e é tarde demais para reagir.</p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "Inconsistência operacional"
+                      },
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p>O uso superficial de IA gera mensagens que queimam seu domínio e sua marca. Sem personalização real e orquestração direta no CRM, o esforço de prospecção é descartado pelo comprador.</p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "Abordagens genéricas"
+                      }
+                    ],
+                    "css_class": "dnd-module",
+                    "enable_box_shadow": false,
+                    "group_module_id": {
+                      "enable_module_id": false,
+                      "enter_module_id": "ac-accordion"
+                    },
+                    "module_id": 158462458800,
+                    "schema_version": 2,
+                    "style": {
+                      "accordions": {
+                        "background_color": {
+                          "color_field": {
+                            "color": "#741e91",
+                            "opacity": 100
+                          },
+                          "overwrite": true
+                        },
+                        "border": {
+                          "border": {
+                            "bottom": {
+                              "color": "#FF0201",
+                              "opacity": 100,
+                              "style": "none",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            },
+                            "left": {
+                              "color": "#FF0201",
+                              "opacity": 100,
+                              "style": "none",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            },
+                            "right": {
+                              "color": "#FF0201",
+                              "opacity": 100,
+                              "style": "none",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            },
+                            "top": {
+                              "color": "#FF0201",
+                              "opacity": 100,
+                              "style": "none",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            }
+                          }
+                        },
+                        "corners": {
+                          "corner_radius": 8,
+                          "overwrite": false
+                        },
+                        "max_width": {
+                          "enable": true,
+                          "value": 980
+                        },
+                        "spacing": {
+                          "spacing": {
+                            "margin": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 40
+                              },
+                              "top": {}
+                            },
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 40
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 40
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 20
+                              }
+                            }
+                          },
+                          "spacing_mobile": {
+                            "margin": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 30
+                              },
+                              "top": {}
+                            },
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 15
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 15
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 20
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "content": {
+                        "font": {
+                          "font_field": {
+                            "color": "#e8e2e9",
+                            "fallback": "sans-serif",
+                            "font": "REM",
+                            "font_set": "GOOGLE",
+                            "size": 16,
+                            "styles": {},
+                            "variant": "regular"
+                          },
+                          "overwrite": true
+                        }
+                      },
+                      "icon": {
+                        "color": {
+                          "color": "#71bda3",
+                          "opacity": 100
+                        },
+                        "override_icon_color": true
+                      },
+                      "title": {
+                        "text": {
+                          "font": {
+                            "color": "#FFFFFF",
+                            "fallback": "sans-serif",
+                            "font": "REM",
+                            "font_set": "GOOGLE",
+                            "size": 20,
+                            "styles": {},
+                            "variant": "regular"
+                          },
+                          "override_font": true,
+                          "transform": "none"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 7,
+            "x": 5
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17930380576382",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "LP de Produto · 06 Depoimentos em vídeo — sobretítulo, título H2 e 3 vídeos verticais com nome e cargo",
+                  "name": "widget_1793038047841",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "cta": {
+                      "alinhamento": "centro",
+                      "destino": "#form",
+                      "estilo": "laranja",
+                      "mostrar": false,
+                      "nova_aba": false,
+                      "seta": true,
+                      "tamanho": "normal",
+                      "texto": "Fale com um especialista"
+                    },
+                    "fundo": "neutro",
+                    "id_secao": "",
+                    "module_id": 225324971315,
+                    "posicao": "esquerda",
+                    "schema_version": 2,
+                    "sobretitulo": "Quem usa",
+                    "texto": "",
+                    "titulo": "Veja o que líderes de GTM dizem sobre a Cortex Growth",
+                    "videos": [
+                      {
+                        "capa": {
+                          "alt": "",
+                          "height": 960,
+                          "loading": "lazy",
+                          "size_type": "exact",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/dep-fretadao.webp",
+                          "width": 540
+                        },
+                        "cargo": "Chief Revenue Officer (CRO), Fretadão",
+                        "nome": "Alexandre Waclawovsky",
+                        "video": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/cx-lp-produto/dep-fretadao.mp4"
+                      },
+                      {
+                        "capa": {
+                          "alt": "",
+                          "height": 960,
+                          "loading": "lazy",
+                          "size_type": "exact",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/dep-wlm.webp",
+                          "width": 540
+                        },
+                        "cargo": "Especialista de Inteligência de Mercado, WLM",
+                        "nome": "Mathias Assis",
+                        "video": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/cx-lp-produto/dep-wlm.mp4"
+                      },
+                      {
+                        "capa": {
+                          "alt": "",
+                          "height": 960,
+                          "loading": "lazy",
+                          "size_type": "exact",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/dep-valecard.webp",
+                          "width": 540
+                        },
+                        "cargo": "Head de Marketing e Revenue Operations, Valecard",
+                        "nome": "Felipe Estevam",
+                        "video": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/cx-lp-produto/dep-valecard.mp4"
+                      }
+                    ]
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17930380914922",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "LP de Produto · 08 Formulário — fundo roxo, título H2, texto, lista com check e formulário do HubSpot num cartão branco",
+                  "name": "widget_1793038091215",
+                  "params": {
+                    "aviso": "Sem compromisso. Ao enviar, você concorda com a <a href=\"https://www.cortex-intelligence.com/politica-de-privacidade\">Política de Privacidade</a>.",
+                    "blobs": true,
+                    "css_class": "dnd-module",
+                    "form_texto": "Conte como seu time prospecta hoje. Um especialista mostra a ferramenta na prática.",
+                    "form_titulo": "Fale com um especialista",
+                    "formulario": {
+                      "form_id": "1bde6606-cb42-4965-af12-26ab3753adb9",
+                      "form_type": "HUBSPOT",
+                      "message": "Obrigado por enviar o formulário.",
+                      "redirect_url": "https://growth.cortex-intelligence.com/obrigado-go-to-market-intelligence",
+                      "response_type": "redirect"
+                    },
+                    "id_secao": "form",
+                    "itens": [
+                      {
+                        "texto": "Conversa sem compromisso"
+                      },
+                      {
+                        "texto": "Aplicada ao seu ICP e ao seu mercado"
+                      },
+                      {
+                        "texto": "Você decide o próximo passo"
+                      }
+                    ],
+                    "module_id": 225319609885,
+                    "schema_version": 2,
+                    "texto": "Veja com um especialista como a Cortex Growth prioriza o seu mercado.",
+                    "titulo": "Teste a ferramenta na prática"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "metaDescription": "Transforme sua prospecção B2B com a Cortex Growth, que entrega dados estratégicos sobre quem abordar e como, otimizando seus resultados em vendas.",
+  "name": "[GROWTH] Landing page - Prospecção B2B - [Mercado]",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2026-05-15T13:14:53Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "prospeccao-b2b",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex/templates/landing-page.hubl.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:38:32.139Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/prospeccao-b2b",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

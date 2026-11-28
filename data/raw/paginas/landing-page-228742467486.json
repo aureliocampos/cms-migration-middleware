@@ -1,0 +1,539 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "campaign": "a6a2b978-0e90-4221-ab20-84da9b28299f",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2023-09-18T19:30:40.552Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/ebook_banner-email%20-%20Como%20reportar%20os%20resultados%20de%20Comunica%C3%A7%C3%A3o%20para%20C-levels%20e%20Investidores.png",
+  "featuredImageAltText": "Como reportar os resultados de Comunicação para C-levels e Investidores",
+  "htmlTitle": "eBook - Como reportar os resultados de Comunicação para C-levels e Investidores",
+  "id": "228742467486",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 100
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 100
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1140
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-2",
+                  "params": {
+                    "banner_background": {
+                      "imagem_de_fundo": {
+                        "alt": "ebook-novas-metricas-de-comunicacao-cortex-pr-bg",
+                        "height": 720,
+                        "loading": "lazy",
+                        "max_height": 720,
+                        "max_width": 2158,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent30.net/hubfs/8917234/ebook-novas-metricas-de-comunicacao-cortex-pr-bg.jpg",
+                        "width": 2158
+                      },
+                      "tipo_de_fundo": "background-color"
+                    },
+                    "css_class": "dnd-module",
+                    "path": "../modules/banners/banner-primary",
+                    "schema_version": 2,
+                    "texto_do_banner": "<h1 class=\"banner__title\" style=\"text-align: center;\">eBook: <br><span>Guia das áreas de Comunicação e RP na era dos dados</span></h1>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p><span>Conheça a estratégia de comunicação baseada em dados: </span><strong>monitoramento integrado online</strong><span> e </span><strong>offline</strong><span>, </span><strong>clipping 4.0</strong><span>, </span><strong>gestão de reputação</strong><span> e </span><strong>crise</strong><span> em </span><strong>tempo real</strong><span>. E mais:</span></p>\n<p><span>1- Entenda como o monitoramento integrado das mídias tradicional, online e redes sociais já é uma realidade&nbsp;</span></p>\n<p><span>2- Conheça os principais desafios de Comunicação e RP na era da transformação digital&nbsp;</span></p>\n<p><span>3- Já ouviu falar em Clipping 4.0? Entenda como o mercado está substituindo a velha centimetragem&nbsp;</span></p>\n<p><span>4- Saiba como as empresas estão acompanhando em tempo real os veículos e jornalistas influenciadores que mais promovem ou detraem a sua marca.&nbsp;</span></p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-5",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "follow_up_type_automation": true,
+                    "follow_up_type_simple": false,
+                    "form": {
+                      "form_id": "2f634c8a-098c-421f-8b4b-cf8f84504389",
+                      "form_type": "HUBSPOT",
+                      "message": "Thanks for submitting the form.",
+                      "redirect_id": 41872432975,
+                      "response_type": "redirect"
+                    },
+                    "form_follow_ups_workflow_id": 22503722,
+                    "path": "@hubspot/form",
+                    "schema_version": 2,
+                    "title": "Preencha para baixar gratuitamente o eBook"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-6",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-7",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "path": "../modules/components-section/section-video-testimony",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-8",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "section-brand-cta",
+                  "name": "dnd_area-main-module-9",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "path": "/hs-cortex-theme/modules/components-section/section-brand-cta",
+                    "schema_version": 2,
+                    "texto": "<p style=\"font-size: 24px; text-align: center;\"><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Transforme seu impacto de mídia em inteligência</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Monitore o retorno estratégico da comunicação</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Lidere o crescimento</em></span></p>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Aprenda a desenvolver relatórios de comunicação que falem a língua dos c-levels e investidores!",
+  "name": "[PR] Ebook - LP - Como reportar os resultados de Comunicação para C-levels e Investidores",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2023-09-18T19:48:28Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "como-reportar-os-resultados-de-comunicacao-para-c-levels-e-investidores",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/ebook.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T20:58:01.694Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/como-reportar-os-resultados-de-comunicacao-para-c-levels-e-investidores",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_pr"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1647362933155,
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16407979092019": {
+      "body": {
+        "button_cta": {
+          "text_field": "Baixar eBook"
+        },
+        "escolha_o_tipo_de_imagem": "ebook",
+        "image_field": {
+          "alt": "Mockup de Tablet com capa do Ebook_ Como reportar os resultados de Comunicação para C-levels e Investidores",
+          "height": 1515,
+          "loading": "lazy",
+          "max_height": 1515,
+          "max_width": 1464,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Mockup%20de%20Tablet%20com%20capa%20do%20Ebook_%20Como%20reportar%20os%20resultados%20de%20Comunica%C3%A7%C3%A3o%20para%20C-levels%20e%20Investidores.png",
+          "width": 1464
+        },
+        "module_id": 62820439703,
+        "tag": "eBook",
+        "title_h1": "<strong>Como reportar os resultados de Comunicação para C-levels e Investidores</strong>"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16407979092019",
+      "label": "Main Landing Page",
+      "module_id": 62820439703,
+      "name": "module_16407979092019",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408033469389": {
+      "body": {
+        "item": [
+          {
+            "image_field": {
+              "alt": "Como reportar os resultados de Comunicação do Semestre",
+              "height": 548,
+              "max_height": 548,
+              "max_width": 1000,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Como%20reportar%20os%20resultados%20de%20Comunica%C3%A7%C3%A3o%20do%20Semestre.png",
+              "width": 1000
+            },
+            "text_field": "",
+            "title": "O que os C-Levels e investidores querem X O que a Comunicação normalmente entrega"
+          },
+          {
+            "image_field": {
+              "alt": "Estudo Kantar BrandZ 2023_ quais insights podemos tirar do relatório_-1",
+              "height": 548,
+              "max_height": 548,
+              "max_width": 1000,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Estudo%20Kantar%20BrandZ%202023_%20quais%20insights%20podemos%20tirar%20do%20relat%C3%B3rio_-1.png",
+              "width": 1000
+            },
+            "text_field": "",
+            "title": "Como criar relatórios que se conectem aos objetivos corporativos"
+          },
+          {
+            "image_field": {
+              "alt": "Como a Inteligência Artificial afeta o dia a dia da Comunicação",
+              "height": 548,
+              "max_height": 548,
+              "max_width": 1000,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Como%20a%20Intelig%C3%AAncia%20Artificial%20afeta%20o%20dia%20a%20dia%20da%20Comunica%C3%A7%C3%A3o.png",
+              "width": 1000
+            },
+            "text_field": "",
+            "title": "Como a Cortex te ajuda a melhorar a visibilidade das ações de Comunicação para C-levels e Investidores"
+          },
+          {
+            "image_field": {
+              "alt": "Comunicação estratégica_ aprenda 7 formas de impulsionar sua marca",
+              "height": 548,
+              "max_height": 548,
+              "max_width": 1000,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Comunica%C3%A7%C3%A3o%20estrat%C3%A9gica_%20aprenda%207%20formas%20de%20impulsionar%20sua%20marca.png",
+              "width": 1000
+            },
+            "text_field": "7 relatórios de Comunicação que você pode extrair da solução da Cortex",
+            "title": "Métricas"
+          }
+        ],
+        "module_id": 62827009652,
+        "title_h2": "O que você vai encontrar nesse material"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408033469389",
+      "label": "Slide de conteúdo do material",
+      "module_id": 62827009652,
+      "name": "module_16408033469389",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408200462891": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": true,
+          "form": {
+            "form_id": "2f634c8a-098c-421f-8b4b-cf8f84504389",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_id": 135483325343,
+            "response_type": "redirect"
+          },
+          "notifications_are_overridden": false,
+          "notifications_override_email_addresses": "",
+          "sfdc_campaign": "",
+          "simple_email_for_live_id": 135483372417,
+          "title": "Cadastre-se para receber o eBook"
+        },
+        "module_id": 62838101512,
+        "richtext_field": "<p>Nós partimos dessa pergunta para estruturar este eBook recheado de dados e dicas para evidenciar os resultados dessa área para stakeholders tão qualificados.</p>\n<p>Neste material, você verá um panorama da expectativa dos C-Levels e investidores versus a realidade mais comum entre os comunicadores corporativos.&nbsp;</p>\n<p>Também terá dicas para melhor se adequar ao que esses gestores de negócios esperam, incluindo indicações de como usar a tecnologia nessa missão.</p>\n<p>Depois dessa leitura, temos certeza: seus relatórios de Comunicação nunca mais serão os mesmos!</p>\n<p><strong>Para baixar agora mesmo, basta preencher o formulário! 👉</strong></p>",
+        "style": {
+          "change_section_custom_form": false,
+          "cor_da_fonte": "black",
+          "form_color": "black",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {},
+            "types": ""
+          }
+        },
+        "title": "Afinal, o que querem C-levels e Investidores dos times de Comunicação das empresas?"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408200462891",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16408200462891",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_neutral"
+      },
+      "module_id": 63321694364,
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    }
+  }
+}

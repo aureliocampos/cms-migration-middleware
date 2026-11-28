@@ -1,0 +1,4797 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-07-06T16:18:34.310Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "headHtml": "<style>\n  @media (max-width:767px) {\n    .row-fluid-wrapper.row-depth-1.row-number-10.dnd_area-main-row-7-vertical-alignment.dnd_area-main-row-7-background-color.dnd-section.dnd_area-main-row-7-max-width-section-centering.dnd_area-main-row-7-padding {\n    \tdisplay: none !important;\n\t}\n    .row-fluid-wrapper.row-depth-1.row-number-2.dnd-section.dnd_area-main-row-2-background-color.dnd_area-main-row-2-max-width-section-centering.dnd_area-main-row-2-padding {\n      display: none !important;\n    }\n    .row-fluid-wrapper.row-depth-1.row-number-7.dnd_area-main-row-3-background-color.dnd-section.dnd_area-main-row-3-max-width-section-centering.dnd_area-main-row-3-padding {\n      display: block !important;\n    }\n  }\n  \n  .row-fluid-wrapper.row-depth-1.row-number-7.dnd_area-main-row-3-background-color.dnd-section.dnd_area-main-row-3-max-width-section-centering.dnd_area-main-row-3-padding {\n    display: none;\n  }\n  .row-fluid-wrapper.row-depth-1.row-number-2.dnd-section.dnd_area-main-row-2-background-color.dnd_area-main-row-2-max-width-section-centering.dnd_area-main-row-2-padding {\n    display: block;\n  }\n</style>",
+  "htmlTitle": "Cortex | Cultura",
+  "id": "228743873194",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {}
+            },
+            "forceFullWidthSection": true
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {}
+            },
+            "forceFullWidthSection": true
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "bottom": {
+                    "units": "px",
+                    "value": -16
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": -12
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": -220
+                  }
+                },
+                "padding": {
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                },
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              },
+              "mobile": {
+                "margin": {
+                  "top": {
+                    "units": "px",
+                    "value": -32
+                  }
+                },
+                "padding": {
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 251,
+              "g": 246,
+              "r": 246
+            },
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "bottom": {
+                    "units": "px",
+                    "value": -64
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                },
+                "padding": {
+                  "top": {
+                    "units": "px",
+                    "value": 28
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 24
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1008
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 251,
+              "g": 246,
+              "r": 246
+            },
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                },
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1008
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 251,
+              "g": 246,
+              "r": 246
+            },
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 14
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": -1
+                  }
+                },
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1008
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 255,
+              "g": 255,
+              "r": 255
+            },
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "bottom": {
+                    "units": "px",
+                    "value": -16
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": -180
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1008
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "bottom": {
+                    "units": "px",
+                    "value": -22
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": -166
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1008
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 255,
+              "g": 255,
+              "r": 255
+            },
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "bottom": {
+                    "units": "px",
+                    "value": -28
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                },
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 34
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1008
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "top": {
+                    "units": "px",
+                    "value": 24
+                  }
+                },
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1008
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                },
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1008
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "bottom": {
+                    "units": "px",
+                    "value": -46
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 8
+                  }
+                },
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 11
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 8
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1008
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "top": {
+                    "units": "px",
+                    "value": 24
+                  }
+                },
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 24
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1008
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "top": {
+                    "units": "px",
+                    "value": 24
+                  }
+                },
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 24
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1008
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "top": {
+                    "units": "px",
+                    "value": -60
+                  }
+                },
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1008
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "bottom": {
+                    "units": "px",
+                    "value": -24
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                },
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 26
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1008
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "top": {
+                    "units": "px",
+                    "value": 24
+                  }
+                },
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1008
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "top": {
+                    "units": "px",
+                    "value": 24
+                  }
+                },
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 12
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1008
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 251,
+              "g": 246,
+              "r": 246
+            },
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "bottom": {
+                    "units": "px",
+                    "value": -16
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 36
+                  }
+                },
+                "padding": {
+                  "top": {
+                    "units": "px",
+                    "value": 24
+                  }
+                }
+              },
+              "mobile": {
+                "margin": {
+                  "bottom": {
+                    "units": "px",
+                    "value": -12
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": -8
+                  }
+                },
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 12
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 34
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1008
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 251,
+              "g": 246,
+              "r": 246
+            },
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                },
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 251,
+              "g": 246,
+              "r": 246
+            },
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  }
+                },
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 251,
+              "g": 246,
+              "r": 246
+            },
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "bottom": {
+                    "units": "px",
+                    "value": -36
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                },
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              },
+              "mobile": {
+                "margin": {
+                  "bottom": {
+                    "units": "px",
+                    "value": -86
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                },
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1008
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 251,
+              "g": 246,
+              "r": 246
+            },
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "bottom": {
+                    "units": "px",
+                    "value": -16
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 36
+                  }
+                },
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 80
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 21
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1008
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 100
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 72
+                  }
+                },
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16226431080852",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Image",
+                  "name": "widget_1622643107803",
+                  "params": {
+                    "css": {
+                      "margin-bottom": "32px",
+                      "margin-top": "0px",
+                      "padding-left": "0px",
+                      "padding-top": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "header-mobile-v2",
+                      "height": 2086,
+                      "max_height": 2086,
+                      "max_width": 1437,
+                      "size_type": "auto",
+                      "src": "https://pages.cortex-intelligence.com/hubfs/header-mobile-v2.png",
+                      "width": 1437
+                    },
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1626704330718",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Image",
+                  "name": "module_16267043307183",
+                  "params": {
+                    "css": {
+                      "margin-bottom": "32px",
+                      "margin-top": "-2px",
+                      "padding-left": "0px",
+                      "padding-top": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "header-notebook-v2",
+                      "height": 554,
+                      "max_height": 554,
+                      "max_width": 2499,
+                      "size_type": "auto",
+                      "src": "https://pages.cortex-intelligence.com/hubfs/header-notebook-v2.png",
+                      "width": 2499
+                    },
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16255903273342",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": -3
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 24
+                        }
+                      }
+                    },
+                    "mobile": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 48
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16255903273344",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "cell_16255903273346",
+                        "params": {
+                          "css_class": "dnd-column"
+                        },
+                        "rowMetaData": [
+                          {
+                            "cssClass": "dnd-row",
+                            "styles": {
+                              "breakpointStyles": {
+                                "mobile": {
+                                  "margin": {
+                                    "top": {
+                                      "units": "px",
+                                      "value": -38
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        ],
+                        "rows": [
+                          {
+                            "0": {
+                              "cells": [],
+                              "cssClass": "",
+                              "cssId": "",
+                              "cssStyle": "",
+                              "label": "Rich Text",
+                              "name": "module_16255903273348",
+                              "params": {
+                                "css": {
+                                  "margin-bottom": "0px",
+                                  "padding-bottom": "32px"
+                                },
+                                "css_class": "dnd-module",
+                                "html": "<h1 style=\"font-size: 48px; font-weight: normal; line-height: 1.1;\"><span style=\"font-size: 40px; color: #ffffff;\"><span style=\"font-weight: bold;\"> Cultura</span> <span style=\"font-weight: bold;\">Cortex</span></span></h1>",
+                                "module_id": 1155639,
+                                "schema_version": 2
+                              },
+                              "rowMetaData": [],
+                              "rows": [],
+                              "type": "custom_widget",
+                              "w": 12,
+                              "x": 0
+                            }
+                          }
+                        ],
+                        "type": "cell",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256691151542",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    },
+                    "mobile": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 48
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16256691151544",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "cell_1625669115155",
+                        "params": {
+                          "css_class": "dnd-column"
+                        },
+                        "rowMetaData": [
+                          {
+                            "cssClass": "dnd-row"
+                          }
+                        ],
+                        "rows": [
+                          {
+                            "0": {
+                              "cells": [],
+                              "cssClass": "",
+                              "cssId": "",
+                              "cssStyle": "",
+                              "label": "Rich Text",
+                              "name": "module_16256691151553",
+                              "params": {
+                                "css": {
+                                  "margin-bottom": "0px",
+                                  "margin-top": "-16px",
+                                  "padding-bottom": "0px",
+                                  "padding-top": "0px"
+                                },
+                                "css_class": "dnd-module",
+                                "html": "<h1 style=\"font-size: 48px; font-weight: bold;\"><span style=\"color: #ffffff; font-size: 72px;\"> Cultura Cortex</span></h1>",
+                                "module_id": 1155639,
+                                "schema_version": 2
+                              },
+                              "rowMetaData": [],
+                              "rows": [],
+                              "type": "custom_widget",
+                              "w": 12,
+                              "x": 0
+                            }
+                          }
+                        ],
+                        "type": "cell",
+                        "w": 8,
+                        "x": 0
+                      },
+                      "8": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "cell_1626706824381",
+                        "params": {
+                          "css_class": "dnd-column"
+                        },
+                        "rowMetaData": [
+                          {
+                            "cssClass": "dnd-row"
+                          }
+                        ],
+                        "rows": [
+                          {
+                            "0": {
+                              "cells": [],
+                              "cssClass": "",
+                              "cssId": "",
+                              "cssStyle": "",
+                              "label": "Botão",
+                              "name": "module_1626706824382",
+                              "params": {
+                                "button_text": "Acessar vagas",
+                                "css": {
+                                  "border-color": "#ffffff",
+                                  "border-radius": "50px",
+                                  "border-style": "solid",
+                                  "border-width": "2px",
+                                  "margin-top": "-12px",
+                                  "padding-bottom": "16px",
+                                  "padding-left": "32px",
+                                  "padding-right": "32px",
+                                  "padding-top": "15px"
+                                },
+                                "css_class": "dnd-module",
+                                "link": {
+                                  "no_follow": false,
+                                  "open_in_new_tab": true,
+                                  "url": {
+                                    "href": "http://cortex.gupy.io/?utm_campaign=%5Bemployer%20branding%5D%20p%C3%A1gina%20de%20cultura%20cortex&utm_source=https%3A%2F%2Fpages.cortex-intelligence.com%2Fcultura&utm_medium=referral",
+                                    "type": "EXTERNAL"
+                                  }
+                                },
+                                "module_id": 8243667,
+                                "schema_version": 2,
+                                "style": {
+                                  "button_color": {
+                                    "color": "#000000",
+                                    "opacity": 0
+                                  },
+                                  "button_font": {
+                                    "color": "#FFFFFF",
+                                    "fallback": "sans-serif",
+                                    "font": "Open Sans",
+                                    "font_set": "GOOGLE",
+                                    "size": 18,
+                                    "size_unit": "px",
+                                    "styles": {},
+                                    "variant": "600"
+                                  },
+                                  "button_hover_color": {
+                                    "color": "#ffffff",
+                                    "opacity": 0
+                                  },
+                                  "override_default_style": true,
+                                  "text_hover_color": {
+                                    "color": "#ffffff",
+                                    "opacity": 100
+                                  }
+                                }
+                              },
+                              "rowMetaData": [],
+                              "rows": [],
+                              "type": "custom_widget",
+                              "w": 12,
+                              "x": 0
+                            }
+                          }
+                        ],
+                        "type": "cell",
+                        "w": 4,
+                        "x": 8
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16231883507972",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "mobile": {
+                      "margin": {
+                        "bottom": {
+                          "units": "px",
+                          "value": -24
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      },
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16226524845162",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Botão",
+                        "name": "module_1626706176546",
+                        "params": {
+                          "button_text": "Acessar vagas",
+                          "css": {
+                            "border-color": "#ffffff",
+                            "border-radius": "50px",
+                            "border-style": "solid",
+                            "border-width": "2px",
+                            "margin-top": "-12px",
+                            "padding-bottom": "16px",
+                            "padding-left": "32px",
+                            "padding-right": "32px",
+                            "padding-top": "15px"
+                          },
+                          "css_class": "dnd-module",
+                          "link": {
+                            "no_follow": false,
+                            "open_in_new_tab": true,
+                            "url": {
+                              "href": "https://cortex.gupy.io/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          "module_id": 8243667,
+                          "schema_version": 2,
+                          "style": {
+                            "button_color": {
+                              "color": "#000000",
+                              "opacity": 0
+                            },
+                            "button_font": {
+                              "color": "#FFFFFF",
+                              "fallback": "sans-serif",
+                              "font": "Open Sans",
+                              "font_set": "GOOGLE",
+                              "size": 18,
+                              "size_unit": "px",
+                              "styles": {},
+                              "variant": "600"
+                            },
+                            "button_hover_color": {
+                              "color": "#ffffff",
+                              "opacity": 0
+                            },
+                            "override_default_style": true,
+                            "text_hover_color": {
+                              "color": "#ffffff",
+                              "opacity": 100
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto formatado",
+                        "name": "widget_1625589209096",
+                        "params": {
+                          "css": {
+                            "padding-right": "0px"
+                          },
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 18px; line-height: 1.5;\"><span><span style=\"font-size: 16px;\">Todo impacto que a Cortex gera no mundo nasce de um único propósito:</span><br><br><span style=\"font-weight: bold; color: #37ac50; font-size: 18px;\">Simplificar dados com inteligência, para transformar o caminho de pessoas e negócios.</span> <br><br><span style=\"font-size: 16px;\">Esse propósito é sustentado pela união de pessoas apaixonadas, inquietas e determinadas a vestir a camisa do cliente. Pessoas que formam aquilo que temos de mais forte: a nossa cultura. </span></span><span style=\"font-size: 16px;\">Nesta página você vai conhecê-la em mais detalhes.</span></p>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1623189987200",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem",
+                        "name": "widget_1625589098093",
+                        "params": {
+                          "css": {
+                            "padding-bottom": "16px",
+                            "padding-top": "18px"
+                          },
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "header-cultura-mobile",
+                            "height": 2086,
+                            "loading": "disabled",
+                            "max_height": 2086,
+                            "max_width": 1437,
+                            "size_type": "auto",
+                            "src": "https://pages.cortex-intelligence.com/hubfs/header-cultura-mobile.jpg",
+                            "width": 1437
+                          },
+                          "module_id": 1155231,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256684478162",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "mobile": {
+                      "margin": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 2
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      },
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 63
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16256684478172",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto formatado",
+                        "name": "module_16256684478175",
+                        "params": {
+                          "css": {
+                            "padding-bottom": "0px",
+                            "padding-right": "23px",
+                            "padding-top": "0px"
+                          },
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 18px; line-height: 1.75;\"><span>Todo impacto que a Cortex gera no mundo nasce de um único propósito:<br><br><span style=\"font-weight: bold; color: #37ac50; font-size: 18px;\"><span style=\"font-size: 20px; line-height: 22px;\">Simplificar dados com inteligência, para transformar o caminho de pessoas e negócios</span>.</span><br></span></p>\n<p style=\"font-size: 18px; line-height: 1.2;\">&nbsp;</p>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1625692258623",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto formatado",
+                        "name": "module_1625692258624",
+                        "params": {
+                          "css": {
+                            "padding-bottom": "0px",
+                            "padding-right": "23px",
+                            "padding-top": "0px"
+                          },
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 18px; line-height: 1.75;\"><span>Esse propósito é sustentado pela união de pessoas apaixonadas, inquietas e determinadas a vestir a camisa do cliente. Pessoas que formam aquilo que temos de mais forte: a nossa cultura. </span><span>Nesta página você vai conhecê-la em mais detalhes.</span></p>\n<p style=\"font-size: 18px; line-height: 1.2;\">&nbsp;</p>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256763586162",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "mobile": {
+                      "margin": {
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      },
+                      "padding": {
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich Text",
+                  "name": "module_16256763586164",
+                  "params": {
+                    "css": {
+                      "margin-top": "-80px",
+                      "padding-left": "28px",
+                      "padding-top": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<h1 style=\"font-size: 48px; font-weight: normal; line-height: 1.1;\"><span style=\"font-size: 36px;\"><span style=\"color: #37324b;\"> Nossos </span><span style=\"color: #37324b;\"><span style=\"font-weight: bold;\">valores</span></span></span></h1>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16226491384932",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    },
+                    "mobile": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 22
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1622649648871",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "cell_1623075876405",
+                        "params": {
+                          "css_class": "dnd-column"
+                        },
+                        "rowMetaData": [
+                          {
+                            "cssClass": "dnd-row"
+                          }
+                        ],
+                        "rows": [
+                          {
+                            "0": {
+                              "cells": [],
+                              "cssClass": "",
+                              "cssId": "",
+                              "cssStyle": "",
+                              "label": "Rich Text",
+                              "name": "module_16226491384935",
+                              "params": {
+                                "css": {
+                                  "margin-top": "-28px",
+                                  "padding-bottom": "0px",
+                                  "padding-top": "0px"
+                                },
+                                "css_class": "dnd-module",
+                                "html": "<h3 style=\"font-size: 48px; font-weight: normal; line-height: 1.5;\"><span style=\"color: #37324b;\"> Nossos <span style=\"font-weight: bold;\">valores</span></span></h3>",
+                                "module_id": 1155639,
+                                "schema_version": 2
+                              },
+                              "rowMetaData": [],
+                              "rows": [],
+                              "type": "custom_widget",
+                              "w": 12,
+                              "x": 0
+                            }
+                          }
+                        ],
+                        "type": "cell",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16231895495722",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16231895495739",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich Text",
+                        "name": "module_162318954957311",
+                        "params": {
+                          "css": {
+                            "margin-bottom": "-11px",
+                            "margin-top": "-33px",
+                            "padding-bottom": "0px",
+                            "padding-top": "0px"
+                          },
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 14px; font-weight: normal; text-align: left;\">Conheça abaixo os valores que construímos juntos e como eles se manifestam em nossa atitude e nas premissas que nos ajudam na tomada de decisão.</p>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256706234072",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16256706234082",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich Text",
+                        "name": "module_16256706234084",
+                        "params": {
+                          "css": {
+                            "margin-bottom": "-12px",
+                            "padding-bottom": "0px",
+                            "padding-top": "18px"
+                          },
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 18px; font-weight: normal; text-align: left; line-height: 1.5;\">Conheça abaixo os valores que construímos juntos e como eles se manifestam em nossa atitude e nas premissas que nos ajudam na tomada de decisão.</p>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1625591086983",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16255910869833",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto formatado",
+                        "name": "widget_1625591167167",
+                        "params": {
+                          "css": {
+                            "padding-bottom": "0px",
+                            "padding-left": "0px",
+                            "padding-top": "112px"
+                          },
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"line-height: 1.5; font-family: open sans;\">&nbsp;</p>\n<p style=\"line-height: 1.5; font-family: open sans;\">&nbsp;</p>\n<p style=\"line-height: 1.5; font-family: open sans;\"><span style=\"font-size: 14px;\"><span style=\"line-height: 2; font-size: 20px; font-weight: bold; font-family: montserrat; color: #d232d2;\">Ownership</span><br><span style=\"color: #d232d2; font-family: gotham, AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\">→ </span>Seja um agente da mudança.<br><span style=\"color: #d232d2; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\">→ </span>Esteja atento aos problemas e traga soluções escaláveis. <br><span style=\"color: #d232d2; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\">→ </span>Não aponte culpados. Solucione a causa dos erros e aprenda com eles. <br><span style=\"color: #d232d2; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\">→ </span>Assuma riscos, mas de forma inteligente e calculada.</span></p>\n<p style=\"line-height: 1.5;\"><span style=\"font-size: 14px;\"><span style=\"line-height: 2; font-size: 20px; font-weight: bold; font-family: montserrat; color: #00b9b4;\">Authenticity</span><br><span style=\"color: #d232d2; font-family: gotham, AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\"><span style=\"color: #00b9b4;\">→&nbsp;</span></span>Seja autêntico e transparente com as pessoas.<br><span style=\"color: #00b9b4; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\">→ </span>Evite formalismos e não se limite às hierarquias. <br><span style=\"color: #00b9b4; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\">→ </span>Fale o que pensa mesmo que seja desconfortável. </span></p>\n<p style=\"line-height: 1.5;\"><span style=\"font-size: 14px;\"><span style=\"color: #d232d2; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\"><span style=\"line-height: 2; font-size: 20px; font-weight: bold; font-family: montserrat; color: #1e8cff;\">Enjoy the ride</span><br><span style=\"color: #d232d2; font-family: gotham, AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\"><span style=\"color: #1e8cff;\">→ </span></span></span>Foque no objetivo final, mas trilhe o caminho com diversão. <br><span style=\"color: #d232d2; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\"><span style=\"color: #1e8cff;\">→</span> </span>Busque ser positivo mesmo diante de adversidades. <br><span style=\"color: #d232d2;\"><span style=\"color: #d232d2; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\"><span style=\"color: #1e8cff;\">→</span> </span><span style=\"color: #425b76;\">Transmita</span></span> confiança, energia e alegria aos que estão ao seu redor. </span></p>\n<p style=\"line-height: 1.5;\"><span style=\"font-size: 14px;\"><span style=\"color: #d232d2; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\"><span style=\"line-height: 2; font-size: 20px; font-weight: bold; font-family: montserrat; color: #ffa028;\">Team Spirit</span><br><span style=\"color: #d232d2; font-family: gotham, AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\"><span style=\"color: #ffa028;\">→</span> </span></span>Seja <span style=\"color: #37324b;\">empático,</span> amigável e respeite as diferenças <br><span style=\"color: #ffa028; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\">→ </span>Encare o problema do outro como seu problema também. <br><span style=\"color: #d232d2; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\"><span style=\"color: #ffa028;\">→</span>&nbsp;</span>Esteja aberto a aprender com o time <br><span style=\"color: #d232d2; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\"><span style=\"color: #ffa028;\">→</span> </span>Compartilhe conhecimento e inspire as pessoas </span></p>\n<p style=\"line-height: 1.5;\"><span><span style=\"font-size: 14px;\"><span style=\"font-weight: bold; color: #8cc328;\"><span style=\"font-weight: bold;\"><span style=\"font-family: gotham, AndaleMono, 'Lucida Console', monospace; font-size: 22px; font-weight: bold;\"><span style=\"color: #d232d2; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\"><span style=\"line-height: 2; font-size: 20px; font-weight: bold; font-family: montserrat; color: #8cc328;\">Customer Growth</span><br><span style=\"color: #d232d2; font-family: gotham, AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\"><span style=\"color: #8cc328;\">→ </span></span></span></span></span></span><span style=\"font-size: 14px;\">Coloque-se sempre no lugar do cliente. </span></span><br><span style=\"font-size: 14px;\"><span style=\"color: #8cc328; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\">→ </span>Seja obcecado em gerar valor concreto e crescimento ao cliente. </span><br><span style=\"font-size: 14px;\"><span style=\"color: #8cc328; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\">→ </span>Ajude nosso cliente a crescer e ser promovido</span>. </span></p>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256763706332",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich Text",
+                  "name": "module_16256678168277",
+                  "params": {
+                    "css": {
+                      "margin-top": "-80px",
+                      "padding-bottom": "104px",
+                      "padding-left": "28px",
+                      "padding-top": "64px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<h1 style=\"font-size: 48px; font-weight: normal; line-height: 1.1;\"><span style=\"font-size: 36px;\"><span style=\"color: #37324b;\"> Nossos </span><span style=\"color: #37324b;\"><span style=\"font-weight: bold;\">pilares</span></span></span></h1>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256709754552",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "module_16256709754562",
+                  "params": {
+                    "css": {
+                      "margin-bottom": "200px",
+                      "margin-top": "-160px",
+                      "padding-bottom": "0px",
+                      "padding-top": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "",
+                      "height": 872,
+                      "loading": "disabled",
+                      "max_height": 872,
+                      "max_width": 466,
+                      "size_type": "exact",
+                      "src": "https://pages.cortex-intelligence.com/hubfs/Frame%201-Jul-07-2021-07-27-20-26-PM.png",
+                      "width": 466
+                    },
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 5,
+            "x": 0
+          },
+          "5": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256709754553",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16256709754564",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto formatado",
+                        "name": "module_16256709754566",
+                        "params": {
+                          "css": {
+                            "padding-bottom": "0px",
+                            "padding-left": "60px",
+                            "padding-top": "0px"
+                          },
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"line-height: 1.5;\"><span style=\"font-size: 14px;\"><span style=\"color: #d232d2; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\">→ </span>Seja um agente da mudança. <br><span style=\"color: #d232d2; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\">→ </span>Esteja atento aos problemas e traga soluções escaláveis. <br><span style=\"color: #d232d2; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\">→ </span>Não aponte culpados. Solucione a causa dos erros e aprenda com eles. <br><span style=\"color: #d232d2; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\">→ </span>Assuma riscos, mas de forma inteligente e calculada.</span></p>\n<p style=\"line-height: 1.5;\"><span style=\"font-size: 14px;\"><span style=\"font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px; color: #00b9b4;\">→ </span>Seja autêntico e transparente com as pessoas. <br><span style=\"color: #00b9b4; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\">→ </span>Evite formalismos e não se limite às hierarquias. <br><span style=\"color: #00b9b4; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\">→ </span>Fale o que pensa mesmo que seja desconfortável. </span></p>\n<p style=\"line-height: 1.5;\"><span style=\"font-size: 14px;\"><span style=\"color: #d232d2; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\"><span style=\"color: #1e8cff;\">→</span> </span>Foque no objetivo final, mas trilhe o caminho com diversão. <br><span style=\"color: #d232d2; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\"><span style=\"color: #1e8cff;\">→</span> </span>Busque ser positivo mesmo diante de adversidades. <br><span style=\"color: #d232d2;\"><span style=\"color: #d232d2; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\"><span style=\"color: #1e8cff;\">→</span> </span><span style=\"color: #425b76;\">Transmita</span></span> confiança, energia e alegria aos que estão ao seu redor. </span></p>\n<p style=\"line-height: 1.5;\"><span style=\"font-size: 14px;\"><span style=\"color: #d232d2; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\"><span style=\"color: #ffa028;\">→</span> </span>Seja <span style=\"color: #37324b;\">empático,</span> amigável e respeite as diferenças <br><span style=\"color: #ffa028; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\">→ </span>Encare o problema do outro como seu problema também. <br><span style=\"color: #d232d2; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\"><span style=\"color: #ffa028;\">→</span>&nbsp;</span>Esteja aberto a aprender com o time <br><span style=\"color: #d232d2; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\"><span style=\"color: #ffa028;\">→</span> </span>Compartilhe conhecimento e inspire as pessoas </span></p>\n<p style=\"line-height: 1.5;\"><span><span style=\"font-size: 14px;\"><span style=\"color: #8cc328; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\">→ </span>Coloque-se sempre no lugar do cliente. </span><br><span style=\"font-size: 14px;\"><span style=\"color: #8cc328; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\">→ </span>Seja obcecado em gerar valor concreto e crescimento ao cliente. </span><br><span style=\"font-size: 14px;\"><span style=\"color: #8cc328; font-family: 'Andale Mono', AndaleMono, 'Lucida Console', monospace; font-weight: bold; font-size: 22px;\">→ </span>Ajude nosso cliente a crescer e ser promovido</span>. </span></p>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 7,
+            "x": 5
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16255934843402",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    },
+                    "mobile": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 48
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16255934843404",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "cell_16255934843406",
+                        "params": {
+                          "css_class": "dnd-column"
+                        },
+                        "rowMetaData": [
+                          {
+                            "cssClass": "dnd-row"
+                          }
+                        ],
+                        "rows": [
+                          {
+                            "0": {
+                              "cells": [],
+                              "cssClass": "",
+                              "cssId": "",
+                              "cssStyle": "",
+                              "label": "Rich Text",
+                              "name": "module_16255934843408",
+                              "params": {
+                                "css": {
+                                  "padding-top": "24px"
+                                },
+                                "css_class": "dnd-module",
+                                "html": "<h1 style=\"font-size: 48px; font-weight: normal;\">&nbsp;</h1>",
+                                "module_id": 1155639,
+                                "schema_version": 2
+                              },
+                              "rowMetaData": [],
+                              "rows": [],
+                              "type": "custom_widget",
+                              "w": 12,
+                              "x": 0
+                            }
+                          }
+                        ],
+                        "type": "cell",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256891458192",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    },
+                    "mobile": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 48
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16256891458202",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "cell_16256891458204",
+                        "params": {
+                          "css_class": "dnd-column"
+                        },
+                        "rowMetaData": [
+                          {
+                            "cssClass": "dnd-row"
+                          }
+                        ],
+                        "rows": [
+                          {
+                            "0": {
+                              "cells": [],
+                              "cssClass": "",
+                              "cssId": "",
+                              "cssStyle": "",
+                              "label": "Rich Text",
+                              "name": "module_16256891458206",
+                              "params": {
+                                "css": {
+                                  "padding-top": "24px"
+                                },
+                                "css_class": "dnd-module",
+                                "html": "<h1 style=\"font-size: 48px; font-weight: normal;\"><span style=\"color: #37324b;\"> Nossos <span style=\"font-weight: bold;\">pilares</span></span></h1>",
+                                "module_id": 1155639,
+                                "schema_version": 2
+                              },
+                              "rowMetaData": [],
+                              "rows": [],
+                              "type": "custom_widget",
+                              "w": 12,
+                              "x": 0
+                            }
+                          }
+                        ],
+                        "type": "cell",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16255945501472",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16255945501474",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich Text",
+                        "name": "module_16255945501476",
+                        "params": {
+                          "css": {
+                            "margin-bottom": "-16px",
+                            "padding-bottom": "0px"
+                          },
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 18px; font-weight: normal; text-align: left;\"><span>Crescimento e People First são os principais pilares que sustentam nossa cultura e as nossas ações. </span></p>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1625595019356",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "widget_1625595019167",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "Group 6-1",
+                      "height": 2163,
+                      "loading": "disabled",
+                      "max_height": 2163,
+                      "max_width": 735,
+                      "size_type": "auto",
+                      "src": "https://pages.cortex-intelligence.com/hubfs/Group%206-1.png",
+                      "width": 735
+                    },
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 3,
+            "x": 0
+          },
+          "3": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16255949679483",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16255949679493",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto formatado",
+                        "name": "module_16255949679495",
+                        "params": {
+                          "css": {
+                            "padding-bottom": "8px",
+                            "padding-left": "20px",
+                            "padding-top": "28px"
+                          },
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"line-height: 1.75;\"><span>Crescimento é a palavra que resume o que nos motiva e optamos por construir junto em nossas práticas diárias. <br><br>Queremos promover um ciclo virtuoso de desenvolvimento, tanto de pessoas, quanto de negócios e da sociedade como um todo. A empresa cresce rápido, com isso nós aprendemos e evoluímos ainda mais rápido. <br><br>O crescimento individual também entra nesta equação. Temos um conjunto de oportunidades único para quem deseja aprender, se desenvolver num ambiente aberto à experimentação, com o apoio de lideranças experientes e com alto grau de expertise em suas áreas de atuação. <br><br>Oferecemos recursos e desafios estimulantes, que propiciam ao nosso time construir um legado e evoluir em conjunto soluções inovadoras, com ownership e autonomia: <br><br>→ Temos uma liderança composta de <span style=\"font-weight: bold; color: #d232d2;\">pessoas altamente experientes</span> e que são referência em suas áreas <br><br>→ <span style=\"font-weight: bold; color: #d232d2;\">Estamos na fronteira da inovação</span>, desbravando o futuro, em termos de produto, processos e do próprio modelo de negócio. <br><br>→ Trabalhamos com Big Data e IA <span style=\"font-weight: bold; color: #d232d2;\">atendendo a grandes empresas</span>, líderes de seus segmentos <br><br>→ Nossa tecnologia e nossos processos (em todas as áreas) têm como referência <span style=\"font-weight: bold; color: #d232d2;\">o que de mais novo</span> está sendo feito no vale do silício e nos principais centros mundiais de inovação em negócios. <br></span></p>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 9,
+            "x": 3
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1625595468718",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto formatado",
+                  "name": "module_16255954507169",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "0px",
+                      "padding-left": "0px",
+                      "padding-right": "20px",
+                      "padding-top": "24px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<p style=\"line-height: 1.75;\"><span>Acreditamos e vivemos o ideal de conviver com pessoas por quem se sente respeito e admiração. <br><br>O sentimento de união e o senso de time estão materializados em todas as nossas esferas de interação, desde as reuniões estratégicas às grandes festas, dos 1-1s formais aos rituais de celebração. <br><br>Empreender é um jogo de equipe. Incentivamos práticas colaborativas e a horizontalidade do diálogo em toda discussão. <br><br>Nossos líderes são estimulados a promover colaboração e integração constantes, não só entre entre as pessoas do seu time, mas com outras áreas da empresa. As informações são compartilhadas de forma transparente e sempre deve haver espaço para troca de feedbacks e diálogos honestos. <br><br>Algumas das nossas práticas evidenciam People First como um de nossos pilares: <br><br>→ Nosso plano carreira é <span style=\"font-weight: bold; color: #1e8cff;\">desenhado em conjunto</span> com os próprios cortexianes <br><br>→ Somos adeptos a<span style=\"font-weight: bold; color: #1e8cff;\"> jornadas flexíveis</span> para que as pessoas possam equilibrar o <br>trabalho com a vida pessoal <br><br>→ Somos favoráveis à <span style=\"font-weight: bold; color: #1e8cff;\">diversidade</span> e estamos nos dedicando cada vez mais para fomentá-la na empresa <br><br>→ Temos uma cultura de trabalho com espírito jovem que combina: <span style=\"font-weight: bold; color: #1e8cff;\">desafios, colaboração e diversão no dia a dia</span> <br><br>→ Temos programas de escuta, como o Pulses, e uma cultura que valoriza <span style=\"font-weight: bold; color: #1e8cff;\">o diálogo, o respeito e a transparência nas relações.</span> <br></span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 9,
+            "x": 0
+          },
+          "9": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1625596044209",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "widget_1625596044013",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "c",
+                      "height": 3344,
+                      "loading": "disabled",
+                      "max_height": 3344,
+                      "max_width": 980,
+                      "size_type": "auto",
+                      "src": "https://pages.cortex-intelligence.com/hubfs/c.png",
+                      "width": 980
+                    },
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 3,
+            "x": 9
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1625607150846",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "widget_1625607150452",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "0px",
+                      "padding-left": "35px",
+                      "padding-top": "16px"
+                    },
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "seta",
+                      "height": 51,
+                      "loading": "disabled",
+                      "max_height": 318,
+                      "max_width": 400,
+                      "size_type": "exact",
+                      "src": "https://pages.cortex-intelligence.com/hubfs/seta.png",
+                      "width": 64
+                    },
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 5,
+            "x": 0
+          },
+          "5": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256028364572",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "mobile": {
+                      "margin": {
+                        "bottom": {
+                          "units": "px",
+                          "value": -25
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto formatado",
+                  "name": "module_16256028364575",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "0px",
+                      "padding-left": "32px",
+                      "padding-right": "0px",
+                      "padding-top": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<h1 style=\"line-height: 0.6; font-size: 24px; font-weight: bold;\"><span style=\"color: #e324e3;\">Crescimento</span></h1>\n<h1 style=\"line-height: 1.4; font-size: 18px; font-weight: normal;\"><span style=\"color: #e324e3; font-size: 18px;\">Temos o <span style=\"font-weight: bold;\">crescimento como o principal pilar</span> que sustenta nossos ideais e ações. </span></h1>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 7,
+            "x": 5
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256768270562",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "module_16256768270565",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "0px",
+                      "padding-top": "12px"
+                    },
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "foguete-1",
+                      "height": 65,
+                      "loading": "disabled",
+                      "max_height": 394,
+                      "max_width": 400,
+                      "size_type": "exact",
+                      "src": "https://pages.cortex-intelligence.com/hubfs/foguete-1.png",
+                      "width": 66
+                    },
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 1,
+            "x": 0
+          },
+          "1": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256768270563",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto formatado",
+                  "name": "module_16256768270567",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "0px",
+                      "padding-left": "6px",
+                      "padding-right": "0px",
+                      "padding-top": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<h1 style=\"line-height: 0.6; font-size: 30px; font-weight: bold;\"><span style=\"color: #e324e3;\">Crescimento</span></h1>\n<h1 style=\"line-height: 0.6; font-size: 18px; font-weight: normal;\"><span style=\"color: #e324e3; font-size: 18px;\">Temos o <span style=\"font-weight: bold;\">crescimento como o principal pilar</span> que sustenta nossos ideais e ações. </span></h1>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 11,
+            "x": 1
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256031929142",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto formatado",
+                  "name": "module_16256031929145",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "0px",
+                      "padding-left": "0px",
+                      "padding-right": "43px",
+                      "padding-top": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<p style=\"line-height: 1.5;\"><span><span style=\"font-size: 14px;\">Crescimento é a palavra que resume o que nos motiva e optamos por construir junto em nossas práticas diárias. </span><br><br><span style=\"font-size: 14px;\">Queremos promover um ciclo virtuoso de desenvolvimento, tanto de pessoas, quanto de negócios e da sociedade como um todo. A empresa cresce rápido, com isso nós aprendemos e evoluímos ainda mais rápido. </span><br><br><span style=\"font-size: 14px;\">O crescimento individual também entra nesta equação. Temos um conjunto de oportunidades únicas para quem deseja aprender a se desenvolver. Em um ambiente aberto à experimentação, com o apoio de lideranças experientes e com alto grau de expertise em suas áreas de atuação.</span><br></span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 5,
+            "x": 0
+          },
+          "5": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256031929143",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto formatado",
+                  "name": "module_16256031929147",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "0px",
+                      "padding-left": "0px",
+                      "padding-right": "0px",
+                      "padding-top": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<p><span> <span style=\"line-height: 1.25; font-size: 14px;\">Oferecemos recursos e desafios estimulantes, que propiciam ao nosso time construir um legado e evoluir em conjunto soluções inovadoras, com ownership e autonomia:</span> <br><br><span style=\"line-height: 1.75; font-size: 14px;\">→ Temos uma liderança composta de <span style=\"font-weight: bold; color: #ec16ec;\">pessoas altamente experientes</span> e que são referência em suas áreas </span><br><br><span style=\"line-height: 1.75; font-size: 14px;\"> → <span style=\"line-height: 1.75; font-weight: bold; color: #e519e5;\">Estamos na fronteira da inovação</span>, desbravando o futuro, em termos de produto, processos e do próprio modelo de negócio. </span><br><br><span style=\"line-height: 1.75; font-size: 14px;\">→ Trabalhamos com Big Data e IA <span style=\"line-height: 1.75; font-weight: bold; color: #ec16ec;\">atendendo a grandes empresas</span>, líderes de seus segmentos </span><br><br><span style=\"line-height: 1.75; font-size: 14px;\">→ Nossa tecnologia e nossos processos (em todas as áreas) têm como referência <span style=\"line-height: 1.75; font-weight: bold; color: #ec16ec;\">o que de mais novo</span> está sendo feito no vale do silício e nos principais centros mundiais de inovação em negócios. </span></span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 7,
+            "x": 5
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256772812152",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto formatado",
+                  "name": "module_16256772812155",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "0px",
+                      "padding-left": "0px",
+                      "padding-right": "0px",
+                      "padding-top": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<p style=\"line-height: 1.5;\"><span><span style=\"font-size: 14px;\">Crescimento é a palavra que resume o que nos motiva e optamos por construir junto em nossas práticas diárias. </span><br><br><span style=\"font-size: 14px;\">Queremos promover um ciclo virtuoso de desenvolvimento, tanto de pessoas, quanto de negócios e da sociedade como um todo. A empresa cresce rápido, com isso nós aprendemos e evoluímos ainda mais rápido. </span><br><br><span style=\"font-size: 14px;\">O crescimento individual também entra nesta equação.Temos um conjunto de oportunidades únicas para quem deseja aprender a se desenvolver. Em um ambiente aberto à experimentação, com o apoio de lideranças experientes e com alto grau de expertise em suas áreas de atuação.</span></span></p>\n<p><span><span style=\"line-height: 1.75; font-size: 14px;\"><span style=\"font-size: 14px;\"><span style=\"line-height: 1.25; font-size: 14px;\">Oferecemos recursos e desafios estimulantes, que propiciam ao nosso time construir um legado e evoluir em conjunto soluções inovadoras, com ownership e autonomia:</span></span></span></span></p>\n<p>&nbsp;</p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256772812153",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto formatado",
+                  "name": "module_16256772812157",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "0px",
+                      "padding-left": "0px",
+                      "padding-right": "0px",
+                      "padding-top": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<p><span><span style=\"line-height: 1.75; font-size: 14px;\">→ Temos uma liderança composta de <span style=\"font-weight: bold; color: #ec16ec;\">pessoas altamente experientes</span> e que são referência em suas áreas </span><br><br><span style=\"line-height: 1.75; font-size: 14px;\"> → <span style=\"line-height: 1.75; font-weight: bold; color: #e519e5;\">Estamos na fronteira da inovação</span>, desbravando o futuro, em termos de produto, processos e do próprio modelo de negócio. </span><br><br><span style=\"line-height: 1.75; font-size: 14px;\">→ Trabalhamos com Big Data e IA <span style=\"line-height: 1.75; font-weight: bold; color: #ec16ec;\">atendendo a grandes empresas</span>, líderes de seus segmentos </span><br><br><span style=\"line-height: 1.75; font-size: 14px;\">→ Nossa tecnologia e nossos processos (em todas as áreas) têm como referência <span style=\"line-height: 1.75; font-weight: bold; color: #ec16ec;\">o que de mais novo</span> está sendo feito no vale do silício e nos principais centros mundiais de inovação em negócios. </span></span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256782009022",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "module_1625678200903",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "0px",
+                      "padding-left": "35px",
+                      "padding-top": "16px"
+                    },
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "people",
+                      "height": 55,
+                      "loading": "disabled",
+                      "max_height": 293,
+                      "max_width": 400,
+                      "size_type": "exact",
+                      "src": "https://pages.cortex-intelligence.com/hubfs/people.png",
+                      "width": 76
+                    },
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 5,
+            "x": 0
+          },
+          "5": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256782009023",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto formatado",
+                  "name": "module_16256782009033",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "0px",
+                      "padding-left": "32px",
+                      "padding-right": "0px",
+                      "padding-top": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<h1 style=\"line-height: 0.6; font-size: 24px; font-weight: bold;\"><span style=\"color: #1e8cff;\">People first</span></h1>\n<h1 style=\"line-height: 1.4; font-size: 18px; font-weight: normal;\"><span style=\"color: #1e8cff; font-size: 18px;\">Cortexianes têm disposição de <span style=\"font-weight: bold;\">ajudar e aprender junto.</span></span></h1>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 7,
+            "x": 5
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256863597482",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "module_16256863597492",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "0px",
+                      "padding-top": "8px"
+                    },
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "people",
+                      "height": 63,
+                      "max_height": 293,
+                      "max_width": 400,
+                      "src": "https://pages.cortex-intelligence.com/hubfs/people.png",
+                      "width": 86
+                    },
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 1,
+            "x": 0
+          },
+          "1": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256863597483",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto formatado",
+                  "name": "module_16256863597494",
+                  "params": {
+                    "css": {
+                      "margin-bottom": "0px",
+                      "padding-bottom": "0px",
+                      "padding-left": "18px",
+                      "padding-right": "0px",
+                      "padding-top": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<h1 style=\"line-height: 0.6; font-size: 30px; font-weight: bold;\"><span style=\"color: #1e8cff;\">People first</span></h1>\n<h1 style=\"line-height: 0.6; font-size: 18px; font-weight: bold;\"><span style=\"color: #1e8cff;\"><span style=\"font-weight: normal;\">Cortexianes têm disposição de</span> ajudar e aprender junto</span></h1>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 11,
+            "x": 1
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256035835522",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto formatado",
+                  "name": "module_16256035835525",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "0px",
+                      "padding-left": "35px",
+                      "padding-right": "35px",
+                      "padding-top": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<p style=\"line-height: 1.5;\"><span><span style=\"font-size: 14px;\">Acreditamos e vivemos o ideal de conviver com pessoas por quem se sente respeito e admiração. </span><br><br><span style=\"font-size: 14px;\">O sentimento de união e o senso de time estão materializados em todas as nossas esferas de interação, desde as reuniões estratégicas às grandes festas, dos 1-1s formais aos rituais de celebração. </span><br><br><span style=\"font-size: 14px;\">Empreender é um jogo de equipe. Incentivamos práticas colaborativas e a horizontalidade do diálogo em toda discussão. </span><br><br><span style=\"font-size: 14px;\">Nossos líderes são estimulados a promover colaboração e integração constantes, não só entre entre as pessoas do seu time, mas com outras áreas da empresa. As informações são compartilhadas de forma transparente e sempre deve haver espaço para troca de feedbacks e diálogos honestos.</span><br></span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 5,
+            "x": 0
+          },
+          "5": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256035835523",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto formatado",
+                  "name": "module_16256035835527",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "0px",
+                      "padding-left": "35px",
+                      "padding-right": "35px",
+                      "padding-top": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<p style=\"line-height: 1.75; font-size: 14px;\"><span>Algumas das nossas práticas evidenciam People First como um de nossos pilares: </span></p>\n<p><span style=\"font-size: 14px;\">→ Nosso plano carreira é <span style=\"line-height: 1.75; font-weight: bold; color: #1e8cff;\">desenhado em conjunto </span> com os próprios cortexianes <br><br>→ Somos adeptos a <span style=\"line-height: 1.75; font-weight: bold; color: #1e8cff;\"> jornadas flexíveis </span> para que as pessoas possam equilibrar o trabalho com a vida pessoal <br><br>→ Somos favoráveis à <span style=\"line-height: 1.75; font-weight: bold; color: #1e8cff;\">diversidade </span> e estamos nos dedicando cada vez mais para fomentá-la na empresa <br><br>→ Temos uma cultura de trabalho com espírito jovem que combina: <span style=\"line-height: 1.75; font-weight: bold; color: #1e8cff;\">desafios, colaboração e diversão no dia a dia </span> <br><br>→ Temos programas de escuta, como o Pulses, e uma cultura que valoriza <span style=\"line-height: 1.75; font-weight: bold; color: #1e8cff;\">o diálogo, o respeito e a transparência nas relações. </span> </span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 7,
+            "x": 5
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256786449292",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto formatado",
+                  "name": "module_16256786449302",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "0px",
+                      "padding-left": "0px",
+                      "padding-right": "23px",
+                      "padding-top": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<p style=\"line-height: 1.5;\"><span><span style=\"font-size: 14px;\">Acreditamos e vivemos o ideal de conviver com pessoas por quem se sente respeito e admiração. </span><br><br><span style=\"font-size: 14px;\">O sentimento de união e o senso de time estão materializados em todas as nossas esferas de interação, desde as reuniões estratégicas às grandes festas, dos 1-1s formais aos rituais de celebração. </span><br><br><span style=\"font-size: 14px;\">Empreender é um jogo de equipe. Incentivamos práticas colaborativas e a horizontalidade do diálogo em toda discussão. </span><br><br><span style=\"font-size: 14px;\">Nossos líderes são estimulados a promover colaboração e integração constantes, não só entre entre as pessoas do seu time, mas com outras áreas da empresa. As informações são compartilhadas de forma transparente e sempre deve haver espaço para troca de feedbacks e diálogos honestos.</span></span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256786449293",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto formatado",
+                  "name": "module_16256786449304",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "0px",
+                      "padding-left": "0px",
+                      "padding-right": "0px",
+                      "padding-top": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<p><span style=\"font-size: 14px;\"><span>Algumas das nossas práticas evidenciam People First como um de nossos pilares:</span></span></p>\n<p><span style=\"font-size: 14px;\">→ Nosso plano carreira é <span style=\"line-height: 1.75; font-weight: bold; color: #1e8cff;\">desenhado em conjunto </span> com os próprios cortexianes <br><br>→ Somos adeptos a <span style=\"line-height: 1.75; font-weight: bold; color: #1e8cff;\"> jornadas flexíveis </span> para que as pessoas possam equilibrar o trabalho com a vida pessoal <br><br>→ Somos favoráveis à <span style=\"line-height: 1.75; font-weight: bold; color: #1e8cff;\">diversidade </span> e estamos nos dedicando cada vez mais para fomentá-la na empresa <br><br>→ Temos uma cultura de trabalho com espírito jovem que combina: <span style=\"line-height: 1.75; font-weight: bold; color: #1e8cff;\">desafios, colaboração e diversão no dia a dia </span> <br><br>→ Temos programas de escuta, como o Pulses, e uma cultura que valoriza <span style=\"line-height: 1.75; font-weight: bold; color: #1e8cff;\">o diálogo, o respeito e a transparência nas relações. </span> </span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256790728392",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich Text",
+                  "name": "module_16256790344394",
+                  "params": {
+                    "css": {
+                      "margin-top": "-80px",
+                      "padding-bottom": "104px",
+                      "padding-left": "28px",
+                      "padding-top": "64px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<h1 style=\"font-size: 48px; font-weight: normal; line-height: 1.1;\"><span style=\"font-size: 36px;\"><span style=\"color: #37324b;\"> Nosso </span><span style=\"color: #37324b;\"><span style=\"font-weight: bold;\">sonho</span></span></span></h1>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16255973693072",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    },
+                    "mobile": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 48
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16255973693074",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "cell_16255973693076",
+                        "params": {
+                          "css_class": "dnd-column"
+                        },
+                        "rowMetaData": [
+                          {
+                            "cssClass": "dnd-row"
+                          }
+                        ],
+                        "rows": [
+                          {
+                            "0": {
+                              "cells": [],
+                              "cssClass": "",
+                              "cssId": "",
+                              "cssStyle": "",
+                              "label": "Rich Text",
+                              "name": "module_16255973693078",
+                              "params": {
+                                "css": {
+                                  "margin-top": "0px"
+                                },
+                                "css_class": "dnd-module",
+                                "html": "<h1 style=\"font-size: 48px; font-weight: normal;\"><span style=\"color: #37324b;\"> Nosso <span style=\"font-weight: bold;\">sonho</span></span></h1>",
+                                "module_id": 1155639,
+                                "schema_version": 2
+                              },
+                              "rowMetaData": [],
+                              "rows": [],
+                              "type": "custom_widget",
+                              "w": 12,
+                              "x": 0
+                            }
+                          }
+                        ],
+                        "type": "cell",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16255964084422",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16255964084424",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich Text",
+                        "name": "module_16255964084426",
+                        "params": {
+                          "css": {
+                            "padding-bottom": "0px",
+                            "padding-right": "32px",
+                            "padding-top": "0px"
+                          },
+                          "css_class": "dnd-module",
+                          "html": "<h1 style=\"font-size: 20px; font-weight: normal; text-align: left; line-height: 1.41;\"><span> <span style=\"font-family: montserrat; line-height: 1.41;\">Somos um time de pessoas altamente focadas em construir <span style=\"font-family: gotham; font-weight: bold;\">a melhor tecnologia de Big Data e IA para Marketing e Vendas da América Latina</span>, ajudando grandes empresas a crescer com inteligência de dados.</span><br></span></h1>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 5,
+                  "x": 0
+                },
+                "5": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1625669583823",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich Text",
+                        "name": "module_16256695838233",
+                        "params": {
+                          "css": {
+                            "padding-bottom": "0px",
+                            "padding-top": "8px"
+                          },
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 18px; font-weight: normal; text-align: left; line-height: 1.4;\"><span><span style=\"font-size: 14px;\">Temos grandes parceiros que acreditam e compartilham essa jornada com a gente. Em 2020, com o aporte de R$ 170 milhões feito pelo SoftBank e a Riverwood Capital, nos tornamos a empresa de Big Data e IA mais capitalizada da América Latina, e passamos a ter o <span style=\"font-weight: bold;\">apoio de dois dos maiores e mais experientes fundos de tecnologia do mundo.</span> </span><br><br><span style=\"font-size: 14px;\">Em 2021, consolidamos ainda mais nossa liderança com a <span style=\"font-weight: bold;\">aquisição da ITB360 </span> , startup especializada na coleta de dados sobre empresas para inteligência de vendas, e que possui comprovadamente a base mais ampla e precisa do mercado, sendo a única com mais de 17 mil fontes de dados em 150 países. </span><br><br><span style=\"font-size: 14px;\">Estamos escrevendo uma história cheia de conquistas, e ainda há muito mais pela frente. </span><span style=\"font-weight: bold; font-size: 14px;\">Vamos juntes? </span> <br></span></p>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 7,
+                  "x": 5
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1625679298894",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16256792988943",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich Text",
+                        "name": "module_16256792988946",
+                        "params": {
+                          "css": {
+                            "padding-bottom": "32px",
+                            "padding-right": "32px",
+                            "padding-top": "0px"
+                          },
+                          "css_class": "dnd-module",
+                          "html": "<h1 style=\"font-size: 26px; font-weight: normal; text-align: left; line-height: 1.41;\"><span> <span style=\"line-height: 1.41;\">Somos um time de pessoas altamente focadas em construir <span style=\"font-weight: bold;\">a melhor tecnologia de Big Data e IA para Marketing e Vendas da América Latina</span>, ajudando grandes empresas a crescer com inteligência de dados.</span><br></span></h1>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 5,
+                  "x": 0
+                },
+                "5": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16256792988944",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich Text",
+                        "name": "module_16256792988948",
+                        "params": {
+                          "css": {
+                            "padding-bottom": "0px",
+                            "padding-top": "8px"
+                          },
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 18px; font-weight: normal; text-align: left; line-height: 1.4;\"><span><span style=\"font-size: 14px;\">Temos grandes parceiros que acreditam e compartilham essa jornada com a gente. Em 2020, com o aporte de R$ 170 milhões feito pelo SoftBank e a Riverwood Capital, nos tornamos a empresa de Big Data e IA mais capitalizada da América Latina, e passamos a ter o <span style=\"font-weight: bold;\">apoio de dois dos maiores e mais experientes fundos de tecnologia do mundo.</span> </span><br><br><span style=\"font-size: 14px;\">Em 2021, consolidamos ainda mais nossa liderança com a <span style=\"font-weight: bold;\">aquisição da ITB360 </span> , startup especializada na coleta de dados sobre empresas para inteligência de vendas, e que possui comprovadamente a base mais ampla e precisa do mercado, sendo a única com mais de 17 mil fontes de dados em 150 países. </span><br><br><span style=\"font-size: 14px;\">Estamos escrevendo uma história cheia de conquistas, e ainda há muito mais pela frente. </span><span style=\"font-weight: bold; font-size: 14px;\">Vamos juntes? </span> <br></span></p>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 7,
+                  "x": 5
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16255964001712",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    },
+                    "mobile": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 48
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Botão",
+                  "name": "widget_1625596848573",
+                  "params": {
+                    "button_text": "Acessar vagas",
+                    "css": {
+                      "background-color": "#37324B",
+                      "border-radius": "50px",
+                      "border-style": "solid",
+                      "border-width": "0px",
+                      "margin-top": "-12px",
+                      "padding-bottom": "16px",
+                      "padding-left": "32px",
+                      "padding-right": "32px",
+                      "padding-top": "15px"
+                    },
+                    "css_class": "dnd-module",
+                    "link": {
+                      "no_follow": false,
+                      "open_in_new_tab": true,
+                      "url": {
+                        "href": "https://cortex.gupy.io/",
+                        "type": "EXTERNAL"
+                      }
+                    },
+                    "module_id": 8243667,
+                    "schema_version": 2,
+                    "style": {
+                      "button_color": {
+                        "color": "#37324B",
+                        "opacity": 100
+                      },
+                      "button_font": {
+                        "color": "#FFFFFF",
+                        "font_set": "DEFAULT",
+                        "size": 18,
+                        "size_unit": "px"
+                      },
+                      "button_hover_color": {
+                        "color": "#37324B",
+                        "opacity": 100
+                      },
+                      "override_default_style": true,
+                      "text_hover_color": {
+                        "color": "#ffffff",
+                        "opacity": 100
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16256794967902",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    },
+                    "mobile": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 48
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Botão",
+                  "name": "module_16256794967904",
+                  "params": {
+                    "button_text": "Acessar vagas",
+                    "css": {
+                      "background-color": "#37324B",
+                      "border-radius": "50px",
+                      "border-style": "solid",
+                      "border-width": "0px",
+                      "margin-top": "-12px",
+                      "padding-bottom": "16px",
+                      "padding-left": "32px",
+                      "padding-right": "32px",
+                      "padding-top": "15px"
+                    },
+                    "css_class": "dnd-module",
+                    "link": {
+                      "no_follow": false,
+                      "open_in_new_tab": true,
+                      "url": {
+                        "href": "https://cortex.gupy.io/",
+                        "type": "EXTERNAL"
+                      }
+                    },
+                    "module_id": 8243667,
+                    "schema_version": 2,
+                    "style": {
+                      "button_color": {
+                        "color": "#37324B",
+                        "opacity": 100
+                      },
+                      "button_font": {
+                        "color": "#FFFFFF",
+                        "font_set": "DEFAULT",
+                        "size": 18,
+                        "size_unit": "px"
+                      },
+                      "button_hover_color": {
+                        "color": "#37324B",
+                        "opacity": 100
+                      },
+                      "override_default_style": true,
+                      "text_hover_color": {
+                        "color": "#ffffff",
+                        "opacity": 100
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16267109543302",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1626711504329",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "cell_1626713046028",
+                        "params": {
+                          "css_class": "dnd-column"
+                        },
+                        "rowMetaData": [
+                          {
+                            "cssClass": "dnd-row"
+                          }
+                        ],
+                        "rows": [
+                          {
+                            "0": {
+                              "cells": [],
+                              "cssClass": "",
+                              "cssId": "",
+                              "cssStyle": "",
+                              "label": "Imagem",
+                              "name": "widget_1626713045857",
+                              "params": {
+                                "css": {
+                                  "padding-right": "0px",
+                                  "padding-top": "0px"
+                                },
+                                "css_class": "dnd-module",
+                                "img": {
+                                  "alt": "vendas",
+                                  "height": 334,
+                                  "loading": "disabled",
+                                  "max_height": 62,
+                                  "max_width": 74,
+                                  "size_type": "auto_custom_max",
+                                  "src": "https://pages.cortex-intelligence.com/hubfs/vendas.png",
+                                  "width": 400
+                                },
+                                "module_id": 1155231,
+                                "schema_version": 2
+                              },
+                              "rowMetaData": [],
+                              "rows": [],
+                              "type": "custom_widget",
+                              "w": 12,
+                              "x": 0
+                            }
+                          }
+                        ],
+                        "type": "cell",
+                        "w": 2,
+                        "x": 0
+                      },
+                      "2": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "cell_1626713046032",
+                        "params": {
+                          "css_class": "dnd-column"
+                        },
+                        "rowMetaData": [
+                          {
+                            "cssClass": "dnd-row"
+                          }
+                        ],
+                        "rows": [
+                          {
+                            "0": {
+                              "cells": [],
+                              "cssClass": "",
+                              "cssId": "",
+                              "cssStyle": "",
+                              "label": "Texto formatado",
+                              "name": "widget_1626711504141",
+                              "params": {
+                                "css": {
+                                  "padding-left": "0px"
+                                },
+                                "css_class": "dnd-module",
+                                "html": "<h1><span style=\"color: #ff3c82;\">Vendas</span></h1>",
+                                "module_id": 1155639,
+                                "schema_version": 2
+                              },
+                              "rowMetaData": [],
+                              "rows": [],
+                              "type": "custom_widget",
+                              "w": 12,
+                              "x": 0
+                            }
+                          }
+                        ],
+                        "type": "cell",
+                        "w": 10,
+                        "x": 2
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto formatado",
+                        "name": "module_16267130836293",
+                        "params": {
+                          "css": {
+                            "margin-top": "-8px",
+                            "padding-bottom": "8px",
+                            "padding-top": "0px"
+                          },
+                          "css_class": "dnd-module",
+                          "html": "<h3 style=\"font-weight: normal;\">Impacte o crescimento&nbsp;de grandes empresas trabalhando com Big Data, IA e Analytics</h3>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Botão",
+                        "name": "module_16267118556563",
+                        "params": {
+                          "button_text": "Conheça a área de Vendas",
+                          "css": {
+                            "background-color": "#FF3C82",
+                            "border-radius": "50px",
+                            "border-style": "solid",
+                            "border-width": "0px",
+                            "margin-top": "12px",
+                            "padding-bottom": "16px",
+                            "padding-left": "32px",
+                            "padding-right": "32px",
+                            "padding-top": "15px"
+                          },
+                          "css_class": "dnd-module",
+                          "link": {
+                            "no_follow": false,
+                            "open_in_new_tab": true,
+                            "url": {
+                              "href": "https://pages.cortex-intelligence.com/carreiras-vendas",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          "module_id": 8243667,
+                          "schema_version": 2,
+                          "style": {
+                            "button_color": {
+                              "color": "#FF3C82",
+                              "opacity": 100
+                            },
+                            "button_font": {
+                              "color": "#FFFFFF",
+                              "fallback": "sans-serif",
+                              "font": "Open Sans",
+                              "font_set": "GOOGLE",
+                              "size": 18,
+                              "size_unit": "px",
+                              "styles": {},
+                              "variant": "600"
+                            },
+                            "button_hover_color": {
+                              "color": "#FF3C82",
+                              "opacity": 100
+                            },
+                            "override_default_style": true,
+                            "text_hover_color": {
+                              "color": "#ffffff",
+                              "opacity": 100
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "cell_1626714615597",
+                        "params": {
+                          "css_class": "dnd-column"
+                        },
+                        "rowMetaData": [
+                          {
+                            "cssClass": "dnd-row"
+                          }
+                        ],
+                        "rows": [
+                          {
+                            "0": {
+                              "cells": [],
+                              "cssClass": "",
+                              "cssId": "",
+                              "cssStyle": "",
+                              "label": "Imagem",
+                              "name": "widget_1626714615210",
+                              "params": {
+                                "css_class": "dnd-module",
+                                "img": {
+                                  "alt": "placeholder_200x200",
+                                  "height": 200,
+                                  "loading": "disabled",
+                                  "size_type": "auto",
+                                  "src": "https://static.hubspot.com/final/img/content/email-template-images/placeholder_200x200.png",
+                                  "width": 200
+                                },
+                                "module_id": 1155231,
+                                "schema_version": 2
+                              },
+                              "rowMetaData": [],
+                              "rows": [],
+                              "type": "custom_widget",
+                              "w": 12,
+                              "x": 0
+                            }
+                          }
+                        ],
+                        "type": "cell",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1626711499557",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "cell_1626713058617",
+                        "params": {
+                          "css_class": "dnd-column"
+                        },
+                        "rowMetaData": [
+                          {
+                            "cssClass": "dnd-row"
+                          }
+                        ],
+                        "rows": [
+                          {
+                            "0": {
+                              "cells": [],
+                              "cssClass": "",
+                              "cssId": "",
+                              "cssStyle": "",
+                              "label": "Imagem",
+                              "name": "module_16267130547523",
+                              "params": {
+                                "css_class": "dnd-module",
+                                "img": {
+                                  "alt": "tecnologia",
+                                  "height": 351,
+                                  "loading": "disabled",
+                                  "max_height": 65,
+                                  "max_width": 74,
+                                  "size_type": "auto_custom_max",
+                                  "src": "https://pages.cortex-intelligence.com/hubfs/tecnologia.png",
+                                  "width": 400
+                                },
+                                "module_id": 1155231,
+                                "schema_version": 2
+                              },
+                              "rowMetaData": [],
+                              "rows": [],
+                              "type": "custom_widget",
+                              "w": 12,
+                              "x": 0
+                            }
+                          }
+                        ],
+                        "type": "cell",
+                        "w": 2,
+                        "x": 0
+                      },
+                      "2": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "cell_1626713058620",
+                        "params": {
+                          "css_class": "dnd-column"
+                        },
+                        "rowMetaData": [
+                          {
+                            "cssClass": "dnd-row"
+                          }
+                        ],
+                        "rows": [
+                          {
+                            "0": {
+                              "cells": [],
+                              "cssClass": "",
+                              "cssId": "",
+                              "cssStyle": "",
+                              "label": "Texto formatado",
+                              "name": "widget_1626711499390",
+                              "params": {
+                                "css": {
+                                  "padding-left": "0px"
+                                },
+                                "css_class": "dnd-module",
+                                "html": "<h1><span style=\"color: #00b9b4;\">Tecnologia</span></h1>",
+                                "module_id": 1155639,
+                                "schema_version": 2
+                              },
+                              "rowMetaData": [],
+                              "rows": [],
+                              "type": "custom_widget",
+                              "w": 12,
+                              "x": 0
+                            }
+                          }
+                        ],
+                        "type": "cell",
+                        "w": 10,
+                        "x": 2
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto formatado",
+                        "name": "module_16267131041273",
+                        "params": {
+                          "css": {
+                            "margin-bottom": "0px",
+                            "margin-top": "-8px",
+                            "padding-bottom": "8px"
+                          },
+                          "css_class": "dnd-module",
+                          "html": "<h3 style=\"font-weight: normal;\">Faça parte da construção da&nbsp;plataforma de inteligência&nbsp;mais completa da América Latina</h3>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Botão",
+                        "name": "module_16267118742403",
+                        "params": {
+                          "button_text": "Conheça a área de Tecnologia",
+                          "css": {
+                            "background-color": "#00B9B4",
+                            "border-radius": "50px",
+                            "border-style": "solid",
+                            "border-width": "0px",
+                            "margin-top": "12px",
+                            "padding-bottom": "16px",
+                            "padding-left": "32px",
+                            "padding-right": "32px",
+                            "padding-top": "15px"
+                          },
+                          "css_class": "dnd-module",
+                          "link": {
+                            "no_follow": false,
+                            "open_in_new_tab": true,
+                            "url": {
+                              "href": "https://pages.cortex-intelligence.com/carreiras-tecnologia",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          "module_id": 8243667,
+                          "schema_version": 2,
+                          "style": {
+                            "button_color": {
+                              "color": "#00B9B4",
+                              "opacity": 100
+                            },
+                            "button_font": {
+                              "color": "#FFFFFF",
+                              "fallback": "sans-serif",
+                              "font": "Open Sans",
+                              "font_set": "GOOGLE",
+                              "size": 18,
+                              "size_unit": "px",
+                              "styles": {},
+                              "variant": "600"
+                            },
+                            "button_hover_color": {
+                              "color": "#00B9B4",
+                              "opacity": 100
+                            },
+                            "override_default_style": true,
+                            "text_hover_color": {
+                              "color": "#ffffff",
+                              "opacity": 100
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "name": "[Institucional] Cortex Culture 2021",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-07-07T18:14:05Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "cultura",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/base-empty.html",
+  "translations": {},
+  "updatedAt": "2025-10-06T05:56:16.147Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/cultura",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

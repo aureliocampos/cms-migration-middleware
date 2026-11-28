@@ -1,0 +1,340 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2022-02-15T17:18:23.473Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Obrigado! Crescer pode ser mais simples com inteligência",
+  "id": "228742036357",
+  "layoutSections": {
+    "dnd__banner": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Banner",
+      "name": "dnd__banner",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 150,
+              "g": 45,
+              "r": 100
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 100
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 80
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 80
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 940
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd__banner-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "dnd__banner-module-2",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "extra_classes": "widget-type-rich_text",
+                    "html": "<p id=\"register-now\" data-hs-anchor=\"true\"><span style=\"font-family: Arial, Helvetica, sans-serif;\">eBook</span></p>\n<h1>Obrigado pelo interesse em <br>nosso conteúdo</h1>\n<p style=\"font-size: 1.33rem; line-height: 1.36; margin-top: 1.2rem; font-weight: bold;\"><span style=\"font-family: Arial, Helvetica, sans-serif;\">O material&nbsp;foi enviado para </span><br><span style=\"font-family: Arial, Helvetica, sans-serif;\">o seu e-mail.</span></p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "styles": {},
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 7,
+            "x": 0
+          },
+          "7": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd__banner-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "widget_1640288521699",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "-20px",
+                      "padding-top": "20px"
+                    },
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "eBook_LP-coletanea-de-cases-de-comunicacao",
+                      "height": 1566,
+                      "loading": "lazy",
+                      "max_height": 1566,
+                      "max_width": 1388,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/eBook_LP-coletanea-de-cases-de-comunicacao.png",
+                      "width": 1388
+                    },
+                    "link": "",
+                    "module_id": 1155231,
+                    "schema_version": 2,
+                    "target": false
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 5,
+            "x": 7
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "dnd__checklist": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Checklist",
+      "name": "dnd__checklist",
+      "params": {},
+      "rowMetaData": [],
+      "rows": [],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "dnd__experts": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Experts",
+      "name": "dnd__experts",
+      "params": {},
+      "rowMetaData": [],
+      "rows": [],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "dnd__footer": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Footer",
+      "name": "dnd__footer",
+      "params": {},
+      "rowMetaData": [],
+      "rows": [],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "dnd__header": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Header",
+      "name": "dnd__header",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 251,
+              "g": 246,
+              "r": 246
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 14
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 14
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 940
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Logo",
+            "name": "dnd__header-module-1",
+            "params": {
+              "css": {
+                "border-radius": "9px",
+                "margin-bottom": "20px",
+                "margin-top": "25px",
+                "padding-bottom": "0px",
+                "padding-top": "0px"
+              },
+              "css_class": "dnd-module",
+              "extra_classes": "widget-type-logo",
+              "heading_level": "h1",
+              "img": {
+                "alt": "Logo cortex principal",
+                "height": 23,
+                "loading": "disabled",
+                "override_inherited_src": true,
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+                "width": 134
+              },
+              "link": "",
+              "open_in_new_tab": false,
+              "path": "@hubspot/logo",
+              "schema_version": 2,
+              "smart_objects": [],
+              "smart_type": "NOT_SMART",
+              "styles": {},
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Saiba como e por que a inteligência de dados é transformadora ao longo de toda jornada aquisição de clientes!",
+  "name": "[PR e SI] eBook - TY - Crescer pode ser mais simples com inteligência",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-02-15T17:19:03Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "crescer-pode-ser-mais-simples-com-inteligencia-obrigado",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "@hubspot/compass_theme/templates/compass_-_event.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:06:12.982Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/crescer-pode-ser-mais-simples-com-inteligencia-obrigado",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

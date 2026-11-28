@@ -1,0 +1,811 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "campaign": "d7f29253-f017-4076-93c6-f457fb906d35",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2023-04-28T12:46:14.514Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/B2B%20WEEK%20-%20banner%20email%20-%20intern%20Cortex-1.png",
+  "featuredImageAltText": "Vendas B2B Week 2ª Edição",
+  "headHtml": "<!-- Facebook Pixel Code -->\n<script>\n!function(f,b,e,v,n,t,s)\n{if(f.fbq)return;n=f.fbq=function(){n.callMethod?\nn.callMethod.apply(n,arguments):n.queue.push(arguments)};\nif(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';\nn.queue=[];t=b.createElement(e);t.async=!0;\nt.src=v;s=b.getElementsByTagName(e)[0];\ns.parentNode.insertBefore(t,s)}(window,document,'script',\n'https://connect.facebook.net/en_US/fbevents.js');\n fbq('init', '212406600065834'); \nfbq('track', 'PageView');\n</script>\n<noscript>\n <img height=\"1\" width=\"1\" \nsrc=\"https://www.facebook.com/tr?id=212406600065834&ev=PageView\n&noscript=1\"/>\n</noscript>\n<!-- End Facebook Pixel Code -->\n<style>\n  .event__info>.text {\n    max-width:575px;\n  }\n  .section__specialists {\n    background-color: var(--darkest);\n  }\n  .section__specialists .section__title {\n    color: var(--white);\n  }\n</style>\n",
+  "htmlTitle": "Obrigado por se inscrever no Vendas B2B Week - 2ª edição!",
+  "id": "228742037171",
+  "layoutSections": {
+    "main_portal": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "main",
+      "name": "main_portal",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Banner do Evento",
+            "name": "main_portal-module-1",
+            "params": {
+              "config_module": {
+                "remover_cta": true
+              },
+              "css_class": "dnd-module",
+              "cta": {
+                "link_field": {
+                  "href": "#section-form",
+                  "type": "EXTERNAL"
+                },
+                "text_field": "Quero me inscrever"
+              },
+              "data_escrita": "Obrigado por se inscrever!",
+              "elemento_1_": {
+                "alt": "Group 3121",
+                "height": 401,
+                "loading": "eager",
+                "max_height": 401,
+                "max_width": 349,
+                "size_type": "auto",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%203121.svg",
+                "width": 349
+              },
+              "elemento_2_": {
+                "alt": "Group 3121",
+                "height": 401,
+                "loading": "eager",
+                "max_height": 401,
+                "max_width": 349,
+                "size_type": "auto",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%203121.svg",
+                "width": 349
+              },
+              "event_description": "<span>Você vai receber as informações do evento no seu e-mail! Também disponibilizaremos os links das palestras nessa página - salve nos favoritos ;)</span>",
+              "logo_do_evento": {
+                "alt": "logo-6-vendas-b2b-week (1)",
+                "height": 691,
+                "loading": "lazy",
+                "max_height": 691,
+                "max_width": 956,
+                "size_type": "auto",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-6-vendas-b2b-week%20(1).svg",
+                "width": 956
+              },
+              "path": "/cortex-intelligence/modules/main-b2b-week",
+              "schema_version": 2,
+              "smart_type": "NOT_SMART",
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Parceiros e Apoiadores",
+            "name": "main_portal-module-2",
+            "params": {
+              "css_class": "dnd-module",
+              "grupo_de_especialistas": [
+                {
+                  "card_day": {
+                    "cta": {
+                      "link_field": {
+                        "href": "https://youtu.be/_HTJmw-2uZw",
+                        "type": "EXTERNAL"
+                      },
+                      "text_field": "Link da gravação"
+                    },
+                    "header": {
+                      "datetime_field": 1678708800000,
+                      "title": "Planejamento estratégico"
+                    },
+                    "logo": {
+                      "alt": "logo mkt4sales colorido sem   tagline",
+                      "height": 128,
+                      "loading": "lazy",
+                      "max_height": 128,
+                      "max_width": 498,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo%20mkt4sales%20colorido%20sem%20%20%20tagline.png",
+                      "width": 498
+                    },
+                    "specialist_card": [
+                      {
+                        "cargo": "Founder e CEO na Mkt4Sales",
+                        "image_field": {
+                          "alt": "carlos campos",
+                          "height": 324,
+                          "loading": "lazy",
+                          "max_height": 324,
+                          "max_width": 324,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/carlos%20campos.png",
+                          "width": 324
+                        },
+                        "name_field": "Carlos Campos",
+                        "social_links": {
+                          "facebook_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "instagram_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "linkedin_url": {
+                            "href": "https://www.linkedin.com/in/carloshacampos/",
+                            "type": "EXTERNAL"
+                          }
+                        }
+                      },
+                      {
+                        "cargo": "VP de Marketing e Vendas na Cortex",
+                        "image_field": {
+                          "alt": "Marcelo Ferreira",
+                          "height": 800,
+                          "loading": "lazy",
+                          "max_height": 800,
+                          "max_width": 800,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Marcelo%20Ferreira.jpg",
+                          "width": 800
+                        },
+                        "name_field": "Marcelo Ferreira",
+                        "social_links": {
+                          "facebook_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "instagram_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "linkedin_url": {
+                            "href": "https://www.linkedin.com/in/marcelo-ferreira-8837888/",
+                            "type": "EXTERNAL"
+                          }
+                        }
+                      },
+                      {
+                        "cargo": "Sales Engineering na Cortex (mediadora)",
+                        "image_field": {
+                          "alt": "Mariana Ribeiro",
+                          "height": 200,
+                          "loading": "lazy",
+                          "max_height": 200,
+                          "max_width": 200,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Mariana%20Ribeiro.png",
+                          "width": 200
+                        },
+                        "name_field": "Mariana Ribeiro",
+                        "social_links": {
+                          "facebook_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "instagram_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "linkedin_url": {
+                            "href": "https://www.linkedin.com/in/leonardo-maturana/",
+                            "type": "EXTERNAL"
+                          }
+                        }
+                      }
+                    ],
+                    "texto": "<div>\n<div><span>Plano de vendas focado em metas: como calcular volumetria e distribuir entre o time para bater a meta de vendas</span></div>\n<div>\n<article>&nbsp;</article>\n</div>\n</div>\n<div>\n<article>&nbsp;</article>\n</div>"
+                  }
+                },
+                {
+                  "card_day": {
+                    "cta": {
+                      "link_field": {
+                        "href": "https://youtu.be/GJWAGxTixBo",
+                        "type": "EXTERNAL"
+                      },
+                      "text_field": "Link da gravação"
+                    },
+                    "header": {
+                      "datetime_field": 1678795200000,
+                      "title": "Geração de demanda"
+                    },
+                    "logo": {
+                      "alt": "exact sales",
+                      "height": 49,
+                      "loading": "lazy",
+                      "max_height": 49,
+                      "max_width": 132,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/exact%20sales.png",
+                      "width": 132
+                    },
+                    "specialist_card": [
+                      {
+                        "cargo": "Gerente de Pré-Vendas na Exact Sales",
+                        "image_field": {
+                          "alt": "Samanta Lopes",
+                          "height": 800,
+                          "loading": "lazy",
+                          "max_height": 800,
+                          "max_width": 800,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Samanta%20Lopes.jpg",
+                          "width": 800
+                        },
+                        "name_field": "Samanta Lopes",
+                        "social_links": {
+                          "facebook_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "instagram_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "linkedin_url": {
+                            "href": "https://www.linkedin.com/in/samantalopesvieira/",
+                            "type": "EXTERNAL"
+                          }
+                        }
+                      },
+                      {
+                        "cargo": "Coordenadora de Demand Gen na Cortex",
+                        "image_field": {
+                          "alt": "Gabriela Oliveira",
+                          "height": 800,
+                          "loading": "lazy",
+                          "max_height": 800,
+                          "max_width": 800,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Gabriela%20Oliveira.jpg",
+                          "width": 800
+                        },
+                        "name_field": "Gabriela Oliveira",
+                        "social_links": {
+                          "facebook_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "instagram_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "linkedin_url": {
+                            "href": "https://www.linkedin.com/in/gabriela-oliveira-35b234138/",
+                            "type": "EXTERNAL"
+                          }
+                        }
+                      },
+                      {
+                        "cargo": "Sales Enablement na Cortex (mediador)",
+                        "image_field": {
+                          "alt": "Joao Vitor Andrade",
+                          "height": 720,
+                          "loading": "lazy",
+                          "max_height": 720,
+                          "max_width": 720,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Joao%20Vitor%20Andrade.jpg",
+                          "width": 720
+                        },
+                        "name_field": "João Vitor Andrade (mediador)",
+                        "social_links": {
+                          "facebook_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "instagram_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "linkedin_url": {
+                            "href": "https://www.linkedin.com/in/jv-andrade/",
+                            "type": "EXTERNAL"
+                          }
+                        }
+                      }
+                    ],
+                    "texto": "<div><span>Como trabalhar todo o funil de geração e qualificação de leads com Inteligência</span></div>\n<div>\n<article>&nbsp;</article>\n</div>"
+                  }
+                },
+                {
+                  "card_day": {
+                    "cta": {
+                      "link_field": {
+                        "href": "https://youtu.be/iad_xJwCR_c",
+                        "type": "EXTERNAL"
+                      },
+                      "text_field": "Link da gravação"
+                    },
+                    "header": {
+                      "datetime_field": 1678881600000,
+                      "title": "Processos de Vendas"
+                    },
+                    "logo": {
+                      "alt": "logo agendor (2)",
+                      "height": 44,
+                      "loading": "lazy",
+                      "max_height": 44,
+                      "max_width": 169,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo%20agendor%20(2).png",
+                      "width": 169
+                    },
+                    "specialist_card": [
+                      {
+                        "cargo": "Especialista de vendas na Agendor",
+                        "image_field": {
+                          "alt": "gustavo gomes",
+                          "height": 324,
+                          "loading": "lazy",
+                          "max_height": 324,
+                          "max_width": 324,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/gustavo%20gomes.png",
+                          "width": 324
+                        },
+                        "name_field": "Gustavo Gomes",
+                        "social_links": {
+                          "facebook_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "instagram_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "linkedin_url": {
+                            "href": "https://www.linkedin.com/in/gustavo-gomes-sales/",
+                            "type": "EXTERNAL"
+                          }
+                        }
+                      },
+                      {
+                        "cargo": "Diretor de Growth Planning & Operations na Cortex",
+                        "image_field": {
+                          "alt": "Vitor Hugo Vila Verde",
+                          "height": 200,
+                          "loading": "lazy",
+                          "max_height": 200,
+                          "max_width": 200,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vitor%20Hugo%20Vila%20Verde.jpg",
+                          "width": 200
+                        },
+                        "name_field": "Vitor Hugo Vila Verde",
+                        "social_links": {
+                          "facebook_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "instagram_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "linkedin_url": {
+                            "href": "https://www.linkedin.com/in/vitorvilaverde/",
+                            "type": "EXTERNAL"
+                          }
+                        }
+                      },
+                      {
+                        "cargo": "Coordenadora de Growth Ops na Cortex",
+                        "image_field": {
+                          "alt": "isabela oviedo",
+                          "height": 360,
+                          "loading": "lazy",
+                          "max_height": 360,
+                          "max_width": 360,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/isabela%20oviedo.png",
+                          "width": 360
+                        },
+                        "name_field": "Isabela Oviedo (mediadora)",
+                        "social_links": {
+                          "facebook_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "instagram_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "linkedin_url": {
+                            "href": "https://www.linkedin.com/in/isabela-oviedo-bb04279b/",
+                            "type": "EXTERNAL"
+                          }
+                        }
+                      }
+                    ],
+                    "texto": "<div>\n<div><span>A importância do CRM para estruturar o processo de vendas B2B com eficiência</span></div>\n<div>\n<article>&nbsp;</article>\n</div>\n</div>\n<div>\n<article>&nbsp;</article>\n</div>"
+                  }
+                },
+                {
+                  "card_day": {
+                    "cta": {
+                      "link_field": {
+                        "href": "https://youtu.be/63jTn_o-0Lw",
+                        "type": "EXTERNAL"
+                      },
+                      "text_field": "Link da gravação"
+                    },
+                    "header": {
+                      "datetime_field": 1678968000000,
+                      "title": "Técnicas de Vendas"
+                    },
+                    "logo": {
+                      "alt": "BRANDMARK_ZENVIA_horizontal_positivo",
+                      "height": 32,
+                      "loading": "lazy",
+                      "max_height": 32,
+                      "max_width": 135,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/BRANDMARK_ZENVIA_horizontal_positivo.png",
+                      "width": 135
+                    },
+                    "specialist_card": [
+                      {
+                        "cargo": "Gerente de negócios na Zenvia",
+                        "image_field": {
+                          "alt": "Efraim Vaciloto",
+                          "height": 200,
+                          "loading": "lazy",
+                          "max_height": 200,
+                          "max_width": 200,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Efraim%20Vaciloto.png",
+                          "width": 200
+                        },
+                        "name_field": "Efraim Vaciloto",
+                        "social_links": {
+                          "facebook_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "instagram_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "linkedin_url": {
+                            "href": "https://www.linkedin.com/in/efraimrvaciloto/",
+                            "type": "EXTERNAL"
+                          }
+                        }
+                      },
+                      {
+                        "cargo": "Sales Enablement na Cortex",
+                        "image_field": {
+                          "alt": "Matheus Santos",
+                          "height": 200,
+                          "loading": "lazy",
+                          "max_height": 200,
+                          "max_width": 200,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Matheus%20Santos.jpg",
+                          "width": 200
+                        },
+                        "name_field": "Matheus Santos",
+                        "social_links": {
+                          "facebook_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "instagram_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "linkedin_url": {
+                            "href": "https://www.linkedin.com/in/matheus-santos-486b6b77/",
+                            "type": "EXTERNAL"
+                          }
+                        }
+                      },
+                      {
+                        "cargo": "Coordenador de Inbound Marketing e Conteúdo na Cortex",
+                        "image_field": {
+                          "alt": "marcelo-egypto",
+                          "height": 800,
+                          "loading": "lazy",
+                          "max_height": 800,
+                          "max_width": 800,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/marcelo-egypto.jpg",
+                          "width": 800
+                        },
+                        "name_field": "Marcelo Egypto (mediador)",
+                        "social_links": {
+                          "facebook_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "instagram_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "linkedin_url": {
+                            "href": "https://www.linkedin.com/in/fernanda-f-veras/",
+                            "type": "EXTERNAL"
+                          }
+                        }
+                      }
+                    ],
+                    "texto": "<div><span>Quais técnicas de vendas usar em 2023 para melhorar a sua performance</span></div>\n<div>\n<article>&nbsp;</article>\n</div>"
+                  }
+                },
+                {
+                  "card_day": {
+                    "cta": {
+                      "link_field": {
+                        "href": "https://www.youtube.com/watch?v=upeCUyY55bk",
+                        "type": "EXTERNAL"
+                      },
+                      "text_field": "Link da gravação"
+                    },
+                    "header": {
+                      "datetime_field": 1679054400000,
+                      "title": "Performance de Vendas"
+                    },
+                    "logo": {
+                      "alt": "logo Maestro ABM",
+                      "height": 128,
+                      "loading": "lazy",
+                      "max_height": 128,
+                      "max_width": 519,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo%20Maestro%20ABM.png",
+                      "width": 519
+                    },
+                    "specialist_card": [
+                      {
+                        "cargo": "Cofounder e CEO na Maestro ABM",
+                        "image_field": {
+                          "alt": "felipe spina",
+                          "height": 800,
+                          "loading": "lazy",
+                          "max_height": 800,
+                          "max_width": 800,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/felipe%20spina.jpg",
+                          "width": 800
+                        },
+                        "name_field": "Felipe Spina",
+                        "social_links": {
+                          "facebook_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "instagram_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "linkedin_url": {
+                            "href": "https://www.linkedin.com/in/fspina/",
+                            "type": "EXTERNAL"
+                          }
+                        }
+                      },
+                      {
+                        "cargo": "Sócia e Head de Customer Success na Maestro ABM",
+                        "image_field": {
+                          "alt": "amanda feitosa",
+                          "height": 360,
+                          "loading": "lazy",
+                          "max_height": 360,
+                          "max_width": 360,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/amanda%20feitosa.png",
+                          "width": 360
+                        },
+                        "name_field": "Amanda Feitosa",
+                        "social_links": {
+                          "facebook_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "instagram_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "linkedin_url": {
+                            "href": "https://www.linkedin.com/in/amandafeitosa/",
+                            "type": "EXTERNAL"
+                          }
+                        }
+                      },
+                      {
+                        "cargo": "Head de Sales Engineering na Cortex",
+                        "image_field": {
+                          "alt": "pedro escarabelin",
+                          "height": 360,
+                          "loading": "lazy",
+                          "max_height": 360,
+                          "max_width": 360,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/pedro%20escarabelin.png",
+                          "width": 360
+                        },
+                        "name_field": "Pedro Escarabelin",
+                        "social_links": {
+                          "facebook_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "instagram_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "linkedin_url": {
+                            "href": "https://www.linkedin.com/in/pedro-escarabelin/",
+                            "type": "EXTERNAL"
+                          }
+                        }
+                      },
+                      {
+                        "cargo": "Coordenador de Product Marketing na Cortex",
+                        "image_field": {
+                          "alt": "Caio Terlera",
+                          "height": 800,
+                          "loading": "lazy",
+                          "max_height": 800,
+                          "max_width": 800,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Caio%20Terlera.jpg",
+                          "width": 800
+                        },
+                        "name_field": "Caio Terlera (mediador)",
+                        "social_links": {
+                          "facebook_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "instagram_url": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "linkedin_url": {
+                            "href": "https://www.linkedin.com/in/caioterlera/",
+                            "type": "EXTERNAL"
+                          }
+                        }
+                      }
+                    ],
+                    "texto": "<div><span>ABM e ABS: a conexão perfeita para melhorar a performance de vendas em Key Accounts</span></div>\n<div>\n<article>&nbsp;</article>\n</div>"
+                  }
+                }
+              ],
+              "path": "/cortex-intelligence/modules/big-card-parceiros-e-apoiadores",
+              "schema_version": 2,
+              "section_title": "Acompanhe a agenda:",
+              "smart_objects": [],
+              "smart_type": "NOT_SMART",
+              "style": {
+                "title_font_weight": "bold"
+              },
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Prepare-se para 2023 com um mega evento com 10 grandes empresas do mercado B2B! Você não pode ficar de fora!",
+  "name": "[SI] TY - Vendas B2B Week 2a Edição (clone)",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "1970-01-01T00:00:00Z",
+  "published": false,
+  "slug": "obrigado-vendas-b2b-week-2-edicao-0",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/b2b-week-ty.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T22:01:49.267Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/obrigado-vendas-b2b-week-2-edicao-0",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_neutral"
+      },
+      "module_id": 63321694364,
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    }
+  }
+}

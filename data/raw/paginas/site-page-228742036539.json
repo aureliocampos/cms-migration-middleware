@@ -1,0 +1,358 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 4,
+  "createdAt": "2022-06-21T14:01:31.171Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "id": "228742036539",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Main",
+            "name": "dnd_area-module-1",
+            "params": {
+              "button": {
+                "link_field": {
+                  "href": "#section-form",
+                  "type": "EXTERNAL"
+                },
+                "texto_do_link": "Quero falar com um especialista!"
+              },
+              "css_class": "dnd-module",
+              "image_field": {
+                "alt": "image 119",
+                "height": 349,
+                "loading": "disabled",
+                "max_height": 349,
+                "max_width": 481,
+                "size_type": "auto",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/image%20119.png",
+                "width": 481
+              },
+              "path": "/cortex-intelligence/sections/pages/use-case/main-case",
+              "schema_version": 2,
+              "smart_type": "NOT_SMART",
+              "style": {
+                "backgroundimage_field": {
+                  "background_position": "MIDDLE_CENTER",
+                  "background_size": "cover",
+                  "src": ""
+                }
+              },
+              "subtitle_2": "Nossa solução oferece um overview tecnológico das empresas que precisam de tecnologia Cloud para o funcionamento de seus negócios",
+              "tag": "Use nossa solução para ter detalhes sobre os leads mais propensos a comprar",
+              "title": "Tenha um diagnóstico completo do perfil tecnológico das empresas para fechar mais negócios de Cloud",
+              "usar_imagem_como_plano_de_fundo": false,
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "name": "Caso de uso - Template",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "1970-01-01T00:00:00Z",
+  "published": false,
+  "slug": "-temporary-slug-3933c228-ec47-436a-ac39-a5ee11f609dc",
+  "state": "DRAFT",
+  "subcategory": "site_page",
+  "templatePath": "cortex-intelligence/templates/use-case.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:44:25.872Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/-temporary-slug-3933c228-ec47-436a-ac39-a5ee11f609dc",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_163171835946125": {
+      "body": {
+        "depoimentos": [
+          {
+            "cargo": "Head of Marketing Analytics",
+            "imagem": {
+              "alt": "Flavio Godinho conta como a Microsoft aumentou a acuracidade dos dados com a solução da Cortex",
+              "height": 1252,
+              "loading": "lazy",
+              "max_height": 1252,
+              "max_width": 1310,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-microsoft.png",
+              "width": 1310
+            },
+            "nome": "Flavio Godinho",
+            "texto": "<p>\"A partir do momento que começamos a usar os serviços da Cortex, notamos uma melhora muito grande na qualidade dos dados. Chegamos a 90% de acuracidade dos dados recebidos, o que impactou diretamente nos resultados das nossas campanhas.\"</p>"
+          },
+          {
+            "cargo": "Coordenador de Product Marketing",
+            "imagem": {
+              "alt": "Irving Prochnow explica como a solução da Cortex ajudou a Neogrid a aumentar sua escala na operação de dados",
+              "height": 1252,
+              "loading": "lazy",
+              "max_height": 1252,
+              "max_width": 1310,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-neogrid.png",
+              "width": 1310
+            },
+            "nome": "Irving Prochnow",
+            "texto": "<p><span>\"Estamos conseguindo ganhar muita escala na nossa operação de dados. Já trabalhamos com dados há 10 anos, mas somente conseguimos este nível de escala depois de começar a trabalhar com a solução Cortex.\"</span></p>"
+          },
+          {
+            "cargo": "Head de Vendas",
+            "imagem": {
+              "alt": "José Carlos Yazbek conta como a Autodesk ampliou a conversão de leads graças à solução da Cortex",
+              "height": 1252,
+              "loading": "lazy",
+              "max_height": 1252,
+              "max_width": 1310,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-autodesk.png",
+              "width": 1310
+            },
+            "nome": "José Carlos Yazbek",
+            "texto": "<p><span>\"Percebemos que as taxas de conversão de leads aumentaram significativamente após as recomendações específicas geradas para o nosso mercado.\"</span></p>"
+          }
+        ],
+        "lista_de_logos_dos_clientes": "inteligencia_de_vendas_b2b",
+        "module_id": 55312780327
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_163171835946125",
+      "label": "Depoimentos dos Clientes",
+      "module_id": 55312780327,
+      "name": "module_163171835946125",
+      "order": 11,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408200462891": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": false,
+          "form": {
+            "form_id": "e6d612c9-ff1c-4847-ab97-6cf97f17db85",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "response_type": "inline"
+          },
+          "notifications_are_overridden": false,
+          "notifications_override_email_addresses": "",
+          "sfdc_campaign": "",
+          "simple_email_for_live_id": "",
+          "title": "Cadastre-se para receber nossos conteúdos do blog"
+        },
+        "module_id": 62838101512,
+        "richtext_field": "",
+        "style": {
+          "change_section_custom_form": false,
+          "cor_da_fonte": "black",
+          "form_color": "black",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {},
+            "types": ""
+          }
+        },
+        "title": "Quer conhecer a plataforma que é a principal referência em Analytics e Inteligência Artificial da América Latina?"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408200462891",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16408200462891",
+      "order": 13,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16557416269253": {
+      "body": {
+        "color_theming": "brand_color_3",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16557416269253",
+      "label": "color-theme-config",
+      "module_id": 63321694364,
+      "name": "module_16557416269253",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_165575221356411": {
+      "body": {
+        "intro": "O mapeamento de empresas que utilizam tecnologias Cloud para obter novos clientes pode ser mais fácil com a inteligência de vendas B2B. Você vai descobrir por que esse é um divisor de águas para aumento de faturamento e market share em um mercado variado, extenso e desafiador.",
+        "item": [
+          {
+            "icon": {
+              "alt": "Group 2771",
+              "height": 65,
+              "loading": "lazy",
+              "max_height": 65,
+              "max_width": 54,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%202771.png",
+              "width": 54
+            },
+            "texto_do_item": "<p>Dificuldade em obter informações referentes ao perfil tecnológico, nível de adoção de tecnologia, área de atuação, localização e muitos outros dados das empresas a serem prospectadas.</p>"
+          },
+          {
+            "icon": {
+              "alt": "Group 2771",
+              "height": 65,
+              "max_height": 65,
+              "max_width": 54,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%202771.png",
+              "width": 54
+            },
+            "texto_do_item": "<p>Erros e imprecisões nos dados de contato de decisores para fechamento dos negócios fazem com que a prospecção precise ser feita de forma manual.</p>"
+          },
+          {
+            "icon": {
+              "alt": "Group 2771",
+              "height": 65,
+              "loading": "lazy",
+              "max_height": 65,
+              "max_width": 54,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%202771.png",
+              "width": 54
+            },
+            "texto_do_item": "<p>Falta de flexibilidade na seleção de parâmetros de busca.</p>"
+          }
+        ],
+        "module_id": 76935915816,
+        "texto": "Essa é a realidade da sua empresa? Então você precisa saber como uma solução de inteligência de vendas B2B vai trazer muito mais qualidade e precisão para a sua análise.",
+        "title": "Seus desafios ao mapear dados de tecnologia passam por"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_165575221356411",
+      "label": "Desafios",
+      "module_id": 76935915816,
+      "name": "module_165575221356411",
+      "order": 8,
+      "styles": {},
+      "type": "module"
+    },
+    "module_165575257626612": {
+      "body": {
+        "file_field": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Tend%C3%AAncias%20de%20m%C3%ADdia%20(573%C2%A0%C3%97%C2%A0363%C2%A0px).mp4",
+        "item": [
+          {
+            "icon": {
+              "alt": "home_clientes_desktop_solucoes-unicas (1)",
+              "height": 80,
+              "loading": "lazy",
+              "max_height": 80,
+              "max_width": 81,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/home_clientes_desktop_solucoes-unicas%20(1).svg",
+              "width": 81
+            },
+            "texto": "<p>Confira a representação gráfica de todos os dados coletados pela plataforma e personalize a sua análise. Selecione filtros como nível de adoção tecnológica, localização das empresas, principais verticais de atuação, número de funcionários, faturamento e tecnologias em alta.</p>",
+            "title": "Painel analítico com overview tecnológico"
+          },
+          {
+            "icon": {
+              "height": 80,
+              "loading": "lazy",
+              "max_height": 80,
+              "max_width": 81,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/home_clientes_desktop_solucoes-unicas%20(1).svg",
+              "width": 81
+            },
+            "texto": "<p>Descubra o contato dos tomadores de decisão nas empresas contratantes de Cloud em todo o país.</p>",
+            "title": "Exportação de contatos profissionais B2B"
+          },
+          {
+            "icon": {
+              "alt": "home_clientes_desktop_solucoes-unicas (1)",
+              "height": 80,
+              "loading": "lazy",
+              "max_height": 80,
+              "max_width": 81,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/home_clientes_desktop_solucoes-unicas%20(1).svg",
+              "width": 81
+            },
+            "texto": "<p>Tenha acesso às informações detalhadas das empresas que utilizam tecnologia Cloud.</p>",
+            "title": "Exportação de dados sobre as empresas"
+          },
+          {
+            "icon": {
+              "alt": "home_clientes_desktop_solucoes-unicas (1)",
+              "height": 80,
+              "loading": "lazy",
+              "max_height": 80,
+              "max_width": 81,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/home_clientes_desktop_solucoes-unicas%20(1).svg",
+              "width": 81
+            },
+            "texto": "<p>Integre seus dados e acompanhe o resultado em tempo real, obtenha insights a partir de painéis flexíveis e dispare ações de melhoria. Tudo em um só lugar.</p>",
+            "title": "Integração com CRM e fontes de dados internos com API"
+          }
+        ],
+        "resultados": {
+          "texto": [],
+          "title": "Resultados que a nossa solução pode te ajudar a conquistar"
+        },
+        "title": "Como a Cortex pode ajudar empresas provedoras de Cloud a mapear potenciais clientes pelo perfil tecnológico"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_165575257626612",
+      "label": "Como a Cortex",
+      "module_id": 76939244401,
+      "name": "module_165575257626612",
+      "order": 10,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

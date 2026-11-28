@@ -1,0 +1,64 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 4,
+  "createdAt": "2022-10-17T19:58:27.516Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Glossário de Vendas B2B com os principais termos sobre esta área",
+  "id": "228742036911",
+  "layoutSections": {},
+  "linkRelCanonicalUrl": "",
+  "metaDescription": "O Glossário de Vendas B2B da Cortex apresenta termas relevantes para o mercado e traz artigos aprofundados sobre este assunto",
+  "name": "Glossário de vendas B2B",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-10-20T02:22:12Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "glossario-de-vendas-b2b-old",
+  "state": "DRAFT",
+  "subcategory": "site_page",
+  "templatePath": "cortex-intelligence/templates/glossario.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T20:20:54.272Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/glossario-de-vendas-b2b-old",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16581751850151": {
+      "body": {
+        "cta_header": {
+          "link_field": {
+            "href": "#form-newsletter",
+            "type": "EXTERNAL"
+          },
+          "text_field": "Assine o blog"
+        },
+        "input_search": {
+          "content_types": {
+            "blog_posts": true,
+            "knowledge_articles": false,
+            "landing_pages": false,
+            "website_pages": true
+          },
+          "include_search_button": true,
+          "placeholder": "Buscar"
+        },
+        "menu_field": 228744025759,
+        "subname": "Portal"
+      },
+      "module_id": 79501193399,
+      "type": "module"
+    }
+  }
+}

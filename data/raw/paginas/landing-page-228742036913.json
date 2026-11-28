@@ -1,0 +1,200 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2022-10-19T19:07:22.487Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Obrigado! Nosso WhatsApp está à sua disposição",
+  "id": "228742036913",
+  "layoutSections": {
+    "casos_de_sucesso": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "",
+      "name": "casos_de_sucesso",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section"
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16662078265242",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "main-case-primary",
+                  "name": "widget_1666207826301",
+                  "params": {
+                    "button": {
+                      "link_field": {
+                        "href": "",
+                        "type": "EXTERNAL"
+                      },
+                      "texto_do_link": "Quero enriquecer a minha base!"
+                    },
+                    "css_class": "dnd-module",
+                    "image_field": {
+                      "alt": "Computador e notebook com ilustração da plataforma do whatsapp ",
+                      "height": 500,
+                      "loading": "disabled",
+                      "max_height": 500,
+                      "max_width": 636,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%202953-1.png",
+                      "width": 636
+                    },
+                    "module_id": 64599988751,
+                    "schema_version": 2,
+                    "style": {
+                      "backgroundimage_field": {
+                        "background_position": "MIDDLE_CENTER",
+                        "background_size": "cover",
+                        "src": "https://pages.cortex-intelligence.com/hubfs/Background%20blur-Oct-19-2022-07-29-33-30-PM.png"
+                      },
+                      "estilo_do_cta": "button--lp-cta",
+                      "herdar_estilo_do_template": false
+                    },
+                    "subtitle_1": "",
+                    "subtitle_2": "Seu cadastro para receber nossas mensagens no Whatsapp foi concluído com sucesso!",
+                    "title": "Obrigado pelo seu interesse!",
+                    "usar_imagem_como_plano_de_fundo": false
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Podemos enviar via WhatsApp informações e atualizações importantes sobre inteligência de dados e nossas soluções de Comunicação e Vendas B2B. ",
+  "name": "[IVB/COM] TY Landing Page - WhatsApp",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-10-19T19:36:47Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "obrigado-nosso-whatsapp-a-sua-disposicao-0",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/success-case-dd.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T20:21:35.272Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/obrigado-nosso-whatsapp-a-sua-disposicao-0",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_color_4",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415189198955",
+      "label": "Configurar tema de cores",
+      "module_id": 63321694364,
+      "name": "module_16415189198955",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    }
+  }
+}

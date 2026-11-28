@@ -1,0 +1,632 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2022-03-31T15:13:40.400Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "footerHtml": "<script>\n  const section = document.querySelector('#hs_cos_wrapper_module_164381293109819 .section__plataform-with-clients');\n  const newText = `<div style=\"padding: 2em 2em 4em;\"><h2 style=\"font:600 28px /148% var(--secondary-font);text-align:center;color:var(--white);\" >Seus desafios de prospecção no setor de recrutamento e seleção passam por:</h2></div>`;\n\n  document.addEventListener('DOMContentLoaded', () => \n  section.insertAdjacentHTML('afterbegin', newText))\n</script>",
+  "htmlTitle": "Identifique empresas com vagas ativas e oferte seus serviços de recrutamento e seleção",
+  "id": "228743873571",
+  "layoutSections": {},
+  "metaDescription": "Mapeamento de vagas ativas nos principais portais de emprego do Brasil.",
+  "name": "[SI] ABM - Caso de Uso - Prospecção para venda de Serviços de Recrutamento",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-03-31T18:02:54Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "prospeccao-para-venda-de-servicos-de-recrutamento",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/success-case.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:52:16.715Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/prospeccao-para-venda-de-servicos-de-recrutamento",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_163171835946125": {
+      "body": {
+        "depoimentos": [
+          {
+            "cargo": "Head of Marketing Analytics",
+            "imagem": {
+              "alt": "Mulher sorrindo sentada em sua mesa com o notebook em sua frente. E o logo da Microsoft sobreposto",
+              "height": 1252,
+              "loading": "lazy",
+              "max_height": 1252,
+              "max_width": 1310,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-microsoft.png",
+              "width": 1310
+            },
+            "nome": "Flavio Godinho",
+            "texto": "<p>“A solução ponta-a-ponta que vocês estão trazendo é uma grande evolução em relação a tudo que é oferecido no mercado. Realmente game-changing! Estou bem animado com essa nova fase e por fazer parte de algo tão diferenciado”.</p>"
+          },
+          {
+            "cargo": "Coordenador de Product Marketing",
+            "imagem": {
+              "alt": "mulher com tablet na mão conversando com homem segurando uma caixa. Logo da Neogrid sobreposto ",
+              "height": 1252,
+              "loading": "lazy",
+              "max_height": 1252,
+              "max_width": 1310,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-neogrid.png",
+              "width": 1310
+            },
+            "nome": "Irving Prochnow",
+            "texto": "<p>\"Estamos conseguindo ganhar muita escala na nossa operação de dados. Já trabalhamos com dados há 10 anos, mas somente conseguimos este nível de escala depois de começar a trabalhar com a solução Cortex\".</p>"
+          },
+          {
+            "cargo": "Head de Vendas",
+            "imagem": {
+              "alt": "Imagem de um prédio com o céu durante o dia.",
+              "height": 1252,
+              "loading": "lazy",
+              "max_height": 1252,
+              "max_width": 1310,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-autodesk.png",
+              "width": 1310
+            },
+            "nome": "José Carlos Yazbek",
+            "texto": "<p>\"Percebemos que as taxas de conversão de leads aumentaram significativamente após o uso de filtros específicos gerados para o nosso mercado\".</p>"
+          }
+        ],
+        "lista_de_logos_dos_clientes": "",
+        "module_id": 55312780327
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_163171835946125",
+      "label": "Depoimentos dos Clientes",
+      "module_id": 55312780327,
+      "name": "module_163171835946125",
+      "order": 8,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_color_3",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415189198955",
+      "label": "Configurar tema de cores",
+      "module_id": 63321694364,
+      "name": "module_16415189198955",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    },
+    "module_16431315482639": {
+      "body": {
+        "button": {
+          "link_field": {
+            "href": "#hs_cos_wrapper_module_16438297054173",
+            "type": "EXTERNAL"
+          },
+          "texto_do_link": "Quero falar com um especialista"
+        },
+        "image_field": {
+          "alt": "banner-LP-recrutamento",
+          "height": 726,
+          "loading": "disabled",
+          "max_height": 726,
+          "max_width": 1000,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/banner-LP-recrutamento.png",
+          "width": 1000
+        },
+        "module_id": 64599988751,
+        "style": {
+          "backgroundimage_field": {
+            "background_position": "MIDDLE_CENTER",
+            "background_size": "cover",
+            "src": ""
+          },
+          "estilo_do_cta": "button--lp-cta",
+          "herdar_estilo_do_template": false
+        },
+        "subtitle_1": "",
+        "subtitle_2": "Mapeamento de vagas ativas nos principais portais de emprego do Brasil, com parâmetros normalizados e refinados, como: nome da vaga, localização, faixa salarial, tipo de contrato, busca de palavras-chave na descrição, dentre outros",
+        "title": "Identifique empresas com vagas ativas por meio da inteligência de dados Cortex e oferte seus serviços de recrutamento e seleção",
+        "usar_imagem_como_plano_de_fundo": false
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16431315482639",
+      "label": "Main",
+      "module_id": 64599988751,
+      "name": "module_16431315482639",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_164315616002529": {
+      "body": {
+        "logos": [
+          {
+            "image_field": {
+              "alt": "logo gupy",
+              "height": 46,
+              "max_height": 46,
+              "max_width": 129,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo%20gupy.png",
+              "width": 129
+            }
+          },
+          {
+            "image_field": {
+              "alt": "logo nube",
+              "height": 47,
+              "loading": "lazy",
+              "max_height": 47,
+              "max_width": 106,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo%20nube.png",
+              "width": 106
+            }
+          },
+          {
+            "image_field": {
+              "alt": "logo manpower group",
+              "height": 90,
+              "loading": "lazy",
+              "max_height": 90,
+              "max_width": 164,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo%20manpower%20group.png",
+              "width": 164
+            }
+          },
+          {
+            "image_field": {
+              "alt": "flash logo png-3",
+              "height": 70,
+              "loading": "lazy",
+              "max_height": 70,
+              "max_width": 143,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/flash%20logo%20png-3.png",
+              "width": 143
+            }
+          }
+        ],
+        "module_id": 64729356082,
+        "style": {
+          "background_color": {
+            "color": "#28354C",
+            "opacity": 100
+          },
+          "cor_da_fonte": {
+            "color": "#f6f6fb",
+            "opacity": 100
+          },
+          "gradient_field": {
+            "colors": [
+              {
+                "color": {
+                  "a": 1,
+                  "b": 75,
+                  "g": 50,
+                  "r": 55
+                }
+              },
+              {
+                "color": {
+                  "a": 1,
+                  "b": 255,
+                  "g": 140,
+                  "r": 30
+                }
+              }
+            ],
+            "side_or_corner": {
+              "horizontalSide": "LEFT",
+              "verticalSide": "TOP"
+            }
+          },
+          "personalizar_cor_de_fundo": "gradient"
+        },
+        "text_field": "As melhores empresas trabalham com a Cortex"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_164315616002529",
+      "label": "Clientes",
+      "module_id": 64729356082,
+      "name": "module_164315616002529",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16433033195526": {
+      "body": {
+        "cards_pr": [
+          {
+            "image": {
+              "alt": "Resultados e insights de Comunicação apresentados em formato de gráfico bolha e percentuais",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/pr-card-1.png"
+            },
+            "texto": "<p>Monitore em tempo real a exposição da marca e seu protagonismo nos temas mais estratégicos para o seu negócio.</p>",
+            "title": "INDICADOR DE REPUTAÇÃO EM TEMPO REAL E POR PILAR ESTRATÉGICO"
+          },
+          {
+            "image": {
+              "alt": "Resultados de investimentos e ações apresentados em numerais e gráficos de coluna e em barra",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/pr-card-4.png"
+            },
+            "texto": "<p>Obtenha métricas concretas de retorno das ações e acompanhe os resultados da área em painéis executivos e operacionais.</p>",
+            "title": "RETORNO DAS AÇÕES E INDICADORES ALINHADOS À ESTRATÉGIA"
+          },
+          {
+            "image": {
+              "alt": "Gráfico e insights do monitoramento de concorrentes e tendências",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Monitoramento%20de%20concorrentes%20e%20tendencias.png"
+            },
+            "texto": "<p>Compare-se com concorrentes e monitore tendências do mercado para obter informações competitivas e estratégicas.</p>",
+            "title": "COMPARAÇÃO COM CONCORRENTES E MONITORAMENTO DE TENDÊNCIAS"
+          },
+          {
+            "image": {
+              "alt": "Gráficos e insights obtidos com a integração de mídias e canais",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Integracao%20de%20midias%20e%20canais.png"
+            },
+            "texto": "<p>Acompanhe indicadores de comunicação e marketing online e offline, integrando canais próprios, pagos e conquistados.</p>",
+            "title": "MENSURAÇÃO MULTIMÍDIA DE CANAIS CONQUISTADOS, PRÓPRIO E PAGOS"
+          }
+        ],
+        "cards_si": [
+          {
+            "image": {
+              "alt": "Visualização de nichos de mercado por segmento e através de gráficos em barra e de bolhas",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vendas-1.png"
+            },
+            "texto": "<p>Entenda o real tamanho de seu mercado e descubra novos nichos. Dimensione o potencial de diferentes segmentos e identifique tendências macroeconômicas.</p>",
+            "title": "IDENTIFICAÇÃO E DIMENSIONAMENTO DE NICHOS DE MERCADO"
+          },
+          {
+            "image": {
+              "alt": "Dados de contato de telefone, e-mail e website de acordo com empresa, faturamento, tendência e índice de adoção",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vendas-2.png"
+            },
+            "texto": "<p>Identifique o seu perfil de cliente ideal, obtenha dados de contato para prospecção e enriqueça seu CRM com informações exclusivas sobre as empresas-alvo.</p>",
+            "title": "BUSCA DE CONTATOS E ENRIQUECIMENTO DE CRM"
+          },
+          {
+            "image": {
+              "alt": "Gráficos em formato de barra e pizza com dados de propensão de compra e previsibilidade de receita",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vendas-3.png"
+            },
+            "texto": "<p>Tenha o apoio de Inteligência Artificial na prospecção para receber sugestões de clientes com potencial, definir prioridades e prever a receita com mais assertividade.</p>",
+            "title": "PROPENSÃO DE COMPRA E PREVISIBILIDADE DE RECEITA"
+          },
+          {
+            "image": {
+              "alt": "Dados estruturados em gráficos da mensuração e monitoramento de performance do funil de vendas, ganhos, perdas e total de oportunidades",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vendas-4.png"
+            },
+            "texto": "<p>Integre seus dados e acompanhe o resultado em tempo real, obtenha insights a partir de painéis flexíveis e dispare ações de melhoria. Tudo em um só lugar.</p>",
+            "title": "MENSURAÇÃO E MONITORAMENTO DE PERFORMANCE"
+          }
+        ],
+        "type_content_change": "cards_si"
+      },
+      "module_id": 64895421080,
+      "type": "module"
+    },
+    "module_164380672287330": {
+      "body": {
+        "cta": {
+          "link_field": {
+            "href": "#hs_cos_wrapper_module_16438297054173",
+            "type": "EXTERNAL"
+          },
+          "texto_do_link": "QUERO GERAR MAIS OPORTUNIDADES"
+        },
+        "item": [
+          {
+            "icon": {
+              "alt": "Dados cadastrais Brasil",
+              "height": 98,
+              "loading": "lazy",
+              "max_height": 98,
+              "max_width": 98,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icon-map.svg",
+              "width": 98
+            },
+            "texto": "<p><span>Informações de empresas atualizadas da Receita Federal</span></p>",
+            "title": "Dados cadastrais Brasil"
+          },
+          {
+            "icon": {
+              "alt": "vaga",
+              "height": 98,
+              "loading": "lazy",
+              "max_height": 98,
+              "max_width": 98,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/vaga.png",
+              "width": 98
+            },
+            "texto": "<span><br>Encontre vagas presentes nos 6 principais portais de emprego do Brasil, e compreenda quais são as àreas com mais demanda, para alinhar na sua estratégia comercial</span>",
+            "title": "Número de vagas abertas com descrição                                                                      "
+          },
+          {
+            "icon": {
+              "alt": "Perfil do quadro de colaboradores",
+              "height": 98,
+              "loading": "lazy",
+              "max_height": 98,
+              "max_width": 98,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icon-lupa.svg",
+              "width": 98
+            },
+            "texto": "<p><span>Tenha informações sobre o total de funcionários por CBO (cargo), com calculo do valor médio de remuneração presente nas organizações</span></p>",
+            "title": "Perfil do quadro de colaboradores"
+          },
+          {
+            "icon": {
+              "alt": "numero de vagas",
+              "height": 156,
+              "loading": "lazy",
+              "max_height": 156,
+              "max_width": 156,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%202817.png",
+              "width": 156
+            },
+            "texto": "<p><span>Descubra quem são seus potenciais clientes e defina o perfil ideal, enriqueça a sua base com contatos nos cargos desejados e tenha mais assertividade em sua oferta </span></p>",
+            "title": "Contatos B2B"
+          }
+        ],
+        "module_id": 65320189456,
+        "title_section": "Como a Cortex pode ajudar o setor de recrutamento e seleção"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_164380672287330",
+      "label": "Conteúdo - 4 colunas",
+      "module_id": 65320189456,
+      "name": "module_164380672287330",
+      "order": 5,
+      "styles": {},
+      "type": "module"
+    },
+    "module_164381293109819": {
+      "body": {
+        "conteudo_a": {
+          "image_field": {
+            "alt": "FUNIL 2",
+            "height": 307,
+            "loading": "lazy",
+            "max_height": 307,
+            "max_width": 196,
+            "size_type": "auto",
+            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/FUNIL%202.png",
+            "width": 196
+          },
+          "texto": "<p><span>Dificuldade em gerar leads para alimentar o pipeline, impossibilitando o time de vendas na geração do volume de oportunidades suficiente para entregar suas metas.</span></p>"
+        },
+        "conteudo_b": {
+          "image_field": {
+            "alt": "contato",
+            "height": 241,
+            "loading": "lazy",
+            "max_height": 241,
+            "max_width": 263,
+            "size_type": "auto",
+            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/contato.png",
+            "width": 263
+          },
+          "texto": "<p><span>Na tentativa de minimizar os impactos do baixo volume de leads no pipe, os times de Outbound e Inbound, utilizam informações desestruturadas dos portais de vagas, o que impacta diretamente nos resultados de conversão da equipe.</span></p>\n<p>&nbsp;</p>"
+        },
+        "conteudo_c": {
+          "image_field": {
+            "src": ""
+          },
+          "texto": ""
+        },
+        "conteudo_d": {
+          "image_field": {
+            "src": ""
+          },
+          "texto": ""
+        },
+        "cta": {
+          "link_field": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "module_id": 65324645281,
+        "style": {
+          "background_color": {},
+          "gradient_field": {
+            "colors": [
+              {
+                "color": {
+                  "a": 1,
+                  "b": 75,
+                  "g": 50,
+                  "r": 55
+                }
+              },
+              {
+                "color": {
+                  "a": 1,
+                  "b": 255,
+                  "g": 140,
+                  "r": 30
+                }
+              }
+            ],
+            "side_or_corner": {
+              "horizontalSide": "RIGHT"
+            }
+          },
+          "plano_de_fundo": "bg_gradient"
+        },
+        "title": "Entenda o que faz a Cortex a solução mais completa do mercado"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_164381293109819",
+      "label": "Sobre a Plataforma",
+      "module_id": 65324645281,
+      "name": "module_164381293109819",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16438297054173": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": false,
+          "form": {
+            "form_id": "1bde6606-cb42-4965-af12-26ab3753adb9",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_id": 43150766340,
+            "response_type": "redirect"
+          },
+          "notifications_are_overridden": false,
+          "notifications_override_email_addresses": "",
+          "sfdc_campaign": "",
+          "simple_email_for_live_id": "",
+          "title": "Tenha mais estratégia e assertividade com a nossa solução de inteligência de vendas"
+        },
+        "module_id": 62838101512,
+        "richtext_field": "<p>Preencha o formulário para falar com um especialista!</p>",
+        "style": {
+          "change_section_custom_form": true,
+          "cor_da_fonte": "white",
+          "form_color": "white",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {
+              "colors": [
+                {
+                  "color": {
+                    "a": 1,
+                    "b": 75,
+                    "g": 50,
+                    "r": 55
+                  }
+                },
+                {
+                  "color": {
+                    "a": 1,
+                    "b": 255,
+                    "g": 140,
+                    "r": 30
+                  }
+                }
+              ],
+              "side_or_corner": {
+                "horizontalSide": "LEFT",
+                "verticalSide": "BOTTOM"
+              }
+            },
+            "types": "bg_gradient"
+          }
+        },
+        "title": "Quer conhecer a plataforma que é a principal referência em Analytics e Inteligência Artificial da América Latina?"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16438297054173",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16438297054173",
+      "order": 10,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

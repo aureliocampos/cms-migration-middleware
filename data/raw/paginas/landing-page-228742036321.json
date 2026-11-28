@@ -1,0 +1,407 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2022-01-19T15:50:01.994Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Meetup - Tendências de tecnologia: como usá-las para organizar processos internos de vendas B2B",
+  "id": "228742036321",
+  "layoutSections": {},
+  "metaDescription": "Entenda agora mesmo quais são as principais tendências de tecnologia para o mercado de vendas B2B com especialistas no assunto!",
+  "name": "[SI] Meetup - LP - Tendências de tecnologia: como usá-las para organizar processos internos de vendas B2B",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-01-19T19:57:16Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "meetup-tendencias-de-tecnologia",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/meetup.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:15:39.535Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/meetup-tendencias-de-tecnologia",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16407967948607": {
+      "body": {
+        "logo_cliente": {
+          "alt": "pngwing.com",
+          "height": 328,
+          "max_height": 328,
+          "max_width": 1024,
+          "src": "https://pages.cortex-intelligence.com/hubfs/pngwing.com.png",
+          "width": 1024
+        },
+        "module_id": 62819469935
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1641525265831,
+      "id": "module_16407967948607",
+      "label": "Header",
+      "module_id": 62819469935,
+      "name": "module_16407967948607",
+      "order": 1,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16407979092019": {
+      "body": {
+        "button_cta": {
+          "text_field": "Assistir à gravação"
+        },
+        "escolha_o_tipo_de_imagem": "meetup",
+        "image_field": {
+          "alt": "PR - meetup - LP-INVERT-2",
+          "height": 790,
+          "loading": "lazy",
+          "max_height": 790,
+          "max_width": 1443,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/PR%20-%20meetup%20-%20LP-INVERT-2.png",
+          "width": 1443
+        },
+        "module_id": 62820439703,
+        "style": {
+          "escolha_a_cor_da_marca": "brand_color_2"
+        },
+        "tag": "Meetup",
+        "title_h1": "Tendências de tecnologia: como usá-las para organizar processos internos de vendas B2B"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16407979092019",
+      "label": "Main Landing Page",
+      "module_id": 62820439703,
+      "name": "module_16407979092019",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408033469389": {
+      "body": {
+        "item": [
+          {
+            "image_field": {
+              "alt": "Group 2793",
+              "height": 345,
+              "max_height": 524,
+              "max_width": 605,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/Group%202793.png",
+              "width": 398
+            },
+            "text_field": "Head of Media Analysis and Evangelist da Cortex.",
+            "title": "Claudio Bruno "
+          },
+          {
+            "image_field": {
+              "alt": "suzana",
+              "height": 538,
+              "max_height": 538,
+              "max_width": 587,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/suzana.png",
+              "width": 587
+            },
+            "text_field": "Communications Expert ",
+            "title": "Suzana Wester"
+          },
+          {
+            "image_field": {
+              "alt": "Group 2792",
+              "height": 524,
+              "max_height": 524,
+              "max_width": 588,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/Group%202792.png",
+              "width": 588
+            },
+            "text_field": "Senior Product Manager na Cortex.",
+            "title": "Otávio Ventura (mediador)"
+          }
+        ],
+        "module_id": 62827009652,
+        "title_h2": "Conheça os convidados"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1641536314404,
+      "id": "module_16408033469389",
+      "label": "Slide de conteúdo do material",
+      "module_id": 62827009652,
+      "name": "module_16408033469389",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408200462891": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": false,
+          "form": {
+            "form_id": "398fca0f-f45c-45cf-8917-7eafcc4fef46",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_id": 64254864219,
+            "response_type": "redirect"
+          },
+          "notifications_are_overridden": false,
+          "notifications_override_email_addresses": "",
+          "sfdc_campaign": "",
+          "simple_email_for_live_id": "",
+          "title": "Preencha para assistir ao evento!"
+        },
+        "module_id": 62838101512,
+        "richtext_field": "<p>Muito se fala do uso de<strong> ferramentas de tecnologia e inteligência para aumentar vendas</strong> e impulsionar resultados. Apesar de isso ser de suma importância, para que funcione, é preciso “arrumar a casa” primeiro. Ou seja, estruturar processos internos e melhorar a gestão de vendas.<br><br>Nesse contexto,<strong> existem algumas tendências que se destacam, como o controle financeiro e de estoque, além de análises de performance das áreas com a inteligência de vendas</strong>. Todas elas serão ainda mais relevantes em 2022, um ano que promete ser muito desafiador pela perspectiva de retomada econômica.<br><br>Otimizando e organizando as operações de vendas da empresa com base nessas tendências, prepara-se o terreno para alçar voos maiores na jornada de crescimento.</p>\n<p>Por isso, preparamos este meetup em que você irá acompanhar o que a <strong>Cortex</strong> e a <strong>Mainô</strong> têm a dizer sobre o assunto!</p>\n<p><strong>Para assistir à gravação do evento, basta preencher o formulário ao lado!</strong> <span>👉</span></p>",
+        "style": {
+          "change_section_custom_form": false,
+          "cor_da_fonte": "black",
+          "form_color": "black",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {},
+            "types": ""
+          }
+        },
+        "title": "Novos paradigmas para organização de processos de Vendas"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408200462891",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16408200462891",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_color_3",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415189198955",
+      "label": "Configurar tema de cores",
+      "module_id": 63321694364,
+      "name": "module_16415189198955",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo_mainô_colorida (4)",
+          "height": 415,
+          "max_height": 415,
+          "max_width": 910,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo_main%C3%B4_colorida%20(4).png",
+          "width": 910
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "module_id": 63326322746,
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415250535541",
+      "label": "Header",
+      "module_id": 63326322746,
+      "name": "module_16415250535541",
+      "order": 1,
+      "styles": {},
+      "type": "module"
+    },
+    "module_164152852417933": {
+      "body": {
+        "module_id": 63326703285,
+        "perfil": [
+          {
+            "cargo": {
+              "cargo_descritivo": "CEO",
+              "empresa": "na Mainô"
+            },
+            "foto": {
+              "alt": "eduardo ferreira-1",
+              "height": 189,
+              "loading": "lazy",
+              "max_height": 189,
+              "max_width": 198,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/eduardo%20ferreira-1.png",
+              "width": 198
+            },
+            "nome": "Eduardo Ferreira",
+            "redes_sociais": {
+              "facebook": {
+                "deseja_adicionar": false,
+                "url_field": {
+                  "href": "",
+                  "type": "EXTERNAL"
+                }
+              },
+              "instagram": {
+                "deseja_adicionar": false,
+                "url_field": {
+                  "href": "",
+                  "type": "EXTERNAL"
+                }
+              },
+              "linkedin": {
+                "deseja_adicionar": true,
+                "url_field": {
+                  "href": "https://www.linkedin.com/in/eduardo-ferreira-maino/",
+                  "type": "EXTERNAL"
+                }
+              }
+            }
+          },
+          {
+            "cargo": {
+              "cargo_descritivo": "Gerente de Operações e Estratégia de Crescimento",
+              "empresa": "na Cortex"
+            },
+            "foto": {
+              "alt": "ketlin scalco",
+              "height": 185,
+              "loading": "lazy",
+              "max_height": 185,
+              "max_width": 214,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/ketlin%20scalco.png",
+              "width": 214
+            },
+            "nome": "Ketlin Scalco",
+            "redes_sociais": {
+              "facebook": {
+                "deseja_adicionar": false,
+                "url_field": {
+                  "href": "",
+                  "type": "EXTERNAL"
+                }
+              },
+              "instagram": {
+                "deseja_adicionar": false,
+                "url_field": {
+                  "href": "",
+                  "type": "EXTERNAL"
+                }
+              },
+              "linkedin": {
+                "deseja_adicionar": true,
+                "url_field": {
+                  "href": "https://www.linkedin.com/in/ketlinscalco/",
+                  "type": "EXTERNAL"
+                }
+              }
+            }
+          },
+          {
+            "cargo": {
+              "cargo_descritivo": "Diretor de Marketing",
+              "empresa": "na Cortex"
+            },
+            "foto": {
+              "alt": "leandro jardim",
+              "height": 185,
+              "loading": "lazy",
+              "max_height": 185,
+              "max_width": 208,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/leandro%20jardim.png",
+              "width": 208
+            },
+            "nome": "Leandro Jardim (mediador)",
+            "redes_sociais": {
+              "facebook": {
+                "deseja_adicionar": false,
+                "url_field": {
+                  "href": "",
+                  "type": "EXTERNAL"
+                }
+              },
+              "instagram": {
+                "deseja_adicionar": false,
+                "url_field": {
+                  "href": "",
+                  "type": "EXTERNAL"
+                }
+              },
+              "linkedin": {
+                "deseja_adicionar": true,
+                "url_field": {
+                  "href": "https://www.linkedin.com/in/leandro-jardim-756340/",
+                  "type": "EXTERNAL"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_164152852417933",
+      "label": "Perfil de pessoas",
+      "module_id": 63326703285,
+      "name": "module_164152852417933",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

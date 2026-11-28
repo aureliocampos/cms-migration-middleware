@@ -1,0 +1,247 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 4,
+  "createdAt": "2022-12-22T16:52:32.917Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "headHtml": "<style>\n  @media (min-width: 1200px){\n      #cortex-form.cortex__form-newsletter .hs_submit.hs-submit {\n      grid-column-start: 2;\n      position: relative;\n      top: 135px;\n    }\n  }\n</style>",
+  "htmlTitle": "Receive releases and exclusive content about Cortex",
+  "id": "228742037049",
+  "language": "en",
+  "layoutSections": {
+    "main_portal": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "main",
+      "name": "main_portal",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Introdução Sala de imprensa",
+            "name": "main_portal-module-1",
+            "params": {
+              "contato": [
+                {
+                  "cargo": "Institutional Communication Coordinator",
+                  "email": "camila.esposte@cortex-intelligence.com",
+                  "nome": "Camila Esposte"
+                },
+                {
+                  "cargo": "Institutional Communication Analyst",
+                  "email": "natasha.dias@cortex-intelligence.com",
+                  "nome": "Natasha Dias"
+                }
+              ],
+              "css_class": "dnd-module",
+              "intro": {
+                "texto": "<p>Cortex is the leader in growth intelligence and the largest investment in Big Data and Artificial Intelligence in Latin America. &nbsp;We are the only technology company that uses Data Science and Big Data in an intelligence platform to simplify market and company data and accelerate marketing, communication and sales results.&nbsp;</p>\n<p><br>With an organizational culture focused on people, we have about 500 employees working in the remote first model. We have been awarded the Great Place to Work seal three times, and have also been recognized with the People First seal.&nbsp;</p>\n<p><br>Our solutions support brands in virtually all industries to lead the future through the intelligent use of data.<br><br></p>",
+                "title": "Press"
+              },
+              "path": "/cortex-intelligence/modules/main-imprensa",
+              "schema_version": 2,
+              "smart_type": "NOT_SMART",
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Form Newsletter",
+            "name": "main_portal-module-2",
+            "params": {
+              "css_class": "dnd-module",
+              "extra_classes": "widget-type-form",
+              "follow_up_type_automation": false,
+              "follow_up_type_simple": false,
+              "form": {
+                "form_id": "54459157-28e6-43e2-a0c6-953a2c38d163",
+                "form_type": "HUBSPOT",
+                "message": "<p>Obrigado por enviar seu contato!</p>",
+                "response_type": "inline"
+              },
+              "form_to_use": "03b656a5-9a9e-43bb-bebc-73fd41519008",
+              "notifications_are_overridden": false,
+              "notifications_override_email_addresses": "",
+              "path": "/cortex-intelligence/modules/form-newsletter",
+              "schema_version": 2,
+              "sfdc_campaign": "",
+              "simple_email_for_live_id": "",
+              "smart_objects": [],
+              "smart_type": "NOT_SMART",
+              "title": "Would you like to receive our communications and press releases? Fill out the form below:",
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Conteúdo por categoria",
+            "name": "main_portal-module-3",
+            "params": {
+              "blog_field": "",
+              "css_class": "dnd-module",
+              "cta": {
+                "link_field": {
+                  "no_follow": false,
+                  "open_in_new_tab": false,
+                  "url": {
+                    "href": "https://www.cortex-intelligence.com/intelligence-review",
+                    "type": "EXTERNAL"
+                  }
+                },
+                "text_field": "Highlights from the Intelligence Review"
+              },
+              "path": "/cortex-intelligence/modules/portal-loop-with-button",
+              "schema_version": 2,
+              "selecionar_categoria": true,
+              "smart_type": "NOT_SMART",
+              "tag_field": "pesquisas",
+              "texto": "The Intelligence Review is a news portal designed to reflect on the challenges facing C-Level executives of large companies on their journey to growth. &nbsp;Here you will find a variety of useful data and information for your stories, such as research, infographics, trends, interviews, articles by experts and much more.",
+              "title": "Intelligence Review",
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16667220931332",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Produto Cortex",
+                  "name": "widget_1666722086465",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 89446355211,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Cortex's press room is the environment for journalists to receive releases and news about the company in real time\n",
+  "name": "Sala de imprensa",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-12-22T16:56:56Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "en/press-room",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "site_page",
+  "templatePath": "cortex-intelligence/templates/sala-de-imprensa.html",
+  "translatedFromId": "228742467138",
+  "translations": {
+    "pt-br": {
+      "archivedInDashboard": false,
+      "createdAt": "2022-10-25T12:39:11.730Z",
+      "id": 228742467138,
+      "name": "Sala de imprensa",
+      "publicAccessRules": [],
+      "publicAccessRulesEnabled": false,
+      "publishDate": "2022-11-09T14:12:50Z",
+      "slug": "sala-de-imprensa-old",
+      "state": "DRAFT",
+      "updatedAt": "2026-11-26T20:24:55.911Z"
+    }
+  },
+  "updatedAt": "2026-11-26T22:07:32.192Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/en/press-room",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

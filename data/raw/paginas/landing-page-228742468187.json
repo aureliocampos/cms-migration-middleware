@@ -1,0 +1,4010 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2024-09-02T20:36:08.571Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Cortex Summit",
+  "id": "228742468187",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://pages.cortex-intelligence.com/hs-fs/hubfs/Cortex%20Summit%202024/Logo%20-%20data%20-%20local.png?width=2000&height=1125"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "top": {
+                    "units": "px",
+                    "value": 70
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundGradient": {
+              "colors": [
+                {
+                  "color": {
+                    "a": 1,
+                    "b": 91,
+                    "g": 25,
+                    "r": 235
+                  }
+                },
+                {
+                  "color": {
+                    "a": 1,
+                    "b": 216,
+                    "g": 27,
+                    "r": 133
+                  }
+                }
+              ],
+              "sideOrCorner": {
+                "horizontalSide": "RIGHT"
+              }
+            },
+            "breakpointStyles": {
+              "default": {
+                "hidden": true,
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 10
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 10
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 255,
+              "g": 255,
+              "r": 255
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 64,
+              "g": 27,
+              "r": 9
+            },
+            "breakpointStyles": {
+              "default": {}
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://pages.cortex-intelligence.com/hubfs/LP%20-%20palestranmtes-1.png"
+            },
+            "breakpointStyles": {
+              "default": {
+                "hidden": false,
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 64,
+              "g": 27,
+              "r": 9
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 15
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 64,
+              "g": 27,
+              "r": 9
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": true
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 255,
+              "g": 255,
+              "r": 255
+            },
+            "breakpointStyles": {
+              "default": {}
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section ac-tab-full-width",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://pages.cortex-intelligence.com/hs-fs/hubfs/Cortex%20Summit%202024/LP%20-%20sessao%201.png?width=2000&height=1421.7285664699757"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 100
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 100
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 50
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1725297287290",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1725297398162",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "widget_1725309639226",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h2><span style=\"font-size: 18px; color: #ffffff;\">08 E 09 DE OUTUBRO <span style=\"color: #eb195b;\">|</span> LOCAL CASA BISUTTI - SP</span><br><span style=\"color: #ffffff;\">Evento exclusivo de inteligência de Go-to-Market para empresas B2B e indústrias de bens de consumo</span></h2>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1725297424525",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem",
+                        "name": "widget_1725309885526",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "Cortex Summit 2024",
+                            "height": 767,
+                            "loading": "lazy",
+                            "max_height": 767,
+                            "max_width": 1218,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%203227.png",
+                            "width": 1218
+                          },
+                          "link": "",
+                          "module_id": 1155231,
+                          "schema_version": 2,
+                          "target": false
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Spacer",
+                  "name": "widget_1725298856110",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 158447726639,
+                    "schema_version": 2,
+                    "style": {
+                      "background_color": {
+                        "color": "#ffffff",
+                        "opacity": 0
+                      },
+                      "height_desktop_": 35,
+                      "height_mobile_": 0,
+                      "height_tablet_": 0
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Custom Button",
+                  "name": "widget_1725297517029",
+                  "params": {
+                    "button": {
+                      "link": {
+                        "href": "#form",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_light",
+                      "text": "Submeter interesse"
+                    },
+                    "css_class": "dnd-module",
+                    "field_types": {
+                      "button": "group",
+                      "style": "group"
+                    },
+                    "module_id": 158462567040,
+                    "path": "@marketplace/MakeWebBetter/Academia/modules/button",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "style": {
+                      "alignment": {
+                        "alignment_desktop_": "left",
+                        "alignment_mobile_": "center"
+                      },
+                      "customize_button_settings": {
+                        "background_color": {
+                          "color": "#2B4EFF",
+                          "opacity": 100
+                        },
+                        "border": {
+                          "border_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          },
+                          "border_radius": 8,
+                          "border_width": 1
+                        },
+                        "on_hover": {
+                          "background_color": {
+                            "color": "#ffffff",
+                            "opacity": 100
+                          },
+                          "border_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          },
+                          "overwrite_style": false,
+                          "text_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          }
+                        },
+                        "overwrite_style": false,
+                        "text_color": {
+                          "color": "#ffffff",
+                          "opacity": 100
+                        }
+                      }
+                    },
+                    "tag": "module",
+                    "type": "module",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Custom Button",
+                  "name": "module_1725297584752",
+                  "params": {
+                    "button": {
+                      "link": {
+                        "href": "#saiba-mais",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "outline_light",
+                      "text": "Quero saber mais"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 158462567040,
+                    "schema_version": 2,
+                    "style": {
+                      "alignment": {
+                        "alignment_desktop_": "left",
+                        "alignment_mobile_": "center"
+                      },
+                      "customize_button_settings": {
+                        "background_color": {
+                          "color": "#2B4EFF",
+                          "opacity": 100
+                        },
+                        "border": {
+                          "border_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          },
+                          "border_radius": 8,
+                          "border_width": 1
+                        },
+                        "on_hover": {
+                          "background_color": {
+                            "color": "#ffffff",
+                            "opacity": 100
+                          },
+                          "border_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          },
+                          "overwrite_style": false,
+                          "text_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          }
+                        },
+                        "overwrite_style": false,
+                        "text_color": {
+                          "color": "#ffffff",
+                          "opacity": 100
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 6
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1725313258839",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<script src=\"https://cdn.logwork.com/widget/countdown.js\"></script><a href=\"https://logwork.com/countdown-timer\" class=\"countdown-timer\" data-style=\"circles\" data-language=\"pt\" data-textcolor=\"#FFFFFF\" data-date=\"2024-10-08 08:30\" data-background=\"#FFFFFF\" data-digitscolor=\"#FFFFFF\" data-unitscolor=\"#FFFFFF\">O evento começa em:</a>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17237594288882",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Grid do logotipo",
+                  "name": "widget_1723759428535",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "field_types": {
+                      "group_logos": "group",
+                      "styles": "group"
+                    },
+                    "group_logos": [
+                      {
+                        "logo": {
+                          "alt": "SNO-SnowflakeLogo_white",
+                          "height": 130,
+                          "loading": "lazy",
+                          "max_height": 130,
+                          "max_width": 546,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/SNO-SnowflakeLogo_white.png",
+                          "width": 546
+                        }
+                      },
+                      {
+                        "logo": {
+                          "alt": "hubspotlogo-web-white",
+                          "height": 261,
+                          "loading": "lazy",
+                          "max_height": 261,
+                          "max_width": 672,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/hubspotlogo-web-white.webp",
+                          "width": 672
+                        }
+                      },
+                      {
+                        "logo": {
+                          "alt": "logo-sb-white",
+                          "height": 73,
+                          "loading": "lazy",
+                          "max_height": 73,
+                          "max_width": 500,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-sb-white.png",
+                          "width": 500
+                        }
+                      }
+                    ],
+                    "module_id": 130792639785,
+                    "path": "@hubspot/logo_grid",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "styles": {
+                      "group_logo": {
+                        "group_background": {
+                          "aspect_ratio": "",
+                          "background_color": {}
+                        },
+                        "group_spacing": {
+                          "padding": {
+                            "padding": {
+                              "bottom": {
+                                "value": 0
+                              },
+                              "left": {
+                                "value": 0
+                              },
+                              "right": {
+                                "value": 0
+                              },
+                              "top": {
+                                "value": 0
+                              }
+                            }
+                          }
+                        },
+                        "max_logo_height": 50
+                      },
+                      "group_logo_grid": {
+                        "column_count": 4,
+                        "grid_gap": 20
+                      }
+                    },
+                    "tag": "module",
+                    "type": "module",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17253044429702",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_17253044429705",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<h3 style=\"text-align: left;\"><span style=\"color: #eb195b;\">É hora de aumentar&nbsp;</span><br><span style=\"color: #eb195b;\">a eficiência!</span></h3>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_17253044429707",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p><span style=\"color: #091b40;\">Mantendo sua tradição de pioneirismo e criadora de novos mercados, a Cortex, líder em IA aplicada a negócios e inteligência de Go-To-Market, realiza esse ano a primeira edição do Cortex Summit, onde reunirá um público de mais de 300 decisores de empresas B2B e B2B2C interessados em descobrir como navegar pela nova era da Inteligência de Go-To-Market.</span></p>\n<p><span style=\"color: #091b40;\">Ao longo dos dias 08 e 09 de outubro, vamos abordar temas como eficiência, adoção de IA, e estratégias para superar os desafios do mercado.</span></p>\n<p><span style=\"color: #091b40;\">Também será uma oportunidade exclusiva de nossos convidados conhecerem dois novos produtos inovadores, que vão revolucionar a forma como as empresas desses setores atuam.&nbsp;</span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 5,
+            "x": 0
+          },
+          "5": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17253044429703",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Icon Box",
+                  "name": "module_1725304448719",
+                  "params": {
+                    "column_count_choice": {
+                      "column_count": "two_column"
+                    },
+                    "css_class": "dnd-module",
+                    "icon_box_repeater": [
+                      {
+                        "content": "<h4 style=\"font-size: 18px;\">+8h de conteúdo</h4>",
+                        "icon": {
+                          "name": "Cube",
+                          "type": "SOLID",
+                          "unicode": "f1b2"
+                        },
+                        "image": {
+                          "alt": "Group 3522x3",
+                          "height": 158,
+                          "loading": "lazy",
+                          "max_height": 158,
+                          "max_width": 159,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%203522x3.png",
+                          "width": 159
+                        }
+                      },
+                      {
+                        "content": "<h4 style=\"font-size: 18px; line-height: 1.5;\"><span style=\"color: #091b40;\">Cenário econôanomico e de Venture Capitaal</span></h4>",
+                        "icon": {
+                          "name": "Cube",
+                          "type": "SOLID",
+                          "unicode": "f1b2"
+                        },
+                        "image": {
+                          "alt": "Group 3522x3",
+                          "height": 158,
+                          "loading": "lazy",
+                          "max_height": 158,
+                          "max_width": 159,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%203522x3.png",
+                          "width": 159
+                        }
+                      },
+                      {
+                        "content": "<h4 style=\"font-size: 18px; line-height: 1.5;\"><span style=\"color: #091b40;\">Perspectivas e impactos em empresas B2B2 e B2B2C</span></h4>",
+                        "icon": {
+                          "name": "Cube",
+                          "type": "SOLID",
+                          "unicode": "f1b2"
+                        },
+                        "image": {
+                          "alt": "Group 3522x3",
+                          "height": 158,
+                          "loading": "lazy",
+                          "max_height": 158,
+                          "max_width": 159,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%203522x3.png",
+                          "width": 159
+                        }
+                      },
+                      {
+                        "content": "<h4 style=\"font-size: 18px; line-height: 1.5;\"><span style=\"color: #091b40;\">Nova metodologia de <br>GTM Intelligence</span></h4>",
+                        "icon": {
+                          "name": "Cube",
+                          "type": "SOLID",
+                          "unicode": "f1b2"
+                        },
+                        "image": {
+                          "alt": "Group 3522x3",
+                          "height": 158,
+                          "loading": "lazy",
+                          "max_height": 158,
+                          "max_width": 159,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%203522x3.png",
+                          "width": 159
+                        }
+                      },
+                      {
+                        "content": "<h4 style=\"font-size: 18px; line-height: 1.5;\"><span style=\"color: #091b40;\">Desafios da adoção de Inteligência Artificial</span></h4>",
+                        "icon": {
+                          "name": "Cube",
+                          "type": "SOLID",
+                          "unicode": "f1b2"
+                        },
+                        "image": {
+                          "alt": "Group 3522x3",
+                          "height": 158,
+                          "loading": "lazy",
+                          "max_height": 158,
+                          "max_width": 159,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%203522x3.png",
+                          "width": 159
+                        }
+                      },
+                      {
+                        "content": "<h4 style=\"font-size: 18px; line-height: 1.5;\"><span style=\"color: #091b40;\">Debates com grandes<br>nomes do mercado</span></h4>",
+                        "icon": {
+                          "name": "Cube",
+                          "type": "SOLID",
+                          "unicode": "f1b2"
+                        },
+                        "image": {
+                          "alt": "Group 3522x3",
+                          "height": 158,
+                          "loading": "lazy",
+                          "max_height": 158,
+                          "max_width": 159,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%203522x3.png",
+                          "width": 159
+                        }
+                      }
+                    ],
+                    "icon_image_selection": "image",
+                    "module_id": 158447726644,
+                    "module_id_group": {
+                      "enable_module_id": false,
+                      "enter_module_id": "ac-icon-box"
+                    },
+                    "move_icon_on_top": false,
+                    "schema_version": 2,
+                    "style": {
+                      "box_shadow": {
+                        "color": {
+                          "color": "#000000",
+                          "opacity": 10
+                        },
+                        "enable_box_shadow": false
+                      },
+                      "card_background": {
+                        "color_field_1": {
+                          "color": "#ffffff",
+                          "opacity": 0
+                        },
+                        "enable": true
+                      },
+                      "content": {
+                        "heading": {
+                          "color_field": {
+                            "color": "#FFFFFF",
+                            "opacity": 100
+                          },
+                          "enable": false
+                        },
+                        "text": {
+                          "color_field": {
+                            "color": "#FFFFFF",
+                            "opacity": 100
+                          },
+                          "enable": false
+                        }
+                      },
+                      "icon_box_spacing": {
+                        "spacing_desktop_": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 40
+                            },
+                            "top": {}
+                          },
+                          "padding": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 15
+                            },
+                            "left": {
+                              "units": "px",
+                              "value": 15
+                            },
+                            "right": {
+                              "units": "px",
+                              "value": 15
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 15
+                            }
+                          }
+                        },
+                        "spacing_mobile_": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 30
+                            },
+                            "top": {}
+                          },
+                          "padding": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 15
+                            },
+                            "left": {
+                              "units": "px",
+                              "value": 8
+                            },
+                            "right": {
+                              "units": "px",
+                              "value": 8
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 15
+                            }
+                          }
+                        }
+                      },
+                      "icon_styling": {
+                        "icon_fill_color": {
+                          "enable_icon_fill_color": false,
+                          "icon_fill_color": {
+                            "color": "#6E41E2",
+                            "opacity": 100
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 7,
+            "x": 5
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1725303050168",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Title Content",
+                  "name": "widget_1725303306044",
+                  "params": {
+                    "content": "<h3 style=\"text-align: center;\"><span style=\"color: #ffffff;\">Programação pensada especialmente para:</span></h3>",
+                    "css_class": "dnd-module",
+                    "field_types": {
+                      "content": "richtext",
+                      "primary_cta": "group",
+                      "secondary_cta": "group",
+                      "style": "group",
+                      "subtitle": "text"
+                    },
+                    "module_id": 158462567036,
+                    "path": "@marketplace/MakeWebBetter/Academia/modules/title-content",
+                    "primary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_dark",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "schema_version": 2,
+                    "secondary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_light",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "style": {
+                      "alignment": {
+                        "alignment_choice": "left",
+                        "alignment_choice_mobile_": "center"
+                      },
+                      "bottom_spacing": {
+                        "description": {
+                          "margin_bottom_desktop_": 25,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "subtitle": {
+                          "margin_bottom_desktop_": 0,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "title": {
+                          "margin_bottom_desktop_": 25,
+                          "margin_bottom_mobile_": 15
+                        }
+                      },
+                      "description": {
+                        "overwrite_style": false,
+                        "text": {
+                          "color": "#535353",
+                          "opacity": 100
+                        }
+                      },
+                      "max_width": {
+                        "enable": false,
+                        "value": 720
+                      },
+                      "subtitle": {
+                        "font_field": {
+                          "color": "#ff9f0d",
+                          "fallback": "cursive",
+                          "font": "Caveat",
+                          "font_set": "GOOGLE",
+                          "size": 32,
+                          "styles": {},
+                          "variant": "700"
+                        },
+                        "line_height": 40,
+                        "overwrite_style": false
+                      },
+                      "title": {
+                        "overwrite_style": false,
+                        "text": {
+                          "color": "#111111",
+                          "opacity": 100
+                        }
+                      }
+                    },
+                    "subtitle": "",
+                    "tag": "module",
+                    "type": "module",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_17253030501685",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Icon Box",
+                        "name": "widget_1725303587478",
+                        "params": {
+                          "column_count_choice": {
+                            "column_count": "two_column"
+                          },
+                          "css_class": "dnd-module",
+                          "icon_box_repeater": [
+                            {
+                              "content": "<h5><span style=\"color: #091b40;\">Empresas B2B</span></h5>\n<p><span style=\"color: #091b40;\">Painéis e conteúdos desenvolvidos para o público C-level, líderes e gestores de empresas B2B das áreas de Marketing, Vendas e Inteligência de Mercado e Comercial, especialmente do segmento de tecnologia.</span></p>",
+                              "icon": {
+                                "name": "Arrow Right Long",
+                                "type": "SOLID",
+                                "unicode": "f178"
+                              },
+                              "image": {
+                                "alt": "Group 3226",
+                                "height": 3066,
+                                "max_height": 1417.1481395886294,
+                                "max_width": 2000,
+                                "size_type": "auto_custom_max",
+                                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%203226.png",
+                                "width": 4327
+                              }
+                            },
+                            {
+                              "content": "<h5><span style=\"color: #091b40;\">Indústrias de Bens de Consumo</span></h5>\n<p><span style=\"color: #091b40;\">Painéis e conteúdos desenvolvidos para o público C-level, líderes e gestores de empresas B2B2C das áreas de Vendas, Inteligência de Mercado e Comercial e Trade Marketing, especialmente de Indústrias de Bens de Consumo.</span></p>",
+                              "icon": {
+                                "name": "Cube",
+                                "type": "SOLID",
+                                "unicode": "f1b2"
+                              },
+                              "image": {
+                                "alt": "Group 3226",
+                                "height": 3066,
+                                "loading": "lazy",
+                                "max_height": 1417.1481395886294,
+                                "max_width": 2000,
+                                "size_type": "auto_custom_max",
+                                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%203226.png",
+                                "width": 4327
+                              }
+                            }
+                          ],
+                          "icon_image_selection": "image",
+                          "module_id": 158447726644,
+                          "module_id_group": {
+                            "enable_module_id": false,
+                            "enter_module_id": "ac-icon-box"
+                          },
+                          "move_icon_on_top": false,
+                          "schema_version": 2,
+                          "style": {
+                            "box_shadow": {
+                              "color": {
+                                "color": "#000000",
+                                "opacity": 10
+                              },
+                              "enable_box_shadow": true
+                            },
+                            "card_background": {
+                              "color_field_1": {
+                                "color": "#FFFFFF",
+                                "opacity": 100
+                              },
+                              "enable": true
+                            },
+                            "content": {
+                              "heading": {
+                                "color_field": {
+                                  "color": "#FFFFFF",
+                                  "opacity": 100
+                                },
+                                "enable": false
+                              },
+                              "text": {
+                                "color_field": {
+                                  "color": "#FFFFFF",
+                                  "opacity": 100
+                                },
+                                "enable": false
+                              }
+                            },
+                            "icon_box_spacing": {
+                              "spacing_desktop_": {
+                                "margin": {
+                                  "bottom": {
+                                    "units": "px",
+                                    "value": 40
+                                  },
+                                  "top": {}
+                                },
+                                "padding": {
+                                  "bottom": {
+                                    "units": "px",
+                                    "value": 15
+                                  },
+                                  "left": {
+                                    "units": "px",
+                                    "value": 15
+                                  },
+                                  "right": {
+                                    "units": "px",
+                                    "value": 15
+                                  },
+                                  "top": {
+                                    "units": "px",
+                                    "value": 15
+                                  }
+                                }
+                              },
+                              "spacing_mobile_": {
+                                "margin": {
+                                  "bottom": {
+                                    "units": "px",
+                                    "value": 30
+                                  },
+                                  "top": {}
+                                },
+                                "padding": {
+                                  "bottom": {
+                                    "units": "px",
+                                    "value": 15
+                                  },
+                                  "left": {
+                                    "units": "px",
+                                    "value": 8
+                                  },
+                                  "right": {
+                                    "units": "px",
+                                    "value": 8
+                                  },
+                                  "top": {
+                                    "units": "px",
+                                    "value": 15
+                                  }
+                                }
+                              }
+                            },
+                            "icon_styling": {
+                              "icon_fill_color": {
+                                "enable_icon_fill_color": false,
+                                "icon_fill_color": {
+                                  "color": "#6E41E2",
+                                  "opacity": 100
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Spacer",
+                  "name": "module_172530305016811",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 158447726639,
+                    "schema_version": 2,
+                    "style": {
+                      "background_color": {
+                        "color": "#ffffff",
+                        "opacity": 0
+                      },
+                      "height_desktop_": 35,
+                      "height_mobile_": 0,
+                      "height_tablet_": 0
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17237590570242",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Title Content",
+                  "name": "module_1724867687741",
+                  "params": {
+                    "content": "<h2><span style=\"color: #ffffff;\">Palestrantes confirmados</span></h2>\n<p style=\"font-size: 16px;\"><span style=\"color: #ffffff;\">Confira os grandes especialistas de mercado que estarão presentes no evento</span></p>",
+                    "css_class": "dnd-module",
+                    "module_id": 158462567036,
+                    "primary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_dark",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "schema_version": 2,
+                    "secondary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_light",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "style": {
+                      "alignment": {
+                        "alignment_choice": "center",
+                        "alignment_choice_mobile_": "center"
+                      },
+                      "bottom_spacing": {
+                        "description": {
+                          "margin_bottom_desktop_": 60,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "subtitle": {
+                          "margin_bottom_desktop_": 0,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "title": {
+                          "margin_bottom_desktop_": 25,
+                          "margin_bottom_mobile_": 10
+                        }
+                      },
+                      "description": {
+                        "overwrite_style": false,
+                        "text": {
+                          "color": "#535353",
+                          "opacity": 100
+                        }
+                      },
+                      "max_width": {
+                        "enable": false,
+                        "value": 720
+                      },
+                      "subtitle": {
+                        "font_field": {
+                          "color": "#ff9f0d",
+                          "fallback": "cursive",
+                          "font": "Caveat",
+                          "font_set": "GOOGLE",
+                          "size": 32,
+                          "styles": {},
+                          "variant": "700"
+                        },
+                        "line_height": 40,
+                        "overwrite_style": false
+                      },
+                      "title": {
+                        "overwrite_style": false,
+                        "text": {
+                          "color": "#111111",
+                          "opacity": 100
+                        }
+                      }
+                    },
+                    "subtitle": ""
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Our Team",
+                  "name": "widget_1723759056614",
+                  "params": {
+                    "box_shadow": {
+                      "shades": [
+                        {
+                          "blur": 30,
+                          "color": {
+                            "color": "#010B3C",
+                            "opacity": 6
+                          },
+                          "horizontal_value": 0,
+                          "inset": false,
+                          "spread": 0,
+                          "vertical_value": 10
+                        }
+                      ]
+                    },
+                    "css_class": "dnd-module",
+                    "enable_box_shadow": true,
+                    "layout_choice": {
+                      "choice": "slider"
+                    },
+                    "module_id": 158447726641,
+                    "module_id_group": {
+                      "enable_module_id": false,
+                      "enter_module_id": "ac-team-wrap"
+                    },
+                    "schema_version": 2,
+                    "slider_settings": {
+                      "enable_slider_dots": false,
+                      "enable_slider_navigations": false,
+                      "items_on_desktop": 4,
+                      "items_on_mobile": 1,
+                      "items_on_tablet": 2,
+                      "next_navigation_icon": {
+                        "name": "arrow-right",
+                        "type": "SOLID",
+                        "unicode": "f061"
+                      },
+                      "previous_icon": {
+                        "name": "arrow-left",
+                        "type": "SOLID",
+                        "unicode": "f060"
+                      }
+                    },
+                    "style": {
+                      "alignment": {
+                        "alignment": "center"
+                      },
+                      "color": {
+                        "color": {
+                          "color": "#0E1133",
+                          "opacity": 100
+                        },
+                        "content_background_color": {
+                          "color": "#ffffff",
+                          "opacity": 100
+                        },
+                        "content_background_color_on_hover": {
+                          "color": "#6E41E2",
+                          "opacity": 100
+                        },
+                        "content_color_on_hover": {
+                          "color": "#FFFFFF",
+                          "opacity": 100
+                        },
+                        "designation_color": {
+                          "color": "#53535B",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "corners": {
+                        "card": {
+                          "overwrite": false,
+                          "rounded_corners": 16
+                        }
+                      },
+                      "icon": {
+                        "social_icon_size": 24
+                      },
+                      "slider": {
+                        "arrows": {
+                          "bg_color": {
+                            "color": "#F3F4F8",
+                            "opacity": 100
+                          },
+                          "bg_color_on_hover": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          },
+                          "icon_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          },
+                          "icon_color_on_hover": {
+                            "color": "#F3F4F8",
+                            "opacity": 100
+                          }
+                        },
+                        "dots": {
+                          "active_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          },
+                          "inactive_color": {
+                            "color": "#F3F4F8",
+                            "opacity": 100
+                          }
+                        },
+                        "overwrite_style": false
+                      }
+                    },
+                    "team_member": [
+                      {
+                        "designation": "UX/UI Designer",
+                        "details_page": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "enable_social_links": true,
+                        "image": {
+                          "alt": "Team Member",
+                          "height": 456,
+                          "loading": "lazy",
+                          "max_height": 456,
+                          "max_width": 381,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/academia/melania-wortman.png",
+                          "width": 381
+                        },
+                        "members_name": "Cameron Williamson",
+                        "social_icons": [
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "designation": "UX/UI Designer",
+                        "details_page": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "enable_social_links": true,
+                        "image": {
+                          "alt": "Team Member",
+                          "height": 456,
+                          "loading": "lazy",
+                          "max_height": 456,
+                          "max_width": 381,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/academia/melania-wortman.png",
+                          "width": 381
+                        },
+                        "members_name": "Cameron Williamson",
+                        "social_icons": [
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "designation": "UX/UI Designer",
+                        "details_page": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "enable_social_links": true,
+                        "image": {
+                          "alt": "Team Member",
+                          "height": 456,
+                          "loading": "lazy",
+                          "max_height": 456,
+                          "max_width": 381,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/academia/melania-wortman.png",
+                          "width": 381
+                        },
+                        "members_name": "Cameron Williamson",
+                        "social_icons": [
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "designation": "UX/UI Designer",
+                        "details_page": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "enable_social_links": true,
+                        "image": {
+                          "alt": "Team Member",
+                          "height": 456,
+                          "loading": "lazy",
+                          "max_height": 456,
+                          "max_width": 381,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/academia/melania-wortman.png",
+                          "width": 381
+                        },
+                        "members_name": "Cameron Williamson",
+                        "social_icons": [
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "designation": "UX/UI Designer",
+                        "details_page": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "enable_social_links": true,
+                        "image": {
+                          "alt": "Team Member",
+                          "height": 456,
+                          "loading": "lazy",
+                          "max_height": 456,
+                          "max_width": 381,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/academia/melania-wortman.png",
+                          "width": 381
+                        },
+                        "members_name": "Cameron Williamson",
+                        "social_icons": [
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "designation": "UX/UI Designer",
+                        "details_page": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "enable_social_links": true,
+                        "image": {
+                          "alt": "Team Member",
+                          "height": 456,
+                          "loading": "lazy",
+                          "max_height": 456,
+                          "max_width": 381,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/academia/melania-wortman.png",
+                          "width": 381
+                        },
+                        "members_name": "Cameron Williamson",
+                        "social_icons": [
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Our Team",
+                  "name": "module_17237592113933",
+                  "params": {
+                    "box_shadow": {
+                      "shades": [
+                        {
+                          "blur": 30,
+                          "color": {
+                            "color": "#010B3C",
+                            "opacity": 6
+                          },
+                          "horizontal_value": 0,
+                          "inset": false,
+                          "spread": 0,
+                          "vertical_value": 10
+                        }
+                      ]
+                    },
+                    "css_class": "dnd-module",
+                    "enable_box_shadow": true,
+                    "layout_choice": {
+                      "choice": "slider"
+                    },
+                    "module_id": 158447726641,
+                    "module_id_group": {
+                      "enable_module_id": false,
+                      "enter_module_id": "ac-team-wrap"
+                    },
+                    "schema_version": 2,
+                    "slider_settings": {
+                      "enable_slider_dots": false,
+                      "enable_slider_navigations": false,
+                      "items_on_desktop": 4,
+                      "items_on_mobile": 1,
+                      "items_on_tablet": 2,
+                      "next_navigation_icon": {
+                        "name": "arrow-right",
+                        "type": "SOLID",
+                        "unicode": "f061"
+                      },
+                      "previous_icon": {
+                        "name": "arrow-left",
+                        "type": "SOLID",
+                        "unicode": "f060"
+                      }
+                    },
+                    "style": {
+                      "alignment": {
+                        "alignment": "center"
+                      },
+                      "color": {
+                        "color": {
+                          "color": "#0E1133",
+                          "opacity": 100
+                        },
+                        "content_background_color": {
+                          "color": "#ffffff",
+                          "opacity": 100
+                        },
+                        "content_background_color_on_hover": {
+                          "color": "#6E41E2",
+                          "opacity": 100
+                        },
+                        "content_color_on_hover": {
+                          "color": "#FFFFFF",
+                          "opacity": 100
+                        },
+                        "designation_color": {
+                          "color": "#53535B",
+                          "opacity": 100
+                        },
+                        "overwrite": false
+                      },
+                      "corners": {
+                        "card": {
+                          "overwrite": false,
+                          "rounded_corners": 16
+                        }
+                      },
+                      "icon": {
+                        "social_icon_size": 24
+                      },
+                      "slider": {
+                        "arrows": {
+                          "bg_color": {
+                            "color": "#F3F4F8",
+                            "opacity": 100
+                          },
+                          "bg_color_on_hover": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          },
+                          "icon_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          },
+                          "icon_color_on_hover": {
+                            "color": "#F3F4F8",
+                            "opacity": 100
+                          }
+                        },
+                        "dots": {
+                          "active_color": {
+                            "color": "#2B4EFF",
+                            "opacity": 100
+                          },
+                          "inactive_color": {
+                            "color": "#F3F4F8",
+                            "opacity": 100
+                          }
+                        },
+                        "overwrite_style": false
+                      }
+                    },
+                    "team_member": [
+                      {
+                        "designation": "UX/UI Designer",
+                        "details_page": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "enable_social_links": true,
+                        "image": {
+                          "alt": "Team Member",
+                          "height": 456,
+                          "loading": "lazy",
+                          "max_height": 456,
+                          "max_width": 381,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/academia/melania-wortman.png",
+                          "width": 381
+                        },
+                        "members_name": "Cameron Williamson",
+                        "social_icons": [
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "designation": "UX/UI Designer",
+                        "details_page": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "enable_social_links": true,
+                        "image": {
+                          "alt": "Team Member",
+                          "height": 456,
+                          "loading": "lazy",
+                          "max_height": 456,
+                          "max_width": 381,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/academia/melania-wortman.png",
+                          "width": 381
+                        },
+                        "members_name": "Cameron Williamson",
+                        "social_icons": [
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "designation": "UX/UI Designer",
+                        "details_page": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "enable_social_links": true,
+                        "image": {
+                          "alt": "Team Member",
+                          "height": 456,
+                          "loading": "lazy",
+                          "max_height": 456,
+                          "max_width": 381,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/academia/melania-wortman.png",
+                          "width": 381
+                        },
+                        "members_name": "Cameron Williamson",
+                        "social_icons": [
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "designation": "UX/UI Designer",
+                        "details_page": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "enable_social_links": true,
+                        "image": {
+                          "alt": "Team Member",
+                          "height": 456,
+                          "loading": "lazy",
+                          "max_height": 456,
+                          "max_width": 381,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/academia/melania-wortman.png",
+                          "width": 381
+                        },
+                        "members_name": "Cameron Williamson",
+                        "social_icons": [
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "designation": "UX/UI Designer",
+                        "details_page": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "enable_social_links": true,
+                        "image": {
+                          "alt": "Team Member",
+                          "height": 456,
+                          "loading": "lazy",
+                          "max_height": 456,
+                          "max_width": 381,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/academia/melania-wortman.png",
+                          "width": 381
+                        },
+                        "members_name": "Cameron Williamson",
+                        "social_icons": [
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "designation": "UX/UI Designer",
+                        "details_page": {
+                          "link": {
+                            "href": "https://www.hubspot.com/",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "enable_social_links": true,
+                        "image": {
+                          "alt": "Team Member",
+                          "height": 456,
+                          "loading": "lazy",
+                          "max_height": 456,
+                          "max_width": 381,
+                          "size_type": "auto",
+                          "src": "https://f.hubspotusercontent10.net/hubfs/19956213/academia/melania-wortman.png",
+                          "width": 381
+                        },
+                        "members_name": "Cameron Williamson",
+                        "social_icons": [
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          {
+                            "icon": {
+                              "name": "Facebook Square",
+                              "type": "REGULAR",
+                              "unicode": "f082"
+                            },
+                            "link": {
+                              "href": "https://www.facebook.com/",
+                              "type": "EXTERNAL"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1725031329026",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Title Content",
+                  "name": "module_1725031281672",
+                  "params": {
+                    "content": "<h2><span style=\"color: #ffffff;\">Programação</span></h2>",
+                    "css_class": "dnd-module",
+                    "module_id": 158462567036,
+                    "primary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_dark",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "schema_version": 2,
+                    "secondary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_light",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "style": {
+                      "alignment": {
+                        "alignment_choice": "center",
+                        "alignment_choice_mobile_": "center"
+                      },
+                      "bottom_spacing": {
+                        "description": {
+                          "margin_bottom_desktop_": 60,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "subtitle": {
+                          "margin_bottom_desktop_": 0,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "title": {
+                          "margin_bottom_desktop_": 25,
+                          "margin_bottom_mobile_": 10
+                        }
+                      },
+                      "description": {
+                        "overwrite_style": false,
+                        "text": {
+                          "color": "#535353",
+                          "opacity": 100
+                        }
+                      },
+                      "max_width": {
+                        "enable": false,
+                        "value": 720
+                      },
+                      "subtitle": {
+                        "font_field": {
+                          "color": "#ff9f0d",
+                          "fallback": "cursive",
+                          "font": "Caveat",
+                          "font_set": "GOOGLE",
+                          "size": 32,
+                          "styles": {},
+                          "variant": "700"
+                        },
+                        "line_height": 40,
+                        "overwrite_style": false
+                      },
+                      "title": {
+                        "overwrite_style": false,
+                        "text": {
+                          "color": "#111111",
+                          "opacity": 100
+                        }
+                      }
+                    },
+                    "subtitle": ""
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17237586392502",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Title Content",
+                  "name": "module_1723760882275",
+                  "params": {
+                    "content": "<h4><span style=\"color: #ffffff;\">08/10: Empresas B2B</span></h4>",
+                    "css_class": "dnd-module",
+                    "module_id": 158462567036,
+                    "primary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_dark",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "schema_version": 2,
+                    "secondary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_light",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "style": {
+                      "alignment": {
+                        "alignment_choice": "center",
+                        "alignment_choice_mobile_": "center"
+                      },
+                      "bottom_spacing": {
+                        "description": {
+                          "margin_bottom_desktop_": 70,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "subtitle": {
+                          "margin_bottom_desktop_": 0,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "title": {
+                          "margin_bottom_desktop_": 25,
+                          "margin_bottom_mobile_": 10
+                        }
+                      },
+                      "description": {
+                        "overwrite_style": false,
+                        "text": {
+                          "color": "#535353",
+                          "opacity": 100
+                        }
+                      },
+                      "max_width": {
+                        "enable": false,
+                        "value": 720
+                      },
+                      "subtitle": {
+                        "font_field": {
+                          "color": "#ff9f0d",
+                          "fallback": "cursive",
+                          "font": "Caveat",
+                          "font_set": "GOOGLE",
+                          "size": 32,
+                          "styles": {},
+                          "variant": "700"
+                        },
+                        "line_height": 40,
+                        "overwrite_style": false
+                      },
+                      "title": {
+                        "overwrite_style": false,
+                        "text": {
+                          "color": "#111111",
+                          "opacity": 100
+                        }
+                      }
+                    },
+                    "subtitle": ""
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Accordion",
+                  "name": "widget_1723758639234",
+                  "params": {
+                    "accordion": [
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dignissim vitae massa nunc, neque. Commodo quam pharetra donec ac, morbi. In sed praesent nulla laoreet tristique. Nunc vel consequat semper non volutpat senectus tortor id. Sapien est neque sed leo convallis amet, sed. Malesuada eu egestas tortor aliquam, suspendisse eget pellentesque risus pellentesque. Ipsum arcu scelerisque auctor fermentum.</p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "8h00 - Credenciamento e Welcome Coffee"
+                      },
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dignissim vitae massa nunc, neque. Commodo quam pharetra donec ac, morbi. In sed praesent nulla laoreet tristique. Nunc vel consequat semper non volutpat senectus tortor id. Sapien est neque sed leo convallis amet, sed. Malesuada eu egestas tortor aliquam, suspendisse eget pellentesque risus pellentesque. Ipsum arcu scelerisque auctor fermentum.</p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "9h00 - Abertura do evento "
+                      },
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dignissim vitae massa nunc, neque. Commodo quam pharetra donec ac, morbi. In sed praesent nulla laoreet tristique. Nunc vel consequat semper non volutpat senectus tortor id. Sapien est neque sed leo convallis amet, sed. Malesuada eu egestas tortor aliquam, suspendisse eget pellentesque risus pellentesque. Ipsum arcu scelerisque auctor fermentum.</p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "9h10 - Key Speaker sobre desafios/cenário econômico"
+                      },
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dignissim vitae massa nunc, neque. Commodo quam pharetra donec ac, morbi. In sed praesent nulla laoreet tristique. Nunc vel consequat semper non volutpat senectus tortor id. Sapien est neque sed leo convallis amet, sed. Malesuada eu egestas tortor aliquam, suspendisse eget pellentesque risus pellentesque. Ipsum arcu scelerisque auctor fermentum.</p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "9h50 - Lançamento"
+                      },
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dignissim vitae massa nunc, neque. Commodo quam pharetra donec ac, morbi. In sed praesent nulla laoreet tristique. Nunc vel consequat semper non volutpat senectus tortor id. Sapien est neque sed leo convallis amet, sed. Malesuada eu egestas tortor aliquam, suspendisse eget pellentesque risus pellentesque. Ipsum arcu scelerisque auctor fermentum.</p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "10h30 - Coffee Break"
+                      },
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dignissim vitae massa nunc, neque. Commodo quam pharetra donec ac, morbi. In sed praesent nulla laoreet tristique. Nunc vel consequat semper non volutpat senectus tortor id. Sapien est neque sed leo convallis amet, sed. Malesuada eu egestas tortor aliquam, suspendisse eget pellentesque risus pellentesque. Ipsum arcu scelerisque auctor fermentum.</p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "11h10 - Painel clientes"
+                      },
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dignissim vitae massa nunc, neque. Commodo quam pharetra donec ac, morbi. In sed praesent nulla laoreet tristique. Nunc vel consequat semper non volutpat senectus tortor id. Sapien est neque sed leo convallis amet, sed. Malesuada eu egestas tortor aliquam, suspendisse eget pellentesque risus pellentesque. Ipsum arcu scelerisque auctor fermentum.</p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "11h40 - Palestra final"
+                      },
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dignissim vitae massa nunc, neque. Commodo quam pharetra donec ac, morbi. In sed praesent nulla laoreet tristique. Nunc vel consequat semper non volutpat senectus tortor id. Sapien est neque sed leo convallis amet, sed. Malesuada eu egestas tortor aliquam, suspendisse eget pellentesque risus pellentesque. Ipsum arcu scelerisque auctor fermentum.</p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "12h35 até 14h - Almoço"
+                      }
+                    ],
+                    "css_class": "dnd-module",
+                    "enable_box_shadow": false,
+                    "group_module_id": {
+                      "enable_module_id": false,
+                      "enter_module_id": "ac-accordion"
+                    },
+                    "module_id": 158462458800,
+                    "schema_version": 2,
+                    "style": {
+                      "accordions": {
+                        "background_color": {
+                          "color_field": {
+                            "color": "#ffffff",
+                            "opacity": 100
+                          },
+                          "overwrite": true
+                        },
+                        "border": {
+                          "border": {
+                            "bottom": {
+                              "color": "#CCCCCC",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            },
+                            "left": {
+                              "color": "#CCCCCC",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            },
+                            "right": {
+                              "color": "#CCCCCC",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            },
+                            "top": {
+                              "color": "#CCCCCC",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            }
+                          }
+                        },
+                        "corners": {
+                          "corner_radius": 8,
+                          "overwrite": false
+                        },
+                        "max_width": {
+                          "enable": true,
+                          "value": 980
+                        },
+                        "spacing": {
+                          "spacing": {
+                            "margin": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 10
+                              },
+                              "top": {}
+                            },
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 40
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 40
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 40
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 40
+                              }
+                            }
+                          },
+                          "spacing_mobile": {
+                            "margin": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 30
+                              },
+                              "top": {}
+                            },
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 15
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 15
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 20
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "content": {
+                        "font": {
+                          "font_field": {
+                            "color": "#53535b",
+                            "fallback": "sans-serif",
+                            "font": "Lato",
+                            "font_set": "GOOGLE",
+                            "size": 16,
+                            "styles": {},
+                            "variant": "regular"
+                          },
+                          "overwrite": false
+                        }
+                      },
+                      "icon": {
+                        "color": {
+                          "color": "#6E41E2",
+                          "opacity": 100
+                        },
+                        "override_icon_color": false
+                      },
+                      "title": {
+                        "text": {
+                          "font": {
+                            "color": "#0e1133",
+                            "fallback": "sans-serif",
+                            "font": "Lato",
+                            "font_set": "GOOGLE",
+                            "size": 20,
+                            "styles": {},
+                            "variant": "700"
+                          },
+                          "override_font": false,
+                          "transform": "none"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1724765140259",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Title Content",
+                  "name": "module_1724765140260",
+                  "params": {
+                    "content": "<h4><span style=\"color: #ffffff;\">09/10: Indústria B2B2C</span><span style=\"color: #ffffff;\"></span></h4>",
+                    "css_class": "dnd-module",
+                    "module_id": 158462567036,
+                    "primary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_dark",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "schema_version": 2,
+                    "secondary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_light",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "style": {
+                      "alignment": {
+                        "alignment_choice": "center",
+                        "alignment_choice_mobile_": "center"
+                      },
+                      "bottom_spacing": {
+                        "description": {
+                          "margin_bottom_desktop_": 60,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "subtitle": {
+                          "margin_bottom_desktop_": 0,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "title": {
+                          "margin_bottom_desktop_": 25,
+                          "margin_bottom_mobile_": 10
+                        }
+                      },
+                      "description": {
+                        "overwrite_style": false,
+                        "text": {
+                          "color": "#535353",
+                          "opacity": 100
+                        }
+                      },
+                      "max_width": {
+                        "enable": false,
+                        "value": 720
+                      },
+                      "subtitle": {
+                        "font_field": {
+                          "color": "#ff9f0d",
+                          "fallback": "cursive",
+                          "font": "Caveat",
+                          "font_set": "GOOGLE",
+                          "size": 32,
+                          "styles": {},
+                          "variant": "700"
+                        },
+                        "line_height": 40,
+                        "overwrite_style": false
+                      },
+                      "title": {
+                        "overwrite_style": false,
+                        "text": {
+                          "color": "#111111",
+                          "opacity": 100
+                        }
+                      }
+                    },
+                    "subtitle": ""
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Accordion",
+                  "name": "module_1724988125803",
+                  "params": {
+                    "accordion": [
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dignissim vitae massa nunc, neque. Commodo quam pharetra donec ac, morbi. In sed praesent nulla laoreet tristique. Nunc vel consequat semper non volutpat senectus tortor id. Sapien est neque sed leo convallis amet, sed. Malesuada eu egestas tortor aliquam, suspendisse eget pellentesque risus pellentesque. Ipsum arcu scelerisque auctor fermentum.</p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "8h00 - Credenciamento e Welcome Coffee"
+                      },
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dignissim vitae massa nunc, neque. Commodo quam pharetra donec ac, morbi. In sed praesent nulla laoreet tristique. Nunc vel consequat semper non volutpat senectus tortor id. Sapien est neque sed leo convallis amet, sed. Malesuada eu egestas tortor aliquam, suspendisse eget pellentesque risus pellentesque. Ipsum arcu scelerisque auctor fermentum.</p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "9h00 - Abertura do evento "
+                      },
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dignissim vitae massa nunc, neque. Commodo quam pharetra donec ac, morbi. In sed praesent nulla laoreet tristique. Nunc vel consequat semper non volutpat senectus tortor id. Sapien est neque sed leo convallis amet, sed. Malesuada eu egestas tortor aliquam, suspendisse eget pellentesque risus pellentesque. Ipsum arcu scelerisque auctor fermentum.</p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "9h10 - Key Speaker sobre desafios/cenário econômico"
+                      },
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dignissim vitae massa nunc, neque. Commodo quam pharetra donec ac, morbi. In sed praesent nulla laoreet tristique. Nunc vel consequat semper non volutpat senectus tortor id. Sapien est neque sed leo convallis amet, sed. Malesuada eu egestas tortor aliquam, suspendisse eget pellentesque risus pellentesque. Ipsum arcu scelerisque auctor fermentum.</p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "9h50 - Lançamento"
+                      },
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dignissim vitae massa nunc, neque. Commodo quam pharetra donec ac, morbi. In sed praesent nulla laoreet tristique. Nunc vel consequat semper non volutpat senectus tortor id. Sapien est neque sed leo convallis amet, sed. Malesuada eu egestas tortor aliquam, suspendisse eget pellentesque risus pellentesque. Ipsum arcu scelerisque auctor fermentum.</p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "10h30 - Coffee Break"
+                      },
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dignissim vitae massa nunc, neque. Commodo quam pharetra donec ac, morbi. In sed praesent nulla laoreet tristique. Nunc vel consequat semper non volutpat senectus tortor id. Sapien est neque sed leo convallis amet, sed. Malesuada eu egestas tortor aliquam, suspendisse eget pellentesque risus pellentesque. Ipsum arcu scelerisque auctor fermentum.</p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "11h10 - Painel 2 clientes"
+                      },
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dignissim vitae massa nunc, neque. Commodo quam pharetra donec ac, morbi. In sed praesent nulla laoreet tristique. Nunc vel consequat semper non volutpat senectus tortor id. Sapien est neque sed leo convallis amet, sed. Malesuada eu egestas tortor aliquam, suspendisse eget pellentesque risus pellentesque. Ipsum arcu scelerisque auctor fermentum.</p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "11h40 - Palestra Freddy Guard"
+                      },
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dignissim vitae massa nunc, neque. Commodo quam pharetra donec ac, morbi. In sed praesent nulla laoreet tristique. Nunc vel consequat semper non volutpat senectus tortor id. Sapien est neque sed leo convallis amet, sed. Malesuada eu egestas tortor aliquam, suspendisse eget pellentesque risus pellentesque. Ipsum arcu scelerisque auctor fermentum.</p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "12h35 até 14h - Almoço"
+                      }
+                    ],
+                    "css_class": "dnd-module",
+                    "enable_box_shadow": false,
+                    "group_module_id": {
+                      "enable_module_id": false,
+                      "enter_module_id": "ac-accordion"
+                    },
+                    "module_id": 158462458800,
+                    "schema_version": 2,
+                    "style": {
+                      "accordions": {
+                        "background_color": {
+                          "color_field": {
+                            "color": "#ffffff",
+                            "opacity": 100
+                          },
+                          "overwrite": true
+                        },
+                        "border": {
+                          "border": {
+                            "bottom": {
+                              "color": "#CCCCCC",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            },
+                            "left": {
+                              "color": "#CCCCCC",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            },
+                            "right": {
+                              "color": "#CCCCCC",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            },
+                            "top": {
+                              "color": "#CCCCCC",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            }
+                          }
+                        },
+                        "corners": {
+                          "corner_radius": 8,
+                          "overwrite": false
+                        },
+                        "max_width": {
+                          "enable": true,
+                          "value": 980
+                        },
+                        "spacing": {
+                          "spacing": {
+                            "margin": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 10
+                              },
+                              "top": {}
+                            },
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 40
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 40
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 40
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 40
+                              }
+                            }
+                          },
+                          "spacing_mobile": {
+                            "margin": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 30
+                              },
+                              "top": {}
+                            },
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 15
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 15
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 20
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "content": {
+                        "font": {
+                          "font_field": {
+                            "color": "#53535b",
+                            "fallback": "sans-serif",
+                            "font": "Lato",
+                            "font_set": "GOOGLE",
+                            "size": 16,
+                            "styles": {},
+                            "variant": "regular"
+                          },
+                          "overwrite": false
+                        }
+                      },
+                      "icon": {
+                        "color": {
+                          "color": "#6E41E2",
+                          "opacity": 100
+                        },
+                        "override_icon_color": false
+                      },
+                      "title": {
+                        "text": {
+                          "font": {
+                            "color": "#0e1133",
+                            "fallback": "sans-serif",
+                            "font": "Lato",
+                            "font_set": "GOOGLE",
+                            "size": 20,
+                            "styles": {},
+                            "variant": "700"
+                          },
+                          "override_font": false,
+                          "transform": "none"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1725306213912",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1725306213680",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<h2><span style=\"color: #eb195b;\">Detalhes do evento</span></h2>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17253061349032",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Accordion",
+                  "name": "module_1725306128684",
+                  "params": {
+                    "accordion": [
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p><span style=\"color: #eb195b;\">Casa Bisutti</span></p>\n<p><span style=\"color: #eb195b;\">Rua Casa do Ator, 642</span><br><span style=\"color: #eb195b;\">Vila Olímpia - São Paulo/SP</span></p>\n<p><span style=\"color: #eb195b;\">Dias 8 e 9 de outubro de 2024&nbsp;</span><br><span style=\"color: #eb195b;\">Das 8h às 14h</span></p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "Quando e onde?"
+                      },
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p><span style=\"color: #eb195b;\">O evento é destinado a decisores e líderes de empresas B2B e B2B2C que buscam novas formas de aumentar a eficiência e otimizar suas estratégias de Go-to-Market.</span><br><br><span style=\"color: #eb195b;\"><strong>Dia 08/10:</strong> painéis e conteúdos desenvolvidos para o público C-level, líderes e gestores de empresas B2B das áreas de Marketing, Vendas e Inteligência de Mercado e Comercial, especialmente do segmento de tecnologia.</span><br><br><span style=\"color: #eb195b;\"><strong>Dia 09/10:</strong> painéis e conteúdos desenvolvidos para o público C-level, líderes e gestores de empresas B2B2C das áreas de Vendas, Inteligência de Mercado e Comercial e Trade Marketing, especialmente de Indústrias de Bens de Consumo.</span></p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "Para quem é o evento?"
+                      },
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p><span style=\"color: #ffffff;\">Para se inscrever, submeta seu interesse preenchendo o formulário no final desta página.&nbsp;</span><br><br><span style=\"color: #ffffff;\">Como o Cortex Summit é um evento altamente focado, nosso objetivo é garantir que os participantes estejam totalmente alinhados aos temas que serão discutidos, para proporcionar a melhor experiência possível. Por isso, o público-alvo terá prioridade no evento. &nbsp;</span><br><br><span style=\"color: #ffffff;\">Após a submissão, nossa equipe entrará em contato informando os próximos passos.</span></p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "Como faço para participar?"
+                      }
+                    ],
+                    "css_class": "dnd-module",
+                    "enable_box_shadow": false,
+                    "group_module_id": {
+                      "enable_module_id": false,
+                      "enter_module_id": "ac-accordion"
+                    },
+                    "module_id": 158462458800,
+                    "schema_version": 2,
+                    "style": {
+                      "accordions": {
+                        "background_color": {
+                          "color_field": {
+                            "color": "#ffffff",
+                            "opacity": 0
+                          },
+                          "overwrite": true
+                        },
+                        "border": {
+                          "border": {
+                            "bottom": {
+                              "color": "#EB195B",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            },
+                            "left": {
+                              "color": "#EB195B",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            },
+                            "right": {
+                              "color": "#EB195B",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            },
+                            "top": {
+                              "color": "#EB195B",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            }
+                          }
+                        },
+                        "corners": {
+                          "corner_radius": 8,
+                          "overwrite": false
+                        },
+                        "max_width": {
+                          "enable": true,
+                          "value": 980
+                        },
+                        "spacing": {
+                          "spacing": {
+                            "margin": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 10
+                              },
+                              "top": {}
+                            },
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 40
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 40
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 40
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 40
+                              }
+                            }
+                          },
+                          "spacing_mobile": {
+                            "margin": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 30
+                              },
+                              "top": {}
+                            },
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 15
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 15
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 20
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "content": {
+                        "font": {
+                          "font_field": {
+                            "color": "#53535b",
+                            "fallback": "sans-serif",
+                            "font": "Lato",
+                            "font_set": "GOOGLE",
+                            "size": 16,
+                            "styles": {},
+                            "variant": "regular"
+                          },
+                          "overwrite": false
+                        }
+                      },
+                      "icon": {
+                        "color": {
+                          "color": "#EB195B",
+                          "opacity": 100
+                        },
+                        "override_icon_color": true
+                      },
+                      "title": {
+                        "text": {
+                          "font": {
+                            "color": "#EB195B",
+                            "fallback": "sans-serif",
+                            "font": "Lato",
+                            "font_set": "GOOGLE",
+                            "size": 20,
+                            "styles": {},
+                            "variant": "700"
+                          },
+                          "override_font": true,
+                          "transform": "none"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17248732222697",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_172487322226911",
+                  "params": {
+                    "content": "<a id=\"form\" data-hs-anchor=\"true\"></a>\n<h2><span style=\"color: #ffffff;\">Preencha o formulário para submeter seu interesse no evento</span></h2>\n<p><span style=\"color: #ffffff; font-size: 18px;\">Aguarde o nosso e-mail de aviso para confirmar sua inscrição.&nbsp;</span></p>",
+                    "css_class": "dnd-module",
+                    "module_id": 158462567036,
+                    "overrideable": true,
+                    "path": "@marketplace/MakeWebBetter/Academia/modules/title-content",
+                    "primary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_dark",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "schema_version": 2,
+                    "secondary_cta": {
+                      "link": {
+                        "href": "https://www.hubspot.com/",
+                        "type": "EXTERNAL"
+                      },
+                      "style": "filled_light",
+                      "text": "Get Started",
+                      "type": "none"
+                    },
+                    "style": {
+                      "alignment": {
+                        "alignment_choice": "left",
+                        "alignment_choice_mobile_": "center"
+                      },
+                      "bottom_spacing": {
+                        "description": {
+                          "margin_bottom_desktop_": 25,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "subtitle": {
+                          "margin_bottom_desktop_": 0,
+                          "margin_bottom_mobile_": 15
+                        },
+                        "title": {
+                          "margin_bottom_desktop_": 25,
+                          "margin_bottom_mobile_": 15
+                        }
+                      },
+                      "description": {
+                        "overwrite_style": false,
+                        "text": {
+                          "color": "#535353",
+                          "opacity": 100
+                        }
+                      },
+                      "max_width": {
+                        "enable": true,
+                        "value": 500
+                      },
+                      "subtitle": {
+                        "font_field": {
+                          "color": "#ff9f0d",
+                          "fallback": "cursive",
+                          "font": "Caveat",
+                          "font_set": "GOOGLE",
+                          "size": 32,
+                          "styles": {},
+                          "variant": "700"
+                        },
+                        "line_height": 40,
+                        "overwrite_style": true
+                      },
+                      "title": {
+                        "overwrite_style": false,
+                        "text": {
+                          "color": "#111111",
+                          "opacity": 100
+                        }
+                      }
+                    },
+                    "subtitle": ""
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_172487322226912",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 158447726639,
+                    "overrideable": true,
+                    "path": "@marketplace/MakeWebBetter/Academia/modules/spacer",
+                    "schema_version": 2,
+                    "style": {
+                      "background_color": {
+                        "color": "#ffffff",
+                        "opacity": 100
+                      },
+                      "height_desktop_": 0,
+                      "height_mobile_": 30,
+                      "height_tablet_": 30
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 5,
+            "x": 0
+          },
+          "5": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17248732222698",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_172487322226914",
+                  "params": {
+                    "button": {
+                      "choice_field": "filled_dark",
+                      "overwrite": true
+                    },
+                    "css_class": "dnd-module",
+                    "enable_form_box_shadow": true,
+                    "enable_input_field_box_shadow": false,
+                    "form_box_shadow": {
+                      "shades": [
+                        {
+                          "blur": 4,
+                          "color": {
+                            "color": "#515151",
+                            "opacity": 4
+                          },
+                          "horizontal_value": 0,
+                          "inset": false,
+                          "spread": 0,
+                          "vertical_value": 4
+                        },
+                        {
+                          "blur": 16,
+                          "color": {
+                            "color": "#515151",
+                            "opacity": 8
+                          },
+                          "horizontal_value": 0,
+                          "inset": false,
+                          "spread": 0,
+                          "vertical_value": 4
+                        }
+                      ]
+                    },
+                    "form_layouts_choice": {
+                      "form_layouts": "multiple_field_form"
+                    },
+                    "form_title": "",
+                    "input_field_box_shadow": {
+                      "shades": [
+                        {
+                          "blur": 7,
+                          "color": {
+                            "color": "#333333",
+                            "opacity": 30
+                          },
+                          "horizontal_value": 0,
+                          "inset": false,
+                          "spread": 0,
+                          "vertical_value": 6
+                        }
+                      ]
+                    },
+                    "module_id": 158447726640,
+                    "module_id_group": {
+                      "enable_module_id": false,
+                      "enter_module_id": "ac-form"
+                    },
+                    "multiple_field_form": {
+                      "form_id": "c92c2479-a1bd-46e0-93d6-98e9301337f5",
+                      "form_type": "HUBSPOT",
+                      "message": "Obrigado por enviar o formulário.",
+                      "redirect_id": 177127323292,
+                      "response_type": "redirect"
+                    },
+                    "overrideable": true,
+                    "path": "@marketplace/MakeWebBetter/Academia/modules/form",
+                    "schema_version": 2,
+                    "single_field_inline_button": {
+                      "form_id": "",
+                      "form_type": "HUBSPOT",
+                      "message": "Thanks for submitting the form.",
+                      "response_type": "inline"
+                    },
+                    "style": {
+                      "button_full_width": true,
+                      "form_alignment": {
+                        "form_horizontal_alignment_choice": {
+                          "form_horizontal_alignment": "center"
+                        }
+                      },
+                      "form_background_color": {
+                        "color": {
+                          "color": "#FCF9F5",
+                          "opacity": 100
+                        },
+                        "enable": false
+                      },
+                      "form_corners": {
+                        "overwrite": false,
+                        "radius": 8
+                      },
+                      "form_max_width": {
+                        "enable": true,
+                        "form_max_width": 600
+                      },
+                      "form_spacing": {
+                        "desktop": {
+                          "overwrite": false,
+                          "spacing": {
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 30
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 10
+                              }
+                            }
+                          }
+                        },
+                        "mobile": {
+                          "overwrite": false,
+                          "spacing_mobile_": {
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 30
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 30
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "form_title": {
+                        "alignment": {
+                          "form_horizontal_alignment_choice": {
+                            "form_horizontal_alignment": "left"
+                          }
+                        },
+                        "border": {
+                          "border_field": {
+                            "bottom": {
+                              "color": "#f1f1f1",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            }
+                          },
+                          "enable": true
+                        },
+                        "color": {
+                          "color_field": {
+                            "color": "#ffffff",
+                            "opacity": 100
+                          },
+                          "overwrite": false
+                        }
+                      },
+                      "gdpr_text": {
+                        "overwrite_style": false,
+                        "text_color": {
+                          "color": "#666666",
+                          "opacity": 100
+                        }
+                      },
+                      "input_fields": {
+                        "background_color": {
+                          "color": {
+                            "color": "#FCF9F5",
+                            "opacity": 100
+                          },
+                          "overwrite": true
+                        },
+                        "border": {
+                          "enable": false
+                        }
+                      },
+                      "side_btn_form_alignment": {
+                        "desktop": {
+                          "form_horizontal_alignment": "center"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 7,
+            "x": 5
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "name": "[Cortex Summit] LP Pré-Inscrição - Teste 03",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2024-09-02T21:31:25Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "evento-cortex-summit-0-0",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "@marketplace/MakeWebBetter/Academia/templates/notice.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:48:30.381Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/evento-cortex-summit-0-0",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

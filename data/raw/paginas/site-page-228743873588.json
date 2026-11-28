@@ -1,0 +1,462 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 4,
+  "createdAt": "2022-04-19T12:29:21.444Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/Group%202595@2x.png",
+  "featuredImageAltText": "",
+  "htmlTitle": "Fale com um especialista da Cortex | Cortex Intelligence",
+  "id": "228743873588",
+  "language": "pt-br",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Corpo da página",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 80
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 80
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1200
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17314269502312",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "left": {
+                          "units": "px",
+                          "value": 72
+                        },
+                        "right": {
+                          "units": "%",
+                          "value": 40
+                        }
+                      }
+                    },
+                    "mobile": {
+                      "padding": {
+                        "left": {
+                          "units": "px",
+                          "value": 20
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 20
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Título",
+                  "name": "widget_1731426976640",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html_tag": "h1",
+                    "module_id": 182687547398,
+                    "schema_version": 2,
+                    "style": {
+                      "responsive": {
+                        "font_size_mobile": "text-3xl",
+                        "text_align": {
+                          "text_align": "CENTER"
+                        }
+                      },
+                      "spacing": {
+                        "margin_bottom": "mb-0",
+                        "margin_top": "mt-0"
+                      },
+                      "typography": {
+                        "font_color": {
+                          "color": "#27213D",
+                          "opacity": 100
+                        },
+                        "font_size_desktop": "lg:text-5xl",
+                        "font_weight": "font-bold",
+                        "text_align": {}
+                      }
+                    },
+                    "value": "Selecione a solução que mais combina com o seu negócio:"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Grid de formulários por oferta",
+                  "name": "widget_1731426950231",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 182687749674,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "footer": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Footer",
+      "name": "footer",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "footer-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "footer",
+                  "name": "footer-module-2",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "path": "/cortex/modules/footer",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "metaDescription": "Entre em contato conosco hoje para saber como a Cortex pode entregar soluções de inteligência de dados para toda a jornada de crescimento da sua empresa.",
+  "name": "[Todas as audiências] Site Cortex BR - LP - Levantada de Mão - Agendar Conversa (agendar-conversa-com-especialistas-cortex) V3",
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-07-05T12:38:54Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "agendar-conversa-com-especialistas-cortex",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "site_page",
+  "templatePath": "Cortex/templates/levantada-de-mao.html",
+  "translations": {
+    "en": {
+      "archivedInDashboard": false,
+      "createdAt": "2022-04-19T13:28:00.460Z",
+      "id": 228743873591,
+      "name": "[Todas as audiências] Site Cortex BR - LP - Levantada de Mão - Agendar Conversa (agendar-conversa-com-especialistas-cortex) V3",
+      "publicAccessRules": [],
+      "publicAccessRulesEnabled": false,
+      "publishDate": "2022-04-19T13:32:47Z",
+      "slug": "en/schedule-a-meeting-1",
+      "state": "PUBLISHED_OR_SCHEDULED",
+      "updatedAt": "2026-11-26T21:58:07.611Z"
+    }
+  },
+  "updatedAt": "2026-11-26T21:58:28.225Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/agendar-conversa-com-especialistas-cortex",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_165037112173629": {
+      "body": {
+        "form": {
+          "form": {
+            "form_id": "e41da963-841d-4e7c-965f-5d50acaf610e",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_id": 42332918316,
+            "response_type": "redirect"
+          },
+          "title": ""
+        },
+        "imagem_clients": {
+          "alt": "LP Levantada de mao",
+          "height": 438,
+          "loading": "disabled",
+          "max_height": 438,
+          "max_width": 613,
+          "size_type": "auto",
+          "src": "https://pages.cortex-intelligence.com/hubfs/LP%20Levantada%20de%20mao.png",
+          "width": 613
+        },
+        "main": {
+          "image_field": {
+            "alt": "Group 2595@2x",
+            "height": 962,
+            "loading": "disabled",
+            "max_height": 962,
+            "max_width": 1318,
+            "size_type": "auto",
+            "src": "https://pages.cortex-intelligence.com/hubfs/Group%202595@2x.png",
+            "width": 1318
+          },
+          "richtext_field": "Preencha o formulário abaixo e um de nossos especialistas vai te mostrar como nossas soluções te ajudam a liderar o crescimento."
+        },
+        "module_id": 71409423933
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1683653039918,
+      "id": "module_165037112173629",
+      "label": "Campos personalizados",
+      "module_id": 71409423933,
+      "name": "module_165037112173629",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_165037116264030": {
+      "body": {
+        "card_solutions": [
+          {
+            "card_items": [
+              {
+                "card_item": "Reputação em tempo real",
+                "card_item_icon": {
+                  "alt": "icon-liderança-em-reputacao",
+                  "height": 65,
+                  "loading": "lazy",
+                  "max_height": 65,
+                  "max_width": 81,
+                  "size_type": "auto",
+                  "src": "https://pages.cortex-intelligence.com/hubfs/icon-lideran%C3%A7a-em-reputacao.svg",
+                  "width": 81
+                }
+              },
+              {
+                "card_item": "Retorno das ações",
+                "card_item_icon": {
+                  "alt": "icon-retorno-das-acoes",
+                  "height": 65,
+                  "loading": "lazy",
+                  "max_height": 65,
+                  "max_width": 81,
+                  "size_type": "auto",
+                  "src": "https://pages.cortex-intelligence.com/hubfs/icon-retorno-das-acoes.svg",
+                  "width": 81
+                }
+              },
+              {
+                "card_item": "Concorrentes e tendências",
+                "card_item_icon": {
+                  "alt": "icon-concorrentes-e-tendências",
+                  "height": 64,
+                  "loading": "lazy",
+                  "max_height": 64,
+                  "max_width": 81,
+                  "size_type": "auto",
+                  "src": "https://pages.cortex-intelligence.com/hubfs/icon-concorrentes-e-tend%C3%AAncias.svg",
+                  "width": 81
+                }
+              }
+            ],
+            "card_text": "Sua comunicação estratégica mais inteligente e integrada",
+            "card_title": "Comunicação Estratégica e Reputação",
+            "link_do_card": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 70646216349,
+                "type": "CONTENT"
+              }
+            },
+            "texto_do_link": "Conheça a Solução"
+          },
+          {
+            "card_items": [
+              {
+                "card_item": "Novos nichos de mercado",
+                "card_item_icon": {
+                  "alt": "icon-inteligencia-de-mercado",
+                  "height": 65,
+                  "loading": "lazy",
+                  "max_height": 65,
+                  "max_width": 80,
+                  "size_type": "auto",
+                  "src": "https://pages.cortex-intelligence.com/hubfs/icon-inteligencia-de-mercado.svg",
+                  "width": 80
+                }
+              },
+              {
+                "card_item": "Enriquecimento de contatos",
+                "card_item_icon": {
+                  "alt": "icon-enriquecimento-de-contatos",
+                  "height": 65,
+                  "loading": "lazy",
+                  "max_height": 65,
+                  "max_width": 81,
+                  "size_type": "auto",
+                  "src": "https://pages.cortex-intelligence.com/hubfs/icon-enriquecimento-de-contatos.svg",
+                  "width": 81
+                }
+              },
+              {
+                "card_item": "Propensão de compra",
+                "card_item_icon": {
+                  "alt": "icon- vendas-assertiva",
+                  "height": 65,
+                  "loading": "lazy",
+                  "max_height": 65,
+                  "max_width": 80,
+                  "size_type": "auto",
+                  "src": "https://pages.cortex-intelligence.com/hubfs/icon-%20vendas-assertiva.svg",
+                  "width": 80
+                }
+              }
+            ],
+            "card_text": "A maneira mais rápida de encontrar oportunidades e aumentar as vendas",
+            "card_title": "Inteligência de Vendas B2B",
+            "link_do_card": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 70654695967,
+                "type": "CONTENT"
+              }
+            },
+            "texto_do_link": "Conheça a Solução"
+          }
+        ],
+        "module_id": 58159074820
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1683653039918,
+      "id": "module_165037116264030",
+      "label": "Cartões das soluções",
+      "module_id": 58159074820,
+      "name": "module_165037116264030",
+      "order": 5,
+      "styles": {},
+      "type": "module"
+    },
+    "module_17302238521304": {
+      "body": {
+        "column_hidden": false
+      },
+      "module_id": 182687749665,
+      "type": "module"
+    },
+    "module_17658239373881": {
+      "body": {
+        "form_field": {
+          "form_id": "9fd05f68-e72f-45b9-8a07-c13614f7053f",
+          "form_type": "HUBSPOT",
+          "message": "Obrigado por enviar o formulário.",
+          "response_type": "inline"
+        },
+        "title_form": "Deseja receber e-mails com novoseventos e conteúdos exclusivos?"
+      },
+      "module_id": 202642234927,
+      "type": "module"
+    }
+  }
+}

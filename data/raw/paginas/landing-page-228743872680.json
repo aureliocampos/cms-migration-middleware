@@ -1,0 +1,162 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-03-04T18:56:03.071Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "headHtml": "<style>\n  body {\n    background-image: linear-gradient(to bottom, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.55) 100%),url(https://f.hubspotusercontent30.net/hubfs/8917234/background-image-receba-nossa-newsletter.webp);\n    background-blend-mode: hard-light;\n    background-size: cover;\n    background-position: center center;\n    background-repeat: no-repeat;\n    background-attachment: fixed;\n  }\n</style>\n",
+  "htmlTitle": "Cadastro Newsletter",
+  "id": "228743872680",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 250
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 150
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16148842587532",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Logotipo",
+                  "name": "widget_1614884258391",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "logo negativo-1",
+                      "height": 25,
+                      "override_inherited_src": true,
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/Cortex/Logos%20Cortex/logo%20negativo-1.png",
+                      "width": 150
+                    },
+                    "module_id": 1155232,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1614884268219",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "120px",
+                      "padding-top": "120px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<h1 style=\"text-align: center; line-height: 1; font-size: 36px;\"><span style=\"color: #ffffff;\"><strong>Parabéns! Seu cadastro foi realizado </strong></span></h1>\n<h1 style=\"text-align: center; line-height: 1; font-size: 36px;\"><span style=\"color: #ffffff;\"><strong>com sucesso na newsletter da Cortex ;)</strong></span></h1>\n<p style=\"text-align: center; line-height: 1; font-size: 36px;\">&nbsp;</p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "name": "[Todas as audiências] Newsletter - TY - Assinatura (obrigado-receba-nossa-newsletter)",
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-03-04T19:02:12Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "obrigado-receba-nossa-newsletter",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/empty-template.html",
+  "translations": {},
+  "updatedAt": "2025-10-06T06:55:19.243Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/obrigado-receba-nossa-newsletter",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

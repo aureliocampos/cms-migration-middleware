@@ -1,0 +1,510 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-12-03T16:55:54.452Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/PR%20-%20meetup-%20post.jpg",
+  "featuredImageAltText": "",
+  "htmlTitle": "[Meetup] Data Analytics: conecte dados do site, aplicações e vendas para gerar insights",
+  "id": "228742036272",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 227,
+              "g": 116,
+              "r": 53
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 70
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 70
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "maxWidthSectionCentering": 1280
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": true
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1614607582158",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1614622485236",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Logotipo",
+                        "name": "widget_1614607656828",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "logo negativo-2",
+                            "height": 20,
+                            "override_inherited_src": true,
+                            "src": "https://f.hubspotusercontent30.net/hubfs/8917234/logo%20negativo-2.png",
+                            "width": 120
+                          },
+                          "module_id": 1155232,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 5,
+                  "x": 0
+                },
+                "5": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1636466827801",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem",
+                        "name": "widget_1636466827316",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "azion-branco",
+                            "height": 158,
+                            "loading": "lazy",
+                            "max_height": 23,
+                            "max_width": 120,
+                            "size_type": "auto_custom_max",
+                            "src": "https://pages.cortex-intelligence.com/hubfs/azion-branco.png",
+                            "width": 820
+                          },
+                          "module_id": 1155231,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 4,
+                  "x": 5
+                },
+                "9": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1614622485241",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Logotipo",
+                        "name": "widget_1614622485033",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "override_inherited_src": true,
+                            "suppress_company_name": true
+                          },
+                          "module_id": 1155232,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 3,
+                  "x": 9
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1614607581941",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div style=\"text-align: center; font-size: 20px;\"><span>&nbsp;</span></div>\n<div style=\"text-align: center; font-size: 20px;\"><span style=\"color: #ffffff;\"><strong>Meetup gravado - 03/12/2021</strong></span></div>\n<div style=\"text-align: center;\">&nbsp;</div>\n<div style=\"text-align: center; font-size: 40px;\"><span style=\"color: #ffffff;\">Data Analytics: conecte dados do site, aplicações e vendas para gerar insights</span></div>\n<div style=\"text-align: center; font-size: 40px;\">&nbsp;</div>\n<div style=\"text-align: center;\">&nbsp;</div>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16146078992232",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Video",
+                  "name": "widget_1614607899222",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "embed_field": {
+                      "height": 113,
+                      "max_height": 113,
+                      "max_width": 200,
+                      "oembed_response": {
+                        "author_name": "Cortex",
+                        "author_url": "https://www.youtube.com/c/CORTEXINTELLIGENCE",
+                        "height": "113",
+                        "html": "<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/BXhXjx_z0qI?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>",
+                        "provider_name": "YouTube",
+                        "provider_url": "https://www.youtube.com/",
+                        "thumbnail_height": "360",
+                        "thumbnail_url": "https://i.ytimg.com/vi/BXhXjx_z0qI/hqdefault.jpg",
+                        "thumbnail_width": "480",
+                        "title": "Data Analytics: conecte dados do site, aplicações e vendas para gerar insights",
+                        "type": "video",
+                        "version": "1.0",
+                        "width": "200"
+                      },
+                      "oembed_url": "https://youtu.be/BXhXjx_z0qI",
+                      "size_type": "auto_full_width",
+                      "source_type": "oembed",
+                      "width": 200
+                    },
+                    "module_id": 35056501883,
+                    "oembed_thumbnail": {
+                      "src": ""
+                    },
+                    "schema_version": 2,
+                    "video_type": "embed"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-5",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-6",
+                  "params": {
+                    "coluna_de_texto_1": "<div id=\"rd-text-jwatg4ye\">\n<h2><span style=\"color: #003383;\"><strong>Sobre o meetup</strong></span></h2>\n<div data-widget-type=\"cell\" data-x=\"0\" data-w=\"6\">\n<div data-widget-type=\"custom_widget\" data-x=\"0\" data-w=\"12\">\n<p>A área de data analytics se transformou radicalmente nos últimos anos. <span style=\"font-weight: bold; color: #3574e3;\">Hoje, é possível ter um domínio completo sobre as informações mais cruciais para o negócio</span>: da performance das aplicações até as projeções de vendas.</p>\n<p>No entanto, o que mudou para garantirmos a captação e acurácia dos dados foi apenas um elemento: <span style=\"font-weight: bold; color: #3574e3;\">a tecnologia</span>. Edge computing, Machine Learning e ferramentas de Inteligência de Mercado puderam transformar em realidade o aproveitamento de todos os dados internos e externos do negócio.</p>\n<p>A exploração do Big Data, portanto, não fica mais apenas no papel. Pensando nisso, a <span style=\"font-weight: bold;\">Cortex</span> realiza em parceria com a <span style=\"font-weight: bold;\">Azion</span> o evento <span style=\"font-weight: bold; color: #3574e3;\">Data Analytics: conecte dados do site, aplicações e vendas para gerar insights</span>.</p>\n</div>\n</div>\n</div>",
+                    "coluna_de_texto_2": "<p style=\"padding-left: 40px;\">Neste encontro, <span style=\"font-weight: bold; color: #3574e3;\">mostraremos o impacto destas novas tecnologias</span> para a performance, segurança e construção de aplicações e como isso ajuda a extrair informações para análise de dados em tempo real que impactam vendas e resultados dos negócios.&nbsp;</p>\n<p style=\"padding-left: 40px;\">Para discutir o tema, convidamos <span style=\"font-weight: bold; color: #3574e3;\">Artur Rossa</span>, <span style=\"font-weight: bold; color: #3574e3;\">Solutions Lab Manager na Azion</span>, e <span style=\"font-weight: bold; color: #3574e3;\">Francielly Feijó</span>, <span style=\"font-weight: bold; color: #3574e3;\">Sales Director na Cortex</span>.</p>\n<p style=\"padding-left: 40px;\">Você não pode deixar de assistir à gravação do evento!</p>\n<p style=\"padding-left: 40px;\"><span style=\"font-weight: bold; color: #3574e3;\">Preencha o formulário abaixo para acessá-la! </span>👇</p>",
+                    "css_class": "dnd-module",
+                    "path": "../modules/two-column-text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Convidados",
+            "name": "widget_1614612395833",
+            "params": {
+              "css_class": "dnd-module",
+              "grupo_de_convidados": [
+                {
+                  "border_color": {
+                    "color": "#6E3D9C",
+                    "opacity": 100
+                  },
+                  "border_radius": 100,
+                  "border_size": 5,
+                  "cargo": "Solutions Lab Manager na Azion",
+                  "image_field": {
+                    "alt": "Artur Rossa_Azion-2",
+                    "height": 189,
+                    "loading": "lazy",
+                    "max_height": 189,
+                    "max_width": 200,
+                    "size_type": "auto_custom_max",
+                    "src": "https://pages.cortex-intelligence.com/hubfs/Artur%20Rossa_Azion-2.jpg",
+                    "width": 200
+                  },
+                  "nome": "Artur Rossa"
+                },
+                {
+                  "border_color": {
+                    "color": "#6E3D9C",
+                    "opacity": 100
+                  },
+                  "border_radius": 100,
+                  "border_size": 5,
+                  "cargo": "Sales Director na Cortex",
+                  "image_field": {
+                    "alt": "MI-mediadora-cortex-francielly-feijo",
+                    "height": 715,
+                    "loading": "lazy",
+                    "max_height": 200,
+                    "max_width": 200,
+                    "size_type": "auto_custom_max",
+                    "src": "https://pages.cortex-intelligence.com/hubfs/MI-mediadora-cortex-francielly-feijo.jpg",
+                    "width": 715
+                  },
+                  "nome": "Francielly Feijó"
+                },
+                {
+                  "border_color": {
+                    "color": "#6E3D9C",
+                    "opacity": 100
+                  },
+                  "border_radius": 100,
+                  "border_size": 5,
+                  "cargo": "Gerente de Product Marketing na Cortex",
+                  "image_field": {
+                    "alt": "meetup-inbound-pr-lucas-rangel",
+                    "height": 378,
+                    "loading": "lazy",
+                    "max_height": 200,
+                    "max_width": 200,
+                    "size_type": "auto_custom_max",
+                    "src": "https://pages.cortex-intelligence.com/hubfs/Materiais%20de%20Convers%C3%A3o/Palestrantes/meetup-inbound-pr-lucas-rangel.jpg",
+                    "width": 378
+                  },
+                  "nome": "Lucas Rangel (mediação)"
+                }
+              ],
+              "module_id": 41931357770,
+              "schema_version": 2
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Entenda de uma vez por todas como a tecnologia pode traduzir dados brutos em decisões estratégicas.",
+  "name": "[SI] Meetup - TR - 03/12/2021 - Data Analytics: conecte dados do site, aplicações e vendas para gerar insights",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-12-03T17:02:02Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "meetup-data-analytics-conecte-dados-para-gerar-insights-transmissao",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/landing-page--meetup.html",
+  "translations": {},
+  "updatedAt": "2023-12-08T12:32:49.984Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/meetup-data-analytics-conecte-dados-para-gerar-insights-transmissao",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_mi"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

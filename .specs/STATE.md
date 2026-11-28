@@ -66,7 +66,7 @@ As decisões de nível de projeto estão detalhadas nos ADRs em [docs/adr/](../d
 - **Phase / Task**: Execute concluído — T1 a T14, Verifier PASS na iteração 2 ([validation.md](features/fase-0-validacao-api/validation.md))
 - **Completed**: T1 a T14; segurança S1 a S7 corrigidos ou aplicados; correções do Verifier em `5b76053`, `a789661` e `224f989`
 - **In-progress** (file:line): nenhum
-- **Next step**: decisões do usuário sobre F5 (HSC-08, `Date.parse` aceita `-1`/`1.5` em `src/core/hubspot-client.js:81-82`) e F6 (texto da spec em HSC-09, HSC-13 e REL-14). Depois, Etapa 5: o usuário cola o token no `.env`, roda `check-token` e `amostras`, informa 4 IDs e 2 caminhos; gerar o relatório e ler só `data/raw/relatorio-campos.md`
+- **Next step**: F5 e F6 aplicados em 2026-11-28. Etapa 5: o usuário cola o token no `.env`, roda `check-token` e `amostras`, informa 4 IDs e 2 caminhos; gerar o relatório e ler só `data/raw/relatorio-campos.md`
 - **Blockers**: token da sandbox e IDs/caminhos reais (usuário)
 - **Uncommitted files**: nenhum
 - **Branch**: fase-0/validacao-api (push até `e30b8f8` feito pelo usuário; correções do Verifier e este registro ainda locais)

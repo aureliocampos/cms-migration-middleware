@@ -365,7 +365,7 @@ Cópia descartável criada com `git archive HEAD` (sem `.env` e sem `data/`). Pa
 | F3: `Retry-After` de 60 s exatos (M14) | `a789661` | `test/core/hubspot-client.test.js:166-169`: `deepEqual(clock.sleeps, [60000])`. O lado de 61 s já estava coberto por `'120'` → `[1000]` | ✅ Fechada. M14 morto |
 | F4: execução direta sem `.env` (M48) | `a789661` | `test/scripts/execucao-direta.test.js:12-24`, para `amostras.js`, `pagina.js` e `source-code.js`: `status === 1`, `stdout === ''` e `stderr` igual à mensagem exata do CFG-02 | ✅ Fechada. M48 morto nos três comandos |
 | Observação 1: página `null` derruba o relatório | `5b76053` | `src/report/field-report.js:43`, `:71` e `:73-75`. `test/report/field-report.test.js:235-251`: `null` vai para `ignored` com o motivo `conteúdo não é um objeto JSON`, o `null` dentro de `results` é descartado, e `doesNotThrow(buildFieldReport)` | ✅ Fechada. Há um mutante sobrevivente (N2), descrito abaixo |
-| F5/F6: lacunas de precisão da spec | — | Sem mudança no código (`src/core/hubspot-client.js:81-82` continua com `Date.parse`) | ⏸️ Pendente de decisão do usuário, fora do veredito |
+| F5/F6: lacunas de precisão da spec | — | Decididas pelo usuário em 2026-11-28: F5 corrigido em `2d00345` (só segundos inteiros ou data HTTP; teste novo), F6 resolvido só no texto da spec (HSC-09, HSC-13, REL-14) | ✅ Aplicado depois do veredito, 133/133 testes |
 
 ### Sensor de discriminação
 

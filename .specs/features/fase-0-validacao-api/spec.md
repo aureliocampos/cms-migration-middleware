@@ -93,11 +93,11 @@ A revisão compara as diretrizes com o pedido da Fase 0 e as respostas do usuár
 6. **HSC-06:** WHEN a resposta é 429 sem `Retry-After` THEN o cliente SHALL esperar `min(30000, 1000 × 2^(n−1))` ms mais um jitter entre 0 e 250 ms, onde `n` é o número da tentativa que falhou (1, 2, 3…).
 7. **HSC-07:** WHEN o 429 continua depois da 5ª tentativa THEN o cliente SHALL lançar um erro com status 429 e o número de tentativas (5), sem fazer uma 6ª.
 8. **HSC-08:** WHEN o corpo do 429 traz `policyName: "DAILY"` THEN o cliente SHALL lançar na hora um erro de limite diário, sem repetir. WHEN o `Retry-After` pede mais de 60 s ou não pode ser interpretado (só valem segundos inteiros ou uma data HTTP; `-1` e `1.5` não valem) THEN o cliente SHALL ignorá-lo e esperar o backoff do HSC-06.
-9. **HSC-09:** WHEN a resposta é um status fora da faixa 2xx e diferente de 429 (incluindo 401, 403, 404 e 5xx) THEN o cliente SHALL lançar, sem repetir, um erro `HubSpotError` com `status`, `message`, `category` e `correlationId` do corpo (quando existirem) e o corpo completo em `body`.
+9. **HSC-09:** WHEN a resposta é um status fora da faixa 2xx e diferente de 429 (incluindo 401, 403, 404 e 5xx) THEN o cliente SHALL lançar, sem repetir, um erro `HubSpotError` com `status`, `category` e `correlationId` do corpo (quando existirem), o corpo completo em `body` e a mensagem no formato `HubSpot respondeu <status> em <caminho>: <message do corpo>` (ou `HTTP <status>` quando o corpo não traz `message`), com o token mascarado.
 10. **HSC-10:** WHEN ocorre erro de rede ou a requisição passa de 30 s THEN o cliente SHALL lançar, sem repetir, um erro que identifica a causa (rede ou timeout) e o caminho chamado.
 11. **HSC-11:** WHEN o cliente registra uma requisição THEN o log SHALL ter uma única linha no stderr com método, caminho (com a query string), status, duração em ms e número da tentativa. WHEN o status é 429 THEN a linha SHALL incluir também o valor bruto do `Retry-After` (ou `ausente`) e os headers `X-HubSpot-RateLimit-*` recebidos.
 12. **HSC-12:** WHEN qualquer linha de log, mensagem de erro ou stack contém o valor do token THEN esse valor SHALL ser substituído por `***`.
-13. **HSC-13:** WHEN `inspectToken()` é chamado THEN o cliente SHALL fazer `POST /oauth/v2/private-apps/get/access-token-info` com o corpo `{"tokenKey": <token>}`, registrar só o método, o caminho e o status, e nunca registrar o corpo.
+13. **HSC-13:** WHEN `inspectToken()` é chamado THEN o cliente SHALL fazer `POST /oauth/v2/private-apps/get/access-token-info` com o corpo `{"tokenKey": <token>}`, registrar só a linha do HSC-11 (método, caminho, status, duração e tentativa), e nunca registrar o corpo.
 
 **Teste independente:** testes unitários com `fetch`, `sleep` e relógio falsos cobrem cada critério sem rede.
 
@@ -222,7 +222,7 @@ A revisão compara as diretrizes com o pedido da Fase 0 e as respostas do usuár
 11. **REL-11:** WHEN o comando roda duas vezes sobre os mesmos arquivos THEN o relatório SHALL sair idêntico byte a byte (ordem estável e sem data de geração).
 12. **REL-12:** O stdout SHALL ter só o caminho do relatório e as contagens (páginas, checagens e arquivos ignorados).
 13. **REL-13:** WHEN o nome de um campo contém `password`, `token` ou `secret` (sem diferenciar maiúsculas) THEN o relatório SHALL mostrar só `*** (preenchido)` ou `(vazio)` no lugar do valor, em todas as seções.
-14. **REL-14 (P2):** **Onde está o conteúdo** SHALL ter uma subseção **Módulos referenciados**, com os valores distintos (strings) das chaves `path`, `module_id` e `type` encontradas dentro das três estruturas, cada um com o número de ocorrências, em ordem decrescente de ocorrências e, no empate, alfabética.
+14. **REL-14 (P2):** **Onde está o conteúdo** SHALL ter uma subseção **Módulos referenciados**, com os valores distintos (strings ou números; o `module_id` costuma vir numérico) das chaves `path`, `module_id` e `type` encontradas dentro das três estruturas, cada um com o número de ocorrências. A tabela SHALL agrupar por chave, nessa ordem, e dentro de cada chave ordenar por ocorrências decrescentes e, no empate, alfabeticamente.
 
 **Teste independente:** com fixtures sintéticas (uma página drag and drop, uma estática, uma traduzida e um arquivo inválido), o relatório tem as 7 seções com os valores esperados.
 

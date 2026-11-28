@@ -158,6 +158,18 @@ Seen once or not yet corroborated. Tracked, not trusted.
 - evidence: SPG-7 E5 caminho inválido, src/extract/dependencies.js:47 (spec)
 - last seen: 2026-11-28T19:09:41Z
 
+### L-025 — Ao testar um regex que reconhece uma gramática, inclua casos com maiúsculas e com cada classe de caractere permitida, não só exemplos minúsculos de letras.
+- signal: `surviving_mutant` · recurrence: 1 feature(s) · scope: `extract` · harmful: 0
+- features: fase-1-inventario-extracao
+- evidence: D11-l e D11-o src/extract/dependencies.js:82 (DEP-11, rodada 3) (extract)
+- last seen: 2026-11-28T19:19:48Z
+
+### L-026 — Quando uma verificação compara uma lista de campos da spec, teste a divergência de cada campo numa tabela, não só de alguns.
+- signal: `surviving_mutant` · recurrence: 1 feature(s) · scope: `transform` · harmful: 0
+- features: fase-1-inventario-extracao
+- evidence: OLD-h src/transform/md-verify.js:35 (VER-01, rodada 3) (transform)
+- last seen: 2026-11-28T19:19:48Z
+
 ## Quarantined (failed when applied — ignore)
 
 A confirmed lesson that recurred alongside failure. Kept for the maintainer to review.

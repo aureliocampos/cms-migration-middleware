@@ -3,7 +3,7 @@
   "promote_threshold": 2,
   "window_days": 45,
   "quarantine_threshold": 2,
-  "next_id": 25,
+  "next_id": 27,
   "lessons": [
     {
       "id": "L-001",
@@ -436,6 +436,42 @@
       ],
       "created": "2026-11-28T19:09:41Z",
       "last_seen": "2026-11-28T19:09:41Z"
+    },
+    {
+      "id": "L-025",
+      "key": "surviving_mutant::ao testar um regex que reconhece uma gram tica inclua casos com mai sculas e com cada classe de caractere permitida n o s exemplos min sculos de letras",
+      "text": "Ao testar um regex que reconhece uma gramática, inclua casos com maiúsculas e com cada classe de caractere permitida, não só exemplos minúsculos de letras.",
+      "signal": "surviving_mutant",
+      "scope": "extract",
+      "status": "candidate",
+      "features": [
+        "fase-1-inventario-extracao"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "D11-l e D11-o src/extract/dependencies.js:82 (DEP-11, rodada 3) (extract)"
+      ],
+      "created": "2026-11-28T19:19:48Z",
+      "last_seen": "2026-11-28T19:19:48Z"
+    },
+    {
+      "id": "L-026",
+      "key": "surviving_mutant::quando uma verifica o compara uma lista de campos da spec teste a diverg ncia de cada campo numa tabela n o s de alguns",
+      "text": "Quando uma verificação compara uma lista de campos da spec, teste a divergência de cada campo numa tabela, não só de alguns.",
+      "signal": "surviving_mutant",
+      "scope": "transform",
+      "status": "candidate",
+      "features": [
+        "fase-1-inventario-extracao"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "OLD-h src/transform/md-verify.js:35 (VER-01, rodada 3) (transform)"
+      ],
+      "created": "2026-11-28T19:19:48Z",
+      "last_seen": "2026-11-28T19:19:48Z"
     }
   ]
 }

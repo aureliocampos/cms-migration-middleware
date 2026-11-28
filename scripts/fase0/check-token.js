@@ -2,7 +2,8 @@
 import { runCommand } from '../../src/core/bootstrap.js';
 import { HubSpotError, NetworkError } from '../../src/core/hubspot-client.js';
 import { buildMetadataPath } from '../../src/extract/assets-check.js';
-import { chamadoDireto, descreverErro, lerArgumentos } from './comum.js';
+import { descreverErro, lerArgumentos } from '../../src/commands/comum.js';
+import { chamadoDireto } from './comum.js';
 
 const USO = 'npm run fase0:check-token';
 

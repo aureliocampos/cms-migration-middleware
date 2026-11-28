@@ -3,7 +3,8 @@ import { join } from 'node:path';
 import { stdio } from '../../src/core/bootstrap.js';
 import { writeFileAtomic } from '../../src/core/files.js';
 import { buildFieldReport, collectSources } from '../../src/report/field-report.js';
-import { chamadoDireto, lerArgumentos } from './comum.js';
+import { lerArgumentos } from '../../src/commands/comum.js';
+import { chamadoDireto } from './comum.js';
 
 const USO = 'npm run fase0:relatorio';
 

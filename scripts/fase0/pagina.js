@@ -4,7 +4,8 @@ import { runCommand } from '../../src/core/bootstrap.js';
 import { HubSpotError, NetworkError } from '../../src/core/hubspot-client.js';
 import { UnknownContentTypeError, getContentType } from '../../src/extract/content-types.js';
 import { InvalidPageIdError, PageNotFoundError, fetchPageById, formatSavedLine } from '../../src/extract/pages.js';
-import { chamadoDireto, descreverErro, lerArgumentos } from './comum.js';
+import { descreverErro, lerArgumentos } from '../../src/commands/comum.js';
+import { chamadoDireto } from './comum.js';
 
 const USO = 'npm run fase0:pagina -- <id> [<id>...] [--tipo <tipo>]';
 

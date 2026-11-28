@@ -2,7 +2,8 @@
 import { join } from 'node:path';
 import { runCommand } from '../../src/core/bootstrap.js';
 import { createAssetsChecker, saveCheck } from '../../src/extract/assets-check.js';
-import { chamadoDireto, lerArgumentos } from './comum.js';
+import { lerArgumentos } from '../../src/commands/comum.js';
+import { chamadoDireto } from './comum.js';
 
 const USO = 'npm run fase0:source-code -- <caminho> [<caminho>...] [--env <ambiente>]';
 

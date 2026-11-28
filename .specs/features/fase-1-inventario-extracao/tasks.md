@@ -9,7 +9,7 @@ Implemente estas tarefas com a skill `tlc-spec-driven`: **ative-a pelo nome e si
 ---
 
 **Spec:** [spec.md](spec.md) · **Design:** [design.md](design.md) · **Contexto:** [context.md](context.md)
-**Status:** Aprovado (Parada 3, 2026-11-28). Execução com um sub-agente por fase (A, B, C e D), em sequência, com validação de borda entre elas.
+**Status:** T1 a T20 concluídas (2026-11-28), com as quatro bordas validadas. Execução com um sub-agente por fase (A, B, C e D), em sequência. Correção de borda A → B: `edaaf58` (`createdAt`/`updatedAt`). Próximo: Verifier.
 
 ---
 
@@ -90,9 +90,9 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Requisitos:** CLI-02 (parte de config), A1, E2 (`temasNativos`)
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] Sem `.env`, `loadConfig({ requireToken: false })` devolve a config sem o token, e `loadConfig()` continua lançando a mensagem da CFG-02
-  - [ ] Um `migracao.json` inválido (sem `temaNovo`) lança `ConfigError` com uma mensagem clara
-  - [ ] Os testes da Fase 0 continuam passando, e o total é ≥ 133 mais os novos
+  - [x] Sem `.env`, `loadConfig({ requireToken: false })` devolve a config sem o token, e `loadConfig()` continua lançando a mensagem da CFG-02
+  - [x] Um `migracao.json` inválido (sem `temaNovo`) lança `ConfigError` com uma mensagem clara
+  - [x] Os testes da Fase 0 continuam passando, e o total é ≥ 133 mais os novos
 - **Testes:** unit · **Gate:** build
 - **Commit:** `feat(config): adiciona config da Fase 1 e requireToken`
 
@@ -104,8 +104,8 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Requisitos:** EST-01
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] As três transições válidas passam: nova → `extraida`, `extraida` → `md_gerado` e `md_gerado` → `extraida`
-  - [ ] Todas as outras combinações lançam erro, inclusive `md_gerado` → `md_gerado` e um estado desconhecido
+  - [x] As três transições válidas passam: nova → `extraida`, `extraida` → `md_gerado` e `md_gerado` → `extraida`
+  - [x] Todas as outras combinações lançam erro, inclusive `md_gerado` → `md_gerado` e um estado desconhecido
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(store): adiciona máquina de estados da migração`
 
@@ -117,10 +117,10 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Requisitos:** EST-04 e EST-03 (rollback)
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`, `security-best-practices` (SQL só com parâmetros)
 - **Pronto quando:**
-  - [ ] Um banco novo fica com `user_version = 1` e as 6 tabelas
-  - [ ] Abrir o banco de novo não recria nem apaga nada
-  - [ ] Um erro dentro de `transacao` desfaz tudo o que foi gravado nela
-  - [ ] Os `CHECK` rejeitam um estado ou um `existe` inválido
+  - [x] Um banco novo fica com `user_version = 1` e as 6 tabelas
+  - [x] Abrir o banco de novo não recria nem apaga nada
+  - [x] Um erro dentro de `transacao` desfaz tudo o que foi gravado nela
+  - [x] Os `CHECK` rejeitam um estado ou um `existe` inválido
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(store): adiciona schema SQLite versionado`
 
@@ -132,11 +132,11 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Requisitos:** INV-01 (gravação), INV-03, INV-04, INV-05, INV-06, EST-02, EST-03
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] Com o mesmo hash, a linha fica sem mudança de estado e sem evento novo (INV-04)
-  - [ ] Com o hash diferente, a página volta para `extraida` e ganha o evento `conteudo_alterado` (INV-05)
-  - [ ] `marcarAusentes` marca só as páginas daquele tipo que não foram vistas na execução, sem apagar nada (INV-06)
-  - [ ] `arquivada` vem de `archivedInDashboard` (INV-03)
-  - [ ] Uma transição inválida faz rollback, e nenhum evento é gravado
+  - [x] Com o mesmo hash, a linha fica sem mudança de estado e sem evento novo (INV-04)
+  - [x] Com o hash diferente, a página volta para `extraida` e ganha o evento `conteudo_alterado` (INV-05)
+  - [x] `marcarAusentes` marca só as páginas daquele tipo que não foram vistas na execução, sem apagar nada (INV-06)
+  - [x] `arquivada` vem de `archivedInDashboard` (INV-03)
+  - [x] Uma transição inválida faz rollback, e nenhum evento é gravado
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(store): adiciona repositório de páginas e eventos`
 
@@ -148,10 +148,10 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Requisitos:** DEP-01, DEP-02 (gravação), DEP-04 (gravação), DEP-07 (gravação), DEP-09 com a E2
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] `depende_de_legado = 0` só quando o template está em `cortex` com `existe = sim` e todos os módulos não nativos estão em `cortex` com `existe = sim`
-  - [ ] Template legado, template inexistente, módulo legado, módulo `nao_encontrado` e módulo `indeterminado` dão `1`, cada caso num teste
-  - [ ] Um módulo `@hubspot/...`, com qualquer `existe`, não muda o resultado (E2)
-  - [ ] `substituirDependencias` troca todas as linhas da página de uma vez (sem sobras de uma execução anterior)
+  - [x] `depende_de_legado = 0` só quando o template está em `cortex` com `existe = sim` e todos os módulos não nativos estão em `cortex` com `existe = sim`
+  - [x] Template legado, template inexistente, módulo legado, módulo `nao_encontrado` e módulo `indeterminado` dão `1`, cada caso num teste
+  - [x] Um módulo `@hubspot/...`, com qualquer `existe`, não muda o resultado (E2)
+  - [x] `substituirDependencias` troca todas as linhas da página de uma vez (sem sobras de uma execução anterior)
 - **Testes:** unit · **Gate:** build (fim da Fase A)
 - **Commit:** `feat(store): adiciona dependências, checagens e cálculo de legado`
 
@@ -164,10 +164,10 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Requisitos:** INV-01 (paginação) e INV-07 (informação do erro)
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] Com 3 páginas falsas (100, 100 e 50), devolve as 250 páginas na ordem, e as chamadas usam `limit=100` e o `after` correto
-  - [ ] Uma resposta sem `paging.next` termina a listagem
-  - [ ] Um erro na página 2 sobe com `numeroPagina = 2`, depois de entregar as 100 primeiras
-  - [ ] As funções da Fase 0 (`fetchSamples` e `fetchPageById`) continuam sem mudança
+  - [x] Com 3 páginas falsas (100, 100 e 50), devolve as 250 páginas na ordem, e as chamadas usam `limit=100` e o `after` correto
+  - [x] Uma resposta sem `paging.next` termina a listagem
+  - [x] Um erro na página 2 sobe com `numeroPagina = 2`, depois de entregar as 100 primeiras
+  - [x] As funções da Fase 0 (`fetchSamples` e `fetchPageById`) continuam sem mudança
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(extract): adiciona listagem paginada de páginas`
 
@@ -179,9 +179,9 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Requisitos:** DEP-04 e E3
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`, `security-best-practices` (não guardar `source`, `css` nem `body`)
 - **Pronto quando:**
-  - [ ] Pagina até receber `objects` vazio ou até ler o `total`, com as chamadas a `offset=0, 100, …`
-  - [ ] O retorno não tem `source`, `css`, `body` nem `js`
-  - [ ] O erro do cliente sobe sem ser engolido
+  - [x] Pagina até receber `objects` vazio ou até ler o `total`, com as chamadas a `offset=0, 100, …`
+  - [x] O retorno não tem `source`, `css`, `body` nem `js`
+  - [x] O erro do cliente sobe sem ser engolido
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(extract): adiciona índices de módulos (v4) e templates (v2)`
 
@@ -193,11 +193,11 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Requisitos:** PAR-01 a PAR-04
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] Uma fixture com aninhamento de mais de 8 níveis devolve os blocos na ordem em profundidade, com as chaves numéricas ordenadas como número (PAR-02)
-  - [ ] Nos `widgets`, os que têm `order` vêm na ordem dele, e os sem `order` vêm depois, em ordem alfabética (PAR-03)
-  - [ ] Estruturas ausentes, `null` ou vazias não geram erro nem blocos (PAR-04)
-  - [ ] Um `widgetContainers` com formato inesperado vira um bloco com o objeto original inteiro
-  - [ ] `campos` é deep-equal ao `params` ou `body` original, sem mutação da entrada
+  - [x] Uma fixture com aninhamento de mais de 8 níveis devolve os blocos na ordem em profundidade, com as chaves numéricas ordenadas como número (PAR-02)
+  - [x] Nos `widgets`, os que têm `order` vêm na ordem dele, e os sem `order` vêm depois, em ordem alfabética (PAR-03)
+  - [x] Estruturas ausentes, `null` ou vazias não geram erro nem blocos (PAR-04)
+  - [x] Um `widgetContainers` com formato inesperado vira um bloco com o objeto original inteiro
+  - [x] `campos` é deep-equal ao `params` ou `body` original, sem mutação da entrada
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(extract): adiciona parser das três estruturas de conteúdo`
 
@@ -210,10 +210,10 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Requisitos:** DEP-01, DEP-03, DEP-05, DEP-06, DEP-08, DEP-10 e E2
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`, `security-best-practices` (normalização de caminho)
 - **Pronto quando:**
-  - [ ] Um caminho absoluto, um relativo (`../modules/X` com o template `t/templates/a.html` resolve para `t/modules/X`), um só `module_id` no mapa, um fora do mapa e um com `path` e `module_id` dão o resultado da spec, cada caso num teste
-  - [ ] Um relativo que sai da raiz (`../../../x`) dá `nao_encontrado`, com o motivo "caminho relativo inválido"
-  - [ ] `type: cell` sem `path` nem `module_id` é ignorado (DEP-10)
-  - [ ] `temaDe('')`, `temaDe(undefined)` e `temaDe('/cortex/x')` dão `ausente`, `ausente` e `cortex`
+  - [x] Um caminho absoluto, um relativo (`../modules/X` com o template `t/templates/a.html` resolve para `t/modules/X`), um só `module_id` no mapa, um fora do mapa e um com `path` e `module_id` dão o resultado da spec, cada caso num teste
+  - [x] Um relativo que sai da raiz (`../../../x`) dá `nao_encontrado`, com o motivo "caminho relativo inválido"
+  - [x] `type: cell` sem `path` nem `module_id` é ignorado (DEP-10)
+  - [x] `temaDe('')`, `temaDe(undefined)` e `temaDe('/cortex/x')` dão `ausente`, `ausente` e `cortex`
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(extract): adiciona resolução de referências a módulos`
 
@@ -226,12 +226,12 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Requisitos:** INV-01 a INV-08, DEP-02, DEP-04, DEP-07, DEP-09, OBS-01, os casos de borda (página duplicada, falha da API de módulos, página que não é objeto)
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`, `security-best-practices`
 - **Pronto quando:**
-  - [ ] Com o cliente falso, 250 páginas viram 250 linhas e 250 arquivos, e uma segunda execução dá "250 inalteradas" sem mudar nenhum arquivo (comparando o `mtime` e o hash)
-  - [ ] Um template ou módulo usado por várias páginas gera **uma** chamada à Source Code API
-  - [ ] Uma falha na página 2 da listagem de um tipo: o que já foi gravado fica, nenhuma página desse tipo é marcada como ausente e o código de saída é 1 (INV-07)
-  - [ ] Uma falha na listagem de módulos deixa as referências por `module_id` como `indeterminado`, o inventário segue e o código de saída é 1
-  - [ ] O resumo por tipo traz o total, os novos, os alterados, os inalterados e os ausentes (INV-08), e o token não aparece na saída
-  - [ ] Os testes dos scripts da Fase 0 continuam passando
+  - [x] Com o cliente falso, 250 páginas viram 250 linhas e 250 arquivos, e uma segunda execução dá "250 inalteradas" sem mudar nenhum arquivo (comparando o `mtime` e o hash)
+  - [x] Um template ou módulo usado por várias páginas gera **uma** chamada à Source Code API
+  - [x] Uma falha na página 2 da listagem de um tipo: o que já foi gravado fica, nenhuma página desse tipo é marcada como ausente e o código de saída é 1 (INV-07)
+  - [x] Uma falha na listagem de módulos deixa as referências por `module_id` como `indeterminado`, o inventário segue e o código de saída é 1
+  - [x] O resumo por tipo traz o total, os novos, os alterados, os inalterados e os ausentes (INV-08), e o token não aparece na saída
+  - [x] Os testes dos scripts da Fase 0 continuam passando
 - **Testes:** unit · **Gate:** build (fim da Fase B)
 - **Commit:** `feat(commands): adiciona comando extract`
 
@@ -243,12 +243,12 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Requisitos:** MD-01 (caminho), MD-02, MD-03, MD-04, A5, A6, A7, R8 e os casos de borda (`---`, crases, idioma com `/` ou `..`)
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`, `security-best-practices`
 - **Pronto quando:**
-  - [ ] A mesma entrada gera uma saída idêntica byte a byte (MD-04)
-  - [ ] Uma string com crases faz a cerca crescer, e o bloco continua legível de volta
-  - [ ] O rich text sai como o HTML original, e uma imagem `{src, alt}` vira `![alt](src)`
-  - [ ] `language: '../x'` gera um caminho dentro de `data/markdown/`, e sem `language` o caminho vai para `sem-idioma/`
-  - [ ] Nem `password` nem `publicAccessRules` aparecem no MD (R8)
-  - [ ] Uma página sem blocos sai com "Nenhum bloco de conteúdo."
+  - [x] A mesma entrada gera uma saída idêntica byte a byte (MD-04)
+  - [x] Uma string com crases faz a cerca crescer, e o bloco continua legível de volta
+  - [x] O rich text sai como o HTML original, e uma imagem `{src, alt}` vira `![alt](src)`
+  - [x] `language: '../x'` gera um caminho dentro de `data/markdown/`, e sem `language` o caminho vai para `sem-idioma/`
+  - [x] Nem `password` nem `publicAccessRules` aparecem no MD (R8)
+  - [x] Uma página sem blocos sai com "Nenhum bloco de conteúdo."
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(transform): adiciona geração do Markdown por página`
 
@@ -260,8 +260,8 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Requisitos:** VER-01
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] Um MD gerado pela T11 passa
-  - [ ] Um campo removido de um bloco, um bloco a mais, um bloco a menos, a ordem trocada e uma chave do front matter alterada são reprovados, cada um com o motivo esperado
+  - [x] Um MD gerado pela T11 passa
+  - [x] Um campo removido de um bloco, um bloco a mais, um bloco a menos, a ordem trocada e uma chave do front matter alterada são reprovados, cada um com o motivo esperado
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(transform): adiciona verificação do Markdown gerado`
 
@@ -273,9 +273,9 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Requisitos:** VER-04 (E1)
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] Uma fixture completa passa
-  - [ ] Uma string colocada fora de qualquer bloco e fora das chaves permitidas reprova a página, com o `caminho_no_json` dela
-  - [ ] Strings sob `cssClass`, `styles` e `rowMetaData` não reprovam
+  - [x] Uma fixture completa passa
+  - [x] Uma string colocada fora de qualquer bloco e fora das chaves permitidas reprova a página, com o `caminho_no_json` dela
+  - [x] Strings sob `cssClass`, `styles` e `rowMetaData` não reprovam
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(transform): adiciona verificação de cobertura do conteúdo`
 
@@ -287,10 +287,10 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Requisitos:** MD-01, VER-02, VER-03, EST-03, OBS-01, CLI-02 (sem token)
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] 3 páginas válidas vão para `md_gerado` com o arquivo gravado, e uma segunda execução não processa nada
-  - [ ] Uma página com o JSON bruto alterado (o hash não bate) fica `extraida`, com o erro "JSON bruto difere do hash; rode extract"
-  - [ ] Forçando uma falha na verificação, não sobra MD nem temporário, e o estado continua `extraida`
-  - [ ] Um erro simulado depois de gravar o arquivo e antes do commit deixa o estado `extraida`, e a próxima execução conclui a página (EST-03)
+  - [x] 3 páginas válidas vão para `md_gerado` com o arquivo gravado, e uma segunda execução não processa nada
+  - [x] Uma página com o JSON bruto alterado (o hash não bate) fica `extraida`, com o erro "JSON bruto difere do hash; rode extract"
+  - [x] Forçando uma falha na verificação, não sobra MD nem temporário, e o estado continua `extraida`
+  - [x] Um erro simulado depois de gravar o arquivo e antes do commit deixa o estado `extraida`, e a próxima execução conclui a página (EST-03)
 - **Testes:** unit · **Gate:** build (fim da Fase C)
 - **Commit:** `feat(commands): adiciona comando transform`
 
@@ -302,9 +302,9 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Requisitos:** REP-01 (dados), REP-03 (totais e uso por tema), REP-04 com a E3, R6
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] Os candidatos a exclusão excluem os módulos referenciados por caminho **ou** por `module_id`, os módulos nativos e os templates com `deleted=1` ou em uso
-  - [ ] O uso por tema conta as páginas por template e por módulo, em separado
-  - [ ] Um template inexistente `x.html` aparece ligado a `x__excluido.html`, se esse estiver na listagem
+  - [x] Os candidatos a exclusão excluem os módulos referenciados por caminho **ou** por `module_id`, os módulos nativos e os templates com `deleted=1` ou em uso
+  - [x] O uso por tema conta as páginas por template e por módulo, em separado
+  - [x] Um template inexistente `x.html` aparece ligado a `x__excluido.html`, se esse estiver na listagem
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(store): adiciona consultas do relatório de inventário`
 
@@ -316,9 +316,9 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Requisitos:** REP-01 e REP-02
 - **Ferramentas:** MCP nenhum. Skills: `security-best-practices` (injeção de fórmula)
 - **Pronto quando:**
-  - [ ] O BOM e o cabeçalho com as 22 colunas da REP-01 estão na ordem certa
-  - [ ] Valores que começam com `=`, `+`, `-`, `@`, tab ou CR ganham o prefixo `'`, e as aspas internas são duplicadas
-  - [ ] Uma quebra de linha dentro de um valor não quebra a linha do CSV
+  - [x] O BOM e o cabeçalho com as 22 colunas da REP-01 estão na ordem certa
+  - [x] Valores que começam com `=`, `+`, `-`, `@`, tab ou CR ganham o prefixo `'`, e as aspas internas são duplicadas
+  - [x] Uma quebra de linha dentro de um valor não quebra a linha do CSV
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(report): adiciona exportação CSV do inventário`
 
@@ -330,10 +330,10 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Requisitos:** REP-03, REP-04, REP-05, R6, R8 e R10
 - **Ferramentas:** MCP nenhum. Skills: `security-best-practices` (XSS)
 - **Pronto quando:**
-  - [ ] Um nome `</script><script>alert(1)</script>` não gera nenhuma tag nova no HTML, nem no JSON embutido nem nas seções pré-renderizadas
-  - [ ] Não há `src=` nem `href=` externos, e não há `innerHTML` no JS
-  - [ ] O aviso da REP-04 aparece com o texto exato
-  - [ ] Não há `password` nem `publicAccessRules` no HTML
+  - [x] Um nome `</script><script>alert(1)</script>` não gera nenhuma tag nova no HTML, nem no JSON embutido nem nas seções pré-renderizadas
+  - [x] Não há `src=` nem `href=` externos, e não há `innerHTML` no JS
+  - [x] O aviso da REP-04 aparece com o texto exato
+  - [x] Não há `password` nem `publicAccessRules` no HTML
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(report): adiciona painel HTML do inventário`
 
@@ -345,8 +345,8 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Requisitos:** REP-01, REP-03, REP-06, OBS-01 e CLI-02
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] Com um banco de fixture, os dois arquivos são gerados e o resumo traz os totais
-  - [ ] Com o banco vazio, a mensagem da REP-06 sai, não é gerado nenhum arquivo e o código de saída é 1
+  - [x] Com um banco de fixture, os dois arquivos são gerados e o resumo traz os totais
+  - [x] Com o banco vazio, a mensagem da REP-06 sai, não é gerado nenhum arquivo e o código de saída é 1
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(commands): adiciona comando report`
 
@@ -358,9 +358,9 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Requisitos:** CLI-01 e CLI-02
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] Um comando desconhecido mostra o uso e sai com 1
-  - [ ] Com `spawn` numa pasta sem `.env`: o `extract` sai com a mensagem da CFG-02, e o `report` sai com a mensagem da REP-06 (sem cobrar o token)
-  - [ ] Não aparece `ExperimentalWarning` no stderr do `npm run`
+  - [x] Um comando desconhecido mostra o uso e sai com 1
+  - [x] Com `spawn` numa pasta sem `.env`: o `extract` sai com a mensagem da CFG-02, e o `report` sai com a mensagem da REP-06 (sem cobrar o token)
+  - [x] Não aparece `ExperimentalWarning` no stderr do `npm run`
 - **Testes:** unit · **Gate:** build
 - **Commit:** `feat(cli): adiciona cli.js com extract, transform e report`
 
@@ -377,8 +377,8 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Requisitos:** documentação (sem um critério de aceite próprio)
 - **Ferramentas:** MCP nenhum. Skills: `docs-writer`
 - **Pronto quando:**
-  - [ ] Os comandos e os caminhos do README batem com o `package.json` e o `cli.js`
-  - [ ] Os links dos ADRs apontam para arquivos que existem
+  - [x] Os comandos e os caminhos do README batem com o `package.json` e o `cli.js`
+  - [x] Os links dos ADRs apontam para arquivos que existem
 - **Testes:** none · **Gate:** build
 - **Commit:** `docs: documenta comandos e saídas da Fase 1 no README`
 

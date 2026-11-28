@@ -42,6 +42,11 @@ test('VER-04: strings sob cssClass, styles e rowMetaData (e as outras chaves per
   assert.deepEqual(verificarCobertura(pagina, []), { ok: true });
 });
 
+test('VER-04: uma string direta sob rowMetaData, sem outra chave permitida no caminho, não reprova', () => {
+  const pagina = { layoutSections: { s: { type: 'cell', params: {}, rowMetaData: [{ foo: 'x' }] } } };
+  assert.deepEqual(verificarCobertura(pagina, parseContent(pagina)), { ok: true });
+});
+
 test('VER-04: uma string fora de qualquer bloco e das chaves permitidas reprova, com o caminho no JSON da primeira', () => {
   const pagina = paginaCompleta();
   pagina.layoutSections.dnd_area.rows[0][0].texto_perdido = 'fora do params';

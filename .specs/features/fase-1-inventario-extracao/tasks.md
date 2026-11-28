@@ -9,7 +9,7 @@ Implemente estas tarefas com a skill `tlc-spec-driven`: **ative-a pelo nome e si
 ---
 
 **Spec:** [spec.md](spec.md) · **Design:** [design.md](design.md) · **Contexto:** [context.md](context.md)
-**Status:** T1 a T20 concluídas (2026-11-28), com as quatro bordas validadas. Execução com um sub-agente por fase (A, B, C e D), em sequência. Correção de borda A → B: `edaaf58` (`createdAt`/`updatedAt`). Verifier rodada 1: FAIL (`4664eaa`). Correções: testes F1 a F3, `published`, emendas E4 a E6 e a Fase E (T21 a T24).
+**Status:** T1 a T20 concluídas (2026-11-28), com as quatro bordas validadas. Execução com um sub-agente por fase (A, B, C e D), em sequência. Correção de borda A → B: `edaaf58` (`createdAt`/`updatedAt`). Verifier rodada 1: FAIL (`4664eaa`). Correções: testes F1 a F3, `published`, emendas E4 a E6 e a Fase E (T21 a T24), concluída com a borda E validada (o teste extra `480c7b9` fecha um mutante da T21). Próximo: Verifier, rodada 2.
 
 ---
 
@@ -394,10 +394,10 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Requisitos:** VER-01 (E4) e VER-02
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] O módulo não importa nada de `to-markdown.js`, e um teste estático confere isso
-  - [ ] Um erro de mapeamento injetado no gerador (por exemplo, `idioma` lido de outro campo) faz o `transform` deixar a página em `extraida`, com o `erro` `front matter: chave idioma diferente`
-  - [ ] Um `template_existe` errado no front matter, com o valor certo no SQLite, também reprova a página
-  - [ ] As páginas válidas continuam indo para `md_gerado`
+  - [x] O módulo não importa nada de `to-markdown.js`, e um teste estático confere isso
+  - [x] Um erro de mapeamento injetado no gerador (por exemplo, `idioma` lido de outro campo) faz o `transform` deixar a página em `extraida`, com o `erro` `front matter: chave idioma diferente`
+  - [x] Um `template_existe` errado no front matter, com o valor certo no SQLite, também reprova a página
+  - [x] As páginas válidas continuam indo para `md_gerado`
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `fix(transform): monta o front matter esperado da VER-01 por caminho independente`
 
@@ -409,10 +409,10 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Requisitos:** DEP-09 (E6), DEP-11 (gravação) e EST-04
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`, `security-best-practices` (SQL só com parâmetros)
 - **Pronto quando:**
-  - [ ] Um banco novo fica em `user_version = 2`, e um banco v1 com dados migra para v2 sem perder linhas
-  - [ ] Uma folha legada, uma com `existe = nao` e uma `indeterminado` dão `depende_de_legado = 1`, cada uma num teste. Uma folha em `cortex` com `existe = sim` não muda o resultado, e uma folha de `temasNativos` não conta
-  - [ ] O teste de consistência entre `dependeDeLegado` e `recalcularLegado` inclui os casos com folhas de estilo
-  - [ ] `substituirEstilos` troca todas as linhas da página de uma vez
+  - [x] Um banco novo fica em `user_version = 2`, e um banco v1 com dados migra para v2 sem perder linhas
+  - [x] Uma folha legada, uma com `existe = nao` e uma `indeterminado` dão `depende_de_legado = 1`, cada uma num teste. Uma folha em `cortex` com `existe = sim` não muda o resultado, e uma folha de `temasNativos` não conta
+  - [x] O teste de consistência entre `dependeDeLegado` e `recalcularLegado` inclui os casos com folhas de estilo
+  - [x] `substituirEstilos` troca todas as linhas da página de uma vez
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(store): adiciona folhas de estilo da página ao inventário e ao cálculo de legado`
 
@@ -424,9 +424,9 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Requisitos:** DEP-11, DEP-09 (E6), OBS-01 (E5) e E5 (caminho inválido)
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`, `security-best-practices` (normalização de caminho)
 - **Pronto quando:**
-  - [ ] Cada formato da DEP-11 tem um teste com o resultado exato: string, objeto com `path`, objeto com `url` só do Design Manager, URL absoluta, `//cdn`, objeto sem caminho, caminho com `..` e `attachedStylesheets` ausente ou vazio
-  - [ ] A mesma folha usada por duas páginas gera **uma** chamada à Source Code API, e o resumo traz `folhas de estilo checadas: 1 (…)`
-  - [ ] Uma página só com uma folha legada fica com `depende_de_legado = 1` no fluxo completo do `extract`
+  - [x] Cada formato da DEP-11 tem um teste com o resultado exato: string, objeto com `path`, objeto com `url` só do Design Manager, URL absoluta, `//cdn`, objeto sem caminho, caminho com `..` e `attachedStylesheets` ausente ou vazio
+  - [x] A mesma folha usada por duas páginas gera **uma** chamada à Source Code API, e o resumo traz `folhas de estilo checadas: 1 (…)`
+  - [x] Uma página só com uma folha legada fica com `depende_de_legado = 1` no fluxo completo do `extract`
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(extract): extrai e checa as folhas de estilo anexadas às páginas`
 
@@ -438,9 +438,9 @@ Depois da T20, o **Verifier** roda de forma automática (o autor não é o verif
 - **Requisitos:** MD-02 (E6), VER-01 (E4), REP-01 (E6) e REP-03 (E6)
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`, `security-best-practices` (escape no CSV e no HTML)
 - **Pronto quando:**
-  - [ ] O front matter traz `folhas_estilo` logo depois de `template_existe`, e a VER-01 reprova uma folha alterada no MD
-  - [ ] O CSV tem as 23 colunas, com "folhas de estilo com problema" logo depois de "módulos não encontrados", e a contagem certa numa fixture
-  - [ ] O uso por tema conta as páginas por folha de estilo, separado de template e de módulo, e o painel mostra essa contagem escapada
+  - [x] O front matter traz `folhas_estilo` logo depois de `template_existe`, e a VER-01 reprova uma folha alterada no MD
+  - [x] O CSV tem as 23 colunas, com "folhas de estilo com problema" logo depois de "módulos não encontrados", e a contagem certa numa fixture
+  - [x] O uso por tema conta as páginas por folha de estilo, separado de template e de módulo, e o painel mostra essa contagem escapada
 - **Testes:** unit · **Gate:** build (fim da Fase E)
 - **Commit:** `feat(report): mostra as folhas de estilo no MD, no CSV e no painel`
 

@@ -134,6 +134,30 @@ Seen once or not yet corroborated. Tracked, not trusted.
 - evidence: SPEC_DEVIATION src/core/bootstrap.js:301-303 (core/config)
 - last seen: 2026-11-28T16:29:25Z
 
+### L-021 — Ao classificar uma referência por formato, trate qualquer esquema de URI fora da lista aceita como formato não reconhecido e teste um esquema fora da lista.
+- signal: `ac_gap` · recurrence: 1 feature(s) · scope: `extract` · harmful: 0
+- features: fase-1-inventario-extracao
+- evidence: DEP-11 src/extract/dependencies.js:96-109 (rodada 2, lacuna 1) (extract)
+- last seen: 2026-11-28T19:09:41Z
+
+### L-022 — Teste pelo comando que ele repassa à camada de dados cada parâmetro de configuração, sem depender de um valor padrão que esconda a omissão.
+- signal: `surviving_mutant` · recurrence: 1 feature(s) · scope: `commands` · harmful: 0
+- features: fase-1-inventario-extracao
+- evidence: R01-c src/commands/report.js:21 (REP-01) (commands)
+- last seen: 2026-11-28T19:09:41Z
+
+### L-023 — Quando uma regra de exclusão vale para um critério, diga na spec se ela vale também para as colunas e totais derivados dele.
+- signal: `spec_precision_gap` · recurrence: 1 feature(s) · scope: `spec` · harmful: 0
+- features: fase-1-inventario-extracao
+- evidence: SPG-6 REP-01 folhas de estilo com problema, src/store/inventory-store.js:284-293 (spec)
+- last seen: 2026-11-28T19:09:41Z
+
+### L-024 — Numa emenda que fixa o comportamento atual, confira cada valor do texto contra o código e os testes antes de aprovar.
+- signal: `spec_precision_gap` · recurrence: 1 feature(s) · scope: `spec` · harmful: 0
+- features: fase-1-inventario-extracao
+- evidence: SPG-7 E5 caminho inválido, src/extract/dependencies.js:47 (spec)
+- last seen: 2026-11-28T19:09:41Z
+
 ## Quarantined (failed when applied — ignore)
 
 A confirmed lesson that recurred alongside failure. Kept for the maintainer to review.

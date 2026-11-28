@@ -3,7 +3,7 @@
   "promote_threshold": 2,
   "window_days": 45,
   "quarantine_threshold": 2,
-  "next_id": 21,
+  "next_id": 25,
   "lessons": [
     {
       "id": "L-001",
@@ -364,6 +364,78 @@
       ],
       "created": "2026-11-28T16:29:25Z",
       "last_seen": "2026-11-28T16:29:25Z"
+    },
+    {
+      "id": "L-021",
+      "key": "ac_gap::ao classificar uma refer ncia por formato trate qualquer esquema de uri fora da lista aceita como formato n o reconhecido e teste um esquema fora da lista",
+      "text": "Ao classificar uma referência por formato, trate qualquer esquema de URI fora da lista aceita como formato não reconhecido e teste um esquema fora da lista.",
+      "signal": "ac_gap",
+      "scope": "extract",
+      "status": "candidate",
+      "features": [
+        "fase-1-inventario-extracao"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "DEP-11 src/extract/dependencies.js:96-109 (rodada 2, lacuna 1) (extract)"
+      ],
+      "created": "2026-11-28T19:09:41Z",
+      "last_seen": "2026-11-28T19:09:41Z"
+    },
+    {
+      "id": "L-022",
+      "key": "surviving_mutant::teste pelo comando que ele repassa camada de dados cada par metro de configura o sem depender de um valor padr o que esconda a omiss o",
+      "text": "Teste pelo comando que ele repassa à camada de dados cada parâmetro de configuração, sem depender de um valor padrão que esconda a omissão.",
+      "signal": "surviving_mutant",
+      "scope": "commands",
+      "status": "candidate",
+      "features": [
+        "fase-1-inventario-extracao"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "R01-c src/commands/report.js:21 (REP-01) (commands)"
+      ],
+      "created": "2026-11-28T19:09:41Z",
+      "last_seen": "2026-11-28T19:09:41Z"
+    },
+    {
+      "id": "L-023",
+      "key": "spec_precision_gap::quando uma regra de exclus o vale para um crit rio diga na spec se ela vale tamb m para as colunas e totais derivados dele",
+      "text": "Quando uma regra de exclusão vale para um critério, diga na spec se ela vale também para as colunas e totais derivados dele.",
+      "signal": "spec_precision_gap",
+      "scope": "spec",
+      "status": "candidate",
+      "features": [
+        "fase-1-inventario-extracao"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "SPG-6 REP-01 folhas de estilo com problema, src/store/inventory-store.js:284-293 (spec)"
+      ],
+      "created": "2026-11-28T19:09:41Z",
+      "last_seen": "2026-11-28T19:09:41Z"
+    },
+    {
+      "id": "L-024",
+      "key": "spec_precision_gap::numa emenda que fixa o comportamento atual confira cada valor do texto contra o c digo e os testes antes de aprovar",
+      "text": "Numa emenda que fixa o comportamento atual, confira cada valor do texto contra o código e os testes antes de aprovar.",
+      "signal": "spec_precision_gap",
+      "scope": "spec",
+      "status": "candidate",
+      "features": [
+        "fase-1-inventario-extracao"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "SPG-7 E5 caminho inválido, src/extract/dependencies.js:47 (spec)"
+      ],
+      "created": "2026-11-28T19:09:41Z",
+      "last_seen": "2026-11-28T19:09:41Z"
     }
   ]
 }

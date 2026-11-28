@@ -80,3 +80,14 @@ test('VER-01: MD sem front matter, com JSON quebrado ou com a cerca aberta é re
   const semFechamento = md.slice(0, md.trimEnd().lastIndexOf('\n'));
   assert.deepEqual(verifyMarkdown(semFechamento, esperado()), { ok: false, motivo: 'bloco 2: cerca sem fechamento' });
 });
+
+test('VER-01: cada chave do front matter da MD-02 é comparada; um valor esperado diferente reprova com o nome da chave', () => {
+  const md = gerar();
+  const base = esperado();
+  const chaves = Object.keys(base.frontMatterEsperado);
+  assert.ok(chaves.length >= 20, `MD-02 tem ${chaves.length} chaves`);
+  for (const chave of chaves) {
+    const frontMatterEsperado = { ...base.frontMatterEsperado, [chave]: { diferente: chave } };
+    assert.deepEqual(verifyMarkdown(md, { ...base, frontMatterEsperado }), { ok: false, motivo: `front matter: chave ${chave} diferente` }, chave);
+  }
+});

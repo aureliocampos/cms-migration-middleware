@@ -1,0 +1,11 @@
+{
+  "id": "201",
+  "name": "Oferta Estática",
+  "language": "pt-br",
+  "templatePath": "Cortex/templates/landing.html",
+  "password": "senha-sintetica-de-teste",
+  "layoutSections": {},
+  "widgets": {
+    "hero": { "type": "module", "path": "/Cortex/modules/hero.module", "module_id": 900001, "body": { "titulo": "Oferta" } }
+  }
+}

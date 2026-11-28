@@ -1,0 +1,207 @@
+{
+  "schema": 1,
+  "promote_threshold": 2,
+  "window_days": 45,
+  "quarantine_threshold": 2,
+  "next_id": 12,
+  "lessons": [
+    {
+      "id": "L-001",
+      "key": "surviving_mutant::teste o valor exato de cada fronteira num rica da spec o ltimo aceito e o primeiro rejeitado n o s valores bem acima ou abaixo",
+      "text": "Teste o valor exato de cada fronteira numérica da spec (o último aceito e o primeiro rejeitado), não só valores bem acima ou abaixo.",
+      "signal": "surviving_mutant",
+      "scope": "core/hubspot-client",
+      "status": "candidate",
+      "features": [
+        "fase-0-validacao-api"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "M14 src/core/hubspot-client.js:87 (HSC-08) (core/hubspot-client)"
+      ],
+      "created": "2026-11-27T20:35:26Z",
+      "last_seen": "2026-11-27T20:35:26Z"
+    },
+    {
+      "id": "L-002",
+      "key": "surviving_mutant::quando a spec abre uma exce o de status para um nico alvo teste que os demais alvos n o herdam a exce o",
+      "text": "Quando a spec abre uma exceção de status para um único alvo, teste que os demais alvos não herdam a exceção.",
+      "signal": "surviving_mutant",
+      "scope": "scripts",
+      "status": "candidate",
+      "features": [
+        "fase-0-validacao-api"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "M30 scripts/fase0/check-token.js:18 (TOK-02) (scripts)"
+      ],
+      "created": "2026-11-27T20:35:26Z",
+      "last_seen": "2026-11-27T20:35:26Z"
+    },
+    {
+      "id": "L-003",
+      "key": "surviving_mutant::quando a spec exige um comportamento de todos os comandos teste a execu o direta de cada comando n o s a fun o compartilhada",
+      "text": "Quando a spec exige um comportamento de todos os comandos, teste a execução direta de cada comando, não só a função compartilhada.",
+      "signal": "surviving_mutant",
+      "scope": "scripts",
+      "status": "candidate",
+      "features": [
+        "fase-0-validacao-api"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "M48 scripts/fase0/amostras.js:17 (CFG-02) (scripts)"
+      ],
+      "created": "2026-11-27T20:35:26Z",
+      "last_seen": "2026-11-27T20:35:26Z"
+    },
+    {
+      "id": "L-004",
+      "key": "ac_gap::todo caso de borda da spec que define um texto de sa da precisa de um teste que procure esse texto literal",
+      "text": "Todo caso de borda da spec que define um texto de saída precisa de um teste que procure esse texto literal.",
+      "signal": "ac_gap",
+      "scope": "report",
+      "status": "candidate",
+      "features": [
+        "fase-0-validacao-api"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "Caso de borda 'nenhuma estrutura de conteúdo' — src/report/field-report.js:189 (report)"
+      ],
+      "created": "2026-11-27T20:35:26Z",
+      "last_seen": "2026-11-27T20:35:26Z"
+    },
+    {
+      "id": "L-005",
+      "key": "spec_precision_gap::valide headers http pelo formato estrito da rfc antes de usar date parse que aceita valores como 1 e 1 5",
+      "text": "Valide headers HTTP pelo formato estrito da RFC antes de usar Date.parse, que aceita valores como -1 e 1.5.",
+      "signal": "spec_precision_gap",
+      "scope": "core/hubspot-client",
+      "status": "candidate",
+      "features": [
+        "fase-0-validacao-api"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "HSC-08 src/core/hubspot-client.js:81 (core/hubspot-client)"
+      ],
+      "created": "2026-11-27T20:35:26Z",
+      "last_seen": "2026-11-27T20:35:26Z"
+    },
+    {
+      "id": "L-006",
+      "key": "spec_precision_gap::guarde a mensagem original da api num campo pr prio do erro al m da mensagem composta e teste o valor literal",
+      "text": "Guarde a mensagem original da API num campo próprio do erro, além da mensagem composta, e teste o valor literal.",
+      "signal": "spec_precision_gap",
+      "scope": "core/hubspot-client",
+      "status": "candidate",
+      "features": [
+        "fase-0-validacao-api"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "HSC-09 src/core/hubspot-client.js:172 (core/hubspot-client)"
+      ],
+      "created": "2026-11-27T20:35:26Z",
+      "last_seen": "2026-11-27T20:35:26Z"
+    },
+    {
+      "id": "L-007",
+      "key": "spec_precision_gap::quando dois crit rios definem a mesma linha de log documente qual prevalece e teste a linha exata",
+      "text": "Quando dois critérios definem a mesma linha de log, documente qual prevalece e teste a linha exata.",
+      "signal": "spec_precision_gap",
+      "scope": "core/logging",
+      "status": "candidate",
+      "features": [
+        "fase-0-validacao-api"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "HSC-13 test/core/hubspot-client.test.js:250 (core/logging)"
+      ],
+      "created": "2026-11-27T20:35:26Z",
+      "last_seen": "2026-11-27T20:35:26Z"
+    },
+    {
+      "id": "L-008",
+      "key": "spec_precision_gap::em tabelas agrupadas documente no c digo e fixe no teste se a ordena o global ou por grupo",
+      "text": "Em tabelas agrupadas, documente no código e fixe no teste se a ordenação é global ou por grupo.",
+      "signal": "spec_precision_gap",
+      "scope": "report",
+      "status": "candidate",
+      "features": [
+        "fase-0-validacao-api"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "REL-14 src/report/field-report.js:271 (report)"
+      ],
+      "created": "2026-11-27T20:35:26Z",
+      "last_seen": "2026-11-27T20:35:26Z"
+    },
+    {
+      "id": "L-009",
+      "key": "spec_deviation::leia o env com util parseenv em vez de process loadenvfile para n o alterar process env nem aceitar token vindo do shell",
+      "text": "Leia o .env com util.parseEnv em vez de process.loadEnvFile, para não alterar process.env nem aceitar token vindo do shell.",
+      "signal": "spec_deviation",
+      "scope": "core/config",
+      "status": "candidate",
+      "features": [
+        "fase-0-validacao-api"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "SPEC_DEVIATION src/core/config.js:15 (core/config)"
+      ],
+      "created": "2026-11-27T20:35:26Z",
+      "last_seen": "2026-11-27T20:35:26Z"
+    },
+    {
+      "id": "L-010",
+      "key": "surviving_mutant::quando um guarda de tipo rejeita v rias formas de entrada teste cada forma rejeitada null array escalar n o s uma",
+      "text": "Quando um guarda de tipo rejeita várias formas de entrada, teste cada forma rejeitada (null, array, escalar), não só uma.",
+      "signal": "surviving_mutant",
+      "scope": "report",
+      "status": "candidate",
+      "features": [
+        "fase-0-validacao-api"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "N2 src/report/field-report.js:43 (report)"
+      ],
+      "created": "2026-11-27T20:39:02Z",
+      "last_seen": "2026-11-27T20:39:02Z"
+    },
+    {
+      "id": "L-011",
+      "key": "surviving_mutant::quando a spec distingue ausente de vazio teste o caso vazio ou nulo junto com o ausente",
+      "text": "Quando a spec distingue ausente de vazio, teste o caso vazio ou nulo junto com o ausente.",
+      "signal": "surviving_mutant",
+      "scope": "report",
+      "status": "candidate",
+      "features": [
+        "fase-0-validacao-api"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "N8 src/report/field-report.js:260 (report)"
+      ],
+      "created": "2026-11-27T20:39:02Z",
+      "last_seen": "2026-11-27T20:39:02Z"
+    }
+  ]
+}

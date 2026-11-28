@@ -1,0 +1,24 @@
+{
+  "id": "101",
+  "name": "Home DnD",
+  "htmlTitle": "Título muito longo da página inicial da Cortex para testar o corte em sessenta caracteres",
+  "language": "pt-br",
+  "translatedFromId": null,
+  "translations": { "en": { "id": "102", "name": "Home EN" } },
+  "templatePath": "Cortex/templates/home.html",
+  "themeSettingsValues": { "cor_primaria": "#0055ff" },
+  "password": "",
+  "state": "PUBLISHED",
+  "layoutSections": {
+    "dnd_area": {
+      "name": "dnd_area",
+      "type": "cell",
+      "rows": [
+        { "0": { "type": "custom_widget", "params": { "path": "@hubspot/rich_text", "module_id": 1155639, "html": "<p>Olá</p>" } } },
+        { "0": { "type": "custom_widget", "params": { "path": "/Cortex/modules/hero.module", "module_id": 900001, "titulo": "Bem-vindo" } } }
+      ]
+    }
+  },
+  "widgets": {},
+  "widgetContainers": {}
+}

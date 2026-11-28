@@ -1,0 +1,15 @@
+# Decisões de arquitetura (ADRs)
+
+Registro das decisões que explicam por que a ferramenta é como é. Os ADRs não são editados depois de aceitos. Quando uma decisão muda, um ADR novo a substitui e o antigo passa a "Substituído por ADR-NNN".
+
+Formato: [MADR](https://adr.github.io/madr/), em português. Nome dos arquivos: `NNN-titulo-em-kebab-case.md`.
+
+| ADR | Decisão | Status |
+| --- | --- | --- |
+| [001](001-node-24-esm-sem-dependencias.md) | Node.js 24 em ESM, sem dependências externas | Aceito |
+| [002](002-cliente-hubspot-somente-leitura.md) | Cliente HubSpot somente leitura, com exceção única para inspecionar o token | Aceito |
+| [003](003-adaptador-por-tipo-de-conteudo.md) | Adaptador por tipo de conteúdo registrado em `config/content-types.json` | Aceito |
+| [004](004-segredos-em-env-mascarados-nos-logs.md) | Segredos só em `.env` e mascarados nos logs | Aceito |
+| [005](005-versionar-data-no-repositorio-privado.md) | Versionar `data/` no repositório privado durante a migração | Aceito |
+| [006](006-inventario-e-relatorios-deterministicos.md) | Inventário e relatórios determinísticos, sem LLM lendo JSON bruto | Aceito |
+| [007](007-api-hubspot-versao-2026-09.md) | Usar a versão datada 2026-09 da API do HubSpot | Aceito |

@@ -1,0 +1,5 @@
+# Segredos (ADR-004): qualquer variante de .env, exceto o exemplo versionado (S4).
+# data/ é versionado de propósito (ADR-005).
+.env*
+!.env.example
+node_modules/

@@ -1,0 +1,230 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-03-11T23:02:21.638Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Sintaxes mais comuns em SQL",
+  "id": "228742035739",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://f.hubspotusercontent30.net/hubfs/8917234/image-sintaxe-sql.png"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 50
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 50
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16155499373782",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Logotipo",
+                  "name": "widget_1615549936960",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "logo negativo-3",
+                      "height": 20,
+                      "override_inherited_src": true,
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/Cortex/Logos%20Cortex/logo%20negativo-3.png",
+                      "width": 120
+                    },
+                    "module_id": 1155232,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1615550022806",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<h1 style=\"font-size: 48px; text-align: center;\"><span style=\"color: #ffffff;\"><strong>Sintaxes mais comuns em SQL</strong></span></h1>\n<p style=\"font-size: 24px; text-align: center;\"><span style=\"color: #ffffff;\">Veja a listagem de funções e operações mais utilizadas em uma consulta SQL</span></p>\n<p style=\"text-align: center;\">&nbsp;</p>\n<p style=\"text-align: center;\">&nbsp;</p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16155038383862",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1615503837997",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<section id=\"rd-section-jraztku1\">\n<div id=\"rd-row-jraztku2\">\n<div id=\"rd-column-jraztku3\">\n<div>\n<div id=\"rd-text-jraztku4\">\n<pre spellcheck=\"false\">INFORMAÇÕES GERAIS</pre>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-jrc9pxn8\">\n<div id=\"rd-row-jrc9pxn9\">\n<div id=\"rd-column-jrc9pxnc\">\n<div>\n<div id=\"rd-text-jrc9uu3k\">\n<p><span>➤&nbsp;</span><span>Para chamada de campos na query, utilize o nome do campo do cubo.</span></p>\n</div>\n<div id=\"rd-text-k1b1f0pn\">\n<p><span>Ex.:</span><span>&nbsp;</span><span style=\"color: #0600ff;\"><strong>SELECT</strong></span><strong><span>&nbsp;</span>[nome do cubo].[nome do campo]<span>&nbsp;</span></strong><span style=\"color: #0600ff;\"><strong>FROM</strong></span><strong>...</strong></p>\n</div>\n<div id=\"rd-text-k1b1mbrx\">\n<p><span>➤</span><span>&nbsp;Para chamada da base na query, utilize o nome do cubo.</span></p>\n</div>\n<div id=\"rd-text-k1b1u5nw\">\n<p><span>Ex.:</span><span>&nbsp;</span><strong>...</strong><span style=\"color: #0600ff;\"><strong>FROM</strong></span><strong><span style=\"color: #0600ff;\">&nbsp;</span>[nome do cubo]</strong></p>\n</div>\n<div id=\"rd-text-k1b21hxl\">\n<p><span>➤</span><span>&nbsp;Para declarar um texto como filtro em uma query, utilize aspas simples envolvendo o valor do texto do filtro.</span></p>\n</div>\n<div id=\"rd-text-k1b21mc3\">\n<p><span>Ex.:</span><span>&nbsp;</span><strong>...</strong><span style=\"color: #0600ff;\"><strong>WHERE</strong></span><strong><span style=\"color: #0600ff;\">&nbsp;</span>[nome do cubo].[nome do campo] =<span>&nbsp;</span></strong><strong>‘<span style=\"color: #ff0201;\">Texto do Filtro</span>’</strong></p>\n</div>\n<div id=\"rd-text-k1b295jb\">\n<p><span>➤</span><span>&nbsp;Para renomear um nome de campo na query, utilize aspas duplas envolvendo o novo nome do campo.</span></p>\n</div>\n<div id=\"rd-text-k1b298rw\">\n<p><span>Ex.:</span><span>&nbsp;</span><span style=\"color: #0600ff;\"><strong>SELECT</strong></span><strong><span style=\"color: #0600ff;\">&nbsp;</span>[nome do cubo].[nome do campo]<span>&nbsp;</span></strong><strong>AS<span>&nbsp;</span></strong><strong>\"<span style=\"color: #ff0201;\">Nome do novo campo</span>\"<span>&nbsp;</span></strong><span style=\"color: #0600ff;\"><strong>FROM</strong></span><strong>...</strong></p>\n</div>\n<div id=\"rd-text-k1b3akm3\">\n<p><span>➤</span><span>&nbsp;Em nosso modelo, medidas e dimensões de cubos assumem os seguintes formatos de dados para os valores dos registros:</span></p>\n<ul>\n<li><strong>Dimensão texto</strong><span>: modelado com o formato de dados texto. Ex.:&nbsp;</span><strong>Apple</strong><span>;</span></li>\n<li><strong>Dimensão data</strong><span>: modelado com o formato de dados inteiro utilizando o formato ano (4 dígitos), mês (2 dígitos) e dia (2 dígitos). Ex.:&nbsp;</span><strong>20180803</strong><span>;</span></li>\n<li><strong>Medida</strong><span>: modelado com o formato de dado decimal. Ex.:&nbsp;</span><strong>2030.50</strong><span>. É importante destacar que deve-se utilizar o ponto como separador de decimal.</span></li>\n</ul>\n</div>\n<div id=\"rd-text-k1b3ifdk\">\n<p><span>➤</span><span>&nbsp;Em nosso modelo, dimensões de texto e data não possuem valores nulos no banco de dados, mas sim uma representação de nulo, conforme listadas abaixo:</span></p>\n<ul>\n<li><strong>Dimensões texto</strong><span>&nbsp;a representação de nulo é o valor '</span><strong>-</strong><span>';</span></li>\n<li><strong>Dimensões data</strong><span>&nbsp;a representação de nulo é o valor&nbsp;</span><strong>0</strong><span>;</span></li>\n<li><span>Para&nbsp;</span><strong>medidas</strong><span>, o valor nulo é efetivamente&nbsp;</span><strong>nulo</strong><span>.</span></li>\n</ul>\n</div>\n<div id=\"rd-text-k1b3mj1y\">\n<p><strong><em>Obs</em></strong><em>: ao dar duplo clique no nome do cubo ou campo presente na listagem de bases disponíveis, o sistema preencherá automaticamente sua query.</em></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1b3pfz9\">\n<div id=\"rd-row-k1b427o3\">\n<div id=\"rd-column-k1b427o4\">\n<div>\n<div id=\"rd-image-k1b42bk5\"><img src=\"https://d335luupugsy2.cloudfront.net/cms/files/9391/1548423198/$j0hdkni0gbk\" alt=\"\" loading=\"lazy\"></div>\n</div>\n</div>\n</div>\n<div id=\"rd-row-k1b3pfza\">\n<div id=\"rd-column-k1b3pfzb\">\n<div>\n<div id=\"rd-text-k1b3pfzc\">\n<pre spellcheck=\"false\">LINGUAGEM DE CONSULTA</pre>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1b4yck6\">\n<div id=\"rd-row-k1b4yck7\">\n<div id=\"rd-column-k1b4yck8\">\n<div>\n<div id=\"rd-text-k1b4yck9\">\n<p><span>➤&nbsp;</span><strong>SELECT</strong><span>&nbsp;- é o principal comando usado em SQL para realizar consultas a dados pertencentes a uma tabela.</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1b540zd\">\n<div id=\"rd-row-k1b540ze\">\n<div id=\"rd-column-k1b540zf\">\n<div>\n<div id=\"rd-image-k1b540zg\"><img src=\"https://d335luupugsy2.cloudfront.net/cms/files/9391/1548423198/$j0hdkni0gbk\" alt=\"\" loading=\"lazy\"></div>\n</div>\n</div>\n</div>\n<div id=\"rd-row-k1b540zh\">\n<div id=\"rd-column-k1b540zi\">\n<div>\n<div id=\"rd-text-k1b540zj\">\n<pre spellcheck=\"false\">CLÁUSULAS</pre>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1b54sz8\">\n<div id=\"rd-row-k1b54sz9\">\n<div id=\"rd-column-k1b54sza\">\n<div>\n<div id=\"rd-text-k1b54szb\">\n<p><span>➤&nbsp;</span><span style=\"color: #0600ff;\"><strong>FROM</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>- utilizada para especificar a tabela que se vai selecionar os registros.</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c5tqnu\">\n<div id=\"rd-row-k1c5tqnv\">\n<div id=\"rd-column-k1c5tqnw\">\n<div>\n<div id=\"rd-text-k1c5tqnx\">\n<p><span>➤&nbsp;</span><span style=\"color: #0600ff;\"><strong>WHERE</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>- utilizada para especificar as condições que devem reunir os registros que serão selecionados.</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c5wc6f\">\n<div id=\"rd-row-k1c5wc6g\">\n<div id=\"rd-column-k1c5wc6h\">\n<div>\n<div id=\"rd-text-k1c5wc6i\">\n<p><span>➤&nbsp;</span><span style=\"color: #0600ff;\"><strong>GROUP BY</strong></span><span>*</span><span>&nbsp;- utilizada para especificar as condições que devem reunir os registros que serão selecionados.</span></p>\n</div>\n<div id=\"rd-text-k1c5x9g8\">\n<p><strong><em>*Obs</em></strong><em>: ao dar duplo clique no nome do cubo ou campo presente na listagem de bases disponíveis, o sistema preencherá automaticamente sua query.</em></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c5yvgy\">\n<div id=\"rd-row-k1c5yvgz\">\n<div id=\"rd-column-k1c5yvh0\">\n<div>\n<div id=\"rd-text-k1c5yvh1\">\n<p><span>➤&nbsp;</span><span style=\"color: #0600ff;\"><strong>HAVING</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>-&nbsp;</span><span>utilizada para expressar a condição que deve satisfazer cada grupo.</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c61wth\">\n<div id=\"rd-row-k1c61wti\">\n<div id=\"rd-column-k1c61wtj\">\n<div>\n<div id=\"rd-text-k1c61wtk\">\n<p><span>➤&nbsp;</span><span style=\"color: #0600ff;\"><strong>ORDER BY</strong></span><span>&nbsp;-&nbsp;</span><span>utilizada para ordenar os registros selecionados com uma ordem específica.</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c62gs8\">\n<div id=\"rd-row-k1c62gs9\">\n<div id=\"rd-column-k1c62gsa\">\n<div>\n<div id=\"rd-text-k1c62gsb\">\n<p><span>➤&nbsp;</span><span style=\"color: #0600ff;\"><strong>DISTINCT</strong></span><span>&nbsp;-&nbsp;</span><span>utilizada para selecionar dados sem repetição.</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c62zou\">\n<div id=\"rd-row-k1c62zov\">\n<div id=\"rd-column-k1c62zow\">\n<div>\n<div id=\"rd-text-k1c62zox\">\n<p><span>➤<span style=\"color: #0600ff;\">&nbsp;</span></span><span style=\"color: #0600ff;\"><strong>JOIN</strong></span><span>&nbsp;-&nbsp;</span><span>utilizada para juntar duas tabelas a partir de condições de combinação de registros.</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c63i8o\">\n<div id=\"rd-row-k1c63i8p\">\n<div id=\"rd-column-k1c63i8q\">\n<div>\n<div id=\"rd-text-k1c63i8r\">\n<p><span>➤&nbsp;</span><span style=\"color: #0600ff;\"><strong>UNION</strong></span><span>&nbsp;-&nbsp;</span><span>combina os resultados de duas consultas SQL em uma única tabela para todas as linhas correspondentes.</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c642au\">\n<div id=\"rd-row-k1c642av\">\n<div id=\"rd-column-k1c642aw\">\n<div>\n<div id=\"rd-image-k1c642ax\"><img src=\"https://d335luupugsy2.cloudfront.net/cms/files/9391/1548423198/$j0hdkni0gbk\" alt=\"\" loading=\"lazy\"></div>\n</div>\n</div>\n</div>\n<div id=\"rd-row-k1c642ay\">\n<div id=\"rd-column-k1c642az\">\n<div>\n<div id=\"rd-text-k1c642b0\">\n<pre spellcheck=\"false\">OPERADORES ARITMÉTICOS</pre>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c65076\">\n<div id=\"rd-row-k1c65077\">\n<div id=\"rd-column-k1c65078\">\n<div>\n<div id=\"rd-text-k1c65079\">\n<p><span>➤&nbsp;</span><strong>+</strong><span>&nbsp;</span><span>soma</span></p>\n</div>\n</div>\n</div>\n<div id=\"rd-column-k1c65rtt\">\n<div>\n<div id=\"rd-text-k1c65rtu\">\n<p><span>➤&nbsp;</span><strong>-</strong><span>&nbsp;</span><span>subtração</span></p>\n</div>\n</div>\n</div>\n<div id=\"rd-column-k1c68x5u\">\n<div>\n<div id=\"rd-text-k1c68x5v\">\n<p><span>➤&nbsp;</span><strong>*</strong><span>&nbsp;</span><span>multiplicação</span></p>\n</div>\n</div>\n</div>\n<div id=\"rd-column-k1c65u67\">\n<div>\n<div id=\"rd-text-k1c65u68\">\n<p><span>➤&nbsp;</span><strong>/</strong><span>&nbsp;</span><span>divisão</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c6ep8b\">\n<div id=\"rd-row-k1c6ep8c\">\n<div id=\"rd-column-k1c6ep8d\">\n<div>\n<div id=\"rd-image-k1c6ep8e\"><img src=\"https://d335luupugsy2.cloudfront.net/cms/files/9391/1548423198/$j0hdkni0gbk\" alt=\"\" loading=\"lazy\"></div>\n</div>\n</div>\n</div>\n<div id=\"rd-row-k1c6ep8f\">\n<div id=\"rd-column-k1c6ep8g\">\n<div>\n<div id=\"rd-text-k1c6ep8h\">\n<pre spellcheck=\"false\">OPERADORES DE COMPARAÇÃO</pre>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c6f7pd\">\n<div id=\"rd-row-k1c6f7pe\">\n<div id=\"rd-column-k1c6f7pf\">\n<div>\n<div id=\"rd-text-k1c6f7pg\">\n<p><span>➤&nbsp;</span><strong>=</strong><span>&nbsp;</span><span>igual</span></p>\n<p><span style=\"font-size: 1rem;\">➤&nbsp;</span><strong style=\"font-size: 1rem;\">&lt;</strong><span style=\"font-size: 1rem;\">&nbsp;</span><span style=\"font-size: 1rem;\">menor</span></p>\n</div>\n</div>\n</div>\n<div id=\"rd-column-k1c6f7pj\">\n<div>\n<div id=\"rd-text-k1c6f7pk\">\n<p><span>➤&nbsp;</span><strong>&gt;</strong><span>&nbsp;</span><span>maior</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c6gknl\">\n<div id=\"rd-row-k1c6gknm\">\n<div id=\"rd-column-k1c6gknn\">\n<div>\n<div id=\"rd-text-k1c6gkno\">\n<p><span>➤&nbsp;</span><strong>&lt;=</strong><span>&nbsp;menor ou&nbsp;</span><span>igual</span></p>\n</div>\n</div>\n</div>\n<div id=\"rd-column-k1c6gknp\">\n<div>\n<div id=\"rd-text-k1c6gknq\">\n<p><span>➤&nbsp;</span><strong>&gt;=</strong><span>&nbsp;</span><span>maior ou igual</span></p>\n</div>\n</div>\n</div>\n<div id=\"rd-column-k1c6gknr\">\n<div>\n<div id=\"rd-text-k1c6gkns\">\n<p><span>➤&nbsp;</span><strong>&lt;&gt;</strong><span>&nbsp;</span><span>diferente</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c6jqi8\">\n<div id=\"rd-row-k1c6jqi9\">\n<div id=\"rd-column-k1c6jqia\">\n<div>\n<div id=\"rd-image-k1c6jqib\"><img src=\"https://d335luupugsy2.cloudfront.net/cms/files/9391/1548423198/$j0hdkni0gbk\" alt=\"\" loading=\"lazy\"></div>\n</div>\n</div>\n</div>\n<div id=\"rd-row-k1c6jqic\">\n<div id=\"rd-column-k1c6jqid\">\n<div>\n<div id=\"rd-text-k1c6jqie\">\n<pre spellcheck=\"false\">OPERADORES LÓGICOS</pre>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c6lvop\">\n<div id=\"rd-row-k1c6lvoq\">\n<div id=\"rd-column-k1c6lvor\">\n<div>\n<div id=\"rd-text-k1c6lvos\">\n<p><span>➤&nbsp;</span><span style=\"color: #0600ff;\"><strong>AND</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>-&nbsp;</span><span>‘e’ lógico. Avalia as condições e devolve um valor verdadeiro caso ambos sejam corretos.</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c6meqq\">\n<div id=\"rd-row-k1c6meqr\">\n<div id=\"rd-column-k1c6meqs\">\n<div>\n<div id=\"rd-text-k1c6meqt\">\n<p><span>➤&nbsp;</span><span style=\"color: #0600ff;\"><strong>OR</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>-&nbsp;</span><span>‘ou’ lógico. Avalia as condições e devolve um valor verdadeiro se algum for correto.</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c6mtiv\">\n<div id=\"rd-row-k1c6mtiw\">\n<div id=\"rd-column-k1c6mtix\">\n<div>\n<div id=\"rd-text-k1c6mtiy\">\n<p><span>➤&nbsp;</span><span style=\"color: #0600ff;\"><strong>NOT</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>-&nbsp;</span><span>negação lógica. Devolve o valor contrário da expressão.</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c6n9k4\">\n<div id=\"rd-row-k1c6n9k5\">\n<div id=\"rd-column-k1c6n9k6\">\n<div>\n<div id=\"rd-text-k1c6n9k7\">\n<p><span>➤&nbsp;</span><span style=\"color: #0600ff;\"><strong>BETWEEN</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>-&nbsp;</span><span>utilizado para especificar valores dentro de um intervalo fechado.</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c6ns63\">\n<div id=\"rd-row-k1c6ns64\">\n<div id=\"rd-column-k1c6ns65\">\n<div>\n<div id=\"rd-text-k1c6ns66\">\n<p><span>➤&nbsp;</span><span style=\"color: #0600ff;\"><strong>LIKE</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>-&nbsp;</span><span>utilizado na comparação de um modelo e para especificar registros de um banco de dados.</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c6o763\">\n<div id=\"rd-row-k1c6o764\">\n<div id=\"rd-column-k1c6o765\">\n<div>\n<div id=\"rd-text-k1c6o766\">\n<p><span>➤&nbsp;</span><span style=\"color: #0600ff;\"><strong>IN</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>-&nbsp;</span><span>utilizado para verificar se o valor procurado está dentro de uma lista. Ex.: valor IN (1,2,3,4).</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c6oygx\">\n<div id=\"rd-row-k1c6oygy\">\n<div id=\"rd-column-k1c6oygz\">\n<div>\n<div id=\"rd-image-k1c6oyh0\"><img src=\"https://d335luupugsy2.cloudfront.net/cms/files/9391/1548423198/$j0hdkni0gbk\" alt=\"\" loading=\"lazy\"></div>\n</div>\n</div>\n</div>\n<div id=\"rd-row-k1c6oyh1\">\n<div id=\"rd-column-k1c6oyh2\">\n<div>\n<div id=\"rd-text-k1c6oyh3\">\n<pre spellcheck=\"false\">FUNÇÕES DE AGREGAÇÃO</pre>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c6q139\">\n<div id=\"rd-row-k1c6q13a\">\n<div id=\"rd-column-k1c6q13b\">\n<div>\n<div id=\"rd-text-k1c6q13c\">\n<p><span>➤&nbsp;</span><span style=\"color: #0600ff;\"><strong>AVG</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>-&nbsp;</span><span>utilizada para calcular a média dos valores de um campo determinado.</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c6qoj1\">\n<div id=\"rd-row-k1c6qoj2\">\n<div id=\"rd-column-k1c6qoj3\">\n<div>\n<div id=\"rd-text-k1c6qoj4\">\n<p><span>➤&nbsp;</span><span style=\"color: #0600ff;\"><strong>COUNT</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>-&nbsp;</span><span>utilizada para devolver o número de registros da seleção.</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c6r293\">\n<div id=\"rd-row-k1c6r294\">\n<div id=\"rd-column-k1c6r295\">\n<div>\n<div id=\"rd-text-k1c6r296\">\n<p><span>➤&nbsp;</span><span style=\"color: #0600ff;\"><strong>SUM</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>-&nbsp;</span><span>utilizada para devolver a soma de todos os valores de um campo determinado.</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c6rgkq\">\n<div id=\"rd-row-k1c6rgkr\">\n<div id=\"rd-column-k1c6rgks\">\n<div>\n<div id=\"rd-text-k1c6rgkt\">\n<p><span>➤&nbsp;</span><span style=\"color: #0600ff;\"><strong>MAX</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>-&nbsp;</span><span>utilizada para devolver o valor mais alto de um campo especificado.</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c6s0sk\">\n<div id=\"rd-row-k1c6s0sl\">\n<div id=\"rd-column-k1c6s0sm\">\n<div>\n<div id=\"rd-text-k1c6s0sn\">\n<p><span>➤&nbsp;</span><span style=\"color: #0600ff;\"><strong>MIN</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>-&nbsp;</span><span>utilizada para devolver o valor mais baixo de um campo especificado.</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c6suic\">\n<div id=\"rd-row-k1c6suid\">\n<div id=\"rd-column-k1c6suie\">\n<div>\n<div id=\"rd-image-k1c6suif\"><img src=\"https://d335luupugsy2.cloudfront.net/cms/files/9391/1548423198/$j0hdkni0gbk\" alt=\"\" loading=\"lazy\"></div>\n</div>\n</div>\n</div>\n<div id=\"rd-row-k1c6suig\">\n<div id=\"rd-column-k1c6suih\">\n<div>\n<div id=\"rd-text-k1c6suii\">\n<pre spellcheck=\"false\">FUNÇÕES DE TEXTO</pre>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c6tmu9\">\n<div id=\"rd-row-k1c6tmua\">\n<div id=\"rd-column-k1c6tmub\">\n<div>\n<div id=\"rd-text-k1c6tmuc\">\n<p><span>➤&nbsp;</span><span style=\"color: #0600ff;\"><strong>LEFT</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>-&nbsp;</span><span>extrai caracteres a partir do primeiro caractere do campo. O valor utilizado precisa ser positivo.</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c6u3ov\">\n<div id=\"rd-row-k1c6u3ow\">\n<div id=\"rd-column-k1c6u3ox\">\n<div>\n<div id=\"rd-text-k1c6u3oy\">\n<p><span>➤&nbsp;</span><span style=\"color: #0600ff;\"><strong>RIGHT</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>-&nbsp;</span><span>extrai caracteres a partir do último caractere do campo. O valor utilizado precisa ser positivo.</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c6vi5r\">\n<div id=\"rd-row-k1c6vi5s\">\n<div id=\"rd-column-k1c6vi5t\">\n<div>\n<div id=\"rd-text-k1c6vi5u\">\n<p><span>➤&nbsp;</span><span style=\"color: #0600ff;\"><strong>REGEXP_LIKE</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>-&nbsp;</span><span>utilizado para filtrar sua base a partir de uma determinada expressão regular ou palavras chave dentro de um campo.</span></p>\n</div>\n<div id=\"rd-text-k1c92pwo\">\n<p><em>Ex.:<span>&nbsp;</span></em><strong><em>REGEXP_LIKE (campo, expressão regula)</em></strong></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c6w61s\">\n<div id=\"rd-row-k1c6w61t\">\n<div id=\"rd-column-k1c6w61u\">\n<div>\n<div id=\"rd-text-k1c6w61v\">\n<p><span>➤&nbsp;</span><span style=\"color: #0600ff;\"><strong>REGEXP_REPLACE</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>-&nbsp;</span><span>utilizado para substituir determinado conteúdo dentro de determinado campo.</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c96cat\">\n<div id=\"rd-row-k1c96cau\">\n<div id=\"rd-column-k1c96cav\">\n<div>\n<div id=\"rd-text-k1c96caw\">\n<p><span>➤&nbsp;</span><span style=\"color: #0600ff;\"><strong>CONCAT</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>-&nbsp;</span><span>concatena um ou mais campos de sua base, podendo usar um separador.</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c971jo\">\n<div id=\"rd-row-k1c971jp\">\n<div id=\"rd-column-k1c971jq\">\n<div>\n<div id=\"rd-text-k1c971jr\">\n<p><span>➤&nbsp;</span><span style=\"color: #0600ff;\"><strong>SPLIT_PART</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>-&nbsp;</span><span>dado um campo, é possível extrair uma parte do seu conteúdo que é dividido por um determinado separador.</span></p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1c97zup\">\n<div id=\"rd-row-k1c97zuq\">\n<div id=\"rd-column-k1c97zur\">\n<div>\n<div id=\"rd-image-k1c97zus\"><img src=\"https://d335luupugsy2.cloudfront.net/cms/files/9391/1548423198/$j0hdkni0gbk\" alt=\"\" loading=\"lazy\"></div>\n</div>\n</div>\n</div>\n<div id=\"rd-row-k1c97zut\">\n<div id=\"rd-column-k1c97zuu\">\n<div>\n<div id=\"rd-text-k1c97zuv\">\n<pre spellcheck=\"false\">FUNÇÕES DE DATA</pre>\n</div>\n<div id=\"rd-text-k1c98upc\">\n<p><span>➤</span><span>&nbsp;</span><span></span><span style=\"color: #0600ff;\"><strong>DAY</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>- r</span><span>etorna o dia de uma determinada data.</span></p>\n<p>&nbsp;</p>\n<p><span>➤</span><span>&nbsp;</span><span></span><strong><span style=\"color: #0600ff;\">MONTH</span><span>&nbsp;</span></strong><span>- retorna o mês de uma determinada data.</span></p>\n<p>&nbsp;</p>\n<p><span>➤</span><span>&nbsp;</span><span></span><span style=\"color: #0600ff;\"><strong>YEAR</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>- retorna o ano de uma determinada data.</span><span></span></p>\n<p>&nbsp;</p>\n<p><span>➤</span><span>&nbsp;</span><span></span><strong><span style=\"color: #0600ff;\">DATE_PART</span>*<span>&nbsp;</span></strong><span>- retorna o dia/mês/ano de uma determinada data.</span><span></span></p>\n<p>&nbsp;</p>\n<p><strong><em>*Obs</em></strong><em>: Contempla apenas os parâmetros 'day', 'month' e 'year'. Ex: Date_Part ('day', [Cadastro].[Data de atualização])</em></p>\n<p>&nbsp;</p>\n<p><span>➤</span><span>&nbsp;</span><span></span><span style=\"color: #0600ff;\"><strong>CURRENT_DATE</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>- retorna a data atual do banco de dados sem a informação de hora.</span><span></span></p>\n<p>&nbsp;</p>\n<p><span>➤</span><span>&nbsp;</span><span></span><span style=\"color: #0600ff;\"><strong>DATEDIFF</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>- retorna a diferença em dias/meses/anos entre duas datas.</span></p>\n<p>&nbsp;</p>\n<p><span>➤</span><span>&nbsp;</span><span></span><span style=\"color: #0600ff;\"><strong>DATEADD</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>- retorna uma determinada data adicionando dias/meses/anos.</span></p>\n<p>&nbsp;</p>\n<p><span>➤</span><span>&nbsp;</span><span></span><span style=\"color: #0600ff;\"><strong>DATESUB</strong></span><span><span style=\"color: #0600ff;\">&nbsp;</span>- retorna uma determinada data subtraindo dias/meses/anos.</span></p>\n<p>&nbsp;</p>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k86clkmb\">\n<div id=\"rd-row-k86clkmc\">\n<div id=\"rd-column-k86clkmd\">\n<div>\n<div id=\"rd-image-k86clkme\"><img src=\"https://d335luupugsy2.cloudfront.net/cms/files/9391/1548423198/$j0hdkni0gbk\" alt=\"\" loading=\"lazy\"></div>\n</div>\n</div>\n</div>\n<div id=\"rd-row-k86clkmf\">\n<div id=\"rd-column-k86clkmg\">\n<div>\n<div id=\"rd-text-k86clkmh\">\n<pre spellcheck=\"false\">LINKS ÚTEIS</pre>\n</div>\n<div id=\"rd-text-k86clkmi\">\n<p><span>➤</span><span>&nbsp;Abaixo, segue alguns links que podem auxiliar na elaboração de sua query SQL. Fique atento para funções que são específicas de determinado banco, pois não irão funcionar.</span></p>\n<p>&nbsp;</p>\n<ul>\n<li><a href=\"https://www.devmedia.com.br/sql-basico/28877\" target=\"_blank\" title=\"\" rel=\"noopener\"><u>SQL Básico</u></a></li>\n<li><a href=\"https://www.devmedia.com.br/sql-funcoes-de-agregacao/38463\" target=\"_self\" title=\"\"><u>SQL funções de agregação</u></a></li>\n<li><a href=\"https://www.devmedia.com.br/exemplo/documentacao-sql/76\" target=\"_blank\" title=\"\" rel=\"noopener\"><u>Documentação SQL</u></a></li>\n<li><a href=\"https://docs.microsoft.com/pt-br/sql/t-sql/functions/string-functions-transact-sql?view=sql-server-2017\" target=\"_self\" title=\"\"><u>Funções de cadeia de caracteres (Transact-SQL)</u></a></li>\n<li><a href=\"https://www.w3schools.com/sql/sql_ref_sqlserver.asp\" target=\"_self\" title=\"\"><u>SQL Server Functions</u></a></li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section id=\"rd-section-k1b1mide\">\n<div id=\"rd-row-k1b1midf\">\n<div id=\"rd-column-k1b1midg\">&nbsp;</div>\n</div>\n</section>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Veja a listagem de funções e operações mais utilizadas em uma consulta SQL",
+  "name": "[Produto - Base de Conhecimento] Sintaxes mais comuns em SQL (sintaxes-mais-comuns-em-sql)",
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-03-12T11:57:33Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "sintaxes-mais-comuns-em-sql",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/empty-template.html",
+  "translations": {},
+  "updatedAt": "2025-10-06T06:22:14.466Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/sintaxes-mais-comuns-em-sql",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

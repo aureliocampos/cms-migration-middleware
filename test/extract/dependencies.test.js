@@ -1,0 +1,147 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import {
+  temaDe, resolverReferencia, dependeDeLegado, normalizarCaminho, normalizarCaminhoModulo, caminhoSourceModulo,
+} from '../../src/extract/dependencies.js';
+import { openStore } from '../../src/store/inventory-store.js';
+
+const TEMPLATE = 't/templates/a.html';
+const MAPA = new Map([['555', '/cortex/modules/hero.module'], ['777', 'cortex/modules/rodape']]);
+const bloco = (modulo, { ordem = 3, estrutura = 'widgets', caminho = 'widgets.m' } = {}) => ({
+  estrutura, ordem, caminho_no_json: caminho, modulo, campos: {},
+});
+const base = { ordem: 3, estrutura: 'widgets', caminhoNoJson: 'widgets.m' };
+
+test('A3: temaDe dá o primeiro segmento sem a / inicial, e ausente para vazio ou indefinido', () => {
+  assert.equal(temaDe(''), 'ausente');
+  assert.equal(temaDe(undefined), 'ausente');
+  assert.equal(temaDe(null), 'ausente');
+  assert.equal(temaDe('/cortex/x'), 'cortex');
+  assert.equal(temaDe('cortex-intelligence/templates/about.html'), 'cortex-intelligence');
+  assert.equal(temaDe('@hubspot/rich_text'), '@hubspot');
+});
+
+test('Forma canônica: sem / inicial; no módulo, também sem o sufixo .module, que volta só na Source Code', () => {
+  assert.equal(normalizarCaminho('/cortex/templates/a.html'), 'cortex/templates/a.html');
+  assert.equal(normalizarCaminho('cortex/templates/a.html'), 'cortex/templates/a.html');
+  assert.equal(normalizarCaminho(''), null);
+  assert.equal(normalizarCaminho(undefined), null);
+  assert.equal(normalizarCaminhoModulo('/cortex/modules/hero.module'), 'cortex/modules/hero');
+  assert.equal(normalizarCaminhoModulo('cortex/modules/hero'), 'cortex/modules/hero');
+  assert.equal(caminhoSourceModulo('cortex/modules/hero'), 'cortex/modules/hero.module');
+  assert.equal(caminhoSourceModulo('/cortex/modules/hero.module'), 'cortex/modules/hero.module');
+});
+
+test('DEP-05: path absoluto é usado como está, na forma canônica', () => {
+  assert.deepEqual(resolverReferencia(bloco({ path: '/cortex/modules/cx-lp-01-hero', type: 'module' }), TEMPLATE, MAPA), {
+    ...base, tipoReferencia: 'absoluto', referencia: '/cortex/modules/cx-lp-01-hero', moduleId: null,
+    caminhoResolvido: 'cortex/modules/cx-lp-01-hero',
+  });
+});
+
+test('DEP-05: path relativo resolve contra a pasta do templatePath (../modules/X com t/templates/a.html → t/modules/X)', () => {
+  assert.deepEqual(resolverReferencia(bloco({ path: '../modules/X' }), TEMPLATE, MAPA), {
+    ...base, tipoReferencia: 'relativo', referencia: '../modules/X', moduleId: null, caminhoResolvido: 't/modules/X',
+  });
+  assert.equal(resolverReferencia(bloco({ path: './parte' }), '/t/templates/a.html', MAPA).caminhoResolvido, 't/templates/parte');
+});
+
+test('DEP-05: só module_id presente no mapa resolve para o caminho do mapa', () => {
+  assert.deepEqual(resolverReferencia(bloco({ module_id: 555, type: 'custom_widget' }), TEMPLATE, MAPA), {
+    ...base, tipoReferencia: 'module_id', referencia: '555', moduleId: '555', caminhoResolvido: 'cortex/modules/hero',
+  });
+});
+
+test('DEP-08: module_id fora do mapa dá nao_encontrado, com o motivo, sem caminho', () => {
+  assert.deepEqual(resolverReferencia(bloco({ module_id: '999' }), TEMPLATE, MAPA), {
+    ...base, tipoReferencia: 'module_id', referencia: '999', moduleId: '999', caminhoResolvido: null,
+    existe: 'nao_encontrado', motivo: 'module_id fora da listagem',
+  });
+});
+
+test('DEP-06: com path e module_id, o path resolve e o module_id é gravado também', () => {
+  assert.deepEqual(resolverReferencia(bloco({ path: '../modules/Y', module_id: 777 }), TEMPLATE, MAPA), {
+    ...base, tipoReferencia: 'relativo', referencia: '../modules/Y', moduleId: '777', caminhoResolvido: 't/modules/Y',
+  });
+});
+
+test('DEP-08 e S7: relativo que sai da raiz dá nao_encontrado, com o motivo "caminho relativo inválido"', () => {
+  for (const [path, template] of [['../../../x', TEMPLATE], ['../modules/X', undefined], ['../m', 'a/../../b/c.html']]) {
+    assert.deepEqual(resolverReferencia(bloco({ path }), template, MAPA), {
+      ...base, tipoReferencia: 'relativo', referencia: path, moduleId: null, caminhoResolvido: null,
+      existe: 'nao_encontrado', motivo: 'caminho relativo inválido',
+    }, `${path} com ${template}`);
+  }
+});
+
+test('S7: path absoluto com segmento . ou .. dá nao_encontrado, sem caminho resolvido', () => {
+  const ref = resolverReferencia(bloco({ path: '/cortex/../segredo' }), TEMPLATE, MAPA);
+  assert.equal(ref.existe, 'nao_encontrado');
+  assert.equal(ref.caminhoResolvido, null);
+  assert.equal(ref.motivo, 'caminho inválido');
+});
+
+test('DEP-10: type cell sem path nem module_id é ignorado (null)', () => {
+  assert.equal(resolverReferencia(bloco({ type: 'cell' }), TEMPLATE, MAPA), null);
+  assert.equal(resolverReferencia(bloco({ type: 'rich_text', name: 'x' }), TEMPLATE, MAPA), null);
+});
+
+test('Borda: sem a listagem de módulos (mapa null), a referência só por module_id fica indeterminado', () => {
+  assert.deepEqual(resolverReferencia(bloco({ module_id: 555 }), TEMPLATE, null), {
+    ...base, tipoReferencia: 'module_id', referencia: '555', moduleId: '555', caminhoResolvido: null,
+    existe: 'indeterminado', motivo: 'listagem de módulos indisponível',
+  });
+  assert.equal(resolverReferencia(bloco({ path: '/cortex/modules/a', module_id: 555 }), TEMPLATE, null).caminhoResolvido, 'cortex/modules/a');
+});
+
+// DEP-09 com a E2: a mesma tabela passa pela função pura e pelo SQL do store, que precisam concordar.
+const CASOS_DEP09 = [
+  ['template e módulos em cortex, todos existem', { tema: 'cortex', existe: 'sim' }, [['cortex', 'sim'], ['cortex', 'sim']], false],
+  ['sem módulos, template em ordem', { tema: 'cortex', existe: 'sim' }, [], false],
+  ['template legado', { tema: 'antigo', existe: 'sim' }, [['cortex', 'sim']], true],
+  ['template inexistente', { tema: 'cortex', existe: 'nao' }, [['cortex', 'sim']], true],
+  ['template indeterminado', { tema: 'cortex', existe: 'indeterminado' }, [], true],
+  ['sem templatePath (ausente)', { tema: 'ausente', existe: null }, [], true],
+  ['módulo legado', { tema: 'cortex', existe: 'sim' }, [['antigo', 'sim']], true],
+  ['módulo nao_encontrado', { tema: 'cortex', existe: 'sim' }, [[null, 'nao_encontrado']], true],
+  ['módulo indeterminado', { tema: 'cortex', existe: 'sim' }, [['cortex', 'indeterminado']], true],
+  ['módulo inexistente', { tema: 'cortex', existe: 'sim' }, [['cortex', 'nao']], true],
+  ['E2: módulo @hubspot inexistente não conta', { tema: 'cortex', existe: 'sim' }, [['@hubspot', 'nao']], false],
+  ['E2: módulo @hubspot indeterminado não conta', { tema: 'cortex', existe: 'sim' }, [['@hubspot', 'indeterminado'], ['cortex', 'sim']], false],
+  ['@marketplace conta como legado', { tema: 'cortex', existe: 'sim' }, [['@marketplace', 'sim']], true],
+];
+const CONFIG = { temaNovo: 'cortex', temasNativos: ['@hubspot'] };
+
+function legadoPeloStore(template, modulos) {
+  const store = openStore(':memory:', { agora: () => '2026-11-28T00:00:00.000Z' });
+  const templatePath = template.tema === 'ausente' ? null : `${template.tema}/templates/p.html`;
+  store.registrarPagina({
+    tipo: 'site-page', id: '1', hash: 'h', arquivoRaw: 'x', execucaoId: store.iniciarExecucao('extract'),
+    meta: { templatePath, tema: template.tema, temaLegado: template.tema !== CONFIG.temaNovo },
+  });
+  if (templatePath && template.existe) store.gravarChecagem('template', templatePath, { existe: template.existe, tema: template.tema });
+  const refs = modulos.map(([tema, existe], i) => {
+    const caminho = tema === null ? null : `${tema}/modules/m${i}`;
+    if (caminho) store.gravarChecagem('modulo', caminho, { existe, tema });
+    return {
+      ordem: i + 1, estrutura: 'widgets', caminhoNoJson: `widgets.m${i}`, tipoReferencia: caminho ? 'absoluto' : 'module_id',
+      referencia: caminho ?? '999', moduleId: null, caminhoResolvido: caminho, existe, motivo: null,
+    };
+  });
+  store.substituirDependencias('site-page', '1', refs);
+  store.recalcularLegado(CONFIG.temaNovo, CONFIG.temasNativos);
+  const valor = store.db.prepare('SELECT depende_de_legado AS d FROM paginas').get().d;
+  store.fechar();
+  return valor === 1;
+}
+
+test('DEP-09 e E2: dependeDeLegado e recalcularLegado do store dão o mesmo resultado na mesma tabela de casos', () => {
+  for (const [nome, template, modulos, esperado] of CASOS_DEP09) {
+    const pura = dependeDeLegado({
+      temaTemplate: template.tema, templateExiste: template.existe,
+      modulos: modulos.map(([tema, existe]) => ({ tema, existe })),
+    }, CONFIG);
+    assert.equal(pura, esperado, `função pura: ${nome}`);
+    assert.equal(legadoPeloStore(template, modulos), esperado, `store: ${nome}`);
+  }
+});

@@ -135,3 +135,16 @@ test('REP-01 e REP-03 (E6): o CSV tem 23 colunas e conta as folhas com problema 
   assert.ok(html.includes('<tr><td>antigo</td><td>0</td><td>0</td><td>1</td></tr>'), 'antigo: 1 página pela folha');
   assert.ok(html.includes('<tr><td>cortex</td><td>1</td><td>0</td><td>2</td></tr>'), 'cortex: 2 páginas pela folha');
 });
+
+test('REP-01 (E6, SPG-6): uma folha de temasNativos fica fora da coluna folhas de estilo com problema, mesmo com existe = nao', async () => {
+  const store = popular(openStore(':memory:'));
+  store.substituirEstilos('site-page', '1', [
+    { ordem: 1, referencia: '"@hubspot/css/x.css"', caminho: '@hubspot/css/x.css', tema: '@hubspot', existe: 'nao', motivo: null },
+  ]);
+  const { codigo } = await executar({ store });
+  assert.equal(codigo, 0);
+  const [cabecalho, ...registros] = readFileSync(join(relatorios(), 'inventario.csv'), 'utf8').slice(1).split('\r\n').filter(Boolean)
+    .map((registro) => registro.slice(1, -1).split('","'));
+  const coluna = cabecalho.indexOf('folhas de estilo com problema');
+  assert.deepEqual(registros.map((r) => [r[0], r[coluna]]), [['1', '0'], ['2', '0']]);
+});

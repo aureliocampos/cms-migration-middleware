@@ -289,3 +289,19 @@ Nenhum aberto. O SPG-6 e o SPG-7 foram resolvidos pela E7, e os SPG-1 a SPG-5, p
 - **Sensor:** 31 mutações: 25 mortas, 3 sobreviventes válidas, 2 equivalentes e 1 sonda fora do modelo.
 - **O que funciona:** as lacunas 1 a 4 e a O1 da rodada 2. Nenhuma regressão nas áreas antigas: os INV-04 e INV-06, a VER-01, o escape do CSV e do HTML, os candidatos, o `requireToken` e o rollback.
 - **Próximo passo:** esta foi a terceira rodada, então o caso vai para o responsável. As duas lacunas pedem só testes, sem mudança de código. O responsável pode pedir essas duas correções e uma última conferência dos 3 mutantes, ou aceitar o risco como Minor.
+
+---
+
+## Fechamento depois da rodada 3 (orquestrador, sem nova verificação independente)
+
+As 3 rodadas de verificação se esgotaram com 2 lacunas Minor, só de teste. Para fechá-las, o orquestrador seguiu a autorização do responsável de ir até a execução real sem parar.
+
+- **D11-l e D11-o (DEP-11):** `937c5dd` acrescenta ao teste de outro esquema `FTP://`, `Data:`, `git+https:`, `svn+ssh:` e `a.b-c:`.
+- **OLD-h (VER-01):** `1e239a1` traz um teste de tabela que altera cada chave do front matter e espera `front matter: chave <chave> diferente`.
+- **Discriminação conferida numa worktree isolada (removida no fim), em `1e239a1`:**
+  - D11-l, sem a flag `i`: morto (1 falha);
+  - D11-o, com o esquema só de letras: morto (1 falha);
+  - OLD-h, pulando `nome`: morto (2 falhas).
+- **Gate:** 357 testes passaram e 0 falharam.
+
+**Ressalva:** este fechamento foi feito pelo orquestrador, e não por um Verifier novo. Os mutantes equivalentes (D11-m, E4-i) e a sonda OLD-i (O2) continuam como estão no relatório acima.

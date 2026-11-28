@@ -9,7 +9,7 @@ Implemente estas tarefas com a skill `tlc-spec-driven`: **ative-a pelo nome e si
 ---
 
 **Spec:** [spec.md](spec.md) · **Design:** [design.md](design.md) · **Contexto:** [context.md](context.md)
-**Status:** T1 a T20 concluídas (2026-11-28), com as quatro bordas validadas. Execução com um sub-agente por fase (A, B, C e D), em sequência. Correção de borda A → B: `edaaf58` (`createdAt`/`updatedAt`). Verifier rodada 1: FAIL (`4664eaa`). Correções: testes F1 a F3, `published`, emendas E4 a E6 e a Fase E (T21 a T24), concluída com a borda E validada (o teste extra `480c7b9` fecha um mutante da T21). Próximo: Verifier, rodada 2.
+**Status:** T1 a T20 concluídas (2026-11-28), com as quatro bordas validadas. Execução com um sub-agente por fase (A, B, C e D), em sequência. Correção de borda A → B: `edaaf58` (`createdAt`/`updatedAt`). Verifier rodada 1: FAIL (`4664eaa`). Correções: testes F1 a F3, `published`, emendas E4 a E6 e a Fase E (T21 a T24), concluída com a borda E validada (o teste extra `480c7b9` fecha um mutante da T21). Verifier: rodada 2 FAIL (DEP-11 e R01-c, corrigidos em `e2a2415`, `005ff24` e na E7, `ae7552e`); rodada 3 com 44/44 e 2 lacunas Minor de teste, fechadas em `937c5dd` e `1e239a1` (ver validation.md). Próximo: execução real na sandbox.
 
 ---
 

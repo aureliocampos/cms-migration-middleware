@@ -79,3 +79,49 @@ test('VER-04: blocos cujo campos não bate com a página não cobrem o conteúdo
   blocos[0].campos = { ...blocos[0].campos, titulo: 'outro' };
   assert.equal(verificarCobertura(pagina, blocos).caminho, 'layoutSections.dnd_area.rows[0].0.params.titulo');
 });
+
+test('VER-04 (E8): uma string direta sob cada chave técnica nova não reprova', () => {
+  for (const chave of ['css_class', 'id', 'custom_widget_display_name', 'parent_template_path', 'type_name']) {
+    const pagina = { widgets: { w: { type: 'module', body: { texto: 'ok' }, [chave]: 'valor técnico' } } };
+    assert.deepEqual(verificarCobertura(pagina, parseContent(pagina)), { ok: true }, chave);
+  }
+});
+
+// Os 4 padrões da execução real (E8): célula com params.css_class, widget com id, seção type cell com
+// params.path e um logo, e o footer global com params no lugar de body.
+function paginaE8() {
+  return {
+    layoutSections: {
+      topo: {
+        type: 'cell', name: 'topo', params: {
+          path: '/cortex-intelligence/modules/landing-page-logo',
+          logo_cortex: { src: 'https://exemplo.test/logo.png', alt: 'Cortex', loading: 'lazy', size_type: 'auto' },
+        },
+        rows: [{ 0: { type: 'cell', params: { css_class: 'dnd-column' }, rows: [{ 0: { type: 'cell', params: { css_class: 'dnd-column' },
+          cells: [{ type: 'custom_widget', name: 'm', params: { texto: 'conteúdo' } }] } }] } }],
+      },
+    },
+    widgets: {
+      cabecalho: { type: 'module', name: 'cabecalho', id: 'module_16349201482366', body: { titulo: 'Olá' } },
+      footer: {
+        type: 'custom_widget', name: 'footer',
+        params: { path: '/cortex/modules/flex-footer-global', tag: 'module', smart_type: 'NOT_SMART', wrap_field_tag: 'div', field_types: { texto: 'text' } },
+        custom_widget_display_name: 'Flex Footer Global', parent_template_path: 'cortex/templates/base.html', type_name: 'Flex Footer Global',
+      },
+    },
+  };
+}
+
+test('VER-04 (E8): uma página com os 4 padrões da execução real passa', () => {
+  const pagina = paginaE8();
+  assert.deepEqual(verificarCobertura(pagina, parseContent(pagina)), { ok: true });
+});
+
+test('VER-04 (E8): a mesma página com uma string de conteúdo fora de qualquer bloco continua reprovada', () => {
+  const pagina = paginaE8();
+  pagina.layoutSections.topo.rows[0][0].texto_perdido = 'fora dos blocos';
+  assert.deepEqual(verificarCobertura(pagina, parseContent(pagina)), {
+    ok: false, caminho: 'layoutSections.topo.rows[0].0.texto_perdido',
+    motivo: 'conteúdo fora dos blocos em layoutSections.topo.rows[0].0.texto_perdido',
+  });
+});

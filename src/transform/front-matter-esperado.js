@@ -18,6 +18,8 @@ function consultas(db) {
     template: db.prepare('SELECT existe FROM templates WHERE caminho = ?'),
     modulos: db.prepare(`SELECT module_id, modulo_caminho, existe, MIN(ordem) AS primeira FROM pagina_modulos
       WHERE tipo = ? AND pagina_id = ? GROUP BY module_id, modulo_caminho, existe ORDER BY primeira`),
+    estilos: db.prepare(`SELECT referencia, caminho, tema, existe, motivo FROM pagina_estilos
+      WHERE tipo = ? AND pagina_id = ? ORDER BY ordem`),
   };
 }
 
@@ -27,6 +29,9 @@ export function frontMatterEsperado({ paginaRaw, linha, store }) {
   const templateExiste = linha.template_path === null ? null : sql.template.get(linha.template_path)?.existe ?? null;
   const modulos = sql.modulos.all(linha.tipo, linha.id)
     .map(({ module_id: moduleId, modulo_caminho: caminho, existe }) => ({ module_id: moduleId, caminho, existe }));
+  // MD-02 (E6): referencia é o item original de attachedStylesheets, gravado em JSON no SQLite.
+  const folhas = sql.estilos.all(linha.tipo, linha.id)
+    .map(({ referencia, caminho, tema, existe, motivo }) => ({ referencia: JSON.parse(referencia), caminho, tema, existe, motivo }));
 
   const esperado = {
     id: String(paginaRaw.id),
@@ -42,6 +47,7 @@ export function frontMatterEsperado({ paginaRaw, linha, store }) {
     tema_legado: linha.tema_legado === 1,
     template: valorOuNull(paginaRaw.templatePath),
     template_existe: templateExiste,
+    folhas_estilo: folhas,
     modulos,
     modulos_ausentes: modulos.filter(({ existe }) => AUSENTE.has(existe)),
     criada_em: valorOuNull(paginaRaw.createdAt),

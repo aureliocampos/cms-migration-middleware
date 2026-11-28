@@ -20,8 +20,8 @@ function dados(texto = 'benigno') {
   return {
     totais: { paginas: 3, dependemDeLegado: 2, templatesInexistentes: 1, modulosNaoEncontrados: 4 },
     usoPorTema: [
-      { tema: `tema-${texto}`, paginasTemplate: 2, paginasModulo: 1 },
-      { tema: 'cortex', paginasTemplate: 1, paginasModulo: 3 },
+      { tema: `tema-${texto}`, paginasTemplate: 2, paginasModulo: 1, paginasEstilo: 5 },
+      { tema: 'cortex', paginasTemplate: 1, paginasModulo: 3, paginasEstilo: 0 },
     ],
     paginas: [
       pagina({ id: '1', nome: texto, tema: 'antigo', depende_de_legado: 1, estado_migracao: 'extraida', erro: texto }),
@@ -134,8 +134,8 @@ test('REP-03: os totais e o uso por tema saem pré-renderizados', () => {
     assert.ok(totais.includes(`<dt>${rotulo}</dt><dd>${valor}</dd>`), rotulo);
   }
   const uso = secao(html, 'uso-por-tema');
-  assert.ok(uso.includes('<tr><td>tema-benigno</td><td>2</td><td>1</td></tr>'));
-  assert.ok(uso.includes('<tr><td>cortex</td><td>1</td><td>3</td></tr>'));
+  assert.ok(uso.includes('<tr><td>tema-benigno</td><td>2</td><td>1</td><td>5</td></tr>'));
+  assert.ok(uso.includes('<tr><td>cortex</td><td>1</td><td>3</td><td>0</td></tr>'));
 });
 
 test('R6: cada template inexistente aparece com os templates de mesmo nome-base', () => {
@@ -189,4 +189,13 @@ test('R8: password e publicAccessRules não aparecem no HTML', () => {
 
 test('ADR-006: a mesma entrada gera o mesmo HTML', () => {
   assert.equal(renderDashboard(dados()), renderDashboard(dados()));
+});
+
+test('REP-03 (E6): o uso por tema tem a coluna das folhas de estilo, separada de template e de módulo, com o valor escapado', () => {
+  const base = dados();
+  const uso = secao(renderDashboard(base), 'uso-por-tema');
+  assert.ok(uso.includes('<tr><th>Tema</th><th>Páginas que usam o template</th><th>Páginas que usam algum módulo</th>'
+    + '<th>Páginas que usam alguma folha de estilo</th></tr>'));
+  const malicioso = { ...base, usoPorTema: [{ tema: 'x', paginasTemplate: 0, paginasModulo: 0, paginasEstilo: '<b>7</b>' }] };
+  assert.ok(secao(renderDashboard(malicioso), 'uso-por-tema').includes('<tr><td>x</td><td>0</td><td>0</td><td>&lt;b&gt;7&lt;/b&gt;</td></tr>'));
 });

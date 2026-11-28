@@ -58,6 +58,10 @@ function cenario() {
     ref(4, { caminho: 'velho/modules/x', existe: 'nao' }),
     ref(5, { moduleId: '9', existe: 'indeterminado' }),
   ]);
+  store.substituirEstilos('site-page', '101', [
+    { ordem: 1, referencia: '{"path":"/cortex/css/main.css"}', caminho: 'cortex/css/main.css', tema: 'cortex', existe: 'sim', motivo: null },
+    { ordem: 2, referencia: '"//cdn.test/a.css"', caminho: null, tema: null, existe: 'indeterminado', motivo: 'URL absoluta: origem não verificável' },
+  ]);
   const linha = { ...store.db.prepare("SELECT * FROM paginas WHERE tipo = 'site-page' AND id = '101'").get() };
   return { store, linha };
 }
@@ -68,6 +72,10 @@ test('VER-01 (E4): campos da página vêm do JSON bruto e os derivados vêm do S
     id: '101', tipo: 'site-page', nome: 'Home', url: 'https://exemplo.test/home', slug: 'home', dominio: 'exemplo.test',
     idioma: 'pt-br', id_original: '100', traducoes: ['en', 'es'],
     tema: 'cortex', tema_legado: false, template: `/${TEMPLATE}`, template_existe: 'sim',
+    folhas_estilo: [
+      { referencia: { path: '/cortex/css/main.css' }, caminho: 'cortex/css/main.css', tema: 'cortex', existe: 'sim', motivo: null },
+      { referencia: '//cdn.test/a.css', caminho: null, tema: null, existe: 'indeterminado', motivo: 'URL absoluta: origem não verificável' },
+    ],
     modulos: [
       { module_id: null, caminho: 'cortex/modules/header', existe: 'sim' },
       { module_id: '7', caminho: null, existe: 'nao_encontrado' },
@@ -101,7 +109,7 @@ test('VER-01 (E4): página mínima, sem template no SQLite: null, [] e false', (
   const linha = { ...store.db.prepare('SELECT * FROM paginas').get() };
   assert.deepEqual(frontMatterEsperado({ paginaRaw: { id: '5', name: 'Mínima', archivedInDashboard: true }, linha, store }), {
     id: '5', tipo: 'landing-page', nome: 'Mínima', url: null, slug: null, dominio: null, idioma: null, id_original: null,
-    traducoes: [], tema: 'ausente', tema_legado: true, template: null, template_existe: null, modulos: [], modulos_ausentes: [],
-    criada_em: null, atualizada_em: null, publicada_em: null, estado_hubspot: null, arquivada: true,
+    traducoes: [], tema: 'ausente', tema_legado: true, template: null, template_existe: null, folhas_estilo: [],
+    modulos: [], modulos_ausentes: [], criada_em: null, atualizada_em: null, publicada_em: null, estado_hubspot: null, arquivada: true,
   });
 });

@@ -103,10 +103,10 @@ test('REP-04 e design (erros): a falha da listagem na última extração marca a
 test('REP-03: o uso por tema conta as páginas por template e por módulo, em separado', () => {
   const { store } = cenario();
   assert.deepEqual(store.usoPorTema(), [
-    { tema: '@hubspot', paginasTemplate: 0, paginasModulo: 0 },
-    { tema: 'antigo', paginasTemplate: 2, paginasModulo: 1 },
-    { tema: 'ausente', paginasTemplate: 1, paginasModulo: 0 },
-    { tema: 'cortex', paginasTemplate: 1, paginasModulo: 2 },
+    { tema: '@hubspot', paginasTemplate: 0, paginasModulo: 0, paginasEstilo: 0 },
+    { tema: 'antigo', paginasTemplate: 2, paginasModulo: 1, paginasEstilo: 0 },
+    { tema: 'ausente', paginasTemplate: 1, paginasModulo: 0, paginasEstilo: 0 },
+    { tema: 'cortex', paginasTemplate: 1, paginasModulo: 2, paginasEstilo: 0 },
   ]);
 });
 
@@ -150,7 +150,7 @@ test('REP-01: listarPaginas traz uma linha por página com os dados das colunas 
   assert.deepEqual(um, {
     tipo: 'site-page', id: '1', nome: 'Página 1', url: null, slug: null, idioma: null, id_original: null,
     tema: 'cortex', tema_legado: 0, template_path: 'cortex/templates/home.html', template_existe: 'sim',
-    depende_de_legado: 1, quantidade_modulos: 2, modulos_nao_encontrados: 0,
+    depende_de_legado: 1, quantidade_modulos: 2, modulos_nao_encontrados: 0, folhas_estilo_com_problema: 0,
     estado_hubspot: null, arquivada: 0, criada_em: null, atualizada_em: null, publicada_em: null,
     estado_migracao: 'md_gerado', arquivo_md: 'data/markdown/pt-br/site-page-1.md', erro: null,
   });
@@ -195,4 +195,41 @@ test('R6: um template inexistente x.html aparece ligado a x__excluido.html, se e
     { caminho: 'tema/templates/x.html', tema: 'tema', paginas: 2, semelhantes: ['tema/templates/x__excluido.html'] },
     { caminho: 'tema/templates/y.html', tema: 'tema', paginas: 1, semelhantes: [] },
   ]);
+});
+
+// E6: folhas de estilo no cenário: a página 1 usa uma folha de cortex e duas de um tema só de folhas;
+// a 2 usa a mesma de cortex duas vezes, uma nativa e uma URL absoluta (sem tema).
+const folha = (ordem, { caminho = null, tema = null, existe = 'sim', motivo = null }) => ({
+  ordem, referencia: JSON.stringify(caminho ?? 'https://cdn.test/a.css'), caminho, tema, existe, motivo,
+});
+function cenarioComEstilos() {
+  const { store } = cenario();
+  store.substituirEstilos('site-page', '1', [
+    folha(1, { caminho: 'cortex/css/main.css', tema: 'cortex' }),
+    folha(2, { caminho: 'so-estilo/css/a.css', tema: 'so-estilo' }),
+    folha(3, { caminho: 'so-estilo/css/b.css', tema: 'so-estilo', existe: 'nao' }),
+  ]);
+  store.substituirEstilos('site-page', '2', [
+    folha(1, { caminho: 'cortex/css/main.css', tema: 'cortex' }),
+    folha(2, { caminho: 'cortex/css/main.css', tema: 'cortex' }),
+    folha(3, { caminho: '@hubspot/css/base.css', tema: '@hubspot', existe: 'nao' }),
+    folha(4, { existe: 'indeterminado', motivo: 'URL absoluta: origem não verificável' }),
+  ]);
+  store.substituirEstilos('site-page', '3', [folha(1, { caminho: 'cortex/css/sumiu.css', tema: 'cortex', existe: 'nao' })]);
+  return store;
+}
+
+test('REP-03 (E6): o uso por tema conta as páginas por folha de estilo, separado de template e de módulo', () => {
+  assert.deepEqual(cenarioComEstilos().usoPorTema(), [
+    { tema: '@hubspot', paginasTemplate: 0, paginasModulo: 0, paginasEstilo: 1 },
+    { tema: 'antigo', paginasTemplate: 2, paginasModulo: 1, paginasEstilo: 0 },
+    { tema: 'ausente', paginasTemplate: 1, paginasModulo: 0, paginasEstilo: 0 },
+    { tema: 'cortex', paginasTemplate: 1, paginasModulo: 2, paginasEstilo: 3 },
+    { tema: 'so-estilo', paginasTemplate: 0, paginasModulo: 0, paginasEstilo: 1 },
+  ]);
+});
+
+test('REP-01 (E6): folhas_estilo_com_problema conta as folhas com tema legado ou existe diferente de sim, sem as nativas', () => {
+  const linhas = cenarioComEstilos().listarPaginas('cortex', NATIVOS);
+  assert.deepEqual(linhas.map((l) => [l.id, l.folhas_estilo_com_problema]), [['1', 2], ['2', 1], ['3', 1], ['4', 0]]);
 });

@@ -1,10 +1,10 @@
 // CSV do inventário (REP-01 e REP-02): UTF-8 com BOM, uma linha por página e todas as células entre aspas.
-// As linhas vêm de store.listarPaginas(); só as 22 colunas abaixo entram, então nenhum outro campo
+// As linhas vêm de store.listarPaginas(); só as 23 colunas abaixo entram, então nenhum outro campo
 // (como password ou publicAccessRules, R8) chega ao arquivo.
 
 const simNao = (valor) => (valor === null || valor === undefined ? null : valor ? 'sim' : 'não');
 
-// [cabeçalho, como ler o valor da linha], na ordem da REP-01.
+// [cabeçalho, como ler o valor da linha], na ordem da REP-01 (com a coluna da E6).
 const COLUNAS = [
   ['ID', (l) => l.id],
   ['tipo', (l) => l.tipo],
@@ -20,6 +20,7 @@ const COLUNAS = [
   ['depende de legado', (l) => simNao(l.depende_de_legado)],
   ['quantidade de módulos', (l) => l.quantidade_modulos],
   ['módulos não encontrados', (l) => l.modulos_nao_encontrados],
+  ['folhas de estilo com problema', (l) => l.folhas_estilo_com_problema],
   ['estado HubSpot', (l) => l.estado_hubspot],
   ['arquivada', (l) => simNao(l.arquivada)],
   ['criada em', (l) => l.criada_em],

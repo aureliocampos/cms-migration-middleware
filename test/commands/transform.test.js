@@ -234,3 +234,28 @@ test('VER-01 (E4): template_existe errado no MD, com o valor certo no SQLite, re
   assert.deepEqual(estado(store, '2'), { estado: 'md_gerado', arquivoMd: 'data/markdown/pt-br/site-page-2.md', erro: null });
   assert.deepEqual(markdown(), ['pt-br/site-page-2.md']);
 });
+
+test('MD-02 e VER-01 (E6): o MD traz folhas_estilo do SQLite logo depois de template_existe, e uma folha alterada no gerador reprova', async () => {
+  const store = novoStore();
+  extrair(store, [pagina(1, { attachedStylesheets: [{ path: '/cortex/css/a.css' }] }), pagina(2, { attachedStylesheets: ['antigo/css/b.css'] })]);
+  store.substituirEstilos('site-page', '1', [
+    { ordem: 1, referencia: '{"path":"/cortex/css/a.css"}', caminho: 'cortex/css/a.css', tema: 'cortex', existe: 'sim', motivo: null },
+  ]);
+  store.substituirEstilos('site-page', '2', [
+    { ordem: 1, referencia: '"antigo/css/b.css"', caminho: 'antigo/css/b.css', tema: 'antigo', existe: 'nao', motivo: null },
+  ]);
+  const folhaTrocada = ({ linha: l, dependencias, ...resto }) => renderMarkdown({
+    ...resto, linha: l, dependencias: l.id === '2' ? { ...dependencias, estilos: dependencias.estilos.map((f) => ({ ...f, existe: 'sim' })) } : dependencias,
+  });
+  const { codigo } = await executarComGerador(store, folhaTrocada);
+  assert.equal(codigo, 1);
+  assert.deepEqual(estado(store, '1'), { estado: 'md_gerado', arquivoMd: 'data/markdown/pt-br/site-page-1.md', erro: null });
+  assert.deepEqual(estado(store, '2'), { estado: 'extraida', arquivoMd: null, erro: 'front matter: chave folhas_estilo diferente' });
+
+  const linhas = readFileSync(join(dataDir, 'markdown', 'pt-br', 'site-page-1.md'), 'utf8').split('\n');
+  const indice = linhas.findIndex((l) => l.startsWith('folhas_estilo: '));
+  assert.ok(linhas[indice - 1].startsWith('template_existe: '));
+  assert.deepEqual(JSON.parse(linhas[indice].slice('folhas_estilo: '.length)), [
+    { referencia: { path: '/cortex/css/a.css' }, caminho: 'cortex/css/a.css', tema: 'cortex', existe: 'sim', motivo: null },
+  ]);
+});

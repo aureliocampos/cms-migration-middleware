@@ -18,7 +18,7 @@ async function gerar(ctx, store) {
     ctx.err(SEM_PAGINAS);
     return 1;
   }
-  const paginas = store.listarPaginas();
+  const paginas = store.listarPaginas(ctx.migracao.temaNovo, ctx.migracao.temasNativos);
   const candidatos = store.candidatosExclusao(ctx.migracao.temasNativos);
   const html = renderDashboard({
     totais, usoPorTema: store.usoPorTema(), paginas, candidatos, mesmoNomeBase: store.templatesComMesmoNomeBase(),

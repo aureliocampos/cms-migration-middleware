@@ -55,6 +55,7 @@ export function caminhoDoMarkdown(dataDir, { tipo, id, idioma }) {
 }
 
 // MD-02, na ordem fixa. pagina = JSON bruto; linha = linha de paginas; dependencias = { templateExiste,
+// estilos: [{ referencia, caminho, tema, existe, motivo }] (de pagina_estilos, na ordem de attachedStylesheets),
 // modulos: [{ module_id, caminho, existe }] } (da tabela pagina_modulos, na ordem dos blocos).
 export function montarFrontMatter({ pagina, linha, dependencias = {} }) {
   const vistos = new Set();
@@ -80,6 +81,9 @@ export function montarFrontMatter({ pagina, linha, dependencias = {} }) {
     tema_legado: Number(linha.tema_legado) === 1,
     template: ouNull(pagina.templatePath),
     template_existe: ouNull(dependencias.templateExiste),
+    folhas_estilo: (dependencias.estilos ?? []).map(({ referencia, caminho, tema, existe, motivo }) => ({
+      referencia: ouNull(referencia), caminho: ouNull(caminho), tema: ouNull(tema), existe: ouNull(existe), motivo: ouNull(motivo),
+    })),
     modulos,
     modulos_ausentes: modulos.filter((modulo) => EXISTE_AUSENTE.has(modulo.existe)),
     criada_em: ouNull(pagina.createdAt),

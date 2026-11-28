@@ -30,6 +30,9 @@ const EXISTE_AUSENTE = "('nao', 'nao_encontrado')";
 const MODULO_DA_REFERENCIA = `(pm.modulo_caminho = m.caminho
   OR (pm.modulo_caminho IS NULL AND m.module_id IS NOT NULL AND pm.module_id = m.module_id))`;
 
+// DEP-09 (E2 e E6): um módulo ou folha de estilo está em ordem se é nativo, ou se está em temaNovo e existe.
+const emOrdem = (tema, existe, temaNovo, temasNativos) => temasNativos.includes(tema) || (tema === temaNovo && existe === 'sim');
+
 // R6: nome do arquivo sem a extensão e sem o sufixo a partir de "__" (levantada-de-mao__excluido.html).
 const nomeBase = (caminho) => basename(caminho).replace(/\.[^.]*$/, '').split('__')[0].toLowerCase();
 
@@ -117,11 +120,14 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
       FROM paginas p JOIN templates t ON t.caminho = p.template_path WHERE t.existe = 'nao'`),
     totalModulosNaoEncontrados: db.prepare(`SELECT COUNT(DISTINCT COALESCE(modulo_caminho, referencia)) AS n
       FROM pagina_modulos WHERE existe IN ${EXISTE_AUSENTE}`),
-    usoPorTema: db.prepare(`WITH temas AS (SELECT tema FROM paginas UNION SELECT tema FROM templates UNION SELECT tema FROM modulos)
+    usoPorTema: db.prepare(`WITH temas AS (SELECT tema FROM paginas UNION SELECT tema FROM templates UNION SELECT tema FROM modulos
+        UNION SELECT tema FROM pagina_estilos WHERE tema IS NOT NULL)
       SELECT temas.tema,
       (SELECT COUNT(*) FROM paginas p WHERE p.tema = temas.tema) AS paginas_template,
       (SELECT COUNT(*) FROM paginas p WHERE EXISTS (SELECT 1 FROM pagina_modulos pm JOIN modulos m ON ${MODULO_DA_REFERENCIA}
-        WHERE pm.tipo = p.tipo AND pm.pagina_id = p.id AND m.tema = temas.tema)) AS paginas_modulo
+        WHERE pm.tipo = p.tipo AND pm.pagina_id = p.id AND m.tema = temas.tema)) AS paginas_modulo,
+      (SELECT COUNT(*) FROM paginas p WHERE EXISTS (SELECT 1 FROM pagina_estilos pe
+        WHERE pe.tipo = p.tipo AND pe.pagina_id = p.id AND pe.tema = temas.tema)) AS paginas_estilo
       FROM temas ORDER BY temas.tema`),
     ultimaExtracao: db.prepare(`SELECT resultado FROM execucoes WHERE comando = 'extract' AND resultado IS NOT NULL
       ORDER BY id DESC LIMIT 1`),
@@ -255,9 +261,8 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
     };
     const modulosPorPagina = porPagina(sql.modulosDasPaginas.all());
     const estilosPorPagina = porPagina(sql.estilosDasPaginas.all());
-    const emOrdem = (tema, existe) => temasNativos.includes(tema) || (tema === temaNovo && existe === 'sim');
-    const moduloEmOrdem = (modulo) => emOrdem(modulo.tema, modulo.existe_modulo ?? modulo.existe_referencia);
-    const estiloEmOrdem = (estilo) => emOrdem(estilo.tema, estilo.existe);
+    const moduloEmOrdem = (modulo) => emOrdem(modulo.tema, modulo.existe_modulo ?? modulo.existe_referencia, temaNovo, temasNativos);
+    const estiloEmOrdem = (estilo) => emOrdem(estilo.tema, estilo.existe, temaNovo, temasNativos);
     return transacao(() => {
       let dependentes = 0;
       for (const pagina of sql.paginasComTemplate.all()) {
@@ -274,8 +279,18 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
   }
 
   // REP-01: uma linha por página, com os dados das colunas do CSV. A ordem é por tipo e id numérico.
-  function listarPaginas() {
-    return sql.listarPaginas.all().map((linha) => ({ ...linha }));
+  // E6: folhas_estilo_com_problema conta as folhas fora de ordem pela regra da DEP-09 (tema legado, fora
+  // de temasNativos, ou existe diferente de sim).
+  function listarPaginas(temaNovo, temasNativos = []) {
+    const problemas = new Map();
+    for (const estilo of sql.estilosDasPaginas.all()) {
+      if (emOrdem(estilo.tema, estilo.existe, temaNovo, temasNativos)) continue;
+      const chave = `${estilo.tipo}\u0000${estilo.pagina_id}`;
+      problemas.set(chave, (problemas.get(chave) ?? 0) + 1);
+    }
+    return sql.listarPaginas.all().map((linha) => ({
+      ...linha, folhas_estilo_com_problema: problemas.get(`${linha.tipo}\u0000${linha.id}`) ?? 0,
+    }));
   }
 
   // REP-03: totais do painel. Templates inexistentes = caminhos distintos usados por páginas com
@@ -289,10 +304,12 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
     };
   }
 
-  // REP-03: para cada tema conhecido, as páginas que usam o template dele e as que usam algum módulo dele.
+  // REP-03 (com a E6): para cada tema conhecido, as páginas que usam o template dele, as que usam algum
+  // módulo dele e as que usam alguma folha de estilo dele, cada contagem em separado.
   function usoPorTema() {
-    return sql.usoPorTema.all().map(({ tema, paginas_template: paginasTemplate, paginas_modulo: paginasModulo }) =>
-      ({ tema, paginasTemplate, paginasModulo }));
+    return sql.usoPorTema.all().map(({
+      tema, paginas_template: paginasTemplate, paginas_modulo: paginasModulo, paginas_estilo: paginasEstilo,
+    }) => ({ tema, paginasTemplate, paginasModulo, paginasEstilo }));
   }
 
   // Design (tratamento de erros): a última extração diz se as listagens v2 e v4 estavam disponíveis.

@@ -111,3 +111,27 @@ test('CLI-01: argumento inválido mostra o uso e sai com 1, sem gerar arquivos',
   assert.equal(erros.at(-1), 'Uso: npm run report');
   assert.equal(existsSync(relatorios()), false);
 });
+
+test('REP-01 e REP-03 (E6): o CSV tem 23 colunas e conta as folhas com problema por temaNovo; o painel conta as páginas por folha', async () => {
+  const store = popular(openStore(':memory:'));
+  store.substituirEstilos('site-page', '1', [
+    { ordem: 1, referencia: '"cortex/css/a.css"', caminho: 'cortex/css/a.css', tema: 'cortex', existe: 'sim', motivo: null },
+  ]);
+  store.substituirEstilos('site-page', '2', [
+    { ordem: 1, referencia: '"antigo/css/b.css"', caminho: 'antigo/css/b.css', tema: 'antigo', existe: 'sim', motivo: null },
+    { ordem: 2, referencia: '"cortex/css/a.css"', caminho: 'cortex/css/a.css', tema: 'cortex', existe: 'sim', motivo: null },
+  ]);
+  const { codigo } = await executar({ store });
+  assert.equal(codigo, 0);
+
+  const [cabecalho, ...registros] = readFileSync(join(relatorios(), 'inventario.csv'), 'utf8').slice(1).split('\r\n').filter(Boolean)
+    .map((registro) => registro.slice(1, -1).split('","'));
+  assert.equal(cabecalho.length, 23);
+  const coluna = cabecalho.indexOf('folhas de estilo com problema');
+  assert.equal(coluna, 14);
+  assert.deepEqual(registros.map((r) => [r[0], r[coluna]]), [['1', '0'], ['2', '1']]);
+
+  const html = readFileSync(join(relatorios(), 'painel.html'), 'utf8');
+  assert.ok(html.includes('<tr><td>antigo</td><td>0</td><td>0</td><td>1</td></tr>'), 'antigo: 1 página pela folha');
+  assert.ok(html.includes('<tr><td>cortex</td><td>1</td><td>0</td><td>2</td></tr>'), 'cortex: 2 páginas pela folha');
+});

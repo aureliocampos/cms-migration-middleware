@@ -104,8 +104,8 @@ function secaoTotais(totais) {
 
 function secaoUsoPorTema(uso) {
   return '<section id="uso-por-tema"><h2>Uso por tema</h2>'
-    + tabela(['Tema', 'Páginas que usam o template', 'Páginas que usam algum módulo'],
-      uso.map(({ tema, paginasTemplate, paginasModulo }) => [tema, paginasTemplate, paginasModulo]))
+    + tabela(['Tema', 'Páginas que usam o template', 'Páginas que usam algum módulo', 'Páginas que usam alguma folha de estilo'],
+      uso.map(({ tema, paginasTemplate, paginasModulo, paginasEstilo }) => [tema, paginasTemplate, paginasModulo, paginasEstilo]))
     + '</section>';
 }
 

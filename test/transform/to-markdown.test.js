@@ -18,8 +18,13 @@ const PAGINA = {
   },
 };
 const LINHA = { tipo: 'site-page', id: '101', idioma: 'pt-br', tema: 'cortex', tema_legado: 0 };
+const ESTILOS = [
+  { referencia: '/cortex/css/main.css', caminho: 'cortex/css/main.css', tema: 'cortex', existe: 'sim', motivo: null },
+  { referencia: { url: 'https://cdn.test/a.css' }, caminho: null, tema: null, existe: 'indeterminado', motivo: 'URL absoluta: origem não verificável' },
+];
 const DEPENDENCIAS = {
   templateExiste: 'sim',
+  estilos: ESTILOS,
   modulos: [
     { module_id: null, caminho: 'cortex/modules/header', existe: 'sim' },
     { module_id: '7', caminho: null, existe: 'nao_encontrado' },
@@ -64,6 +69,7 @@ test('MD-02: front matter na ordem fixa, com os valores do JSON bruto e os campo
     ['id', '101'], ['tipo', 'site-page'], ['nome', 'Home'], ['url', 'https://exemplo.test/home'], ['slug', 'home'],
     ['dominio', 'exemplo.test'], ['idioma', 'pt-br'], ['id_original', '100'], ['traducoes', ['en', 'es']],
     ['tema', 'cortex'], ['tema_legado', false], ['template', '/cortex/templates/home.html'], ['template_existe', 'sim'],
+    ['folhas_estilo', ESTILOS],
     ['modulos', [
       { module_id: null, caminho: 'cortex/modules/header', existe: 'sim' },
       { module_id: '7', caminho: null, existe: 'nao_encontrado' },
@@ -87,8 +93,8 @@ test('MD-02: sem os campos opcionais e com tradução, arquivada e legado ausent
   })));
   assert.deepEqual(frontMatter, {
     id: '5', tipo: 'landing-page', nome: 'Mínima', url: null, slug: null, dominio: null, idioma: null, id_original: null,
-    traducoes: [], tema: 'ausente', tema_legado: true, template: null, template_existe: null, modulos: [], modulos_ausentes: [],
-    criada_em: null, atualizada_em: null, publicada_em: null, estado_hubspot: null, arquivada: false,
+    traducoes: [], tema: 'ausente', tema_legado: true, template: null, template_existe: null, folhas_estilo: [],
+    modulos: [], modulos_ausentes: [], criada_em: null, atualizada_em: null, publicada_em: null, estado_hubspot: null, arquivada: false,
   });
   assert.equal(Object.fromEntries(lerFrontMatter(render({ ...pagina, archivedInDashboard: true }))).arquivada, true);
 });

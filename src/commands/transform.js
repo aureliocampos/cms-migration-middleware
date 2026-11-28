@@ -34,8 +34,12 @@ function consultasDeDependencias(store) {
   const template = store.db.prepare('SELECT existe FROM templates WHERE caminho = ?');
   const modulos = store.db.prepare(`SELECT module_id, modulo_caminho AS caminho, existe FROM pagina_modulos
     WHERE tipo = ? AND pagina_id = ? ORDER BY ordem`);
+  const estilos = store.db.prepare(`SELECT referencia, caminho, tema, existe, motivo FROM pagina_estilos
+    WHERE tipo = ? AND pagina_id = ? ORDER BY ordem`);
   return (linha) => ({
     templateExiste: linha.template_path === null ? null : template.get(linha.template_path)?.existe ?? null,
+    // MD-02 (E6): a referência vai para o MD como o item original, não como o texto JSON gravado.
+    estilos: estilos.all(linha.tipo, linha.id).map((estilo) => ({ ...estilo, referencia: JSON.parse(estilo.referencia) })),
     modulos: modulos.all(linha.tipo, linha.id).map((modulo) => ({ ...modulo })),
   });
 }

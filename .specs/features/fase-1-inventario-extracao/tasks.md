@@ -9,7 +9,7 @@ Implemente estas tarefas com a skill `tlc-spec-driven`: **ative-a pelo nome e si
 ---
 
 **Spec:** [spec.md](spec.md) · **Design:** [design.md](design.md) · **Contexto:** [context.md](context.md)
-**Status:** Rascunho para aprovação (Parada 3, 2026-11-28)
+**Status:** Aprovado (Parada 3, 2026-11-28). Execução com um sub-agente por fase (A, B, C e D), em sequência, com validação de borda entre elas.
 
 ---
 
@@ -416,6 +416,18 @@ A execução é estritamente sequencial.
 | Lote 4 | Fase D | T15 a T20 | 6 |
 
 Juntar duas fases passaria de 7 tarefas.
+
+### Validação de borda entre lotes
+
+Antes de disparar o lote seguinte, o orquestrador confere sozinho (sem confiar só no resumo do sub-agente) que a fase anterior entregou o contrato do qual a próxima depende. Se alguma checagem falhar, o lote seguinte não começa: a falha vira tarefa de correção.
+
+| Borda | Checagens |
+| --- | --- |
+| Comum a todas | `git log` mostra um commit por tarefa do lote, com a mensagem planejada; a árvore está limpa; o gate de build passa; o total de testes não baixou em relação à borda anterior (piso 133) |
+| A → B | `openStore(':memory:')` cria `user_version = 1` e as 6 tabelas; o `store` expõe `transacao`, `iniciarExecucao`, `finalizarExecucao`, `registrarPagina`, `mudarEstado`, `paginasEm`, `marcarAusentes`, `upsertModulo`, `upsertTemplateListado`, `substituirDependencias`, `gravarChecagem` e `recalcularLegado`; `estados.js` exporta `assertTransicao` e `TransicaoInvalidaError`; `loadConfig({ requireToken: false })` funciona sem `.env`; `config/migracao.json` tem `temaNovo = "cortex"` |
+| B → C | `listAllPages`, `listModules`, `listTemplates`, `parseContent`, `temaDe`, `resolverReferencia` e `dependeDeLegado` exportados; `parseContent` de uma página sintética devolve blocos com `campos` e `caminho_no_json`; `src/commands/extract.js` exporta `run`; os scripts da Fase 0 importam de `src/commands/comum.js` |
+| C → D | `renderMarkdown`, `verifyMarkdown`, `verificarCobertura` e o `run` do `transform` exportados; um MD sintético gerado por `renderMarkdown` passa em `verifyMarkdown`, e o mesmo MD com um campo alterado é reprovado |
+| D → Verifier | `exportCsv`, `renderDashboard` e o `run` do `report` exportados; `node cli.js foo` sai com 1 e mostra o uso; `npm run report` numa pasta sem `.env` e sem banco sai com a mensagem da REP-06, sem cobrar o token |
 
 ---
 

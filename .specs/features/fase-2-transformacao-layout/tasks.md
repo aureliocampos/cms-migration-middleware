@@ -187,11 +187,11 @@ T21 → T22 → T23
 - **Requisitos:** MAP-01, SEG-01
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] Com um cliente falso de 2 páginas de v4 e v2, só entram os módulos de `temaNovo` não excluídos e com `fields`, e os templates de página com área drag and drop, disponíveis e fora de `partials/`. Cada exclusão vai para `avisos` com o motivo
-  - [ ] `normalizarCampos` mantém `group` com filhos, `occurrence`, `choices` e `required`
-  - [ ] `areasDnd` acha `dnd_area`, `cx_lp` e várias áreas num mesmo template, com aspas simples e duplas e com `{%-`
-  - [ ] O resultado serializado não contém nenhum valor de `source`, `css` ou `body` da fixture
-  - [ ] O cliente falso só recebe `get`
+  - [x] Com um cliente falso de 2 páginas de v4 e v2, só entram os módulos de `temaNovo` não excluídos e com `fields`, e os templates de página com área drag and drop, disponíveis e fora de `partials/`. Cada exclusão vai para `avisos` com o motivo
+  - [x] `normalizarCampos` mantém `group` com filhos, `occurrence`, `choices` e `required`
+  - [x] `areasDnd` acha `dnd_area`, `cx_lp` e várias áreas num mesmo template, com aspas simples e duplas e com `{%-`
+  - [x] O resultado serializado não contém nenhum valor de `source`, `css` ou `body` da fixture
+  - [x] O cliente falso só recebe `get`
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(catalog): monta o catálogo do tema novo pelas listagens v4 e v2`
 

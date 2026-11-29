@@ -94,26 +94,13 @@ As decisões de nível de projeto estão detalhadas nos ADRs em [docs/adr/](../d
 
 ## Handoff
 
-- **Feature**: `.specs/features/fase-1-inventario-extracao`
-- **Phase / Task**: Execute concluído (T1 a T27). Execução real na sandbox concluída em 2026-11-28 (`89f9eff`)
+- **Feature**: `.specs/features/fase-2-transformacao-layout`
+- **Phase / Task**: Specify, com a spec escrita em 2026-11-29 e aguardando aprovação (parada 1)
 - **Completed**:
-  - T1 a T20 em 4 lotes, com a validação de borda entre os lotes;
-  - 3 rodadas do Verifier (FAIL, FAIL e 44/44 com 2 lacunas Minor, fechadas pelo orquestrador; ver `validation.md`);
-  - Fase E (T21 a T24: E4 e E6) e Fase F (T25 a T27 mais `80ae60f` e `c0031b0`: E8, a partir da execução real);
-  - correções `edaaf58` (`createdAt`) e `357ed6b` (`published`);
-  - 369 testes.
-- **Resultado real**:
-  - 1.841 páginas, que batem com o `total` da API, todas em `md_gerado`;
-  - 1.778 páginas dependem de legado (1.381 das 1.442 não arquivadas);
-  - 63 páginas estão só em `cortex`;
-  - 627 templates e 311 módulos são candidatos à exclusão.
+  - Fase 1 mergeada na `main` (PR #3, `e8fc447`), incluindo a E9 e a AD-011;
+  - decisões da Fase 2 com o usuário: só transformar; 1.381 páginas; mapas propostos por script e revisados por CSV; agente pela Claude API; regra estrita de conteúdo; nativos mantidos.
 - **In-progress** (file:line): nenhum
-- **Next step**: o usuário revisa o painel e decide os pontos em aberto:
-  - se `@marketplace` entra em `temasNativos`;
-  - 39 `module_id` fora da listagem v4, provavelmente nativos, como `1155639`;
-  - os módulos nativos contados em "módulos não encontrados";
-  - os relativos que não existem mais;
-  - o merge da branch.
+- **Next step**: o usuário revisa a spec e as suposições A4 a A13 com "não"; depois vem o Design (catálogo `cortex` via Source Code API, modelo do agente, formato do layout)
 - **Blockers**: nenhum
 - **Uncommitted files**: nenhum
-- **Branch**: `fase-1/inventario-extracao` (commits depois do último push do usuário ainda locais)
+- **Branch**: `fase-2/transformacao-layout`

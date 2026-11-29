@@ -1,7 +1,7 @@
 # Fase 2 — Transformação para o tema `cortex`: especificação
 
 **Tamanho:** Complex. A fase traz três peças novas: o mapa revisado por pessoas (CSV de ida e volta), uma API externa paga (o agente de IA na Claude API) e um validador que precisa garantir que nenhum conteúdo se perde.
-**Status:** Aprovada em 2026-11-29, com as suposições A4 a A13 e a emenda E1 do design (ver [Emendas](#emendas)) · **Contexto:** [context.md](context.md) · **Diretrizes:** [docs/diretrizes-iniciais.md](../../../docs/diretrizes-iniciais.md) · **Fase anterior:** [Fase 1](../fase-1-inventario-extracao/spec.md)
+**Status:** Aprovada em 2026-11-29, com as suposições A4 a A13 e as emendas E1 a E4 (ver [Emendas](#emendas)) · **Contexto:** [context.md](context.md) · **Diretrizes:** [docs/diretrizes-iniciais.md](../../../docs/diretrizes-iniciais.md) · **Fase anterior:** [Fase 1](../fase-1-inventario-extracao/spec.md)
 
 ## Problema
 
@@ -237,3 +237,6 @@ Para isso, cada página precisa de um layout novo: um template `cortex` e módul
 - **E1 (design, 2026-11-29, escolha do usuário na arquitetura):** detalhada no [design.md](design.md#emenda-e1-à-spec-aprovada-pelo-usuário-em-2026-11-29-na-escolha-de-arquitetura).
   - **`descartar` aprovado por pessoa:** altera A4, MAP-03, MAP-04, MAP-08 e VAL-04. No CSV de módulos e no de campos, `destino` aceita `descartar`. Com `aprovado = sim`, as strings daquele campo ou módulo saem da VAL-04 e do layout. Nem o mapa automático nem o agente descartam nada, e o CSV de inventário ganha a coluna "strings descartadas".
   - **Plano por referência:** altera AGT-01 e AGT-02. O agente devolve, para cada bloco, os módulos do catálogo e, para cada campo de destino, o caminho do campo de origem. Um literal só é aceito em campos de configuração. O script monta o layout com o mesmo montador do mapa, e a VAL-07 continua como defesa.
+- **E2 (Execute, Fase C, 2026-11-29, decidida pelo orquestrador pelo lado conservador):** um bloco sem caminho e sem `module_id` (classe `sem_modulo`), que nem é nativo pela A3 nem tem mapa, segue esta regra. Com alguma string de conteúdo (A4), a página vai para o agente, com o motivo `requer agente: bloco sem módulo <caminho_no_json>`. Sem conteúdo, ele fica fora do layout, sem contar como descarte. Nada se perde, porque a VAL-04 continua cobrando o conteúdo.
+- **E3 (Execute, Fase C, 2026-11-29, decisão do usuário):** altera A1 e A6. O MD da Fase 1 não guarda a geometria (`w`, `x`, linhas e colunas), então o script do `layout` lê do JSON bruto da página **só essa geometria**. O conteúdo continua vindo exclusivamente do MD verificado, e o assistente continua sem ler o JSON bruto (ADR-006). O hash de entrada (EST-02) inclui o `hash_raw`. Um JSON bruto ausente ou ilegível deixa a página pendente com `layout: JSON bruto inválido: <motivo>`.
+- **E4 (Execute, Fase D, 2026-11-29):** altera CLI-01 e SEG-02, alinhando-os com o design. Com `--agente`, o `--limite` é obrigatório, e `layout --agente` sem `--limite` mostra o uso e sai com 1. Com `--agente`, o bootstrap recebe a chave da Claude API para o logger mascará-la desde o início.

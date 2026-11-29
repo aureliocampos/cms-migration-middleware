@@ -9,7 +9,7 @@ Implemente estas tarefas com a skill `tlc-spec-driven`: **ative-a pelo nome e si
 ---
 
 **Spec:** [spec.md](spec.md) (com a E1) · **Design:** [design.md](design.md) · **Contexto:** [context.md](context.md)
-**Status:** Rascunho, aguardando aprovação (parada 3)
+**Status:** Aprovadas em 2026-11-29. Fases A a D concluídas (T1 a T20), com as bordas A→B, B→C, C→D e D→E validadas. A Fase E ganhou a T24 (emenda E3, decisão do usuário) e o T22 foi ampliado (E4).
 
 ---
 
@@ -73,308 +73,10 @@ T13 → T14 → T15 → T16 → T17
 T18 → T19 → T20
 ```
 
-### Fase E: Relatório, CLI e documentação
+### Fase E: Grade original, relatório, CLI e documentação
 
 ```
-T21 → T22 → T23
-```
-
----
-
-## Tarefas
-
-### Fase A: Fundação
-
-### T1: Config do agente e chave da Claude API
-
-- **O quê:**
-  - criar `config/agente.json` com `{ "modelo": "claude-opus-5-5", "effort": "medium", "maxTokens": 16000, "fallbacks": "default" }`;
-  - `loadAgente({ configDir })` valida os quatro campos (texto não vazio, `effort` em `low|medium|high|xhigh|max`, `maxTokens` inteiro positivo e `fallbacks` = `"default"` ou `null`);
-  - `loadConfig({ requireAnthropicKey = false })` lê `ANTHROPIC_API_KEY` do `.env` só quando pedido, com a mesma mensagem clara de ausência da CFG-02;
-  - o logger mascara as duas chaves;
-  - o `.env.example` ganha `ANTHROPIC_API_KEY=` com um comentário.
-- **Onde:** `config/agente.json`, `src/core/config.js`, `src/core/logger.js`, `src/core/bootstrap.js`, `.env.example`
-- **Depende de:** nada
-- **Reaproveita:** `loadConfig`, `loadMigracao` e o mascaramento do logger
-- **Requisitos:** SEG-02, AGT-06 (a chave só com `--agente`)
-- **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`, `security-best-practices`
-- **Pronto quando:**
-  - [x] Sem `ANTHROPIC_API_KEY`, `loadConfig()` funciona e `loadConfig({ requireAnthropicKey: true })` lança `ConfigError` com a mensagem
-  - [x] Um log que contém a chave sai com `***`. O teste usa uma chave sintética
-  - [x] `agente.json` inválido em cada campo lança `ConfigError`
-  - [x] Total ≥ 371 mais os novos
-- **Testes:** unit · **Gate:** build
-- **Commit:** `feat(config): adiciona config do agente e a chave da Claude API`
-
-### T2: Estado `layout_validado`
-
-- **O quê:** `ESTADOS.LAYOUT_VALIDADO` e as transições da EST-01: `md_gerado → layout_validado`, `layout_validado → md_gerado` e `layout_validado → extraida`.
-- **Onde:** `src/store/estados.js`
-- **Depende de:** T1
-- **Requisitos:** EST-01
-- **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
-- **Pronto quando:**
-  - [x] As 6 transições válidas passam: as 3 da Fase 1 e as 3 novas
-  - [x] Todas as outras combinações lançam `TransicaoInvalidaError`, inclusive `extraida → layout_validado` e `layout_validado → layout_validado`
-- **Testes:** unit · **Gate:** quick
-- **Commit:** `feat(store): adiciona o estado layout_validado`
-
-### T3: Schema v3
-
-- **O quê:** a migração v2 → v3, numa transação:
-  - recria `paginas` com o novo `CHECK` e as colunas `origem_layout`, `arquivo_layout`, `hash_entrada_layout` e `strings_descartadas`, copiando as linhas e recriando os índices;
-  - cria `catalogo_modulos`, `catalogo_templates` e `agente_chamadas` (design, Modelos de dados).
-- **Onde:** `src/store/schema.js`
-- **Depende de:** T2
-- **Reaproveita:** o mecanismo `migrar` com `user_version`
-- **Requisitos:** EST-01 e a base de LAY-06, EST-02, OBS-01 e E1
-- **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
-- **Pronto quando:**
-  - [x] Um banco novo abre em `user_version = 3`
-  - [x] Um banco de fixture em v2 com 3 páginas, dependências e estilos migra para v3 com as 3 páginas e os mesmos valores, e as outras tabelas ficam intactas
-  - [x] `estado_migracao = 'layout_validado'` é aceito, e um estado desconhecido é rejeitado pelo `CHECK`
-  - [x] Uma falha no meio da migração deixa o banco em v2, sem mudança
-- **Testes:** unit · **Gate:** quick
-- **Commit:** `feat(store): adiciona schema v3 da Fase 2`
-
-### T4: Repositório da Fase 2
-
-- **O quê:** funções do store:
-  - `paginasDoEscopo()`, com a regra da A2, em ordem de tipo e de `id`;
-  - `substituirCatalogo({ modulos, templates })` e `lerCatalogo()`;
-  - `registrarLayout(tipo, id, { origem, arquivo, hash, stringsDescartadas })`, que leva a página para `layout_validado` e limpa o `erro`;
-  - `reprovarLayout(tipo, id, motivo)`, que deixa ou volta a página para `md_gerado` com `erro = 'layout: <motivo>'`;
-  - `registrarChamadaAgente(...)` e `totaisAgente(execucaoId)`.
-
-  Cada escrita de página é feita na sua própria transação (EST-03).
-- **Onde:** `src/store/inventory-store.js`
-- **Depende de:** T3
-- **Reaproveita:** `transacao`, `mudarEstado` e `gravarEvento`
-- **Requisitos:** LAY-01, VAL-06, EST-02, EST-03, OBS-01 e E1
-- **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
-- **Pronto quando:**
-  - [x] O escopo exclui a página arquivada, a ausente, a sem legado e a que não está em `md_gerado` nem em `layout_validado`
-  - [x] `registrarLayout` muda o estado e grava um evento. `reprovarLayout` numa página em `layout_validado` a leva de volta para `md_gerado` com o erro
-  - [x] Uma exceção dentro da transação de uma página não altera nem ela nem as outras
-  - [x] `totaisAgente` soma as chamadas, as reaproveitadas e os tokens
-- **Testes:** unit · **Gate:** quick
-- **Commit:** `feat(store): adiciona repositório de catálogo, layout e agente`
-
-### T5: Leitura e escrita de CSV
-
-- **O quê:** `lerCsv(texto)`, `escreverCsv(cabecalho, linhas, separador)` e `mesclarCsv(existente, proposto, { chave, colunasDaPessoa })`. A `celula` da Fase 1 passa a ser exportada.
-- **Onde:** `src/maps/csv-io.js`, `src/report/export-csv.js` (só o `export`)
-- **Depende de:** T4
-- **Reaproveita:** `celula` (BOM, CRLF e proteção contra fórmula)
-- **Requisitos:** MAP-06, MAP-09
-- **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
-- **Pronto quando:**
-  - [x] Lê igual o mesmo conteúdo em 4 variantes: com e sem BOM, `,` e `;`, CRLF e LF. Também lê aspas com o separador e com quebra de linha dentro
-  - [x] `escreverCsv` → `lerCsv` devolve os mesmos valores, inclusive um valor que começa com `=`
-  - [x] A mescla mantém o `destino` e o `aprovado` editados, atualiza as colunas informativas, põe as linhas novas no fim e deixa as que saíram com `usos = 0`
-  - [x] Uma linha com número errado de colunas gera um erro com o número da linha
-- **Testes:** unit · **Gate:** quick
-- **Commit:** `feat(maps): adiciona leitura, escrita e mescla de CSV`
-
-### Fase B: Catálogo e mapas
-
-### T6: Catálogo do tema novo
-
-- **O quê:** `montarCatalogo({ client, config, temaNovo })`, `normalizarCampos(fields)` e `areasDnd(source)`, com as regras de inclusão do design. Os campos `source`, `css`, `js` e `body` não são retidos.
-- **Onde:** `src/catalog/catalog.js`
-- **Depende de:** T5
-- **Reaproveita:** `listarPorOffset` e o caminho canônico (sem a `/` inicial)
-- **Requisitos:** MAP-01, SEG-01
-- **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
-- **Pronto quando:**
-  - [x] Com um cliente falso de 2 páginas de v4 e v2, só entram os módulos de `temaNovo` não excluídos e com `fields`, e os templates de página com área drag and drop, disponíveis e fora de `partials/`. Cada exclusão vai para `avisos` com o motivo
-  - [x] `normalizarCampos` mantém `group` com filhos, `occurrence`, `choices` e `required`
-  - [x] `areasDnd` acha `dnd_area`, `cx_lp` e várias áreas num mesmo template, com aspas simples e duplas e com `{%-`
-  - [x] O resultado serializado não contém nenhum valor de `source`, `css` ou `body` da fixture
-  - [x] O cliente falso só recebe `get`
-- **Testes:** unit · **Gate:** quick
-- **Commit:** `feat(catalog): monta o catálogo do tema novo pelas listagens v4 e v2`
-
-### T7: Campos observados
-
-- **O quê:** `camposObservados(paginas, { temaNovo, temasNativos })`, com a inferência de tipo pelo valor, os caminhos com `[]` e `.` e a exclusão das chaves técnicas e de configuração (A4).
-- **Onde:** `src/maps/observed-fields.js`
-- **Depende de:** T6
-- **Reaproveita:** a lista de chaves técnicas da MD-03 (`to-markdown.js`)
-- **Requisitos:** MAP-02, A3, A4
-- **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
-- **Pronto quando:**
-  - [x] Cada uma das 10 regras de tipo tem um caso de teste
-  - [x] Os blocos nativos, os só por `module_id` sem caminho e os de `temaNovo` ficam fora
-  - [x] Um campo com tipos diferentes fica com o mais frequente
-  - [x] As contagens de blocos estão certas
-- **Testes:** unit · **Gate:** quick
-- **Commit:** `feat(maps): levanta os campos observados dos módulos legados`
-
-### T8: Proposta de módulos e campos
-
-- **O quê:** `proporModulos(observados, catalogo, usos)` e `proporCampos(...)`, com a pontuação, o limite de 0,35, a tabela de compatibilidade e o `descartar` proposto para os módulos e campos só de `config` e `cor` (E1).
-- **Onde:** `src/maps/proposer.js`
-- **Depende de:** T7
-- **Requisitos:** MAP-03, MAP-04, A12, E1
-- **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
-- **Pronto quando:**
-  - [x] Os casos de teste dão valores de pontuação esperados e calculados à mão
-  - [x] Abaixo de 0,35, o resultado é `sem candidato`
-  - [x] O motivo traz os 2 candidatos seguintes
-  - [x] A ordem é por usos e depois pelo nome
-  - [x] Um módulo só de cor vem com `descartar` proposto e `aprovado` vazio
-  - [x] Os tipos incompatíveis nunca são propostos
-- **Testes:** unit · **Gate:** quick
-- **Commit:** `feat(maps): propõe destino de módulos e campos`
-
-### T9: Proposta de templates
-
-- **O quê:** `proporTemplates(templatesUsados, catalogo)`, com o Jaccard de nome-base, os desempates do design e `já no tema novo`.
-- **Onde:** `src/maps/proposer.js`
-- **Depende de:** T8
-- **Requisitos:** MAP-05
-- **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
-- **Pronto quando:**
-  - [x] Um template inexistente entra com `existe = nao`
-  - [x] Um template `cortex` existente vem com ele mesmo como destino
-  - [x] Os desempates (uma área só, depois `lp` para landing, depois a ordem alfabética) têm um caso de teste cada
-- **Testes:** unit · **Gate:** quick
-- **Commit:** `feat(maps): propõe destino de templates`
-
-### T10: Aprovação dos mapas
-
-- **O quê:** `aprovarMapas({ csvs, catalogo })`, que devolve `{ moduleMap, templateMap, avisos }` ou `{ erros }`. É tudo ou nada, aceita `descartar` (E1) e tem `versao` = sha256 canônico.
-- **Onde:** `src/maps/approve.js`
-- **Depende de:** T9
-- **Reaproveita:** `lerCsv`
-- **Requisitos:** MAP-07, MAP-08, E1
-- **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
-- **Pronto quando:**
-  - [x] Só as linhas com `sim` entram, com `Sim` e ` SIM ` aceitos
-  - [x] Um campo aprovado com o módulo não aprovado vira aviso
-  - [x] Cada erro da MAP-08 tem um caso de teste com arquivo, linha e motivo: destino fora do catálogo, campo inexistente, tipo incompatível e `aprovado` inválido
-  - [x] Com qualquer erro, o resultado não traz mapa nenhum
-  - [x] A mesma entrada dá o mesmo `versao`
-- **Testes:** unit · **Gate:** quick
-- **Commit:** `feat(maps): converte as linhas aprovadas em module-map e template-map`
-
-### T11: Comando `mapear`
-
-- **O quê:** `run(argv, ctx)`:
-  - monta o catálogo, grava-o em `data/catalogo/` e no SQLite;
-  - lê os MDs do escopo e levanta os campos observados;
-  - propõe e mescla os 3 CSVs em `data/mapas/`;
-  - imprime as contagens (OBS-01).
-
-  Se o catálogo falhar, sai com 1 e não escreve nada.
-- **Onde:** `src/commands/mapear.js`
-- **Depende de:** T10
-- **Reaproveita:** `runCommand`, `lerArgumentos`, a leitura dos blocos de `md-verify.js` e `writeFileAtomic`
-- **Requisitos:** MAP-01 a MAP-06, OBS-01, SEG-01
-- **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
-- **Pronto quando:**
-  - [x] Com um `ctx` falso (cliente falso, MDs sintéticos num diretório temporário), gera os 3 CSVs e o catálogo com o conteúdo esperado
-  - [x] Uma segunda execução depois de editar `aprovado` preserva a edição
-  - [x] Uma falha da listagem v4 sai com 1 e não cria CSV
-  - [x] Um argumento desconhecido mostra o uso
-- **Testes:** unit · **Gate:** quick
-- **Commit:** `feat(commands): adiciona o comando mapear`
-
-### T12: Comando `aprovar-mapas`
-
-- **O quê:** `run(argv, ctx)` lê os 3 CSVs e o catálogo do SQLite, escreve `config/module-map.json` e `config/template-map.json` de forma atômica ou lista os erros e sai com 1, e imprime as contagens. Não usa a rede e não exige o token.
-- **Onde:** `src/commands/aprovar-mapas.js`
-- **Depende de:** T11
-- **Requisitos:** MAP-07, MAP-08, OBS-01, SEG-01
-- **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
-- **Pronto quando:**
-  - [x] O caminho feliz grava os 2 JSONs
-  - [x] Com uma linha com erro, sai com 1 e nenhum JSON é criado nem alterado, inclusive quando já existiam
-  - [x] Sem CSV, mostra a mensagem dizendo para rodar `mapear`
-  - [x] O `ctx` não tem cliente e o teste confere que nada foi chamado
-- **Testes:** unit · **Gate:** quick
-- **Commit:** `feat(commands): adiciona o comando aprovar-mapas`
-
-### Fase C: Layout pelo mapa e validação
-
-### T13: Strings de conteúdo
-
-- **O quê:** `stringsDeConteudo(blocos, moduleMap)`, com a A4 e a E1, e a contagem de strings descartadas.
-- **Onde:** `src/layout/content-strings.js`
-- **Depende de:** T12
-- **Reaproveita:** as chaves técnicas da MD-03
-- **Requisitos:** A4, VAL-04, E1
-- **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
-- **Pronto quando:**
-  - [x] `src` e `alt` de imagem e a URL de link entram
-  - [x] `loading`, `width` e `open_in_new_tab` não entram
-  - [x] As chaves técnicas da MD-03 não entram
-  - [x] Um campo e um módulo com `descartar` aprovado saem e entram na contagem
-  - [x] Cada string vem com o caminho `<caminho_no_json>.<campo>`
-- **Testes:** unit · **Gate:** quick
-- **Commit:** `feat(layout): extrai as strings de conteúdo cobradas pela VAL-04`
-
-### T14: Plano pelo mapa
-
-- **O quê:** `planoPorMapa({ blocos, moduleMap, temaNovo, temasNativos, catalogo })`, com `'copiar'`, `'descartar'` e a correspondência com `[]` item a item. Devolve `requerAgente` com o primeiro motivo, na ordem do MD.
-- **Onde:** `src/layout/plan.js`
-- **Depende de:** T13
-- **Requisitos:** LAY-03, LAY-04, E1
-- **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
-- **Pronto quando:**
-  - [x] Um bloco nativo, um de `temaNovo` e um só por `module_id` sem caminho viram `'copiar'`
-  - [x] Um módulo sem mapa e um campo com conteúdo sem destino aprovado dão `requerAgente: <módulo> <campo>`
-  - [x] Um campo vazio sem mapa não exige o agente
-  - [x] Um `[]` desigual dos dois lados dá erro de plano
-- **Testes:** unit · **Gate:** quick
-- **Commit:** `feat(layout): gera o plano de uma página pelo mapa aprovado`
-
-### T15: Montador do layout
-
-- **O quê:** `montarLayout({ pagina, blocos, plano, template })`, com A6:
-  - a grade das `layoutSections` é mantida, com linhas internas quando um bloco vira vários módulos;
-  - os widgets viram linhas de `w = 12` no fim, na ordem do MD;
-  - a chave da área é a do destino;
-  - o JSON é canônico.
-- **Onde:** `src/layout/builder.js`
-- **Depende de:** T14
-- **Requisitos:** LAY-05, LAY-06, A6
-- **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
-- **Pronto quando:**
-  - [x] Uma página com seção de 2 colunas e 2 widgets dá o layout esperado, com o arquivo de referência comparado byte a byte
-  - [x] A mesma entrada dá os mesmos bytes duas vezes
-  - [x] Uma página em branco dá um layout só com o template
-  - [x] Um bloco `'descartar'` não aparece no layout
-- **Testes:** unit · **Gate:** quick
-- **Commit:** `feat(layout): monta o layout no tema novo a partir do plano`
-
-### T16: Validador
-
-- **O quê:** `validarLayout({ layout, blocos, catalogo, moduleMap, origem, mdTexto })`, com VAL-01 a VAL-05 e VAL-07 (só quando `origem = agente`), a tabela de tipos do design e a VAL-04 restrita ao bloco de origem, com igualdade exata para strings de até 3 caracteres.
-- **Onde:** `src/layout/validator.js`
-- **Depende de:** T15
-- **Requisitos:** VAL-01 a VAL-05, VAL-07, A11
-- **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
-- **Pronto quando:**
-  - [x] Cada regra tem um caso que passa e um que reprova, com o motivo exato da spec
-  - [x] Cada linha da tabela de tipos tem um caso
-  - [x] A mesma string em dois blocos é cobrada por bloco
-  - [x] Um `alt` faltando é reprovado com o caminho
-  - [x] A VAL-07 pega uma URL nova, um `<script`, um `onclick=` e um `javascript:` que não estavam no MD, e aceita os que já estavam
-- **Testes:** unit · **Gate:** quick
-- **Commit:** `feat(layout): valida o layout contra o catálogo e o conteúdo da página`
-
-### Fase D: Agente
-
-```
-T18 → T19 → T20
-```
-
-### Fase E: Relatório, CLI e documentação
-
-```
-T21 → T22 → T23
+T24 → T21 → T22 → T23
 ```
 
 ---
@@ -758,7 +460,30 @@ T21 → T22 → T23
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(commands): liga o agente ao comando layout`
 
-### Fase E: Relatório, CLI e documentação
+### Fase E: Grade original, relatório, CLI e documentação
+
+### T24: Grade original lida do JSON bruto (emenda E3)
+
+- **O quê:**
+  - o comando `layout` passa a ler, do JSON bruto da página (`paginas.arquivo_raw`), só a geometria de `layoutSections`: as linhas, as colunas, as células aninhadas, e o `w` e o `x` de cada nó. O conteúdo continua vindo do MD verificado (A1 com a E3);
+  - o `montarLayout` recebe essa geometria e usa o `w` e o `x` originais da coluna e da célula de cada bloco. Uma coluna sem nenhum bloco do MD sai da linha, e a soma de `w` pode ficar abaixo de 12, o que a VAL-05 já aceita;
+  - o marcador `SPEC_DEVIATION` da divisão em partes iguais sai do builder;
+  - o hash de entrada (EST-02) passa a incluir o `hash_raw` da página;
+  - um JSON bruto ausente ou ilegível deixa a página pendente com `layout: JSON bruto inválido: <motivo>`.
+- **Onde:** `src/layout/builder.js`, `src/commands/layout.js` e uma função de leitura da geometria (`src/layout/geometria.js`)
+- **Depende de:** T20
+- **Reaproveita:** `parseContent` e o formato de `caminho_no_json` da Fase 1 (`content-parser.js`) para casar cada bloco com o seu nó no JSON bruto
+- **Requisitos:** A6, LAY-05 e LAY-06 com a E3, EST-02
+- **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
+- **Pronto quando:**
+  - [ ] Uma seção sintética com colunas `w = 8` e `w = 4` (`x = 0` e `x = 8`) dá um layout com os mesmos `w` e `x`, comparado com um arquivo de referência escrito à mão
+  - [ ] Uma coluna original sem bloco no MD sai da linha, e as outras mantêm o `w` e o `x`
+  - [ ] Os widgets continuam como linhas de `w = 12` (A6)
+  - [ ] Mudar só o `w` no JSON bruto (com `hash_raw` novo) refaz a página, e o mesmo JSON não refaz
+  - [ ] Um JSON bruto ausente deixa a página pendente com o motivo exato
+  - [ ] O layout não leva nenhuma string do JSON bruto que não esteja no MD: o teste põe um texto só no bruto e confere que ele não aparece
+- **Testes:** unit · **Gate:** quick
+- **Commit:** `feat(layout): usa a grade original do JSON bruto no montador`
 
 ### T21: Relatório da Fase 2
 
@@ -767,7 +492,7 @@ T21 → T22 → T23
   - o painel ganha a seção da REP-02: validadas por origem, pendentes por motivo e módulos legados sem mapa aprovado, ordenados pelas páginas que bloqueiam;
   - as consultas ficam no store.
 - **Onde:** `src/store/inventory-store.js`, `src/report/export-csv.js`, `src/report/dashboard-html.js`
-- **Depende de:** T20
+- **Depende de:** T24
 - **Requisitos:** REP-01, REP-02, E1
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
@@ -780,13 +505,18 @@ T21 → T22 → T23
 
 ### T22: `cli.js` e scripts npm
 
-- **O quê:** registrar `mapear`, `aprovar-mapas` e `layout` no `cli.js` e criar os scripts `npm run mapear`, `npm run aprovar-mapas` e `npm run layout`, com a flag do ADR-008. Só o `mapear` exige o token da HubSpot.
-- **Onde:** `cli.js`, `package.json`
+- **O quê:**
+  - registrar `mapear`, `aprovar-mapas` e `layout` no `cli.js` e criar os scripts `npm run mapear`, `npm run aprovar-mapas` e `npm run layout`, com a flag do ADR-008. Só o `mapear` exige o token da HubSpot;
+  - **E4:** com `--agente`, o `--limite` passa a ser obrigatório. `layout --agente` sem `--limite` mostra o uso e sai com 1;
+  - **E4:** com `--agente`, o `cli.js` pede `requireAnthropicKey` ao bootstrap, para o logger mascarar a chave desde o início. Sem `--agente`, a chave não é lida.
+- **Onde:** `cli.js`, `package.json`, `src/commands/layout.js` (só a regra do `--limite`)
 - **Depende de:** T21
-- **Requisitos:** CLI-01, CLI-02, SEG-01, AGT-06
+- **Requisitos:** CLI-01, CLI-02, SEG-01, SEG-02, AGT-06, E4
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
   - [ ] Pelo `spawn` do `cli.js` numa pasta temporária sem `.env`, o `aprovar-mapas` e o `layout` não cobram o token. O `layout` sem mapas sai com 1 e a mensagem da CLI-02, e o `layout --limite 2` sai com 1 e o uso
+  - [ ] `layout --agente` sem `--limite` sai com 1 e o uso (E4)
+  - [ ] Com `--agente` e uma chave sintética no `.env` da pasta temporária, uma mensagem de log que contenha a chave sai mascarada (E4)
 - **Testes:** unit · **Gate:** build
 - **Commit:** `feat(cli): registra os comandos mapear, aprovar-mapas e layout`
 
@@ -834,7 +564,7 @@ A:  T1 ──→ T2 ──→ T3 ──→ T4 ──→ T5
 B:  T6 ──→ T7 ──→ T8 ──→ T9 ──→ T10 ──→ T11 ──→ T12
 C:  T13 ──→ T14 ──→ T15 ──→ T16 ──→ T17
 D:  T18 ──→ T19 ──→ T20
-E:  T21 ──→ T22 ──→ T23
+E:  T24 ──→ T21 ──→ T22 ──→ T23
 ```
 
 A execução é sequencial, com um sub-agente por fase: são 5 sub-agentes, conforme a decisão de execução da Fase 1. Depois da última tarefa, o Verifier roda automaticamente.
@@ -878,6 +608,7 @@ Antes de disparar o lote seguinte, o orquestrador confere sozinho, sem confiar s
 | T18 | 1 cliente e o ajuste da auditoria | ⚠️ A auditoria muda por causa deste cliente, então vai no mesmo commit |
 | T19 | 1 módulo (agente) | ✅ |
 | T20 | 1 mudança no comando | ✅ |
+| T24 | Leitura da geometria e uso no montador e no comando | ⚠️ Coeso (a mesma grade, em 3 arquivos) |
 | T21 | 1 relatório em 3 arquivos | ⚠️ Coeso (a mesma coluna e a mesma seção) |
 | T22 | 1 registro de CLI | ✅ |
 | T23 | 1 documento | ✅ |
@@ -910,7 +641,8 @@ Nenhuma tarefa ❌.
 | T18 | T17 | C → D | ✅ |
 | T19 | T18 | T18 → T19 | ✅ |
 | T20 | T19 | T19 → T20 | ✅ |
-| T21 | T20 | D → E | ✅ |
+| T24 | T20 | D → E | ✅ |
+| T21 | T24 | T24 → T21 | ✅ |
 | T22 | T21 | T21 → T22 | ✅ |
 | T23 | T22 | T22 → T23 | ✅ |
 
@@ -933,6 +665,7 @@ Nenhuma dependência aponta para uma fase posterior.
 | T18 | Agente e auditoria | unit | unit | ✅ |
 | T19 | Agente | unit | unit | ✅ |
 | T20 | Comandos | unit | unit | ✅ |
+| T24 | Layout e comandos | unit | unit | ✅ |
 | T21 | Store e relatório | unit | unit | ✅ |
 | T22 | CLI | unit | unit | ✅ |
 | T23 | Docs | none | none | ✅ |
@@ -951,7 +684,7 @@ Nenhuma dependência aponta para uma fase posterior.
 | MAP-07, MAP-08 (com a E1) | T10, T12 |
 | LAY-01, LAY-02 | T4, T17 |
 | LAY-03, LAY-04 | T14 |
-| LAY-05, LAY-06 | T15, T17 |
+| LAY-05, LAY-06 (com a E3) | T15, T17, T24 |
 | VAL-01 a VAL-05 | T16 |
 | VAL-04 com a A4 e a E1 | T13, T16 |
 | VAL-06 | T4, T17 |
@@ -968,6 +701,8 @@ Nenhuma dependência aponta para uma fase posterior.
 | SEG-01 | T6, T11, T12, T22 |
 | SEG-02 | T1, T18 |
 | SEG-03 | T18, T19 |
-| CLI-01, CLI-02 | T17, T22 |
+| CLI-01, CLI-02 (com a E4) | T17, T22 |
+| E2 (bloco sem módulo) | T14, T19 |
+| E3 (grade do JSON bruto) | T24 |
 
 **Cobertura:** os 39 critérios e a E1 estão ligados a tarefas. Nenhum ficou sem tarefa.

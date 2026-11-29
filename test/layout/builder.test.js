@@ -2,7 +2,10 @@
 // linhas de w = 12 no fim, na ordem do MD, e o JSON canônico (os mesmos bytes para a mesma entrada).
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { montarLayout, serializarLayout } from '../../src/layout/builder.js';
+import { geometriaDaPagina } from '../../src/layout/geometria.js';
+import { parseContent } from '../../src/extract/content-parser.js';
 
 const TEMPLATE = { caminho: 'cortex/templates/home.html', area: 'main' };
 const PAGINA = { tipo: 'site-page', id: '7' };
@@ -205,4 +208,42 @@ test('A6: as seções antigas vão para a área do destino na ordem do MD, com a
     'layoutSections.dnd_area.rows[0].0.rows[0].2': ['layoutSections.cx_lp.rows[0].0.rows[0].2'],
     'layoutSections["outra seção"].rows[0].0': ['layoutSections.cx_lp.rows[1].0'],
   });
+});
+
+// --- T24: a grade original lida do JSON bruto (A6 com a E3) -------------------------------------------------
+// Os blocos saem do parseContent do bruto sintético (como no MD da Fase 1), e a geometria, do mesmo bruto.
+const blocosDe = (bruto) => parseContent(bruto).map((b) => ({ bloco: b }));
+const copiarTodos = (blocos) => ({ blocos: blocos.map(({ bloco: { caminho_no_json: origem } }) => ({ origem, modulos: 'copiar' })) });
+
+test('LAY-05 com a E3: colunas w = 8 e w = 4 (x = 0 e x = 8) dão o layout do arquivo de referência; o widget é linha de w = 12', () => {
+  const bruto = {
+    id: '7',
+    layoutSections: { dnd_area: { name: 'dnd_area', type: 'cell', w: 12, x: 0, rows: [{
+      0: { type: 'custom_widget', name: 'widget_1', w: 8, x: 0, params: { path: '/antigo/modules/hero', titulo: 'Olá' } },
+      1: { type: 'module', name: 'widget_2', w: 4, x: 8, params: { path: '@hubspot/rich_text', html: '<p>Oi</p>' } },
+    }] } },
+    widgets: { rodape: { type: 'custom_widget', name: 'rodape', order: 1, body: { module_id: 123, texto: 'Rodapé' } } },
+  };
+  const plano = { blocos: [
+    { origem: 'layoutSections.dnd_area.rows[0].0', modulos: [{ modulo: 'cortex/modules/hero', campos: [{ destino: 'titulo', origem: 'titulo' }], valores: [] }] },
+    { origem: 'layoutSections.dnd_area.rows[0].1', modulos: 'copiar' },
+    { origem: 'widgets.rodape', modulos: 'copiar' },
+  ] };
+  const texto = serializarLayout(montarLayout({ pagina: PAGINA, blocos: blocosDe(bruto), plano, template: TEMPLATE, geometria: geometriaDaPagina(bruto) }));
+  assert.equal(texto, readFileSync(new URL('../fixtures/layout/grade-8-4.json', import.meta.url), 'utf8'));
+});
+
+test('A6 com a E3: a coluna original sem bloco no MD sai da linha; as outras e as células aninhadas mantêm o w e o x', () => {
+  const modulo = (w, x, path, t) => ({ type: 'custom_widget', w, x, params: { path, t } });
+  const bruto = { layoutSections: { dnd_area: { type: 'cell', w: 12, x: 0, rows: [
+    { 0: modulo(4, 0, '/a', 'A'), 1: { type: 'cell', w: 4, x: 4, params: {}, rows: [] }, 2: modulo(4, 8, '/c', 'C') },
+    { 0: { type: 'cell', w: 6, x: 0, rows: [{ 0: modulo(9, 0, '/d', 'D'), 1: modulo(3, 9, '/e', 'E') }] }, 1: { type: 'cell', w: 6, x: 6, rows: [] } },
+  ] } } };
+  const blocos = blocosDe(bruto);
+  const { layoutSections } = montarLayout({ pagina: PAGINA, blocos, plano: copiarTodos(blocos), template: TEMPLATE, geometria: geometriaDaPagina(bruto) });
+  const copiado = (w, x, path, t) => ({ type: 'custom_widget', params: { path, t }, w, x });
+  assert.deepEqual(layoutSections.main.rows, [
+    { 0: copiado(4, 0, '/a', 'A'), 1: copiado(4, 8, '/c', 'C') },
+    { 0: { type: 'cell', params: {}, w: 6, x: 0, rows: [{ 0: copiado(9, 0, '/d', 'D'), 1: copiado(3, 9, '/e', 'E') }] } },
+  ]);
 });

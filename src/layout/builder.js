@@ -8,11 +8,12 @@
 // - origens = { <caminho_no_json do bloco>: [<caminho do nó de módulo no layout>] }, no mesmo formato de
 //   caminho do content-parser. A VAL-04 confere cada bloco só contra os módulos que vieram dele.
 //
-// SPEC_DEVIATION: a A6 pede a grade original com o w e o x de cada coluna, mas o MD (a entrada, A1) guarda
-// só o caminho_no_json, a referência e os campos de cada bloco; o w, o x e os nós sem módulo não estão nele.
-// Reason: a A1 proíbe reler o JSON bruto. A grade é refeita pelos caminhos (seção, linhas, colunas e
-// células na mesma ordem), e as colunas de cada linha dividem as 12 posições em partes iguais, com a sobra
-// na última. Uma coluna que fica sem módulo (descartar, omitir) sai, e as outras dividem a linha.
+// A6 com a E3: a grade é refeita pelos caminhos dos blocos (seção, linhas, colunas e células na mesma
+// ordem), e cada coluna e célula leva o w e o x do seu nó na geometria do JSON bruto (geometria.js). Uma
+// coluna que fica sem módulo (sem bloco no MD, descartar, omitir) sai da linha, e as outras mantêm o w e o
+// x; a soma pode ficar abaixo de 12, o que a VAL-05 aceita. Uma linha em que alguma coluna não tem w e x
+// numéricos na geometria (bruto num formato inesperado, ou sem geometria) divide as 12 posições em partes
+// iguais, com a sobra na última.
 import { ordenarChaves } from '../maps/approve.js';
 import { COPIAR, lerValores, partesDoCaminho } from './plan.js';
 
@@ -118,24 +119,34 @@ function juntar(nos) {
   return { type: 'cell', params: {}, rows: nos.map((no) => ({ 0: Object.assign(no, { w: LARGURA, x: 0 }) })) };
 }
 
-// Esqueleto da grade: um nó por caminho, com os filhos pela parte seguinte do caminho e o bloco que está nele.
-const novoEsqueleto = () => ({ filhos: new Map(), bloco: null });
+// Esqueleto da grade: um nó por caminho (o caminho no JSON bruto, no formato do content-parser), com os
+// filhos pela parte seguinte do caminho e o bloco que está nele.
+const novoEsqueleto = (caminho) => ({ caminho, filhos: new Map(), bloco: null });
 function filho(esqueleto, parte) {
-  if (!esqueleto.filhos.has(parte)) esqueleto.filhos.set(parte, novoEsqueleto());
+  if (!esqueleto.filhos.has(parte)) esqueleto.filhos.set(parte, novoEsqueleto(esqueleto.caminho + segmento(parte)));
   return esqueleto.filhos.get(parte);
 }
 const numericas = (esqueleto) => [...esqueleto.filhos.keys()].filter((chave) => typeof chave === 'string' && CHAVE_NUMERICA.test(chave))
   .sort((a, b) => Number(a) - Number(b));
 const indices = (esqueleto) => (esqueleto ? [...esqueleto.filhos.keys()].filter((chave) => typeof chave === 'number').sort((a, b) => a - b) : []);
 
-function montarGrade(nosDe) {
-  // Uma linha: as colunas (chaves numéricas) que ficaram com algum nó, com w e x refeitos (ver SPEC_DEVIATION).
+function montarGrade(nosDe, geometria) {
+  // E3: o w e o x do nó na geometria do JSON bruto, ou null quando ela não traz os dois como números.
+  const original = (esqueleto) => {
+    const { w, x } = valorNoCaminho(geometria, esqueleto.caminho) ?? {};
+    return Number.isFinite(w) && Number.isFinite(x) ? { w, x } : null;
+  };
+  // Uma linha: as colunas (chaves numéricas) que ficaram com algum nó, com o w e o x originais (A6 com a E3).
   function linha(esqueleto) {
-    const colunas = numericas(esqueleto).map((chave) => no(esqueleto.filhos.get(chave))).filter(Boolean);
+    const colunas = numericas(esqueleto).map((chave) => esqueleto.filhos.get(chave))
+      .map((coluna) => ({ no: no(coluna), posicao: original(coluna) })).filter(({ no: coluna }) => coluna);
     if (colunas.length === 0) return null;
+    if (colunas.every(({ posicao }) => posicao)) {
+      return Object.fromEntries(colunas.map(({ no: coluna, posicao }, i) => [String(i), Object.assign(coluna, posicao)]));
+    }
     const largura = Math.max(1, Math.floor(LARGURA / colunas.length));
     let x = 0;
-    return Object.fromEntries(colunas.map((coluna, i) => {
+    return Object.fromEntries(colunas.map(({ no: coluna }, i) => {
       const w = i === colunas.length - 1 ? Math.max(1, LARGURA - x) : largura;
       Object.assign(coluna, { w, x });
       x += w;
@@ -150,7 +161,12 @@ function montarGrade(nosDe) {
   // Um nó: os módulos do bloco que está nele (se há um) e os nós abaixo dele, em rows e em cells.
   function no(esqueleto) {
     const deLinhas = linhas(esqueleto);
-    const celulas = indices(esqueleto.filhos.get('cells')).map((i) => no(esqueleto.filhos.get('cells').filhos.get(i))).filter(Boolean);
+    const celulas = indices(esqueleto.filhos.get('cells')).map((i) => esqueleto.filhos.get('cells').filhos.get(i))
+      .map((celula) => {
+        const resultado = no(celula);
+        const posicao = resultado && original(celula);
+        return posicao ? Object.assign(resultado, posicao) : resultado;
+      }).filter(Boolean);
     let resultado = esqueleto.bloco ? juntar(nosDe(esqueleto.bloco)) : null;
     if (resultado === null && deLinhas.length === 0 && celulas.length === 0) return null;
     resultado ??= { type: 'cell', params: {} };
@@ -181,8 +197,9 @@ function caminhosDasOrigens(layoutSections, origemDe) {
 }
 
 // pagina = { tipo, id }; blocos = saída de identificarBlocos (na ordem do MD); plano = { blocos: [{ origem,
-// modulos }] } (plan.js); template = { caminho, area } do template-map.
-export function montarLayout({ pagina, blocos, plano, template }) {
+// modulos }] } (plan.js); template = { caminho, area } do template-map; geometria = geometriaDaPagina do
+// JSON bruto (E3). Da geometria só saem números (w e x): nenhuma string do bruto entra no layout.
+export function montarLayout({ pagina, blocos, plano, template, geometria = {} }) {
   const doPlano = new Map(plano.blocos.map(({ origem, modulos }) => [origem, modulos]));
   const origemDe = new WeakMap();
   const nosDe = (bloco) => {
@@ -197,12 +214,12 @@ export function montarLayout({ pagina, blocos, plano, template }) {
     if (bloco.estrutura !== ESTRUTURA_EM_GRADE) continue;
     const [, nomeDaSecao, ...resto] = partesDoCaminhoNoJson(bloco.caminho_no_json) ?? [];
     if (nomeDaSecao === undefined) continue;
-    if (!secoes.has(nomeDaSecao)) secoes.set(nomeDaSecao, novoEsqueleto());
+    if (!secoes.has(nomeDaSecao)) secoes.set(nomeDaSecao, novoEsqueleto(`${ESTRUTURA_EM_GRADE}${segmento(nomeDaSecao)}`));
     let esqueleto = secoes.get(nomeDaSecao);
     for (const parte of resto) esqueleto = filho(esqueleto, parte);
     esqueleto.bloco = bloco;
   }
-  const { linhasDaSecao } = montarGrade(nosDe);
+  const { linhasDaSecao } = montarGrade(nosDe, geometria);
   const rows = [...secoes.values()].flatMap(linhasDaSecao);
   // A6: cada bloco de widgets e widgetContainers vira uma linha de coluna única, depois da grade.
   for (const { bloco } of blocos) {

@@ -1,9 +1,9 @@
 // Comando layout (LAY-01 a LAY-06, VAL-06, VAL-07, EST-02, EST-03, CLI-01, CLI-02, OBS-01, AGT-01, AGT-03,
 // AGT-05, AGT-06): roda sem o token da HubSpot (SEG-01) e só chama a Claude API com --agente. Para cada
 // página do escopo (A2), em ordem de tipo e de id: lê o MD (A1), pula a página se as entradas não mudaram
-// (EST-02), resolve o template (LAY-02), faz o plano pelo mapa (ou, com --agente, pede ao agente o plano dos
-// blocos que o mapa não resolveu), monta e valida o layout e grava o arquivo e o estado, ou deixa a página
-// pendente com o motivo (VAL-06). Cada página tem a sua transação (EST-03): uma execução interrompida é
+// (EST-02), resolve o template (LAY-02), lê do JSON bruto só a geometria da grade (E3), faz o plano pelo
+// mapa (ou, com --agente, pede ao agente o plano dos blocos que o mapa não resolveu), monta e valida o
+// layout e grava o arquivo e o estado, ou deixa a página pendente com o motivo (VAL-06). Cada página tem a sua transação (EST-03): uma execução interrompida é
 // retomada só rodando de novo.
 import { createHash } from 'node:crypto';
 import { existsSync } from 'node:fs';
@@ -15,6 +15,7 @@ import { AutenticacaoClaudeError, ClaudeError, createClaudeClient } from '../age
 import { pedirPlano } from '../agent/layout-agent.js';
 import { montarLayout, serializarLayout } from '../layout/builder.js';
 import { stringsDeConteudo } from '../layout/content-strings.js';
+import { geometriaDaPagina } from '../layout/geometria.js';
 import { planoParcial, planoPorMapa } from '../layout/plan.js';
 import { validarLayout } from '../layout/validator.js';
 import { jsonCanonico } from '../maps/approve.js';
@@ -38,7 +39,7 @@ const INTEIRO_POSITIVO = /^[1-9]\d*$/;
 
 const sha256 = (texto) => createHash('sha256').update(texto).digest('hex');
 
-// Segurança: o caminho do MD vem do banco; só é lido se ficar dentro de data/markdown.
+// Segurança: o caminho do MD e o do JSON bruto vêm do banco; só são lidos dentro de data/markdown e data/raw.
 function dentroDe(pasta, caminho) {
   const rel = relative(pasta, caminho);
   return rel !== '' && !rel.startsWith('..') && !isAbsolute(rel);
@@ -58,7 +59,7 @@ function lerOpcoes(argv, err) {
 }
 
 // Caso de borda (MD inválido, decisão do orquestrador): o MD não existe ou os blocos não podem ser lidos.
-// O JSON bruto não é relido (A1).
+// O conteúdo do layout vem só daqui (A1 com a E3).
 async function lerMd(dataDir, linha) {
   if (!linha.arquivo_md) return { motivo: 'MD inválido: sem MD' };
   const arquivo = resolve(dirname(dataDir), linha.arquivo_md);
@@ -74,10 +75,30 @@ async function lerMd(dataDir, linha) {
   return lidos.motivo ? { motivo: `MD inválido: ${lidos.motivo}` } : { texto, blocos: lidos.blocos };
 }
 
-// EST-02 (decisão do orquestrador): o sha256 do JSON canônico com o texto do MD, as linhas do module-map
-// dos módulos legados da página (null quando não há linha), a linha do template-map e os hashes do
-// catálogo dos módulos e do template usados.
-function hashDeEntrada({ texto, identificados, moduleMap, linhaTemplate, catalogo }) {
+// E3: do JSON bruto sai só a geometria de layoutSections (geometria.js). O arquivo precisa estar em data/raw
+// e ter o hash_raw do inventário, para a grade ser a da mesma versão da página que gerou o MD. Ausente,
+// ilegível ou com outro hash, a página fica pendente com JSON bruto inválido: <motivo>.
+async function lerGeometria(dataDir, linha) {
+  const arquivo = resolve(dirname(dataDir), linha.arquivo_raw);
+  if (!dentroDe(join(dataDir, 'raw'), arquivo)) return { motivo: 'JSON bruto inválido: fora de data/raw' };
+  let bytes;
+  try {
+    bytes = await readFile(arquivo);
+  } catch (erro) {
+    return { motivo: `JSON bruto inválido: ${erro.code === 'ENOENT' ? 'arquivo não encontrado' : `não foi possível ler (${erro.code})`}` };
+  }
+  if (sha256(bytes) !== linha.hash_raw) return { motivo: 'JSON bruto inválido: hash diferente do inventário' };
+  try {
+    return { geometria: geometriaDaPagina(JSON.parse(bytes.toString('utf8'))) };
+  } catch {
+    return { motivo: 'JSON bruto inválido: JSON inválido' };
+  }
+}
+
+// EST-02 (decisão do orquestrador): o sha256 do JSON canônico com o texto do MD, o hash_raw da página (E3),
+// as linhas do module-map dos módulos legados da página (null quando não há linha), a linha do template-map
+// e os hashes do catálogo dos módulos e do template usados.
+function hashDeEntrada({ texto, hashRaw, identificados, moduleMap, linhaTemplate, catalogo }) {
   const doCatalogo = new Map(catalogo.modulos.map(({ caminho, hash }) => [caminho, hash]));
   const modulos = {};
   const usados = {};
@@ -89,7 +110,7 @@ function hashDeEntrada({ texto, identificados, moduleMap, linhaTemplate, catalog
     } else if (classe === CLASSES.TEMA_NOVO) usados[modulo] = doCatalogo.get(modulo) ?? null;
   }
   const template = linhaTemplate ? catalogo.templates.find(({ caminho }) => caminho === linhaTemplate.destino)?.hash ?? null : null;
-  return sha256(jsonCanonico({ md: texto, modulos, template: linhaTemplate, catalogo: { modulos: usados, template } }));
+  return sha256(jsonCanonico({ md: texto, raw: hashRaw, modulos, template: linhaTemplate, catalogo: { modulos: usados, template } }));
 }
 
 // LAY-06: data/layouts/<idioma>/<tipo>-<id>.json, com o idioma como na MD-01 (a mesma validação do nome).
@@ -110,7 +131,7 @@ function juntarPlanos(identificados, doMapa, doAgente) {
 // (OBS-01). Reprovada nas duas, as respostas vão para data/layouts/_reprovados/<tipo>-<id>.json. Devolve
 // { layout } ou { motivo }. AutenticacaoClaudeError sobe e para a execução (AGT-05); outro ClaudeError deixa
 // só esta página pendente.
-async function layoutPeloAgente({ linha, contexto, md, identificados, template }) {
+async function layoutPeloAgente({ linha, contexto, md, identificados, template, geometria }) {
   const { ctx, store, moduleMap, catalogo, agente, execucaoId } = contexto;
   const parcial = planoParcial({ blocos: identificados, moduleMap });
   if (parcial.erro) return { motivo: parcial.erro };
@@ -132,7 +153,9 @@ async function layoutPeloAgente({ linha, contexto, md, identificados, template }
     let motivo = pedido.ok ? null : pedido.motivo;
     let layout = null;
     if (pedido.ok) {
-      layout = montarLayout({ pagina: linha, blocos: identificados, plano: juntarPlanos(identificados, parcial.plano, pedido.plano), template });
+      layout = montarLayout({
+        pagina: linha, blocos: identificados, plano: juntarPlanos(identificados, parcial.plano, pedido.plano), template, geometria,
+      });
       const validacao = validarLayout({ layout, blocos: identificados, catalogo, moduleMap, origem: ORIGEM_AGENTE, mdTexto: md.texto });
       if (!validacao.ok) motivo = validacao.motivo;
     }
@@ -157,7 +180,7 @@ async function processarPagina(linha, contexto) {
   if (md.motivo) return { motivo: md.motivo };
   const identificados = identificarBlocos(md.blocos, store.modulosDaPagina(linha.tipo, linha.id), ctx.migracao);
   const linhaTemplate = templateMap.templates[linha.template_path] ?? null;
-  const hash = hashDeEntrada({ texto: md.texto, identificados, moduleMap, linhaTemplate, catalogo });
+  const hash = hashDeEntrada({ texto: md.texto, hashRaw: linha.hash_raw, identificados, moduleMap, linhaTemplate, catalogo });
   if (linha.estado_migracao === ESTADOS.LAYOUT_VALIDADO && linha.hash_entrada_layout === hash) {
     return { semMudanca: linha.origem_layout };
   }
@@ -165,6 +188,9 @@ async function processarPagina(linha, contexto) {
   // LAY-02: sem template no mapa, a página fica pendente, e o agente não é chamado para ela.
   if (!linhaTemplate) return { motivo: `template sem mapa: ${linha.template_path}` };
   const template = { caminho: linhaTemplate.destino, area: linhaTemplate.area };
+  const bruto = await lerGeometria(ctx.dataDir, linha);
+  if (bruto.motivo) return { motivo: bruto.motivo };
+  const { geometria } = bruto;
   const resultado = planoPorMapa({ blocos: identificados, moduleMap });
   let layout;
   let origem = ORIGEM_MAPA;
@@ -172,13 +198,13 @@ async function processarPagina(linha, contexto) {
     // A7 e AGT-06: sem --agente, ou depois de --limite páginas no agente, a página fica pendente.
     if (!agente || agente.restantes <= 0) return { motivo: `requer agente: ${resultado.requerAgente}` };
     agente.restantes -= 1;
-    const doAgente = await layoutPeloAgente({ linha, contexto, md, identificados, template });
+    const doAgente = await layoutPeloAgente({ linha, contexto, md, identificados, template, geometria });
     if (doAgente.motivo) return { motivo: doAgente.motivo };
     ({ layout } = doAgente);
     origem = ORIGEM_AGENTE;
   } else {
     if (resultado.erro) return { motivo: resultado.erro };
-    layout = montarLayout({ pagina: linha, blocos: identificados, plano: resultado.plano, template });
+    layout = montarLayout({ pagina: linha, blocos: identificados, plano: resultado.plano, template, geometria });
     const validacao = validarLayout({ layout, blocos: identificados, catalogo, moduleMap, origem: ORIGEM_MAPA, mdTexto: md.texto });
     if (!validacao.ok) return { motivo: validacao.motivo };
   }

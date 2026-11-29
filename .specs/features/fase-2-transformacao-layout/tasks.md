@@ -476,12 +476,12 @@ T24 → T21 → T22 → T23
 - **Requisitos:** A6, LAY-05 e LAY-06 com a E3, EST-02
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] Uma seção sintética com colunas `w = 8` e `w = 4` (`x = 0` e `x = 8`) dá um layout com os mesmos `w` e `x`, comparado com um arquivo de referência escrito à mão
-  - [ ] Uma coluna original sem bloco no MD sai da linha, e as outras mantêm o `w` e o `x`
-  - [ ] Os widgets continuam como linhas de `w = 12` (A6)
-  - [ ] Mudar só o `w` no JSON bruto (com `hash_raw` novo) refaz a página, e o mesmo JSON não refaz
-  - [ ] Um JSON bruto ausente deixa a página pendente com o motivo exato
-  - [ ] O layout não leva nenhuma string do JSON bruto que não esteja no MD: o teste põe um texto só no bruto e confere que ele não aparece
+  - [x] Uma seção sintética com colunas `w = 8` e `w = 4` (`x = 0` e `x = 8`) dá um layout com os mesmos `w` e `x`, comparado com um arquivo de referência escrito à mão
+  - [x] Uma coluna original sem bloco no MD sai da linha, e as outras mantêm o `w` e o `x`
+  - [x] Os widgets continuam como linhas de `w = 12` (A6)
+  - [x] Mudar só o `w` no JSON bruto (com `hash_raw` novo) refaz a página, e o mesmo JSON não refaz
+  - [x] Um JSON bruto ausente deixa a página pendente com o motivo exato
+  - [x] O layout não leva nenhuma string do JSON bruto que não esteja no MD: o teste põe um texto só no bruto e confere que ele não aparece
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(layout): usa a grade original do JSON bruto no montador`
 

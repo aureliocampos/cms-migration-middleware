@@ -1,0 +1,63 @@
+{
+  "layoutSections": {
+    "main": {
+      "name": "main",
+      "params": {},
+      "rows": [
+        {
+          "0": {
+            "name": "modulo-1-1",
+            "params": {
+              "path": "/cortex/modules/hero",
+              "titulo": "Olá"
+            },
+            "type": "custom_widget",
+            "w": 8,
+            "x": 0
+          },
+          "1": {
+            "name": "widget_2",
+            "params": {
+              "html": "<p>Oi</p>",
+              "path": "@hubspot/rich_text"
+            },
+            "type": "module",
+            "w": 4,
+            "x": 8
+          }
+        },
+        {
+          "0": {
+            "name": "rodape",
+            "params": {
+              "module_id": 123,
+              "texto": "Rodapé"
+            },
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "origens": {
+    "layoutSections.dnd_area.rows[0].0": [
+      "layoutSections.main.rows[0].0"
+    ],
+    "layoutSections.dnd_area.rows[0].1": [
+      "layoutSections.main.rows[0].1"
+    ],
+    "widgets.rodape": [
+      "layoutSections.main.rows[1].0"
+    ]
+  },
+  "pagina": {
+    "id": "7",
+    "tipo": "site-page"
+  },
+  "templatePath": "cortex/templates/home.html"
+}

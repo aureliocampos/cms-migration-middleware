@@ -70,7 +70,11 @@ const escreverMapas = (moduleMap = MODULE_MAP, templateMap = TEMPLATE_MAP) => {
 };
 
 // Inventário da Fase 1 com as páginas em md_gerado, o MD do renderMarkdown, as referências resolvidas em
-// pagina_modulos e o catálogo do tema novo gravado pelo mapear.
+// pagina_modulos e o catálogo do tema novo gravado pelo mapear. T24 (E3): o JSON bruto de cada página fica
+// em data/raw/paginas, com o hash_raw do inventário = sha256 dos bytes; p.bruto troca o bruto gravado (o MD
+// continua o da página) e p.semBruto não grava nenhum.
+const sha256 = (texto) => createHash('sha256').update(texto).digest('hex');
+const arquivoBruto = (id) => join(dataDir, 'raw', 'paginas', `site-page-${id}.json`);
 function inventario(paginas) {
   const store = openStore(':memory:', { agora: () => '2026-11-29T12:00:00.000Z' });
   const execucaoId = store.iniciarExecucao('extract');
@@ -80,8 +84,14 @@ function inventario(paginas) {
     store.gravarChecagem('modulo', caminho, { existe: 'sim', tema });
   }
   for (const p of paginas) {
-    const pagina = { id: p.id, name: `Página ${p.id}`, language: 'pt-br', templatePath: p.templatePath, widgets: p.widgets };
-    store.registrarPagina({ tipo: 'site-page', id: p.id, hash: `h${p.id}`, execucaoId, arquivoRaw: `data/raw/paginas/site-page-${p.id}.json`,
+    const pagina = { id: p.id, name: `Página ${p.id}`, language: 'pt-br', templatePath: p.templatePath, widgets: p.widgets,
+      ...(p.layoutSections && { layoutSections: p.layoutSections }) };
+    const bruto = JSON.stringify(p.bruto ?? pagina);
+    if (!p.semBruto) {
+      mkdirSync(join(dataDir, 'raw', 'paginas'), { recursive: true });
+      writeFileSync(arquivoBruto(p.id), bruto);
+    }
+    store.registrarPagina({ tipo: 'site-page', id: p.id, hash: sha256(bruto), execucaoId, arquivoRaw: `data/raw/paginas/site-page-${p.id}.json`,
       meta: { ...pagina, tema: 'antigo', temaLegado: true } });
     store.gravarChecagem('template', p.templatePath, { existe: 'sim', tema: 'antigo' });
     const blocos = parseContent(pagina);
@@ -250,6 +260,83 @@ test('CLI-02: sem os JSONs de mapa, sai com 1, diz para rodar aprovar-mapas e n�
   });
   assert.deepEqual(eventos(store, '1'), eventosAntes);
   assert.equal(existsSync(join(dataDir, 'layouts')), false);
+});
+
+// --- T24: a grade original lida do JSON bruto (A6, LAY-05 e LAY-06 com a E3, EST-02) -----------------------
+const coluna = (w, x, path, campos) => ({ type: 'custom_widget', w, x, params: { path, ...campos } });
+const GRADE = { id: '7', templatePath: HOME, widgets: {}, layoutSections: { dnd_area: { name: 'dnd_area', type: 'cell', w: 12, x: 0, rows: [{
+  0: coluna(8, 0, '/antigo/modules/hero-banner', { titulo: 'Olá' }),
+  1: coluna(4, 8, 'antigo/modules/cta', { link: { url: { href: 'https://site/c' } }, texto_extra: 'Clique' }),
+}] } } };
+// Troca o JSON bruto gravado e, com novoHash, o hash_raw do inventário (como faria uma nova extração).
+function trocarBruto(store, id, texto, { novoHash = true } = {}) {
+  writeFileSync(arquivoBruto(id), texto);
+  if (novoHash) store.db.prepare("UPDATE paginas SET hash_raw = ? WHERE tipo = 'site-page' AND id = ?").run(sha256(texto), id);
+}
+const primeiraLinha = (id) => JSON.parse(readFileSync(arquivoLayout(id), 'utf8')).layoutSections.dnd_area.rows[0];
+const posicoes = (linha) => Object.fromEntries(Object.entries(linha).map(([chave, { w, x }]) => [chave, { w, x }]));
+
+test('LAY-05 com a E3 e EST-02: o layout usa o w e o x do JSON bruto; o mesmo bruto não refaz, e mudar só o w (hash_raw novo) refaz', async () => {
+  const store = inventario([GRADE]);
+  escreverMapas();
+  const primeira = await executar(store);
+  assert.equal(primeira.codigo, 0, primeira.erros.join('\n'));
+  assert.equal(estado(store, '7').estado_migracao, 'layout_validado', estado(store, '7').erro);
+  assert.deepEqual(posicoes(primeiraLinha('7')), { 0: { w: 8, x: 0 }, 1: { w: 4, x: 8 } });
+
+  // O mesmo JSON bruto: nada é refeito.
+  const antes = { mtime: instante(arquivoLayout('7')), eventos: eventos(store, '7'), hash: estado(store, '7').hash_entrada_layout };
+  const segunda = await executar(store);
+  assert.equal(segunda.saida[0], 'layout: 1 páginas no escopo, 1 validadas pelo mapa, 0 validadas pelo agente, 0 pendentes (1 sem mudança desde a última execução)');
+  assert.deepEqual({ mtime: instante(arquivoLayout('7')), eventos: eventos(store, '7'), hash: estado(store, '7').hash_entrada_layout }, antes);
+
+  // Só o w da 2ª coluna muda no bruto, com o hash_raw novo: a página é refeita com o w novo.
+  const bruto = JSON.parse(readFileSync(arquivoBruto('7'), 'utf8'));
+  bruto.layoutSections.dnd_area.rows[0][1].w = 3;
+  trocarBruto(store, '7', JSON.stringify(bruto));
+  const terceira = await executar(store);
+  assert.equal(terceira.saida[0], 'layout: 1 páginas no escopo, 1 validadas pelo mapa, 0 validadas pelo agente, 0 pendentes (0 sem mudança desde a última execução)');
+  assert.notEqual(estado(store, '7').hash_entrada_layout, antes.hash);
+  assert.deepEqual(eventos(store, '7').slice(-2).map(({ de, para }) => [de, para]), [['layout_validado', 'md_gerado'], ['md_gerado', 'layout_validado']]);
+  assert.deepEqual(posicoes(primeiraLinha('7')), { 0: { w: 8, x: 0 }, 1: { w: 3, x: 8 } });
+});
+
+test('A1 com a E3: o layout não leva nenhuma string do JSON bruto que não esteja no MD', async () => {
+  // O bruto tem a mesma grade, mas com textos que o MD não tem: rótulos e classes nos contêineres e um
+  // título diferente no módulo. O conteúdo tem de vir do MD (titulo = Olá).
+  const bruto = structuredClone(GRADE);
+  Object.assign(bruto.layoutSections.dnd_area, { label: 'SO-NO-BRUTO rótulo', cssClass: 'so-no-bruto-classe', rowMetaData: [{ styles: 'SO-NO-BRUTO estilo' }] });
+  bruto.layoutSections.dnd_area.rows[0][0].params.titulo = 'SO-NO-BRUTO título';
+  bruto.layoutSections.dnd_area.rows[0][1].cssId = 'SO-NO-BRUTO-id';
+  const store = inventario([{ ...GRADE, bruto }]);
+  escreverMapas();
+  const { codigo, erros } = await executar(store);
+  assert.equal(codigo, 0, erros.join('\n'));
+  assert.equal(estado(store, '7').estado_migracao, 'layout_validado', estado(store, '7').erro);
+  const texto = readFileSync(arquivoLayout('7'), 'utf8');
+  assert.equal(/SO-NO-BRUTO|so-no-bruto/.test(texto), false);
+  assert.equal(primeiraLinha('7')[0].params.titulo, 'Olá');
+  assert.deepEqual(posicoes(primeiraLinha('7')), { 0: { w: 8, x: 0 }, 1: { w: 4, x: 8 } });
+});
+
+test('E3: JSON bruto ausente, ilegível, com outro hash ou fora de data/raw deixa a página pendente com o motivo exato', async () => {
+  const pagina = (id, extra = {}) => ({ ...MAPEADA, id, ...extra });
+  const store = inventario([pagina('8', { semBruto: true }), pagina('9'), pagina('10'), pagina('11', { semBruto: true }), pagina('12')]);
+  escreverMapas();
+  trocarBruto(store, '9', '{ isto não é JSON');
+  trocarBruto(store, '10', JSON.stringify({ ...MAPEADA, id: '10', name: 'Outra versão' }), { novoHash: false });
+  mkdirSync(arquivoBruto('11'));
+  store.db.prepare("UPDATE paginas SET arquivo_raw = 'data/../fora.json' WHERE tipo = 'site-page' AND id = '12'").run();
+  const { codigo } = await executar(store);
+  assert.equal(codigo, 0);
+  assert.deepEqual(['8', '9', '10', '11', '12'].map((id) => [estado(store, id).estado_migracao, estado(store, id).erro]), [
+    ['md_gerado', 'layout: JSON bruto inválido: arquivo não encontrado'],
+    ['md_gerado', 'layout: JSON bruto inválido: JSON inválido'],
+    ['md_gerado', 'layout: JSON bruto inválido: hash diferente do inventário'],
+    ['md_gerado', 'layout: JSON bruto inválido: não foi possível ler (EISDIR)'],
+    ['md_gerado', 'layout: JSON bruto inválido: fora de data/raw'],
+  ]);
+  for (const id of ['8', '9', '10', '11', '12']) assert.equal(existsSync(arquivoLayout(id)), false);
 });
 
 // --- T20: layout --agente (AGT-01, AGT-03, AGT-05, AGT-06, VAL-07, OBS-01, SEG-02) ---------------------------

@@ -35,7 +35,7 @@ const COLUNAS = [
 // como fórmula pelo Excel ou pelo Sheets; o prefixo ' o mantém como texto.
 const INICIO_DE_FORMULA = /^[=+\-@\t\r]/;
 
-function celula(valor) {
+export function celula(valor) {
   const texto = valor === null || valor === undefined ? '' : String(valor);
   const seguro = INICIO_DE_FORMULA.test(texto) ? `'${texto}` : texto;
   return `"${seguro.replaceAll('"', '""')}"`;

@@ -169,10 +169,10 @@ T21 → T22 → T23
 - **Requisitos:** MAP-06, MAP-09
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] Lê igual o mesmo conteúdo em 4 variantes: com e sem BOM, `,` e `;`, CRLF e LF. Também lê aspas com o separador e com quebra de linha dentro
-  - [ ] `escreverCsv` → `lerCsv` devolve os mesmos valores, inclusive um valor que começa com `=`
-  - [ ] A mescla mantém o `destino` e o `aprovado` editados, atualiza as colunas informativas, põe as linhas novas no fim e deixa as que saíram com `usos = 0`
-  - [ ] Uma linha com número errado de colunas gera um erro com o número da linha
+  - [x] Lê igual o mesmo conteúdo em 4 variantes: com e sem BOM, `,` e `;`, CRLF e LF. Também lê aspas com o separador e com quebra de linha dentro
+  - [x] `escreverCsv` → `lerCsv` devolve os mesmos valores, inclusive um valor que começa com `=`
+  - [x] A mescla mantém o `destino` e o `aprovado` editados, atualiza as colunas informativas, põe as linhas novas no fim e deixa as que saíram com `usos = 0`
+  - [x] Uma linha com número errado de colunas gera um erro com o número da linha
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(maps): adiciona leitura, escrita e mescla de CSV`
 

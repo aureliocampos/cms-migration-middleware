@@ -342,10 +342,10 @@ T21 → T22 → T23
 - **Requisitos:** LAY-05, LAY-06, A6
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] Uma página com seção de 2 colunas e 2 widgets dá o layout esperado, com o arquivo de referência comparado byte a byte
-  - [ ] A mesma entrada dá os mesmos bytes duas vezes
-  - [ ] Uma página em branco dá um layout só com o template
-  - [ ] Um bloco `'descartar'` não aparece no layout
+  - [x] Uma página com seção de 2 colunas e 2 widgets dá o layout esperado, com o arquivo de referência comparado byte a byte
+  - [x] A mesma entrada dá os mesmos bytes duas vezes
+  - [x] Uma página em branco dá um layout só com o template
+  - [x] Um bloco `'descartar'` não aparece no layout
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(layout): monta o layout no tema novo a partir do plano`
 

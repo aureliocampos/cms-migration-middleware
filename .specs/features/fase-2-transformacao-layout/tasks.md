@@ -9,7 +9,7 @@ Implemente estas tarefas com a skill `tlc-spec-driven`: **ative-a pelo nome e si
 ---
 
 **Spec:** [spec.md](spec.md) (com a E1) · **Design:** [design.md](design.md) · **Contexto:** [context.md](context.md)
-**Status:** Aprovadas em 2026-11-29. Fases A a D concluídas (T1 a T20), com as bordas A→B, B→C, C→D e D→E validadas. A Fase E ganhou a T24 (emenda E3, decisão do usuário) e o T22 foi ampliado (E4).
+**Status:** Aprovadas em 2026-11-29. Fases A a E concluídas (T1 a T24, 547 testes), com as cinco bordas validadas. A Fase E ganhou a T24 (emenda E3, decisão do usuário) e a T22 foi ampliada (E4). Os checkboxes da T17 foram marcados pelo orquestrador depois de conferir os testes (o worker da T17 não os marcou por causa da duplicação corrigida em 45daae0). Verifier: em andamento.
 
 ---
 
@@ -384,12 +384,12 @@ T24 → T21 → T22 → T23
 - **Requisitos:** LAY-01, LAY-02, LAY-06, VAL-06, EST-02, EST-03, CLI-01, CLI-02, OBS-01, AGT-06, casos de borda
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] Com 4 páginas sintéticas (mapeada, template sem mapa, campo sem mapa e MD adulterado), o resultado é 1 `layout_validado` e 3 pendentes com os motivos exatos
-  - [ ] Uma segunda execução sem mudança não regrava nada: o `mtime` e o conteúdo são os mesmos
-  - [ ] Mudar uma linha do mapa usada pela página refaz só ela
-  - [ ] `--limite 3` sem `--agente` e `--limite 0` saem com 1
-  - [ ] Sem os JSONs de mapa, sai com 1 e a mensagem
-  - [ ] Nenhuma chamada de rede acontece, pelo `fetch` falso
+  - [x] Com 4 páginas sintéticas (mapeada, template sem mapa, campo sem mapa e MD adulterado), o resultado é 1 `layout_validado` e 3 pendentes com os motivos exatos
+  - [x] Uma segunda execução sem mudança não regrava nada: o `mtime` e o conteúdo são os mesmos
+  - [x] Mudar uma linha do mapa usada pela página refaz só ela
+  - [x] `--limite 3` sem `--agente` e `--limite 0` saem com 1
+  - [x] Sem os JSONs de mapa, sai com 1 e a mensagem
+  - [x] Nenhuma chamada de rede acontece, pelo `fetch` falso
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(commands): adiciona o comando layout pelo mapa aprovado`
 

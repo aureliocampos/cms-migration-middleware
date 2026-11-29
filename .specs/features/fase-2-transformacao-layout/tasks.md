@@ -535,7 +535,7 @@ T24 → T21 → T22 → T23
 - **Requisitos:** documentação de CLI-01, A7, A9 e ADR-011/012
 - **Ferramentas:** MCP nenhum. Skills: `docs-writer`
 - **Pronto quando:**
-  - [ ] Todos os comandos do README existem no `package.json`, e os links relativos apontam para arquivos que existem
+  - [x] Todos os comandos do README existem no `package.json`, e os links relativos apontam para arquivos que existem
 - **Testes:** none · **Gate:** build
 - **Commit:** `docs: documenta a Fase 2 no README`
 

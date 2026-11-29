@@ -4,7 +4,7 @@ Ferramenta de linha de comando para inventariar, extrair e migrar as páginas do
 
 A conta tem cerca de seis temas (Academy, Cortex Intelligence e variações). Parte dos temas, templates e módulos já foi excluída, e as páginas que dependiam deles aparecem em branco no editor, embora o conteúdo continue acessível pela API. Esta ferramenta lê esse conteúdo direto da API, normaliza, reorganiza no tema novo e carrega de volta com backup e revisão humana.
 
-> **Status: Fase 1 (inventário, extração e Markdown), com o código pronto e coberto por testes.** Os comandos `extract`, `transform` e `report` inventariam todas as site pages e landing pages da sandbox no SQLite, registram o tema, o template e os módulos de cada página, geram um Markdown verificável por página e entregam o inventário em CSV e num painel HTML (veja [Fase 1](#fase-1-inventário-extração-e-markdown)). Falta a execução real na sandbox. As etapas de backup, carga e publicação ainda são plano. A Fase 0 (validação da API) terminou, e os comandos dela continuam disponíveis. O plano completo está em [docs/diretrizes-iniciais.md](docs/diretrizes-iniciais.md). As especificações estão em [.specs/features/fase-0-validacao-api/spec.md](.specs/features/fase-0-validacao-api/spec.md) e [.specs/features/fase-1-inventario-extracao/spec.md](.specs/features/fase-1-inventario-extracao/spec.md).
+> **Status: Fase 2 (transformação para o tema `cortex`), com o código pronto e coberto por testes.** Os comandos `mapear`, `aprovar-mapas` e `layout` propõem os mapas de módulo, campo e template, recebem a aprovação humana por CSV e geram um layout validado no tema novo para cada página (veja [Fase 2](#fase-2-transformação-para-o-tema-cortex)). A Fase 1 (`extract`, `transform` e `report`) inventaria as site pages e landing pages no SQLite, gera um Markdown verificável por página e entrega o inventário em CSV e num painel HTML (veja [Fase 1](#fase-1-inventário-extração-e-markdown)). Falta a execução real das duas fases na sandbox. As etapas de backup, carga e publicação ainda são plano. A Fase 0 (validação da API) terminou, e os comandos dela continuam disponíveis. O plano completo está em [docs/diretrizes-iniciais.md](docs/diretrizes-iniciais.md). As especificações estão em [.specs/features/fase-0-validacao-api/spec.md](.specs/features/fase-0-validacao-api/spec.md), [.specs/features/fase-1-inventario-extracao/spec.md](.specs/features/fase-1-inventario-extracao/spec.md) e [.specs/features/fase-2-transformacao-layout/spec.md](.specs/features/fase-2-transformacao-layout/spec.md).
 
 ## Regras de segurança
 
@@ -77,21 +77,26 @@ Os itens marcados com *(planejado)* ainda não existem.
 
 ```text
 .env                      token da sandbox (não versionado, veja Configuração)
-cli.js                    comandos extract, transform e report (planejado: backup e load)
+cli.js                    comandos extract, transform, report, mapear, aprovar-mapas e layout (planejado: backup e load)
 config/
   hubspot.json            URL base, caminhos da API 2026-09 e das APIs legadas, tamanho de página, ambientes da Source Code API e limites do cliente
   content-types.json      tipos de conteúdo e seus adaptadores
   migracao.json           tema novo, temas nativos do HubSpot e ambiente da Source Code API
-  module-map.json         (planejado) módulo antigo → módulo do tema novo
+  agente.json             modelo, esforço, limite de tokens e fallbacks do agente de layout
+  module-map.json         módulo e campos antigos → módulo e campos do tema novo, gerado pelo aprovar-mapas
+  template-map.json       template antigo → template e área do tema novo, gerado pelo aprovar-mapas
 scripts/fase0/            comandos da Fase 0 (npm run fase0:*)
 src/
-  commands/               comandos extract, transform e report, chamados pelo cli.js
+  commands/               comandos extract, transform, report, mapear, aprovar-mapas e layout, chamados pelo cli.js
   core/                   configuração, logger com mascaramento, cliente HubSpot (auth, pausa, retry 429), escrita atômica
   store/                  SQLite: schema versionado, máquina de estados e consultas do inventário
   extract/                tipos de conteúdo, listagem paginada, índices de módulos e templates, parser de conteúdo,
                           resolução de dependências e checagem na Source Code API
   transform/              Markdown por página, verificação do MD e da cobertura do conteúdo
-                          (planejado: mapper, agente de IA, validador)
+  catalog/                catálogo dos módulos e templates do tema novo
+  maps/                   campos observados, proposta, leitura e escrita dos CSVs e aprovação dos mapas
+  layout/                 plano pelo mapa, geometria da grade original, montador e validador do layout
+  agent/                  cliente da Claude API (fetch, retry e cache) e agente de layout
   report/                 relatório de campos da Fase 0, exportação CSV e painel HTML
   backup/                 (planejado) snapshot e rollback de produção
   load/                   (planejado) casamento sandbox ↔ produção, atualização do rascunho, publicação
@@ -101,7 +106,10 @@ data/                     versionado no repositório privado (ADR-005)
   migracao.db             inventário e estado de cada página
   markdown/<idioma>/      um .md por página
   relatorios/             inventario.csv e painel.html
-  layouts/                (planejado) JSON de layout no tema novo
+  catalogo/               modulos.json e templates.json do tema novo
+  mapas/                  mapa-modulos.csv, mapa-campos.csv e mapa-templates.csv, revisados por pessoa
+  layouts/<idioma>/       um JSON de layout validado por página (e _reprovados/, as respostas reprovadas do agente)
+  agente/respostas/       cache das respostas do agente
   backups/producao/       (planejado) JSON de produção antes de cada carga
 ```
 
@@ -120,13 +128,15 @@ Você precisa do Node.js 24 ou mais recente. O projeto não tem dependências, e
 
 2. Preencha `HUBSPOT_TOKEN_SANDBOX` com o token da sandbox.
 3. Confirme o token com `npm run fase0:check-token`.
+4. Opcional: preencha `ANTHROPIC_API_KEY` com a chave da Claude API. Só o `npm run layout -- --agente` lê essa chave, e os outros comandos rodam sem ela.
 
-O token fica só no `.env`, que o `.gitignore` exclui junto com qualquer variante (`.env.local`, `.env.production`). Os comandos nunca imprimem o token, e qualquer ocorrência dele nos logs e nas mensagens de erro vira `***` ([ADR-004](docs/adr/004-segredos-em-env-mascarados-nos-logs.md)).
+O token e a chave ficam só no `.env`, que o `.gitignore` exclui junto com qualquer variante (`.env.local`, `.env.production`). Os comandos nunca imprimem o token nem a chave, e qualquer ocorrência deles nos logs e nas mensagens de erro vira `***` ([ADR-004](docs/adr/004-segredos-em-env-mascarados-nos-logs.md)).
 
 | Ambiente | Variável | Uso | Escopos |
 | --- | --- | --- | --- |
 | Sandbox | `HUBSPOT_TOKEN_SANDBOX` | Fase 0, extração e testes | `cms.pages.site_pages.read`, `cms.pages.landing_pages.read` e `cms.source_code.read` (ou o escopo amplo `content`) |
 | Produção | A definir | Backup, carga do rascunho e publicação | A definir. Leitura e escrita de páginas |
+| Claude API | `ANTHROPIC_API_KEY` | Só o `layout --agente` (Fase 2) | — |
 
 Os caminhos da API (versão 2026-09, [ADR-007](docs/adr/007-api-hubspot-versao-2026-09.md)), os ambientes aceitos pela Source Code API e os limites do cliente ficam em `config/hubspot.json`. Os tipos de conteúdo ficam em `config/content-types.json`.
 
@@ -186,6 +196,81 @@ Um comando desconhecido ou um argumento inválido mostra o uso e sai com código
 
   Antes de excluir qualquer candidato, confira os usos em blog, emails, partials globais e outros templates. Esses usos não são verificados.
 
+### Fase 2: transformação para o tema `cortex`
+
+A Fase 2 gera, para cada página no escopo, um layout no tema novo, com todo o conteúdo antigo dentro. O escopo são as páginas não arquivadas, vistas na última listagem e que dependem de algum tema legado. A fase só lê da HubSpot o catálogo do tema novo e não escreve nada lá. A carga fica para a fase seguinte.
+
+O conteúdo vem só do Markdown verificado da Fase 1. Do JSON bruto da página, o `layout` lê apenas a geometria da grade (linhas, colunas e as larguras `w` e as posições `x`). Por isso, rode a Fase 1 antes e confirme que as páginas estão em `md_gerado`.
+
+Siga estes passos, nesta ordem:
+
+1. Gere a proposta dos mapas:
+
+   ```bash
+   npm run mapear
+   ```
+
+   O comando monta o catálogo do tema novo (só GET, exige o token), levanta os campos que cada módulo legado usa nas páginas e propõe um destino para cada módulo, campo e template. Ele escreve os três CSVs em `data/mapas/` e o catálogo em `data/catalogo/`.
+2. Revise os três CSVs numa planilha. Em cada linha, confira ou preencha o `destino` e marque `aprovado` com `sim` ou `nao`. Pode salvar no Excel, com `;` ou `,`, com ou sem BOM. Se você rodar o `mapear` de novo, as colunas que você edita ficam como estão, e as linhas novas vão para o fim.
+3. Gere os mapas aprovados:
+
+   ```bash
+   npm run aprovar-mapas
+   ```
+
+   O comando lê os CSVs e escreve `config/module-map.json` e `config/template-map.json` só com as linhas de `aprovado = sim`. Um campo aprovado só entra se a linha do módulo dele também estiver aprovada. Se alguma linha tiver erro (um destino fora do catálogo, um tipo de campo incompatível ou um `aprovado` diferente de `sim`, `nao` ou vazio), o comando lista o arquivo, a linha e o motivo e não escreve nenhum dos dois JSONs.
+4. Gere e valide os layouts:
+
+   ```bash
+   npm run layout
+   ```
+
+   O comando monta o layout de cada página pelo mapa aprovado e o valida: o template e os módulos existem no tema novo, os campos batem com o `fields.json` e todo texto, imagem e link da página antiga está no layout. O layout aprovado vai para `data/layouts/<idioma>/<tipo>-<id>.json`, e a página passa para `layout_validado`. A página que não passa fica em `md_gerado`, com o motivo na coluna `erro` (por exemplo, `layout: requer agente: <módulo> <campo>`), e nada é gravado para ela. Uma segunda execução sem mudança nos mapas, no MD, no JSON bruto ou no catálogo não refaz nada.
+5. Gere o relatório:
+
+   ```bash
+   npm run report
+   ```
+
+   O CSV de inventário ganha as colunas "origem do layout" (`mapa` ou `agente`), "caminho do layout" e "strings descartadas", logo depois de "caminho do MD". O painel ganha a seção do layout, com as páginas validadas por origem, as pendentes por motivo e os módulos legados sem mapa aprovado, do que bloqueia mais páginas para o que bloqueia menos.
+
+| Comando | Grava em | Sai com código 1 quando |
+| --- | --- | --- |
+| `mapear` | `data/mapas/*.csv`, `data/catalogo/*.json` e o catálogo em `data/migracao.db` | Falta o `.env` ou o `HUBSPOT_TOKEN_SANDBOX`, a listagem do catálogo falha ou um CSV que já existe não pode ser lido. Nesses casos, nenhum CSV é escrito |
+| `aprovar-mapas` | `config/module-map.json` e `config/template-map.json` | Falta algum CSV ou o catálogo, ou alguma linha tem erro. Nenhum JSON é escrito |
+| `layout` | `data/layouts/<idioma>/<tipo>-<id>.json` e o estado em `data/migracao.db` | Falta `config/module-map.json` ou `config/template-map.json` (rode o `aprovar-mapas`), o argumento é inválido ou a Claude API recusa a chave |
+
+#### Colunas dos CSVs de mapa
+
+Você edita só as colunas `destino` e `aprovado` (e a `area`, no CSV de templates). As outras são informativas e são atualizadas a cada `mapear`.
+
+| Arquivo | Colunas |
+| --- | --- |
+| `mapa-modulos.csv` | `modulo_legado`, `tema`, `usos`, `paginas`, `destino`, `pontuacao`, `motivo` e `aprovado`. Uma linha por módulo legado, do mais usado para o menos usado |
+| `mapa-campos.csv` | `modulo_legado`, `campo_legado`, `tipo_legado`, `blocos`, `exemplo`, `destino`, `tipo_destino`, `motivo` e `aprovado`. Uma linha por campo observado. O `exemplo` traz os 60 primeiros caracteres de um valor real |
+| `mapa-templates.csv` | `template_legado`, `tema`, `existe`, `paginas`, `tipo_pagina`, `destino`, `area`, `motivo` e `aprovado`. Uma linha por template usado, inclusive os que não existem mais. Sem `area`, vale a primeira área drag and drop do destino |
+
+O `destino` aceita o valor `descartar` no CSV de módulos e no de campos. Com `aprovado = sim`, as strings daquele módulo ou campo saem do layout e da conferência de conteúdo. Use para o que é só configuração do tema antigo, como cores e cabeçalhos que o template novo já tem. Só uma linha aprovada por você descarta algo: nem a proposta nem o agente descartam nada sozinhos. A coluna "strings descartadas" do inventário mostra quantas strings cada página perdeu por descarte aprovado, para a revisão na carga.
+
+#### Agente de IA: `--agente --limite <n>`
+
+As páginas que o mapa não resolve ficam pendentes com `requer agente`. Para elas, você pode usar o agente de layout, que roda na Claude API ([ADR-011](docs/adr/011-agente-de-layout-pela-claude-api.md)):
+
+```bash
+npm run layout -- --agente --limite 5
+```
+
+- **Custo:** a Claude API é paga por token. A estimativa do design fica entre US$ 0,09 e US$ 0,23 por página e por tentativa, com até 2 tentativas por página, mas o número real só aparece no piloto. Por isso, o `--limite` é obrigatório com `--agente`, e nenhuma execução passa de `<n>` páginas no agente.
+- **Piloto:** comece com `--limite 5`. No fim, o comando imprime as chamadas feitas, as respostas reaproveitadas e os tokens de entrada e de saída. Confira esses números antes de um lote maior.
+- **O que vai para a Anthropic:** o Markdown inteiro de cada página enviada ao agente, inclusive o conteúdo dos rascunhos não publicados, mais o catálogo do tema novo, o template escolhido e as linhas aprovadas dos mapas. Nenhum token, chave ou outro segredo vai junto, e o agente não acessa a HubSpot nem a rede.
+- **Chave:** a `ANTHROPIC_API_KEY` fica no `.env` (veja [Configuração](#configuração)). Sem `--agente`, ela não é lida, e nenhuma chamada à Claude API acontece.
+
+O agente não escreve conteúdo. Ele devolve um plano que diz de qual campo da página antiga vem cada valor, e o script monta e valida o layout como faz com o mapa. Uma resposta reprovada ganha uma segunda tentativa, com os motivos da primeira. Se a segunda também falhar, a página fica pendente, e as respostas vão para `data/layouts/_reprovados/`. Uma resposta já recebida fica em cache em `data/agente/respostas/`, e a mesma entrada não é paga de novo. O modelo e o esforço ficam em `config/agente.json`.
+
+`--limite` sem `--agente`, `--agente` sem `--limite` e um `--limite` que não é um inteiro positivo mostram o uso e saem com código 1.
+
+A decisão de revisar os mapas em CSV, com descarte só por aprovação explícita, está no [ADR-012](docs/adr/012-mapas-revisados-por-pessoa-em-csv.md).
+
 ### Próximas etapas
 
 Os comandos abaixo são o plano para o `cli.js` e ainda não existem.
@@ -225,6 +310,8 @@ As decisões ficam registradas como ADRs em [docs/adr/](docs/adr/README.md):
 - [ADR-008: Usar o `node:sqlite` embutido como inventário e controle de estado](docs/adr/008-sqlite-embutido-node.md)
 - [ADR-009: Usar as APIs legadas de módulos (v4) e templates (v2) só para leitura do inventário](docs/adr/009-apis-legadas-para-modulos-e-templates.md)
 - [ADR-010: Markdown verificável como formato do conteúdo das páginas](docs/adr/010-markdown-verificavel-como-formato-de-conteudo.md)
+- [ADR-011: Agente de layout pela Claude API, chamado com `fetch` e devolvendo um plano por referência](docs/adr/011-agente-de-layout-pela-claude-api.md)
+- [ADR-012: Mapas de migração propostos por script e aprovados por pessoa em CSV, com descarte só por aprovação explícita](docs/adr/012-mapas-revisados-por-pessoa-em-csv.md)
 
 ## Próximo passo: Fase 1 na sandbox
 

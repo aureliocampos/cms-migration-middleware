@@ -1,7 +1,7 @@
 # Fase 2 — Transformação para o tema `cortex`: especificação
 
 **Tamanho:** Complex. A fase traz três peças novas: o mapa revisado por pessoas (CSV de ida e volta), uma API externa paga (o agente de IA na Claude API) e um validador que precisa garantir que nenhum conteúdo se perde.
-**Status:** Aprovada em 2026-11-29, com as suposições A4 a A13 · **Contexto:** [context.md](context.md) · **Diretrizes:** [docs/diretrizes-iniciais.md](../../../docs/diretrizes-iniciais.md) · **Fase anterior:** [Fase 1](../fase-1-inventario-extracao/spec.md)
+**Status:** Aprovada em 2026-11-29, com as suposições A4 a A13 e a emenda E1 do design (ver [Emendas](#emendas)) · **Contexto:** [context.md](context.md) · **Diretrizes:** [docs/diretrizes-iniciais.md](../../../docs/diretrizes-iniciais.md) · **Fase anterior:** [Fase 1](../fase-1-inventario-extracao/spec.md)
 
 ## Problema
 
@@ -229,3 +229,11 @@ Para isso, cada página precisa de um layout novo: um template `cortex` e módul
 - [ ] Nenhum layout validado perde conteúdo: a VAL-04 passa em 100% deles.
 - [ ] Uma segunda execução sem mudança não chama a HubSpot nem a Claude API e não muda nenhum byte em `data/layouts/`.
 - [ ] O `mapa-modulos.csv` lista todos os módulos legados usados no escopo (sem os nativos da suposição A3), do mais usado para o menos usado.
+
+---
+
+## Emendas
+
+- **E1 (design, 2026-11-29, escolha do usuário na arquitetura):** detalhada no [design.md](design.md#emenda-e1-à-spec-aprovada-pelo-usuário-em-2026-11-29-na-escolha-de-arquitetura).
+  - **`descartar` aprovado por pessoa:** altera A4, MAP-03, MAP-04, MAP-08 e VAL-04. No CSV de módulos e no de campos, `destino` aceita `descartar`. Com `aprovado = sim`, as strings daquele campo ou módulo saem da VAL-04 e do layout. Nem o mapa automático nem o agente descartam nada, e o CSV de inventário ganha a coluna "strings descartadas".
+  - **Plano por referência:** altera AGT-01 e AGT-02. O agente devolve, para cada bloco, os módulos do catálogo e, para cada campo de destino, o caminho do campo de origem. Um literal só é aceito em campos de configuração. O script monta o layout com o mesmo montador do mapa, e a VAL-07 continua como defesa.

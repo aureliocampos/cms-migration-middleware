@@ -16,3 +16,5 @@ Formato: [MADR](https://adr.github.io/madr/), em português. Nome dos arquivos: 
 | [008](008-sqlite-embutido-node.md) | Usar o `node:sqlite` embutido como inventário e controle de estado | Aceito |
 | [009](009-apis-legadas-para-modulos-e-templates.md) | Usar as APIs legadas de módulos (v4) e templates (v2) só para leitura do inventário | Aceito |
 | [010](010-markdown-verificavel-como-formato-de-conteudo.md) | Markdown verificável como formato do conteúdo das páginas | Aceito |
+| [011](011-agente-de-layout-pela-claude-api.md) | Agente de layout pela Claude API, chamado com `fetch` e devolvendo um plano por referência | Aceito |
+| [012](012-mapas-revisados-por-pessoa-em-csv.md) | Mapas de migração propostos por script e aprovados por pessoa em CSV, com descarte só por aprovação explícita | Aceito |

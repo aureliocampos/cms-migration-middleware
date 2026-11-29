@@ -92,15 +92,31 @@ As decisões de nível de projeto estão detalhadas nos ADRs em [docs/adr/](../d
 - **Date**: 2026-11-28
 - **Status**: active
 
+### AD-012
+- **Decision**: agente de layout pela Claude API, chamado com `fetch` nativo, devolvendo um plano por referência (nunca o conteúdo); modelo padrão `claude-opus-5-5` em `config/agente.json`. Ver [ADR-011](../docs/adr/011-agente-de-layout-pela-claude-api.md)
+- **Reason**: o agente não consegue inventar nem perder conteúdo, e o projeto continua sem dependências (AD-001)
+- **Trade-off**: o agente não reorganiza texto; HTTP e retry são código próprio
+- **Scope**: `src/agent/`, `src/layout/`
+- **Date**: 2026-11-29
+- **Status**: active
+
+### AD-013
+- **Decision**: mapas de módulo, campo e template propostos por script e aprovados por pessoa em CSV; `descartar` só vale com aprovação explícita. Ver [ADR-012](../docs/adr/012-mapas-revisados-por-pessoa-em-csv.md)
+- **Reason**: toda perda de conteúdo vira decisão humana registrada
+- **Trade-off**: ~834 linhas de campos para revisar
+- **Scope**: `src/maps/`, `data/mapas/`, `config/*-map.json`
+- **Date**: 2026-11-29
+- **Status**: active
+
 ## Handoff
 
 - **Feature**: `.specs/features/fase-2-transformacao-layout`
-- **Phase / Task**: Specify, com a spec escrita em 2026-11-29 e aguardando aprovação (parada 1)
+- **Phase / Task**: Design escrito em 2026-11-29 e aguardando aprovação (parada 2); spec aprovada com A4 a A13
 - **Completed**:
   - Fase 1 mergeada na `main` (PR #3, `e8fc447`), incluindo a E9 e a AD-011;
   - decisões da Fase 2 com o usuário: só transformar; 1.381 páginas; mapas propostos por script e revisados por CSV; agente pela Claude API; regra estrita de conteúdo; nativos mantidos.
 - **In-progress** (file:line): nenhum
-- **Next step**: o usuário revisa a spec e as suposições A4 a A13 com "não"; depois vem o Design (catálogo `cortex` via Source Code API, modelo do agente, formato do layout)
+- **Next step**: o usuário revisa o design, a emenda E1 e os ADRs 011 e 012; depois vem o Tasks
 - **Blockers**: nenhum
 - **Uncommitted files**: nenhum
 - **Branch**: `fase-2/transformacao-layout`

@@ -496,10 +496,10 @@ T24 → T21 → T22 → T23
 - **Requisitos:** REP-01, REP-02, E1
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] O CSV tem 26 colunas, na ordem da spec
-  - [ ] O motivo é extraído até o primeiro `:` depois de `layout: `
-  - [ ] Um nome de módulo malicioso sai escapado no painel
-  - [ ] Os testes do relatório da Fase 1 continuam passando, ajustados só pelas colunas novas
+  - [x] O CSV tem 26 colunas, na ordem da spec
+  - [x] O motivo é extraído até o primeiro `:` depois de `layout: `
+  - [x] Um nome de módulo malicioso sai escapado no painel
+  - [x] Os testes do relatório da Fase 1 continuam passando, ajustados só pelas colunas novas
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(report): adiciona layout e pendências ao CSV e ao painel`
 

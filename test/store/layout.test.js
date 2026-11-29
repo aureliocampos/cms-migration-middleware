@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { openStore } from '../../src/store/inventory-store.js';
+import { motivoDaPendencia, openStore } from '../../src/store/inventory-store.js';
 import { TransicaoInvalidaError } from '../../src/store/estados.js';
 
 const AGORA = '2026-11-29T12:00:00.000Z';
@@ -198,4 +198,67 @@ test('OBS-01: totaisAgente soma as chamadas, as reaproveitadas e os tokens só d
     execucao_id: exec, tipo: 'site-page', pagina_id: '102', tentativa: 1, hash_requisicao: 'r3', reaproveitada: 1,
     input_tokens: 900, output_tokens: 100, cache_read_tokens: 0, resultado: 'ok',
   });
+});
+
+// --- T21: consultas da REP-02 ---------------------------------------------------------------------------------
+test('REP-02: o motivo da pendência é o texto do erro até o primeiro ":" depois de "layout: "', () => {
+  assert.deepEqual([
+    'layout: requer agente: antigo/modules/x titulo', 'layout: agente: conteúdo perdido: widgets.a.b',
+    'layout: MD inválido: bloco 1: JSON inválido', 'layout: JSON bruto inválido: arquivo não encontrado', 'layout: sem dois pontos',
+  ].map(motivoDaPendencia), ['requer agente', 'agente', 'MD inválido', 'JSON bruto inválido', 'sem dois pontos']);
+});
+
+test('REP-02: resumoLayout conta as validadas do escopo por origem e as pendentes do escopo por motivo, da mais frequente', () => {
+  const store = openStore(':memory:', { agora: () => AGORA });
+  const exec = store.iniciarExecucao('extract');
+  for (const id of ['1', '2', '3', '4', '5', '6', '7', '8', '9']) {
+    paginaMd(store, exec, 'site-page', id, ['8', '9'].includes(id) ? { ...META, archivedInDashboard: true } : META);
+  }
+  const layout = (id, origem) => store.registrarLayout('site-page', id, { ...LAYOUT, origem, arquivo: `data/layouts/pt-br/site-page-${id}.json` });
+  layout('1', 'mapa');
+  layout('2', 'mapa');
+  layout('3', 'agente');
+  store.reprovarLayout('site-page', '4', 'template sem mapa: antigo/templates/a.html');
+  store.reprovarLayout('site-page', '5', 'requer agente: antigo/modules/b titulo');
+  store.reprovarLayout('site-page', '6', 'requer agente: antigo/modules/c texto');
+  // Um erro que não é do layout (Fase 1) não conta como pendência do layout.
+  store.registrarErro('site-page', '7', 'bloco 1: campo x diferente');
+  // Fora do escopo (arquivadas): não contam.
+  layout('8', 'mapa');
+  store.reprovarLayout('site-page', '9', 'requer agente: antigo/modules/d texto');
+
+  assert.deepEqual(store.resumoLayout(), {
+    validadas: { mapa: 2, agente: 1 },
+    pendentes: [{ motivo: 'requer agente', paginas: 2 }, { motivo: 'template sem mapa', paginas: 1 }],
+  });
+});
+
+test('REP-02: modulosSemMapa lista os módulos legados sem linha aprovada, pelas páginas do escopo que eles bloqueiam', () => {
+  const store = openStore(':memory:', { agora: () => AGORA });
+  const exec = store.iniciarExecucao('extract');
+  for (const [caminho, tema] of [['antigo/modules/a', 'antigo'], ['antigo/modules/aprovado', 'antigo'], ['antigo/modules/e', 'antigo'],
+    ['antigo/modules/z', 'antigo'], ['antigo/modules/c', 'antigo'], ['antigo/modules/d', 'antigo'], ['@hubspot/rich_text', '@hubspot'],
+    ['cortex/modules/novo', 'cortex']]) {
+    store.upsertModulo({ moduleId: null, idSandbox: null, caminho, tema });
+    store.gravarChecagem('modulo', caminho, { existe: 'sim', tema });
+  }
+  const ref = (ordem, caminho, moduleId = null) => ({
+    ordem, estrutura: 'widgets', caminhoNoJson: `widgets.m${ordem}`, tipoReferencia: caminho ? 'absoluto' : 'module_id',
+    referencia: caminho ?? String(moduleId), moduleId, caminhoResolvido: caminho, existe: 'sim', motivo: null,
+  });
+  const usa = (id, caminhos, meta = META) => {
+    paginaMd(store, exec, 'site-page', id, meta);
+    store.substituirDependencias('site-page', id, caminhos.map((caminho, i) => (typeof caminho === 'number' ? ref(i + 1, null, caminho) : ref(i + 1, caminho))));
+  };
+  // Nativo, temaNovo existente e referência só por module_id (A3) não são legados; o aprovado tem mapa.
+  usa('1', ['antigo/modules/a', 'antigo/modules/aprovado', '@hubspot/rich_text', 'cortex/modules/novo', 777, 'antigo/modules/z']);
+  usa('2', ['antigo/modules/a', 'antigo/modules/e', 'antigo/modules/a']);
+  // Já validada: não está bloqueada. Arquivada: fora do escopo.
+  usa('3', ['antigo/modules/c']);
+  store.registrarLayout('site-page', '3', LAYOUT);
+  usa('4', ['antigo/modules/d'], { ...META, archivedInDashboard: true });
+
+  assert.deepEqual(store.modulosSemMapa({ aprovados: ['antigo/modules/aprovado'], temaNovo: 'cortex', temasNativos: ['@hubspot'] }), [
+    { modulo: 'antigo/modules/a', paginas: 2 }, { modulo: 'antigo/modules/e', paginas: 1 }, { modulo: 'antigo/modules/z', paginas: 1 },
+  ]);
 });

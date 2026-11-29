@@ -164,7 +164,8 @@ test('REP-01: listarPaginas traz uma linha por página com os dados das colunas 
     tema: 'cortex', tema_legado: 0, template_path: 'cortex/templates/home.html', template_existe: 'sim',
     depende_de_legado: 1, quantidade_modulos: 2, modulos_nao_encontrados: 0, folhas_estilo_com_problema: 0,
     estado_hubspot: null, arquivada: 0, criada_em: null, atualizada_em: null, publicada_em: null,
-    estado_migracao: 'md_gerado', arquivo_md: 'data/markdown/pt-br/site-page-1.md', erro: null,
+    estado_migracao: 'md_gerado', arquivo_md: 'data/markdown/pt-br/site-page-1.md',
+    origem_layout: null, arquivo_layout: null, strings_descartadas: null, erro: null,
   });
   assert.equal(dois.modulos_nao_encontrados, 1);
   assert.equal(dois.erro, 'bloco 1: campo x diferente');

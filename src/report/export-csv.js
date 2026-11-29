@@ -1,10 +1,11 @@
 // CSV do inventário (REP-01 e REP-02): UTF-8 com BOM, uma linha por página e todas as células entre aspas.
-// As linhas vêm de store.listarPaginas(); só as 23 colunas abaixo entram, então nenhum outro campo
+// As linhas vêm de store.listarPaginas(); só as 26 colunas abaixo entram, então nenhum outro campo
 // (como password ou publicAccessRules, R8) chega ao arquivo.
 
 const simNao = (valor) => (valor === null || valor === undefined ? null : valor ? 'sim' : 'não');
 
-// [cabeçalho, como ler o valor da linha], na ordem da REP-01 (com a coluna da E6).
+// [cabeçalho, como ler o valor da linha], na ordem da REP-01 (com a coluna da E6 e, na Fase 2, as do layout
+// e a das strings descartadas da E1 depois de "caminho do MD").
 const COLUNAS = [
   ['ID', (l) => l.id],
   ['tipo', (l) => l.tipo],
@@ -28,6 +29,9 @@ const COLUNAS = [
   ['publicada em', (l) => l.publicada_em],
   ['estado da migração', (l) => l.estado_migracao],
   ['caminho do MD', (l) => l.arquivo_md],
+  ['origem do layout', (l) => l.origem_layout],
+  ['caminho do layout', (l) => l.arquivo_layout],
+  ['strings descartadas', (l) => l.strings_descartadas],
   ['erro', (l) => l.erro],
 ];
 

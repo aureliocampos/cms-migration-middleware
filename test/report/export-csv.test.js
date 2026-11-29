@@ -7,7 +7,8 @@ const BOM = '﻿';
 const CABECALHO = [
   'ID', 'tipo', 'nome', 'URL', 'slug', 'idioma', 'ID da página original', 'tema', 'tema legado', 'template',
   'template existe', 'depende de legado', 'quantidade de módulos', 'módulos não encontrados', 'folhas de estilo com problema', 'estado HubSpot',
-  'arquivada', 'criada em', 'atualizada em', 'publicada em', 'estado da migração', 'caminho do MD', 'erro',
+  'arquivada', 'criada em', 'atualizada em', 'publicada em', 'estado da migração', 'caminho do MD',
+  'origem do layout', 'caminho do layout', 'strings descartadas', 'erro',
 ];
 
 const linha = (extra = {}) => ({
@@ -43,12 +44,12 @@ function lerCsv(texto) {
   return registros;
 }
 
-test('REP-01: começa com o BOM e o cabeçalho com as 23 colunas na ordem da spec', () => {
+test('REP-01: começa com o BOM e o cabeçalho com as 26 colunas na ordem da spec', () => {
   const csv = exportCsv([]);
   assert.ok(csv.startsWith(BOM));
   const registros = lerCsv(csv.slice(BOM.length));
   assert.equal(registros.length, 1);
-  assert.equal(registros[0].length, 23);
+  assert.equal(registros[0].length, 26);
   assert.deepEqual(registros[0], CABECALHO);
 });
 
@@ -57,7 +58,7 @@ test('REP-01: uma linha por página, com os valores na ordem das colunas', () =>
   assert.deepEqual(primeira, [
     '123', 'site-page', 'Home', 'https://x.com/', 'home', 'pt-br', '100', 'antigo', 'sim', 'antigo/templates/home.html',
     'nao', 'sim', '4', '2', '3', 'PUBLISHED', 'não', '2026-01-01T00:00:00Z', '2026-02-01T00:00:00Z', '2026-03-01T00:00:00Z',
-    'md_gerado', 'data/markdown/pt-br/site-page-123.md', '',
+    'md_gerado', 'data/markdown/pt-br/site-page-123.md', '', '', '', '',
   ]);
   assert.equal(segunda[0], '124');
   assert.equal(segunda[8], 'não');
@@ -74,7 +75,7 @@ test('REP-02: valores que começam com =, +, -, @, tab ou CR ganham o prefixo \'
 test('REP-02: um valor que só contém = no meio não ganha prefixo', () => {
   const [, registro] = lerCsv(exportCsv([linha({ nome: 'a=b', erro: 'x - y' })]).slice(1));
   assert.equal(registro[2], 'a=b');
-  assert.equal(registro[22], 'x - y');
+  assert.equal(registro[25], 'x - y');
 });
 
 test('REP-02: todo valor vai entre aspas, e as aspas internas são duplicadas', () => {
@@ -90,8 +91,8 @@ test('REP-02: todo valor vai entre aspas, e as aspas internas são duplicadas', 
 test('REP-02: uma quebra de linha dentro de um valor não quebra o registro do CSV', () => {
   const registros = lerCsv(exportCsv([linha({ erro: 'linha 1\nlinha 2\r\nlinha 3' }), linha({ id: '2' })]).slice(1));
   assert.equal(registros.length, 3);
-  assert.equal(registros[1].length, 23);
-  assert.equal(registros[1][22], 'linha 1\nlinha 2\r\nlinha 3');
+  assert.equal(registros[1].length, 26);
+  assert.equal(registros[1][25], 'linha 1\nlinha 2\r\nlinha 3');
   assert.equal(registros[2][0], '2');
 });
 
@@ -107,4 +108,15 @@ test('REP-01 (E6): "folhas de estilo com problema" vem logo depois de "módulos 
   assert.equal(coluna, cabecalho.indexOf('módulos não encontrados') + 1);
   assert.equal(primeira[coluna], '3');
   assert.equal(segunda[coluna], '0');
+});
+
+test('REP-01 com a E1: "origem do layout", "caminho do layout" e "strings descartadas" vêm logo depois de "caminho do MD"', () => {
+  const validada = linha({ estado_migracao: 'layout_validado', origem_layout: 'agente', arquivo_layout: 'data/layouts/pt-br/site-page-123.json',
+    strings_descartadas: 0 });
+  const [cabecalho, primeira, segunda] = lerCsv(exportCsv([validada, linha({ id: '2' })]).slice(1));
+  const md = cabecalho.indexOf('caminho do MD');
+  assert.deepEqual(cabecalho.slice(md + 1, md + 4), ['origem do layout', 'caminho do layout', 'strings descartadas']);
+  assert.deepEqual(primeira.slice(md - 1, md + 4),
+    ['layout_validado', 'data/markdown/pt-br/site-page-123.md', 'agente', 'data/layouts/pt-br/site-page-123.json', '0']);
+  assert.deepEqual(segunda.slice(md + 1, md + 4), ['', '', '']);
 });

@@ -1,7 +1,7 @@
 // Comando report (REP-01, REP-03, REP-06, OBS-01, CLI-02).
 import { test, beforeEach, afterEach } from 'node:test';
 import assert from 'node:assert/strict';
-import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { run } from '../../src/commands/report.js';
@@ -112,7 +112,7 @@ test('CLI-01: argumento inválido mostra o uso e sai com 1, sem gerar arquivos',
   assert.equal(existsSync(relatorios()), false);
 });
 
-test('REP-01 e REP-03 (E6): o CSV tem 23 colunas e conta as folhas com problema por temaNovo; o painel conta as páginas por folha', async () => {
+test('REP-01 e REP-03 (E6): o CSV tem 26 colunas e conta as folhas com problema por temaNovo; o painel conta as páginas por folha', async () => {
   const store = popular(openStore(':memory:'));
   store.substituirEstilos('site-page', '1', [
     { ordem: 1, referencia: '"cortex/css/a.css"', caminho: 'cortex/css/a.css', tema: 'cortex', existe: 'sim', motivo: null },
@@ -126,7 +126,7 @@ test('REP-01 e REP-03 (E6): o CSV tem 23 colunas e conta as folhas com problema 
 
   const [cabecalho, ...registros] = readFileSync(join(relatorios(), 'inventario.csv'), 'utf8').slice(1).split('\r\n').filter(Boolean)
     .map((registro) => registro.slice(1, -1).split('","'));
-  assert.equal(cabecalho.length, 23);
+  assert.equal(cabecalho.length, 26);
   const coluna = cabecalho.indexOf('folhas de estilo com problema');
   assert.equal(coluna, 14);
   assert.deepEqual(registros.map((r) => [r[0], r[coluna]]), [['1', '0'], ['2', '1']]);
@@ -162,4 +162,44 @@ test('REP-04 (E9): o painel não lista templates nem módulos sem uso do temaNov
   assert.ok(!html.includes('cortex/templates/sobra.html'));
   assert.ok(!html.includes('@hubspot/templates/nativo.html'));
   assert.ok(!html.includes('cortex/modules/sobra'));
+});
+
+test('REP-01 e REP-02: o CSV traz a origem, o caminho do layout e as strings descartadas; o painel, o resumo do layout pelo module-map aprovado', async () => {
+  const store = popular(openStore(':memory:'));
+  const exec = store.iniciarExecucao('extract');
+  for (const id of ['3', '4']) {
+    store.registrarPagina({ tipo: 'site-page', id, hash: `h${id}`, execucaoId: exec, arquivoRaw: `data/raw/paginas/site-page-${id}.json`,
+      meta: { name: `Página ${id}`, templatePath: 'velho/templates/x.html', tema: 'velho', temaLegado: true } });
+  }
+  store.recalcularLegado('cortex', ['@hubspot']);
+  for (const id of ['2', '3', '4']) store.mudarEstado('site-page', id, 'md_gerado', 'md verificado', { arquivo_md: `data/markdown/pt-br/site-page-${id}.md` });
+  store.registrarLayout('site-page', '2', { origem: 'mapa', arquivo: 'data/layouts/pt-br/site-page-2.json', hash: 'h', stringsDescartadas: 4 });
+  store.reprovarLayout('site-page', '3', 'requer agente: velho/modules/sem-mapa titulo');
+  store.reprovarLayout('site-page', '4', 'requer agente: velho/modules/sem-mapa texto');
+  for (const id of ['3', '4']) {
+    store.substituirDependencias('site-page', id, ['velho/modules/sem-mapa', 'velho/modules/aprovado'].map((caminho, i) => ({
+      ordem: i + 1, estrutura: 'widgets', caminhoNoJson: `widgets.m${i + 1}`, tipoReferencia: 'absoluto', referencia: caminho,
+      moduleId: null, caminhoResolvido: caminho, existe: 'sim', motivo: null,
+    })));
+  }
+  mkdirSync(join(root, 'config'));
+  writeFileSync(join(root, 'config', 'module-map.json'), JSON.stringify({ versao: 'v1', modulos: { 'velho/modules/aprovado': { destino: 'descartar', campos: {} } } }));
+
+  const { codigo, erros } = await executar({ store });
+  assert.equal(codigo, 0, erros.join('\n'));
+  const [cabecalho, ...registros] = readFileSync(join(relatorios(), 'inventario.csv'), 'utf8').slice(1).split('\r\n').filter(Boolean)
+    .map((registro) => registro.slice(1, -1).split('","'));
+  const origem = cabecalho.indexOf('origem do layout');
+  assert.deepEqual(registros.map((r) => [r[0], r[origem - 2], ...r.slice(origem, origem + 3)]), [
+    ['1', 'extraida', '', '', ''],
+    ['2', 'layout_validado', 'mapa', 'data/layouts/pt-br/site-page-2.json', '4'],
+    ['3', 'md_gerado', '', '', ''],
+    ['4', 'md_gerado', '', '', ''],
+  ]);
+
+  const layout = readFileSync(join(relatorios(), 'painel.html'), 'utf8').split('<section id="layout">')[1].split('</section>')[0];
+  assert.ok(layout.includes('<dt>Validadas pelo mapa</dt><dd>1</dd><dt>Validadas pelo agente</dt><dd>0</dd>'));
+  assert.ok(layout.includes('<tr><td>requer agente</td><td>2</td></tr>'));
+  assert.ok(layout.includes('<tr><td>velho/modules/sem-mapa</td><td>2</td></tr>'));
+  assert.ok(!layout.includes('velho/modules/aprovado'));
 });

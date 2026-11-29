@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto';
 import { mkdirSync } from 'node:fs';
 import { basename, dirname } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
+import { CLASSES, identificarBloco } from '../maps/identidade.js';
 import { migrar } from './schema.js';
 import { ESTADOS, assertTransicao } from './estados.js';
 
@@ -45,6 +46,18 @@ const MODULO_DA_REFERENCIA = `(pm.modulo_caminho = m.caminho
 
 // DEP-09 (E2 e E6): um módulo ou folha de estilo está em ordem se é nativo, ou se está em temaNovo e existe.
 const emOrdem = (tema, existe, temaNovo, temasNativos) => temasNativos.includes(tema) || (tema === temaNovo && existe === 'sim');
+
+// REP-02: o motivo de uma pendência do layout é o texto do erro até o primeiro ":" depois de "layout: "
+// (layout: requer agente: antigo/modules/x titulo → requer agente). Sem ":", é o resto inteiro.
+const PREFIXO_LAYOUT = 'layout: ';
+export function motivoDaPendencia(erro) {
+  const resto = erro.slice(PREFIXO_LAYOUT.length);
+  const fim = resto.indexOf(':');
+  return fim === -1 ? resto : resto.slice(0, fim);
+}
+
+// A2: as páginas do escopo da Fase 2 (não arquivadas, vistas na listagem e que dependem de legado).
+const ESCOPO = 'p.arquivada = 0 AND p.ausente_na_listagem = 0 AND p.depende_de_legado = 1';
 
 // R6: nome do arquivo sem a extensão e sem o sufixo a partir de "__" (levantada-de-mao__excluido.html).
 const nomeBase = (caminho) => basename(caminho).replace(/\.[^.]*$/, '').split('__')[0].toLowerCase();
@@ -125,7 +138,8 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
       (SELECT COUNT(*) FROM pagina_modulos pm WHERE pm.tipo = p.tipo AND pm.pagina_id = p.id) AS quantidade_modulos,
       (SELECT COUNT(*) FROM pagina_modulos pm WHERE pm.tipo = p.tipo AND pm.pagina_id = p.id
         AND pm.existe IN ${EXISTE_AUSENTE}) AS modulos_nao_encontrados,
-      p.estado_hubspot, p.arquivada, p.criada_em, p.atualizada_em, p.publicada_em, p.estado_migracao, p.arquivo_md, p.erro
+      p.estado_hubspot, p.arquivada, p.criada_em, p.atualizada_em, p.publicada_em, p.estado_migracao, p.arquivo_md,
+      p.origem_layout, p.arquivo_layout, p.strings_descartadas, p.erro
       FROM paginas p LEFT JOIN templates t ON t.caminho = p.template_path
       ORDER BY p.tipo, length(p.id), p.id`),
     totalPaginas: db.prepare('SELECT COUNT(*) AS paginas, SUM(depende_de_legado) AS dependem FROM paginas'),
@@ -157,6 +171,15 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
     paginasDoEscopo: db.prepare(`SELECT * FROM paginas WHERE arquivada = 0 AND ausente_na_listagem = 0
       AND depende_de_legado = 1 AND estado_migracao IN ('md_gerado', 'layout_validado')
       ORDER BY tipo, length(id), id`),
+    // REP-02: as validadas do escopo por origem e os erros de layout das pendentes do escopo.
+    validadasPorOrigem: db.prepare(`SELECT p.origem_layout AS origem, COUNT(*) AS paginas FROM paginas p
+      WHERE ${ESCOPO} AND p.estado_migracao = 'layout_validado' GROUP BY p.origem_layout`),
+    errosDeLayout: db.prepare(`SELECT p.erro FROM paginas p WHERE ${ESCOPO} AND p.erro LIKE 'layout: %'`),
+    // REP-02: as referências de módulo das páginas do escopo que ainda não estão em layout_validado.
+    modulosDasPendentes: db.prepare(`SELECT pm.tipo, pm.pagina_id, pm.module_id, pm.modulo_caminho, pm.referencia, pm.existe,
+      m.tema, m.existe AS existe_modulo FROM pagina_modulos pm JOIN paginas p ON p.tipo = pm.tipo AND p.id = pm.pagina_id
+      LEFT JOIN modulos m ON m.caminho = pm.modulo_caminho
+      WHERE ${ESCOPO} AND p.estado_migracao <> 'layout_validado'`),
     // A3: a referência resolvida de cada bloco da página, com o tema e o existe da tabela modulos (só leitura).
     modulosDaPagina: db.prepare(`SELECT pm.ordem, pm.caminho_no_json, pm.module_id, pm.modulo_caminho, pm.referencia, pm.existe,
       m.tema, m.existe AS existe_modulo FROM pagina_modulos pm LEFT JOIN modulos m ON m.caminho = pm.modulo_caminho
@@ -449,6 +472,37 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
     });
   }
 
+  // REP-02: as páginas do escopo em layout_validado, por origem, e as pendentes por motivo (motivoDaPendencia),
+  // da mais frequente para a menos frequente e depois pelo motivo.
+  function resumoLayout() {
+    const validadas = { mapa: 0, agente: 0 };
+    for (const { origem, paginas } of sql.validadasPorOrigem.all()) validadas[origem] = paginas;
+    const contagem = new Map();
+    for (const { erro } of sql.errosDeLayout.all()) {
+      const motivo = motivoDaPendencia(erro);
+      contagem.set(motivo, (contagem.get(motivo) ?? 0) + 1);
+    }
+    const pendentes = [...contagem].map(([motivo, paginas]) => ({ motivo, paginas }))
+      .sort((a, b) => b.paginas - a.paginas || (a.motivo < b.motivo ? -1 : a.motivo > b.motivo ? 1 : 0));
+    return { validadas, pendentes };
+  }
+
+  // REP-02: os módulos legados (identidade da A3, a mesma chave dos mapas) sem linha aprovada no module-map,
+  // com as páginas do escopo fora de layout_validado que os usam, da que mais bloqueia para a que menos
+  // bloqueia e depois pelo módulo. aprovados = as chaves de modulos do module-map.json (vazio sem o arquivo).
+  function modulosSemMapa({ aprovados, temaNovo, temasNativos }) {
+    const comMapa = new Set(aprovados);
+    const paginasDe = new Map();
+    for (const linha of sql.modulosDasPendentes.all()) {
+      const { classe, modulo } = identificarBloco(linha, { temaNovo, temasNativos });
+      if (classe !== CLASSES.LEGADO || comMapa.has(modulo)) continue;
+      if (!paginasDe.has(modulo)) paginasDe.set(modulo, new Set());
+      paginasDe.get(modulo).add(`${linha.tipo}\u0000${linha.pagina_id}`);
+    }
+    return [...paginasDe].map(([modulo, paginas]) => ({ modulo, paginas: paginas.size }))
+      .sort((a, b) => b.paginas - a.paginas || (a.modulo < b.modulo ? -1 : a.modulo > b.modulo ? 1 : 0));
+  }
+
   // OBS-01: uma linha por chamada ao agente (ou resposta reaproveitada do cache, AGT-04).
   function registrarChamadaAgente({
     execucaoId, tipo, paginaId, tentativa, hashRequisicao, reaproveitada, inputTokens = 0, outputTokens = 0,
@@ -496,6 +550,8 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
     reprovarLayout,
     registrarChamadaAgente,
     totaisAgente,
+    resumoLayout,
+    modulosSemMapa,
     fechar: () => db.close(),
   };
 }

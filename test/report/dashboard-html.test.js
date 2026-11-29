@@ -199,3 +199,28 @@ test('REP-03 (E6): o uso por tema tem a coluna das folhas de estilo, separada de
   const malicioso = { ...base, usoPorTema: [{ tema: 'x', paginasTemplate: 0, paginasModulo: 0, paginasEstilo: '<b>7</b>' }] };
   assert.ok(secao(renderDashboard(malicioso), 'uso-por-tema').includes('<tr><td>x</td><td>0</td><td>0</td><td>&lt;b&gt;7&lt;/b&gt;</td></tr>'));
 });
+
+test('REP-02: a seção do layout mostra as validadas por origem, as pendentes por motivo e os módulos sem mapa, com o nome malicioso escapado', () => {
+  const comLayout = (texto) => ({ ...dados(), layout: {
+    validadas: { mapa: 5, agente: 2 },
+    pendentes: [{ motivo: `requer agente ${texto}`, paginas: 3 }, { motivo: 'template sem mapa', paginas: 1 }],
+    modulosSemMapa: [{ modulo: `antigo/modules/${texto}`, paginas: 4 }, { modulo: 'antigo/modules/b', paginas: 1 }],
+  } });
+  const html = renderDashboard(comLayout(XSS));
+  assert.deepEqual(tags(html), tags(renderDashboard(comLayout('benigno'))));
+  assert.equal(html.match(/<script/g).length, 2);
+  const layout = secao(html, 'layout');
+  assert.ok(layout.includes('<dt>Validadas pelo mapa</dt><dd>5</dd><dt>Validadas pelo agente</dt><dd>2</dd>'));
+  assert.ok(layout.includes('<tr><td>requer agente &lt;/script&gt;&lt;script&gt;alert(1)&lt;/script&gt;</td><td>3</td></tr>'
+    + '<tr><td>template sem mapa</td><td>1</td></tr>'));
+  assert.ok(layout.includes('<tr><th>Módulo legado</th><th>Páginas que ele bloqueia</th></tr>'));
+  assert.ok(layout.includes('<tr><td>antigo/modules/&lt;/script&gt;&lt;script&gt;alert(1)&lt;/script&gt;</td><td>4</td></tr>'
+    + '<tr><td>antigo/modules/b</td><td>1</td></tr>'));
+});
+
+test('REP-02: sem dados de layout, a seção mostra zero validadas e nenhuma pendência nem módulo sem mapa', () => {
+  const layout = secao(renderDashboard(dados()), 'layout');
+  assert.ok(layout.includes('<dt>Validadas pelo mapa</dt><dd>0</dd><dt>Validadas pelo agente</dt><dd>0</dd>'));
+  assert.ok(layout.includes('<h3>Pendentes por motivo</h3><p>Nenhuma.</p>'));
+  assert.ok(layout.includes('<h3>Módulos legados sem mapa aprovado</h3><p>Nenhum.</p>'));
+});

@@ -1,16 +1,26 @@
 // Comando report: roda offline e sem token (CLI-02). Lê o inventário no SQLite e gera
-// data/relatorios/inventario.csv (REP-01, REP-02) e data/relatorios/painel.html (REP-03 a REP-05),
-// com escrita atômica, e imprime o resumo (OBS-01). Não grava nada no banco.
+// data/relatorios/inventario.csv (REP-01, REP-02) e data/relatorios/painel.html (REP-03 a REP-05 e, na
+// Fase 2, REP-02), com escrita atômica, e imprime o resumo (OBS-01). Não grava nada no banco.
 import { existsSync } from 'node:fs';
+import { readFile } from 'node:fs/promises';
 import { dirname, join, relative } from 'node:path';
 import { writeFileAtomic } from '../core/files.js';
 import { renderDashboard } from '../report/dashboard-html.js';
 import { exportCsv } from '../report/export-csv.js';
 import { openStore } from '../store/inventory-store.js';
+import { ARQUIVOS_JSON } from './aprovar-mapas.js';
 import { lerArgumentos } from './comum.js';
 
 const USO = 'npm run report';
 export const SEM_PAGINAS = 'Nenhuma página no inventário. Rode extract antes.';
+
+// REP-02: os módulos com linha aprovada são as chaves de modulos do config/module-map.json. Sem o arquivo
+// (aprovar-mapas ainda não rodou), nenhum módulo tem mapa aprovado.
+async function modulosAprovados(ctx) {
+  const arquivo = join(ctx.configDir ?? join(dirname(ctx.dataDir), 'config'), ARQUIVOS_JSON.moduleMap);
+  if (!existsSync(arquivo)) return [];
+  return Object.keys(JSON.parse(await readFile(arquivo, 'utf8')).modulos ?? {});
+}
 
 async function gerar(ctx, store) {
   const totais = store.totais();
@@ -20,8 +30,12 @@ async function gerar(ctx, store) {
   }
   const paginas = store.listarPaginas(ctx.migracao.temaNovo, ctx.migracao.temasNativos);
   const candidatos = store.candidatosExclusao(ctx.migracao.temaNovo, ctx.migracao.temasNativos);
+  const { temaNovo, temasNativos } = ctx.migracao;
+  const layout = {
+    ...store.resumoLayout(), modulosSemMapa: store.modulosSemMapa({ aprovados: await modulosAprovados(ctx), temaNovo, temasNativos }),
+  };
   const html = renderDashboard({
-    totais, usoPorTema: store.usoPorTema(), paginas, candidatos, mesmoNomeBase: store.templatesComMesmoNomeBase(),
+    totais, usoPorTema: store.usoPorTema(), paginas, candidatos, mesmoNomeBase: store.templatesComMesmoNomeBase(), layout,
   });
 
   const pasta = join(ctx.dataDir, 'relatorios');

@@ -1,4 +1,4 @@
-// Painel HTML do inventário (REP-03 a REP-05, R6, R8, R10): um arquivo único e autocontido, sem
+// Painel HTML do inventário (REP-03 a REP-05, R6, R8, R10 e, na Fase 2, REP-02): um arquivo único e autocontido, sem
 // recursos externos. Os totais, o uso por tema, os candidatos e os templates de mesmo nome-base saem
 // pré-renderizados, com escape HTML. A tabela de páginas é montada no navegador com textContent, a
 // partir de um JSON embutido.
@@ -114,11 +114,26 @@ function secaoPaginas() {
     + `${opcoes.map((opcao) => `<option value="${opcao}">${opcao}</option>`).join('')}</select></label>`;
   return '<section id="paginas"><h2>Páginas</h2><div class="filtros">'
     + select('tema', 'Tema', []) + select('legado', 'Depende de legado', ['sim', 'não'])
-    + select('estado', 'Estado da migração', ['extraida', 'md_gerado'])
+    + select('estado', 'Estado da migração', ['extraida', 'md_gerado', 'layout_validado'])
     + '</div><p id="contagem-paginas"></p>'
     + `<div class="rolagem"><table><thead><tr>${COLUNAS_PAGINAS.map(([, rotulo]) => `<th>${rotulo}</th>`).join('')}</tr></thead>`
     + '<tbody id="corpo-paginas"></tbody></table></div>'
     + '<noscript><p>A tabela de páginas precisa de JavaScript. Os mesmos dados estão em inventario.csv.</p></noscript></section>';
+}
+
+// REP-02 (Fase 2): as validadas por origem, as pendentes por motivo e os módulos legados sem mapa aprovado,
+// pela ordem que vem do store (resumoLayout e modulosSemMapa).
+const LAYOUT_VAZIO = { validadas: { mapa: 0, agente: 0 }, pendentes: [], modulosSemMapa: [] };
+function secaoLayout({ validadas, pendentes, modulosSemMapa }) {
+  const itens = [['Validadas pelo mapa', validadas.mapa], ['Validadas pelo agente', validadas.agente]];
+  return '<section id="layout"><h2>Layout no tema novo</h2>'
+    + `<dl>${itens.map(([rotulo, valor]) => `<dt>${rotulo}</dt><dd>${esc(valor)}</dd>`).join('')}</dl>`
+    + '<h3>Pendentes por motivo</h3>'
+    + (pendentes.length === 0 ? '<p>Nenhuma.</p>' : tabela(['Motivo', 'Páginas'], pendentes.map(({ motivo, paginas }) => [motivo, paginas])))
+    + '<h3>Módulos legados sem mapa aprovado</h3>'
+    + (modulosSemMapa.length === 0 ? '<p>Nenhum.</p>'
+      : tabela(['Módulo legado', 'Páginas que ele bloqueia'], modulosSemMapa.map(({ modulo, paginas }) => [modulo, paginas])))
+    + '</section>';
 }
 
 // REP-04: agrupado por tema, na ordem do nome do tema.
@@ -152,14 +167,16 @@ function secaoMesmoNomeBase(itens) {
     + '</section>';
 }
 
-// dados = { totais, usoPorTema, paginas, candidatos, mesmoNomeBase }, das consultas do store.
+// dados = { totais, usoPorTema, paginas, candidatos, mesmoNomeBase, layout }, das consultas do store; layout =
+// { validadas, pendentes, modulosSemMapa } (REP-02), vazio quando não vem.
 // Sem data de geração: a mesma entrada gera o mesmo arquivo (ADR-006).
-export function renderDashboard({ totais, usoPorTema, paginas, candidatos, mesmoNomeBase }) {
+export function renderDashboard({ totais, usoPorTema, paginas, candidatos, mesmoNomeBase, layout = LAYOUT_VAZIO }) {
   const embutido = jsonEmbutido({ colunas: COLUNAS_PAGINAS.map(([chave]) => chave), linhas: paginas.map(linhaDoPainel) });
   return '<!doctype html>\n<html lang="pt-BR">\n<head>\n<meta charset="utf-8">\n'
     + `<meta http-equiv="Content-Security-Policy" content="${CSP}">\n`
     + '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
     + `<title>Inventário de páginas</title>\n<style>${ESTILO}</style>\n</head>\n<body>\n<h1>Inventário de páginas</h1>\n`
-    + [secaoTotais(totais), secaoUsoPorTema(usoPorTema), secaoPaginas(), secaoCandidatos(candidatos), secaoMesmoNomeBase(mesmoNomeBase)].join('\n')
+    + [secaoTotais(totais), secaoUsoPorTema(usoPorTema), secaoLayout(layout), secaoPaginas(), secaoCandidatos(candidatos),
+      secaoMesmoNomeBase(mesmoNomeBase)].join('\n')
     + `\n<script type="application/json" id="dados">${embutido}</script>\n<script>${SCRIPT}</script>\n</body>\n</html>\n`;
 }

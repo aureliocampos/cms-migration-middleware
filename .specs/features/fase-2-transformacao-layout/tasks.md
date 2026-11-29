@@ -99,10 +99,10 @@ T21 → T22 → T23
 - **Requisitos:** SEG-02, AGT-06 (a chave só com `--agente`)
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`, `security-best-practices`
 - **Pronto quando:**
-  - [ ] Sem `ANTHROPIC_API_KEY`, `loadConfig()` funciona e `loadConfig({ requireAnthropicKey: true })` lança `ConfigError` com a mensagem
-  - [ ] Um log que contém a chave sai com `***`. O teste usa uma chave sintética
-  - [ ] `agente.json` inválido em cada campo lança `ConfigError`
-  - [ ] Total ≥ 371 mais os novos
+  - [x] Sem `ANTHROPIC_API_KEY`, `loadConfig()` funciona e `loadConfig({ requireAnthropicKey: true })` lança `ConfigError` com a mensagem
+  - [x] Um log que contém a chave sai com `***`. O teste usa uma chave sintética
+  - [x] `agente.json` inválido em cada campo lança `ConfigError`
+  - [x] Total ≥ 371 mais os novos
 - **Testes:** unit · **Gate:** build
 - **Commit:** `feat(config): adiciona config do agente e a chave da Claude API`
 

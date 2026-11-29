@@ -12,10 +12,11 @@ export const stdio = {
 };
 
 // requireToken false (CLI-02): sem token não há cliente, e nenhum comando sem token chama a rede.
-export async function createContext({ root, requireToken = true }) {
+// requireAnthropicKey (AGT-06): só o layout --agente pede a chave da Claude API. O logger mascara as duas (SEG-02).
+export async function createContext({ root, requireToken = true, requireAnthropicKey = false }) {
   const configDir = join(root, 'config');
-  const config = loadConfig({ envPath: join(root, '.env'), configDir, requireToken });
-  const logger = createLogger({ secrets: [config.token] });
+  const config = loadConfig({ envPath: join(root, '.env'), configDir, requireToken, requireAnthropicKey });
+  const logger = createLogger({ secrets: [config.token, config.anthropicKey] });
   const client = config.token
     ? createHubSpotClient({ ...config.hubspot.client, token: config.token, baseUrl: config.hubspot.baseUrl, logger })
     : null;
@@ -34,10 +35,12 @@ export async function createContext({ root, requireToken = true }) {
 }
 
 // Erro de configuração (CFG-02, TIP-03) vira mensagem + código 1, sem chamada de rede.
-export async function runCommand(run, { argv = process.argv.slice(2), root = process.cwd(), requireToken = true } = {}) {
+export async function runCommand(run, {
+  argv = process.argv.slice(2), root = process.cwd(), requireToken = true, requireAnthropicKey = false,
+} = {}) {
   let codigo;
   try {
-    codigo = await run(argv, await createContext({ root, requireToken }));
+    codigo = await run(argv, await createContext({ root, requireToken, requireAnthropicKey }));
   } catch (erro) {
     if (!(erro instanceof ConfigError)) throw erro;
     process.stderr.write(`${erro.message}\n`);

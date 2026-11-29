@@ -37,3 +37,12 @@ test('HSC-12: logger.mask aplica os segredos configurados', () => {
   const logger = createLogger({ secrets: [SEGREDO], stream: fakeStream() });
   assert.equal(logger.mask(`x ${SEGREDO} y`), 'x *** y');
 });
+
+// Fase 2 (SEG-02): o token da HubSpot e a chave da Claude API são mascarados na mesma linha.
+test('SEG-02: com o token e a chave da Claude API, as duas saem como ***', () => {
+  const chave = 'sk-ant-chave-sintetica-de-teste-0002';
+  const stream = fakeStream();
+  const logger = createLogger({ secrets: [SEGREDO, chave], stream });
+  logger.error(`x-api-key: ${chave}; Authorization: Bearer ${SEGREDO}`);
+  assert.deepEqual(stream.writes, ['[error] x-api-key: ***; Authorization: Bearer ***\n']);
+});

@@ -103,3 +103,39 @@ test('A1: migracao.json inválido vira mensagem de ConfigError e código 1 quand
   assert.equal(run.mock.callCount(), 1);
   assert.deepEqual(stderr.mock.calls.map((c) => c.arguments[0]), ['config/migracao.json: "temaNovo" deve ser um texto não vazio.\n']);
 });
+
+// Fase 2 (SEG-02, AGT-06): a chave da Claude API só é exigida com requireAnthropicKey, e o logger a mascara.
+const CHAVE = 'sk-ant-chave-sintetica-de-teste-0003';
+
+test('AGT-06: sem requireAnthropicKey e sem a chave no .env, o comando roda', async (t) => {
+  writeFileSync(join(root, '.env'), `HUBSPOT_TOKEN_SANDBOX=${TOKEN}\n`);
+  t.mock.method(process.stderr, 'write', () => true);
+  const run = t.mock.fn(async (_argv, ctx) => (ctx.config.anthropicKey === undefined ? 0 : 9));
+
+  assert.equal(await runCommand(run, { argv: [], root }), 0);
+  assert.equal(run.mock.callCount(), 1);
+});
+
+test('SEG-02: com requireAnthropicKey e sem a chave, imprime a mensagem, sai com 1 e não roda o comando', async (t) => {
+  writeFileSync(join(root, '.env'), `HUBSPOT_TOKEN_SANDBOX=${TOKEN}\n`);
+  const stderr = t.mock.method(process.stderr, 'write', () => true);
+  const run = t.mock.fn(async () => 0);
+
+  const codigo = await runCommand(run, { argv: [], root, requireToken: false, requireAnthropicKey: true });
+
+  assert.equal(codigo, 1);
+  assert.equal(run.mock.callCount(), 0);
+  assert.deepEqual(stderr.mock.calls.map((c) => c.arguments[0]),
+    ['ANTHROPIC_API_KEY não definida. Copie .env.example para .env e preencha a chave da Claude API.\n']);
+});
+
+test('SEG-02: com requireAnthropicKey, o ctx traz a chave e o logger mascara a chave e o token', async (t) => {
+  writeFileSync(join(root, '.env'), `HUBSPOT_TOKEN_SANDBOX=${TOKEN}\nANTHROPIC_API_KEY=${CHAVE}\n`);
+  t.mock.method(process.stderr, 'write', () => true);
+  let recebido;
+  const run = async (_argv, ctx) => { recebido = ctx; return 0; };
+
+  assert.equal(await runCommand(run, { argv: [], root, requireAnthropicKey: true }), 0);
+  assert.equal(recebido.config.anthropicKey, CHAVE);
+  assert.equal(recebido.logger.mask(`chave ${CHAVE} token ${TOKEN}`), 'chave *** token ***');
+});

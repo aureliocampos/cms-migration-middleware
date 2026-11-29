@@ -357,11 +357,11 @@ T21 → T22 → T23
 - **Requisitos:** VAL-01 a VAL-05, VAL-07, A11
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] Cada regra tem um caso que passa e um que reprova, com o motivo exato da spec
-  - [ ] Cada linha da tabela de tipos tem um caso
-  - [ ] A mesma string em dois blocos é cobrada por bloco
-  - [ ] Um `alt` faltando é reprovado com o caminho
-  - [ ] A VAL-07 pega uma URL nova, um `<script`, um `onclick=` e um `javascript:` que não estavam no MD, e aceita os que já estavam
+  - [x] Cada regra tem um caso que passa e um que reprova, com o motivo exato da spec
+  - [x] Cada linha da tabela de tipos tem um caso
+  - [x] A mesma string em dois blocos é cobrada por bloco
+  - [x] Um `alt` faltando é reprovado com o caminho
+  - [x] A VAL-07 pega uma URL nova, um `<script`, um `onclick=` e um `javascript:` que não estavam no MD, e aceita os que já estavam
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(layout): valida o layout contra o catálogo e o conteúdo da página`
 

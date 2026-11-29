@@ -3,13 +3,15 @@
 import { test, beforeEach, afterEach } from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { run } from '../../src/commands/layout.js';
+import { ConfigError } from '../../src/core/config.js';
 import { parseContent } from '../../src/extract/content-parser.js';
 import { openStore } from '../../src/store/inventory-store.js';
 import { renderMarkdown } from '../../src/transform/to-markdown.js';
+import { createFakeFetch, fakeResponse } from '../helpers/fake-fetch.js';
 
 const MIGRACAO = { temaNovo: 'cortex', temasNativos: ['@hubspot', '@marketplace'] };
 const campo = (nome, tipo) => ({ nome, tipo, obrigatorio: false, multiplo: false, repetidor: null, opcoes: null, filhos: [] });
@@ -100,7 +102,7 @@ function inventario(paginas) {
 }
 
 // AGT-06 e SEG-01: um fetch falso no lugar do global registra qualquer chamada de rede durante o comando.
-async function executar(store, argv = []) {
+async function executar(store, argv = [], extra = {}) {
   const saida = [];
   const erros = [];
   const chamadasDeRede = [];
@@ -110,7 +112,7 @@ async function executar(store, argv = []) {
     throw new Error('rede proibida no teste');
   };
   try {
-    const ctx = { configDir, dataDir, migracao: MIGRACAO, store, out: (l) => saida.push(l), err: (l) => erros.push(l) };
+    const ctx = { configDir, dataDir, migracao: MIGRACAO, store, out: (l) => saida.push(l), err: (l) => erros.push(l), ...extra };
     const codigo = await run(argv, ctx);
     return { codigo, saida, erros, chamadasDeRede };
   } finally {
@@ -224,10 +226,12 @@ test('CLI-01: --limite sem --agente, --limite 0, --limite que não é inteiro e 
   assert.equal(estado(store, '1').estado_migracao, 'md_gerado');
 });
 
-test('A7 e AGT-06: com --agente --limite, a página que precisaria do agente fica pendente com requer agente, sem rede', async () => {
+// T20: com --agente o agente passa a ser chamado; o caso da A7 e da AGT-06 é a execução sem --agente (a raiz do
+// teste não tem .env nem config/agente.json, então a chave e a config do agente não são exigidas).
+test('A7 e AGT-06: sem --agente, a página que precisaria do agente fica pendente com requer agente, sem rede e sem a chave', async () => {
   const store = inventario([MAPEADA, CAMPO_SEM_MAPA]);
   escreverMapas();
-  const { codigo, chamadasDeRede } = await executar(store, ['--agente', '--limite', '2']);
+  const { codigo, chamadasDeRede } = await executar(store, []);
   assert.equal(codigo, 0);
   assert.deepEqual(chamadasDeRede, []);
   assert.equal(estado(store, '1').estado_migracao, 'layout_validado');
@@ -246,4 +250,154 @@ test('CLI-02: sem os JSONs de mapa, sai com 1, diz para rodar aprovar-mapas e n�
   });
   assert.deepEqual(eventos(store, '1'), eventosAntes);
   assert.equal(existsSync(join(dataDir, 'layouts')), false);
+});
+
+// --- T20: layout --agente (AGT-01, AGT-03, AGT-05, AGT-06, VAL-07, OBS-01, SEG-02) ---------------------------
+// Cliente Claude falso (ctx.claude) ou o cliente de verdade com um fetch falso (ctx.fetch) e uma chave sintética.
+const CHAVE = 'sk-ant-teste-123';
+const AGENTE = { modelo: 'claude-opus-5-5', effort: 'medium', maxTokens: 16000, fallbacks: 'default' };
+const CATALOGO_AGENTE = { ...CATALOGO, modulos: [...CATALOGO.modulos,
+  { caminho: 'cortex/modules/galeria', moduleId: '503', campos: [campo('foto', 'image'), campo('endereco', 'url'), campo('legenda', 'text')] }] };
+const GALERIA = { id: '6', templatePath: HOME, widgets: {
+  galeria: widget(1, { path: '/antigo/modules/galeria', legenda: 'Praia', foto: { src: 'https://x/p.png', alt: 'Praia ao sol' } }),
+} };
+const planoDe = (origem, modulo, campos) => ({ blocos: [{ origem, modulos: [{ modulo, campos, valores: [] }] }] });
+// 1ª tentativa: só o src da foto vai para um campo url, e o alt se perde (VAL-04).
+const PLANO_SEM_ALT = planoDe('widgets.galeria', 'cortex/modules/galeria',
+  [{ destino: 'legenda', origem: 'legenda' }, { destino: 'endereco', origem: 'foto.src' }]);
+const PLANO_GALERIA = planoDe('widgets.galeria', 'cortex/modules/galeria',
+  [{ destino: 'legenda', origem: 'legenda' }, { destino: 'foto', origem: 'foto' }]);
+const PLANO_HERO = planoDe('widgets.hero', 'cortex/modules/hero',
+  [{ destino: 'titulo', origem: 'titulo' }, { destino: 'subtitulo', origem: 'subtitulo' }]);
+const USO = { input_tokens: 1000, output_tokens: 200, cache_read_input_tokens: 800, cache_creation_input_tokens: 0 };
+const respostaDoAgente = (plano) => ({ content: [{ type: 'thinking', thinking: '' }, { type: 'text', text: JSON.stringify(plano) }],
+  stop_reason: 'end_turn', usage: USO });
+
+// Responde com o plano de cada página (pela origem pendente no enum do esquema), na ordem das tentativas.
+function claudeFalso(planosPorOrigem) {
+  const corpos = [];
+  return { corpos, criarMensagem: async (body) => {
+    corpos.push(body);
+    const [origem] = body.output_config.format.schema.properties.blocos.items.properties.origem.enum;
+    const planos = planosPorOrigem[origem];
+    const tentativa = corpos.filter((c) => c.output_config.format.schema.properties.blocos.items.properties.origem.enum[0] === origem).length;
+    const resposta = respostaDoAgente(planos[Math.min(tentativa, planos.length) - 1]);
+    return { resposta, usage: resposta.usage };
+  } };
+}
+
+function inventarioComAgente(paginas) {
+  const store = inventario(paginas);
+  store.substituirCatalogo(CATALOGO_AGENTE);
+  writeFileSync(join(configDir, 'agente.json'), JSON.stringify(AGENTE));
+  escreverMapas();
+  return store;
+}
+const chamadasDoAgente = (store) => store.db.prepare(`SELECT pagina_id, tentativa, reaproveitada, input_tokens, output_tokens,
+  cache_read_tokens, resultado, hash_requisicao FROM agente_chamadas ORDER BY rowid`).all().map((linha) => ({ ...linha }));
+const arquivoReprovado = (id) => join(dataDir, 'layouts', '_reprovados', `site-page-${id}.json`);
+
+test('AGT-03 e VAL-07: com o cliente falso, a página reprovada na 1ª tentativa (falta um alt) passa na 2ª', async () => {
+  const store = inventarioComAgente([GALERIA]);
+  const claude = claudeFalso({ 'widgets.galeria': [PLANO_SEM_ALT, PLANO_GALERIA] });
+  const { codigo, saida, erros, chamadasDeRede } = await executar(store, ['--agente', '--limite', '5'], { claude });
+  assert.equal(codigo, 0, erros.join('\n'));
+  assert.deepEqual(chamadasDeRede, []);
+  assert.equal(claude.corpos.length, 2);
+  // A 2ª tentativa recebe o motivo da 1ª (AGT-03).
+  assert.equal(claude.corpos[0].messages[0].content.includes('A tentativa anterior foi reprovada'), false);
+  assert.ok(claude.corpos[1].messages[0].content.includes('- conteúdo perdido: widgets.galeria.foto.alt'));
+
+  const validada = estado(store, '6');
+  assert.deepEqual([validada.estado_migracao, validada.erro, validada.origem_layout], ['layout_validado', null, 'agente']);
+  const layout = JSON.parse(readFileSync(arquivoLayout('6'), 'utf8'));
+  assert.equal(layout.origem, 'agente');
+  assert.deepEqual(layout.layoutSections.dnd_area.rows[0][0].params,
+    { path: '/cortex/modules/galeria', legenda: 'Praia', foto: { src: 'https://x/p.png', alt: 'Praia ao sol' } });
+  assert.equal(existsSync(arquivoReprovado('6')), false);
+
+  assert.deepEqual(chamadasDoAgente(store).map(({ hash_requisicao: hash, ...resto }) => ({ ...resto, hash: /^[0-9a-f]{64}$/.test(hash) })), [
+    { pagina_id: '6', tentativa: 1, reaproveitada: 0, input_tokens: 1000, output_tokens: 200, cache_read_tokens: 800,
+      resultado: 'conteúdo perdido: widgets.galeria.foto.alt', hash: true },
+    { pagina_id: '6', tentativa: 2, reaproveitada: 0, input_tokens: 1000, output_tokens: 200, cache_read_tokens: 800, resultado: 'validado', hash: true },
+  ]);
+  assert.deepEqual(saida, [
+    'layout: 1 páginas no escopo, 0 validadas pelo mapa, 1 validadas pelo agente, 0 pendentes (0 sem mudança desde a última execução)',
+    'agente: 2 chamadas, 0 respostas reaproveitadas, 2000 tokens de entrada, 400 tokens de saída',
+  ]);
+});
+
+test('AGT-03, AGT-04 e SEG-02: reprovada nas duas, a página fica pendente com o motivo e _reprovados; a 2ª execução usa o cache', async () => {
+  const store = inventarioComAgente([GALERIA]);
+  const { fetch, calls } = createFakeFetch([() => fakeResponse(200, respostaDoAgente(PLANO_SEM_ALT))]);
+  const extra = { fetch, config: { anthropicKey: CHAVE } };
+  const primeira = await executar(store, ['--agente'], extra);
+  assert.equal(primeira.codigo, 0, primeira.erros.join('\n'));
+  assert.equal(calls.length, 2);
+  assert.ok(calls.every(({ url, options }) => url === 'https://api.anthropic.com/v1/messages' && options.headers['x-api-key'] === CHAVE));
+
+  assert.deepEqual([estado(store, '6').estado_migracao, estado(store, '6').erro],
+    ['md_gerado', 'layout: agente: conteúdo perdido: widgets.galeria.foto.alt']);
+  assert.equal(existsSync(arquivoLayout('6')), false);
+  const reprovado = JSON.parse(readFileSync(arquivoReprovado('6'), 'utf8'));
+  assert.deepEqual(reprovado.pagina, { tipo: 'site-page', id: '6' });
+  assert.deepEqual(reprovado.tentativas.map(({ tentativa, motivo, resposta }) => ({ tentativa, motivo, texto: resposta.content[1].text })), [
+    { tentativa: 1, motivo: 'conteúdo perdido: widgets.galeria.foto.alt', texto: JSON.stringify(PLANO_SEM_ALT) },
+    { tentativa: 2, motivo: 'conteúdo perdido: widgets.galeria.foto.alt', texto: JSON.stringify(PLANO_SEM_ALT) },
+  ]);
+  assert.deepEqual(primeira.saida, [
+    'layout: 1 páginas no escopo, 0 validadas pelo mapa, 0 validadas pelo agente, 1 pendentes (0 sem mudança desde a última execução)',
+    'motivos de pendência mais frequentes:',
+    '  1 × agente: conteúdo perdido: widgets.galeria.foto.alt',
+    'agente: 2 chamadas, 0 respostas reaproveitadas, 2000 tokens de entrada, 400 tokens de saída',
+  ]);
+
+  // AGT-04: a mesma entrada na segunda execução não chama a API.
+  const segunda = await executar(store, ['--agente'], extra);
+  assert.equal(segunda.codigo, 0);
+  assert.equal(calls.length, 2);
+  assert.equal(segunda.saida.at(-1), 'agente: 0 chamadas, 2 respostas reaproveitadas, 0 tokens de entrada, 0 tokens de saída');
+  assert.deepEqual(chamadasDoAgente(store).slice(2).map(({ tentativa, reaproveitada }) => [tentativa, reaproveitada]), [[1, 1], [2, 1]]);
+
+  // SEG-02: a chave não aparece no cache, nos _reprovados nem em agente_chamadas.
+  const respostas = join(dataDir, 'agente', 'respostas');
+  assert.equal(readdirSync(respostas).length, 2);
+  const gravados = [...readdirSync(respostas).map((arquivo) => readFileSync(join(respostas, arquivo), 'utf8')),
+    readFileSync(arquivoReprovado('6'), 'utf8'), JSON.stringify(chamadasDoAgente(store))];
+  for (const texto of gravados) assert.equal(texto.includes(CHAVE), false);
+});
+
+test('AGT-01 e A7: --limite 1 com 2 páginas candidatas chama o agente para uma só', async () => {
+  const store = inventarioComAgente([CAMPO_SEM_MAPA, GALERIA]);
+  const claude = claudeFalso({ 'widgets.hero': [PLANO_HERO], 'widgets.galeria': [PLANO_GALERIA] });
+  const { codigo, saida } = await executar(store, ['--agente', '--limite', '1'], { claude });
+  assert.equal(codigo, 0);
+  assert.equal(claude.corpos.length, 1);
+  assert.deepEqual(new Set(chamadasDoAgente(store).map(({ pagina_id: id }) => id)), new Set(['3']));
+  assert.deepEqual([estado(store, '3').estado_migracao, estado(store, '3').origem_layout], ['layout_validado', 'agente']);
+  assert.deepEqual([estado(store, '6').estado_migracao, estado(store, '6').erro], ['md_gerado', 'layout: requer agente: antigo/modules/galeria legenda']);
+  assert.equal(saida[0], 'layout: 2 páginas no escopo, 0 validadas pelo mapa, 1 validadas pelo agente, 1 pendentes (0 sem mudança desde a última execução)');
+});
+
+test('AGT-05 e SEG-02: um 401 para a execução com código 1, sem a chave na mensagem, e não marca as páginas restantes', async () => {
+  const store = inventarioComAgente([MAPEADA, CAMPO_SEM_MAPA, GALERIA]);
+  const eventosAntes = ['3', '6'].map((id) => eventos(store, id));
+  const { fetch, calls } = createFakeFetch([() => fakeResponse(401, { type: 'error', error: { type: 'authentication_error', message: `chave ${CHAVE}` } })]);
+  const { codigo, saida, erros } = await executar(store, ['--agente'], { fetch, config: { anthropicKey: CHAVE } });
+  assert.equal(codigo, 1);
+  assert.equal(calls.length, 1);
+  assert.deepEqual(erros, ['layout: Claude API recusou a chave (401: authentication_error). Confira ANTHROPIC_API_KEY no .env.']);
+  assert.deepEqual(saida, []);
+  // A página antes da falha já tinha sido validada pelo mapa; a da falha e a seguinte ficam como estavam.
+  assert.equal(estado(store, '1').estado_migracao, 'layout_validado');
+  for (const id of ['3', '6']) assert.deepEqual([estado(store, id).estado_migracao, estado(store, id).erro], ['md_gerado', null]);
+  assert.deepEqual(['3', '6'].map((id) => eventos(store, id)), eventosAntes);
+  assert.deepEqual(chamadasDoAgente(store), []);
+});
+
+test('AGT-06 e SEG-02: com --agente e sem a chave, o comando para com ConfigError antes de processar páginas', async () => {
+  const store = inventarioComAgente([CAMPO_SEM_MAPA]);
+  writeFileSync(join(configDir, 'hubspot.json'), JSON.stringify({ baseUrl: 'https://api.hubapi.com' }));
+  await assert.rejects(executar(store, ['--agente']), (e) => e instanceof ConfigError && e.message.startsWith('ANTHROPIC_API_KEY não definida'));
+  assert.deepEqual([estado(store, '3').estado_migracao, estado(store, '3').erro], ['md_gerado', null]);
 });

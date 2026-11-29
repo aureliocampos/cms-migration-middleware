@@ -749,12 +749,12 @@ T21 → T22 → T23
 - **Requisitos:** AGT-01, AGT-03, AGT-05, AGT-06, VAL-07, OBS-01
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] Com o cliente falso, uma página reprovada na 1ª tentativa (falta um `alt`) passa na 2ª
-  - [ ] Uma página reprovada nas duas fica pendente com `layout: agente: <motivo>` e o arquivo em `_reprovados`
-  - [ ] `--limite 1` com 2 páginas candidatas chama o agente para uma só
-  - [ ] Um 401 para com código 1 e não marca as páginas restantes
-  - [ ] A segunda execução usa o cache e mostra 0 chamadas
-  - [ ] Sem `--agente`, a chave não é exigida
+  - [x] Com o cliente falso, uma página reprovada na 1ª tentativa (falta um `alt`) passa na 2ª
+  - [x] Uma página reprovada nas duas fica pendente com `layout: agente: <motivo>` e o arquivo em `_reprovados`
+  - [x] `--limite 1` com 2 páginas candidatas chama o agente para uma só
+  - [x] Um 401 para com código 1 e não marca as páginas restantes
+  - [x] A segunda execução usa o cache e mostra 0 chamadas
+  - [x] Sem `--agente`, a chave não é exigida
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(commands): liga o agente ao comando layout`
 

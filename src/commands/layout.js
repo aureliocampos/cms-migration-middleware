@@ -1,17 +1,21 @@
-// Comando layout (LAY-01 a LAY-06, VAL-06, EST-02, EST-03, CLI-01, CLI-02, OBS-01, AGT-06): roda offline,
-// sem o token da HubSpot e sem a Claude API (SEG-01). Para cada página do escopo (A2), em ordem de tipo e
-// de id: lê o MD (A1), pula a página se as entradas não mudaram (EST-02), resolve o template (LAY-02), faz
-// o plano pelo mapa, monta e valida o layout e grava o arquivo e o estado, ou deixa a página pendente com
-// o motivo (VAL-06). Cada página tem a sua transação (EST-03): uma execução interrompida é retomada só
-// rodando de novo.
+// Comando layout (LAY-01 a LAY-06, VAL-06, VAL-07, EST-02, EST-03, CLI-01, CLI-02, OBS-01, AGT-01, AGT-03,
+// AGT-05, AGT-06): roda sem o token da HubSpot (SEG-01) e só chama a Claude API com --agente. Para cada
+// página do escopo (A2), em ordem de tipo e de id: lê o MD (A1), pula a página se as entradas não mudaram
+// (EST-02), resolve o template (LAY-02), faz o plano pelo mapa (ou, com --agente, pede ao agente o plano dos
+// blocos que o mapa não resolveu), monta e valida o layout e grava o arquivo e o estado, ou deixa a página
+// pendente com o motivo (VAL-06). Cada página tem a sua transação (EST-03): uma execução interrompida é
+// retomada só rodando de novo.
 import { createHash } from 'node:crypto';
 import { existsSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 import { basename, dirname, isAbsolute, join, relative, resolve } from 'node:path';
+import { loadAgente, loadConfig } from '../core/config.js';
 import { writeFileAtomic } from '../core/files.js';
+import { AutenticacaoClaudeError, ClaudeError, createClaudeClient } from '../agent/claude-client.js';
+import { pedirPlano } from '../agent/layout-agent.js';
 import { montarLayout, serializarLayout } from '../layout/builder.js';
 import { stringsDeConteudo } from '../layout/content-strings.js';
-import { planoPorMapa } from '../layout/plan.js';
+import { planoParcial, planoPorMapa } from '../layout/plan.js';
 import { validarLayout } from '../layout/validator.js';
 import { jsonCanonico } from '../maps/approve.js';
 import { CLASSES, identificarBlocos } from '../maps/identidade.js';
@@ -27,6 +31,9 @@ const USO = 'npm run layout [-- --agente] [--limite <n>]';
 export const RODE_APROVAR = 'Rode npm run aprovar-mapas antes.';
 const MOTIVOS_NO_RESUMO = 10;
 const ORIGEM_MAPA = 'mapa';
+const ORIGEM_AGENTE = 'agente';
+// A8: até 2 tentativas por página; a segunda recebe os motivos da primeira (AGT-03).
+const TENTATIVAS_DO_AGENTE = 2;
 const INTEIRO_POSITIVO = /^[1-9]\d*$/;
 
 const sha256 = (texto) => createHash('sha256').update(texto).digest('hex');
@@ -91,10 +98,61 @@ function caminhoDoLayout(dataDir, linha) {
   return join(dataDir, 'layouts', basename(dirname(md)), `${basename(md, '.md')}.json`);
 }
 
+// Fase D (decisão do orquestrador): o plano final, na ordem dos blocos do MD, com o plano do mapa para os
+// blocos que ele resolve e o do agente para os pendentes.
+function juntarPlanos(identificados, doMapa, doAgente) {
+  const porOrigem = new Map([...doMapa.blocos, ...doAgente.blocos].map((bloco) => [bloco.origem, bloco]));
+  return { blocos: identificados.map(({ bloco }) => porOrigem.get(bloco.caminho_no_json)).filter(Boolean) };
+}
+
+// AGT-01, AGT-03 e VAL-07: o agente planeja só os blocos pendentes, em até 2 tentativas; o layout passa
+// pelo mesmo montador e pelo mesmo validador, com origem = agente. Cada tentativa vai para agente_chamadas
+// (OBS-01). Reprovada nas duas, as respostas vão para data/layouts/_reprovados/<tipo>-<id>.json. Devolve
+// { layout } ou { motivo }. AutenticacaoClaudeError sobe e para a execução (AGT-05); outro ClaudeError deixa
+// só esta página pendente.
+async function layoutPeloAgente({ linha, contexto, md, identificados, template }) {
+  const { ctx, store, moduleMap, catalogo, agente, execucaoId } = contexto;
+  const parcial = planoParcial({ blocos: identificados, moduleMap });
+  if (parcial.erro) return { motivo: parcial.erro };
+  const dicas = Object.fromEntries(identificados.filter(({ classe }) => classe === CLASSES.LEGADO)
+    .map(({ modulo }) => [modulo, moduleMap.modulos[modulo] ?? null]));
+  const reprovadas = [];
+  for (let tentativa = 1; tentativa <= TENTATIVAS_DO_AGENTE; tentativa++) {
+    let pedido;
+    try {
+      pedido = await pedirPlano({
+        claude: agente.claude, cacheDir: join(ctx.dataDir, 'agente', 'respostas'), agenteConfig: agente.config, md: md.texto,
+        blocos: identificados, pendentes: parcial.pendentes, catalogo, template, dicas,
+        errosAnteriores: reprovadas.length ? [reprovadas.at(-1).motivo] : [],
+      });
+    } catch (erro) {
+      if (erro instanceof AutenticacaoClaudeError || !(erro instanceof ClaudeError)) throw erro;
+      return { motivo: `agente: ${erro.message}` };
+    }
+    let motivo = pedido.ok ? null : pedido.motivo;
+    let layout = null;
+    if (pedido.ok) {
+      layout = montarLayout({ pagina: linha, blocos: identificados, plano: juntarPlanos(identificados, parcial.plano, pedido.plano), template });
+      const validacao = validarLayout({ layout, blocos: identificados, catalogo, moduleMap, origem: ORIGEM_AGENTE, mdTexto: md.texto });
+      if (!validacao.ok) motivo = validacao.motivo;
+    }
+    store.registrarChamadaAgente({
+      execucaoId, tipo: linha.tipo, paginaId: linha.id, tentativa, hashRequisicao: pedido.hash, reaproveitada: pedido.reaproveitado,
+      inputTokens: pedido.usage?.input_tokens ?? 0, outputTokens: pedido.usage?.output_tokens ?? 0,
+      cacheReadTokens: pedido.usage?.cache_read_input_tokens ?? 0, resultado: motivo ?? 'validado',
+    });
+    if (!motivo) return { layout };
+    reprovadas.push({ tentativa, motivo, hash: pedido.hash, resposta: pedido.resposta });
+  }
+  const arquivo = join(ctx.dataDir, 'layouts', '_reprovados', basename(caminhoDoLayout(ctx.dataDir, linha)));
+  await writeFileAtomic(arquivo, `${JSON.stringify({ pagina: { tipo: linha.tipo, id: String(linha.id) }, tentativas: reprovadas }, null, 2)}\n`);
+  return { motivo: `agente: ${reprovadas.at(-1).motivo}` };
+}
+
 // Uma página. Devolve { validada: origem } ou { motivo } (a página fica pendente com layout: <motivo>), ou
 // { semMudanca: origem } quando a entrada não mudou (EST-02).
 async function processarPagina(linha, contexto) {
-  const { ctx, store, moduleMap, templateMap, catalogo } = contexto;
+  const { ctx, store, moduleMap, templateMap, catalogo, agente } = contexto;
   const md = await lerMd(ctx.dataDir, linha);
   if (md.motivo) return { motivo: md.motivo };
   const identificados = identificarBlocos(md.blocos, store.modulosDaPagina(linha.tipo, linha.id), ctx.migracao);
@@ -106,20 +164,28 @@ async function processarPagina(linha, contexto) {
 
   // LAY-02: sem template no mapa, a página fica pendente, e o agente não é chamado para ela.
   if (!linhaTemplate) return { motivo: `template sem mapa: ${linha.template_path}` };
-  const resultado = planoPorMapa({ blocos: identificados, moduleMap });
-  // A7 e AGT-06: sem a T20, a página que precisaria do agente fica pendente com ou sem --agente, e a Claude
-  // API nunca é chamada. T20: com --agente (e dentro do --limite), é aqui que o agente pede o plano.
-  if (resultado.requerAgente) return { motivo: `requer agente: ${resultado.requerAgente}` };
-  if (resultado.erro) return { motivo: resultado.erro };
-
   const template = { caminho: linhaTemplate.destino, area: linhaTemplate.area };
-  const layout = montarLayout({ pagina: linha, blocos: identificados, plano: resultado.plano, template });
-  const validacao = validarLayout({ layout, blocos: identificados, catalogo, moduleMap, origem: ORIGEM_MAPA, mdTexto: md.texto });
-  if (!validacao.ok) return { motivo: validacao.motivo };
+  const resultado = planoPorMapa({ blocos: identificados, moduleMap });
+  let layout;
+  let origem = ORIGEM_MAPA;
+  if (resultado.requerAgente) {
+    // A7 e AGT-06: sem --agente, ou depois de --limite páginas no agente, a página fica pendente.
+    if (!agente || agente.restantes <= 0) return { motivo: `requer agente: ${resultado.requerAgente}` };
+    agente.restantes -= 1;
+    const doAgente = await layoutPeloAgente({ linha, contexto, md, identificados, template });
+    if (doAgente.motivo) return { motivo: doAgente.motivo };
+    ({ layout } = doAgente);
+    origem = ORIGEM_AGENTE;
+  } else {
+    if (resultado.erro) return { motivo: resultado.erro };
+    layout = montarLayout({ pagina: linha, blocos: identificados, plano: resultado.plano, template });
+    const validacao = validarLayout({ layout, blocos: identificados, catalogo, moduleMap, origem: ORIGEM_MAPA, mdTexto: md.texto });
+    if (!validacao.ok) return { motivo: validacao.motivo };
+  }
 
   // LAY-06: o arquivo só é gravado depois de validado, de forma atômica; o estado muda depois do arquivo.
   const arquivo = caminhoDoLayout(ctx.dataDir, linha);
-  await writeFileAtomic(arquivo, serializarLayout({ ...layout, origem: ORIGEM_MAPA, hashes: { entrada: hash, md: sha256(md.texto) } }));
+  await writeFileAtomic(arquivo, serializarLayout({ ...layout, origem, hashes: { entrada: hash, md: sha256(md.texto) } }));
   const { descartadas } = stringsDeConteudo(identificados, moduleMap);
   store.transacao(() => {
     // EST-01: layout_validado → layout_validado não existe; a página volta antes para md_gerado (EST-02).
@@ -127,10 +193,10 @@ async function processarPagina(linha, contexto) {
       store.mudarEstado(linha.tipo, linha.id, ESTADOS.MD_GERADO, 'entrada do layout mudou');
     }
     store.registrarLayout(linha.tipo, linha.id, {
-      origem: ORIGEM_MAPA, arquivo: relative(dirname(ctx.dataDir), arquivo), hash, stringsDescartadas: descartadas,
+      origem, arquivo: relative(dirname(ctx.dataDir), arquivo), hash, stringsDescartadas: descartadas,
     });
   });
-  return { validada: ORIGEM_MAPA };
+  return { validada: origem };
 }
 
 // CLI-02: os dois mapas aprovados. Devolve { moduleMap, templateMap } ou null (com a mensagem).
@@ -146,15 +212,25 @@ async function lerMapas(ctx) {
   return { moduleMap, templateMap };
 }
 
-async function gerarLayouts(ctx, store, mapas) {
+async function gerarLayouts(ctx, store, mapas, agente) {
   const execucaoId = store.iniciarExecucao('layout');
-  const contexto = { ctx, store, catalogo: store.lerCatalogo(), ...mapas };
+  const contexto = { ctx, store, catalogo: store.lerCatalogo(), ...mapas, agente, execucaoId };
   const escopo = store.paginasDoEscopo();
   const validadas = { mapa: 0, agente: 0 };
   let semMudanca = 0;
   const motivos = new Map();
   for (const linha of escopo) {
-    const resultado = await processarPagina(linha, contexto);
+    let resultado;
+    try {
+      resultado = await processarPagina(linha, contexto);
+    } catch (erro) {
+      // AGT-05: a chave foi recusada (401 ou 403). A execução para e sai com 1, sem marcar esta página
+      // nem as restantes.
+      if (!(erro instanceof AutenticacaoClaudeError)) throw erro;
+      ctx.err(`layout: ${erro.message}`);
+      store.finalizarExecucao(execucaoId, JSON.stringify({ interrompida: erro.message }));
+      return 1;
+    }
     if (resultado.motivo) {
       // VAL-06: a página fica (ou volta) em md_gerado com erro = layout: <motivo>; as outras seguem (EST-03).
       store.reprovarLayout(linha.tipo, linha.id, resultado.motivo);
@@ -173,20 +249,39 @@ async function gerarLayouts(ctx, store, mapas) {
   const ranking = [...motivos].sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1)).slice(0, MOTIVOS_NO_RESUMO);
   if (ranking.length) ctx.out('motivos de pendência mais frequentes:');
   for (const [motivo, n] of ranking) ctx.out(`  ${n} × ${motivo}`);
+  if (agente) {
+    const totais = store.totaisAgente(execucaoId);
+    ctx.out(`agente: ${totais.chamadas} chamadas, ${totais.reaproveitadas} respostas reaproveitadas, `
+      + `${totais.inputTokens} tokens de entrada, ${totais.outputTokens} tokens de saída`);
+  }
   store.finalizarExecucao(execucaoId, JSON.stringify({ escopo: escopo.length, ...validadas, pendentes, semMudanca }));
   return 0;
 }
 
-// SEG-01 e AGT-06: não usa ctx.client nem a chave da Claude API. ctx.configDir vem do bootstrap (config/);
-// ctx.store é opcional (testes); sem ele, o banco fica em data/migracao.db.
+// AGT-06 e SEG-02: só com --agente lê config/agente.json e a chave da Claude API. Como o ctx.client da
+// HubSpot, o cliente pode vir pronto no ctx (ctx.claude, nos testes); senão é criado com a chave de
+// ctx.config.anthropicKey (bootstrap com requireAnthropicKey) ou do .env, e com ctx.fetch quando há um.
+// Sem --limite, não há teto de páginas no agente.
+function criarAgente(ctx, limite) {
+  const config = loadAgente({ configDir: ctx.configDir });
+  const chave = () => ctx.config?.anthropicKey ?? loadConfig({
+    envPath: join(dirname(ctx.dataDir), '.env'), configDir: ctx.configDir, requireToken: false, requireAnthropicKey: true,
+  }).anthropicKey;
+  const claude = ctx.claude ?? createClaudeClient({ apiKey: chave(), config, logger: ctx.logger, fetch: ctx.fetch });
+  return { config, claude, restantes: limite ?? Infinity };
+}
+
+// SEG-01: não usa ctx.client. ctx.configDir vem do bootstrap (config/); ctx.store é opcional (testes); sem
+// ele, o banco fica em data/migracao.db.
 export async function run(argv, ctx) {
   const opcoes = lerOpcoes(argv, ctx.err);
   if (!opcoes) return 1;
   const mapas = await lerMapas(ctx);
   if (!mapas) return 1;
+  const agente = opcoes.agente ? criarAgente(ctx, opcoes.limite) : null;
   const store = ctx.store ?? openStore(join(ctx.dataDir, 'migracao.db'));
   try {
-    return await gerarLayouts(ctx, store, mapas);
+    return await gerarLayouts(ctx, store, mapas, agente);
   } finally {
     if (!ctx.store) store.fechar();
   }

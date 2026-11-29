@@ -2,7 +2,7 @@
 
 **Reunido em:** 2026-11-29
 **Spec:** [spec.md](spec.md)
-**Status:** pronto para o Design, depois da aprovação da spec
+**Status:** spec aprovada; pronto para o Design
 
 ---
 
@@ -45,9 +45,9 @@ Para cada página não arquivada que depende de legado, a fase entrega um layout
 
 ---
 
-## Decisões a meu critério (propostas na spec, aguardando o seu OK)
+## Decisões a meu critério (aprovadas em 2026-11-29)
 
-Estão na tabela de suposições da spec com "Confirmado? não":
+Estão na tabela de suposições da spec:
 
 | Suposição | O que propus |
 | --- | --- |

@@ -219,12 +219,12 @@ T21 → T22 → T23
 - **Requisitos:** MAP-03, MAP-04, A12, E1
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] Os casos de teste dão valores de pontuação esperados e calculados à mão
-  - [ ] Abaixo de 0,35, o resultado é `sem candidato`
-  - [ ] O motivo traz os 2 candidatos seguintes
-  - [ ] A ordem é por usos e depois pelo nome
-  - [ ] Um módulo só de cor vem com `descartar` proposto e `aprovado` vazio
-  - [ ] Os tipos incompatíveis nunca são propostos
+  - [x] Os casos de teste dão valores de pontuação esperados e calculados à mão
+  - [x] Abaixo de 0,35, o resultado é `sem candidato`
+  - [x] O motivo traz os 2 candidatos seguintes
+  - [x] A ordem é por usos e depois pelo nome
+  - [x] Um módulo só de cor vem com `descartar` proposto e `aprovado` vazio
+  - [x] Os tipos incompatíveis nunca são propostos
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(maps): propõe destino de módulos e campos`
 

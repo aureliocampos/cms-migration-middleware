@@ -307,11 +307,11 @@ T21 → T22 → T23
 - **Requisitos:** A4, VAL-04, E1
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] `src` e `alt` de imagem e a URL de link entram
-  - [ ] `loading`, `width` e `open_in_new_tab` não entram
-  - [ ] As chaves técnicas da MD-03 não entram
-  - [ ] Um campo e um módulo com `descartar` aprovado saem e entram na contagem
-  - [ ] Cada string vem com o caminho `<caminho_no_json>.<campo>`
+  - [x] `src` e `alt` de imagem e a URL de link entram
+  - [x] `loading`, `width` e `open_in_new_tab` não entram
+  - [x] As chaves técnicas da MD-03 não entram
+  - [x] Um campo e um módulo com `descartar` aprovado saem e entram na contagem
+  - [x] Cada string vem com o caminho `<caminho_no_json>.<campo>`
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(layout): extrai as strings de conteúdo cobradas pela VAL-04`
 

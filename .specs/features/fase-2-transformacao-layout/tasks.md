@@ -114,8 +114,8 @@ T21 → T22 → T23
 - **Requisitos:** EST-01
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] As 6 transições válidas passam: as 3 da Fase 1 e as 3 novas
-  - [ ] Todas as outras combinações lançam `TransicaoInvalidaError`, inclusive `extraida → layout_validado` e `layout_validado → layout_validado`
+  - [x] As 6 transições válidas passam: as 3 da Fase 1 e as 3 novas
+  - [x] Todas as outras combinações lançam `TransicaoInvalidaError`, inclusive `extraida → layout_validado` e `layout_validado → layout_validado`
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(store): adiciona o estado layout_validado`
 

@@ -42,6 +42,7 @@ test('INV-01 e EST-02: página nova vira linha extraida com os metadados e um ev
     criada_em: '2026-01-01T00:00:00Z', atualizada_em: '2026-02-01T00:00:00Z', publicada_em: '2026-01-15T00:00:00Z',
     estado_migracao: 'extraida', depende_de_legado: 1, hash_raw: 'h1', arquivo_raw: 'data/raw/paginas/site-page-101.json',
     arquivo_md: null, erro: null, vista_em_execucao: exec, ausente_na_listagem: 0,
+    origem_layout: null, arquivo_layout: null, hash_entrada_layout: null, strings_descartadas: null,
   });
   assert.deepEqual(eventos(store), [{ tipo: 'site-page', pagina_id: '101', de: null, para: 'extraida', quando: AGORA, detalhe: 'nova' }]);
 });

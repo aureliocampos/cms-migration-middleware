@@ -130,10 +130,10 @@ T21 → T22 → T23
 - **Requisitos:** EST-01 e a base de LAY-06, EST-02, OBS-01 e E1
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] Um banco novo abre em `user_version = 3`
-  - [ ] Um banco de fixture em v2 com 3 páginas, dependências e estilos migra para v3 com as 3 páginas e os mesmos valores, e as outras tabelas ficam intactas
-  - [ ] `estado_migracao = 'layout_validado'` é aceito, e um estado desconhecido é rejeitado pelo `CHECK`
-  - [ ] Uma falha no meio da migração deixa o banco em v2, sem mudança
+  - [x] Um banco novo abre em `user_version = 3`
+  - [x] Um banco de fixture em v2 com 3 páginas, dependências e estilos migra para v3 com as 3 páginas e os mesmos valores, e as outras tabelas ficam intactas
+  - [x] `estado_migracao = 'layout_validado'` é aceito, e um estado desconhecido é rejeitado pelo `CHECK`
+  - [x] Uma falha no meio da migração deixa o banco em v2, sem mudança
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(store): adiciona schema v3 da Fase 2`
 

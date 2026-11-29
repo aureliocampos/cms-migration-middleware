@@ -57,6 +57,15 @@ function lerBlocos(linhas, inicio) {
   return { blocos };
 }
 
+// Fase 2 (A1): os blocos "json bloco" de um MD, na ordem, sem comparar com o esperado. Devolve { blocos }
+// ou { motivo } quando o front matter ou algum bloco não pode ser lido.
+export function lerBlocosDoMarkdown(md) {
+  const linhas = md.split('\n');
+  const frontMatter = lerFrontMatter(linhas);
+  if (frontMatter.motivo) return { motivo: frontMatter.motivo };
+  return lerBlocos(linhas, frontMatter.fim + 1);
+}
+
 const juntar = (caminho, chave) => (caminho === '' ? chave : `${caminho}.${chave}`);
 
 // O caminho (relativo ao bloco) da primeira diferença, na ordem das chaves do esperado.

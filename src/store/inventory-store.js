@@ -157,6 +157,11 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
     paginasDoEscopo: db.prepare(`SELECT * FROM paginas WHERE arquivada = 0 AND ausente_na_listagem = 0
       AND depende_de_legado = 1 AND estado_migracao IN ('md_gerado', 'layout_validado')
       ORDER BY tipo, length(id), id`),
+    // A3: a referência resolvida de cada bloco da página, com o tema e o existe da tabela modulos (só leitura).
+    modulosDaPagina: db.prepare(`SELECT pm.ordem, pm.caminho_no_json, pm.module_id, pm.modulo_caminho, pm.referencia, pm.existe,
+      m.tema, m.existe AS existe_modulo FROM pagina_modulos pm LEFT JOIN modulos m ON m.caminho = pm.modulo_caminho
+      WHERE pm.tipo = ? AND pm.pagina_id = ? ORDER BY pm.ordem`),
+    existeDoTemplate: db.prepare('SELECT existe FROM templates WHERE caminho = ?'),
     limparCatalogoModulos: db.prepare('DELETE FROM catalogo_modulos'),
     limparCatalogoTemplates: db.prepare('DELETE FROM catalogo_templates'),
     inserirCatalogoModulo: db.prepare('INSERT INTO catalogo_modulos (caminho, module_id, campos, hash) VALUES (?, ?, ?, ?)'),
@@ -380,6 +385,17 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
     return sql.paginasDoEscopo.all().map((linha) => ({ ...linha }));
   }
 
+  // A3 e MAP-02: as linhas de pagina_modulos da página, na ordem dos blocos, com tema e existe_modulo da
+  // tabela modulos (null quando o caminho resolvido não está nela). É a entrada de identificarBlocos.
+  function modulosDaPagina(tipo, id) {
+    return sql.modulosDaPagina.all(tipo, id).map((linha) => ({ ...linha }));
+  }
+
+  // MAP-05: o existe do template (sim, nao ou indeterminado), ou null se ele não está na tabela.
+  function existeDoTemplate(caminho) {
+    return sql.existeDoTemplate.get(caminho)?.existe ?? null;
+  }
+
   // MAP-01: troca o catálogo inteiro de uma vez. modulos[] = { caminho, moduleId, campos }, templates[] =
   // { caminho, areas }. campos e areas vão em JSON canônico, e o hash é o sha256 desse texto (EST-02).
   function substituirCatalogo({ modulos, templates }) {
@@ -472,6 +488,8 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
     candidatosExclusao,
     templatesComMesmoNomeBase,
     paginasDoEscopo,
+    modulosDaPagina,
+    existeDoTemplate,
     substituirCatalogo,
     lerCatalogo,
     registrarLayout,

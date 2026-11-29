@@ -274,10 +274,10 @@ T21 → T22 → T23
 - **Requisitos:** MAP-01 a MAP-06, OBS-01, SEG-01
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] Com um `ctx` falso (cliente falso, MDs sintéticos num diretório temporário), gera os 3 CSVs e o catálogo com o conteúdo esperado
-  - [ ] Uma segunda execução depois de editar `aprovado` preserva a edição
-  - [ ] Uma falha da listagem v4 sai com 1 e não cria CSV
-  - [ ] Um argumento desconhecido mostra o uso
+  - [x] Com um `ctx` falso (cliente falso, MDs sintéticos num diretório temporário), gera os 3 CSVs e o catálogo com o conteúdo esperado
+  - [x] Uma segunda execução depois de editar `aprovado` preserva a edição
+  - [x] Uma falha da listagem v4 sai com 1 e não cria CSV
+  - [x] Um argumento desconhecido mostra o uso
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(commands): adiciona o comando mapear`
 

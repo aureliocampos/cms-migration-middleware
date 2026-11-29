@@ -323,10 +323,10 @@ T21 → T22 → T23
 - **Requisitos:** LAY-03, LAY-04, E1
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] Um bloco nativo, um de `temaNovo` e um só por `module_id` sem caminho viram `'copiar'`
-  - [ ] Um módulo sem mapa e um campo com conteúdo sem destino aprovado dão `requerAgente: <módulo> <campo>`
-  - [ ] Um campo vazio sem mapa não exige o agente
-  - [ ] Um `[]` desigual dos dois lados dá erro de plano
+  - [x] Um bloco nativo, um de `temaNovo` e um só por `module_id` sem caminho viram `'copiar'`
+  - [x] Um módulo sem mapa e um campo com conteúdo sem destino aprovado dão `requerAgente: <módulo> <campo>`
+  - [x] Um campo vazio sem mapa não exige o agente
+  - [x] Um `[]` desigual dos dois lados dá erro de plano
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(layout): gera o plano de uma página pelo mapa aprovado`
 

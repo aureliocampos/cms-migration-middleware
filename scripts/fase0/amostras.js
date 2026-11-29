@@ -2,7 +2,8 @@
 import { join } from 'node:path';
 import { runCommand } from '../../src/core/bootstrap.js';
 import { fetchSamples } from '../../src/extract/pages.js';
-import { chamadoDireto, descreverErro, lerArgumentos } from './comum.js';
+import { descreverErro, lerArgumentos } from '../../src/commands/comum.js';
+import { chamadoDireto } from './comum.js';
 
 const USO = 'npm run fase0:amostras';
 

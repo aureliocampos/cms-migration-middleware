@@ -1,0 +1,211 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2026-04-27T12:29:37.731Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "id": "228742504571",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 252,
+              "g": 250,
+              "r": 248
+            },
+            "breakpointStyles": {
+              "default": {}
+            },
+            "forceFullWidthSection": false
+          }
+        },
+        {}
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "dnd-module",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-dnd_partial-1-module-1",
+            "params": {
+              "css_class": "dnd-module",
+              "img": {
+                "alt": "Stock placeholder image with grayscale geometrical\nmountain landscape",
+                "height": 200,
+                "loading": "disabled",
+                "max_height": 451,
+                "max_width": 605,
+                "size_type": "auto_custom_max",
+                "src": "",
+                "width": 200
+              },
+              "link": "",
+              "module_id": 1155231,
+              "parent_widget_container": "dnd_area",
+              "path": "@hubspot/linked_image",
+              "schema_version": 2,
+              "target": false
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "styles": {
+              "verticalAlignment": "MIDDLE"
+            },
+            "type": "custom_widget",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "dnd-column",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-dnd_partial-1-column-2",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {}
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {}
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "dnd-module",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-dnd_partial-1-module-3",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<h1>Download your free eBook</h1>\n<p>Use this space to tell everyone what your eBook is all about.</p>",
+                    "module_id": 1155639,
+                    "parent_widget_container": "dnd_area",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "styles": {},
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "dnd-module",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-dnd_partial-1-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "follow_up_type_automation": false,
+                    "follow_up_type_simple": false,
+                    "form": {
+                      "form_id": "",
+                      "message": "Thanks for submitting the form.",
+                      "redirect_url": "http://www.google.com",
+                      "response_type": "redirect"
+                    },
+                    "form_follow_ups_workflow_id": "",
+                    "module_id": 1155238,
+                    "notifications_are_overridden": false,
+                    "notifications_override_email_addresses": "",
+                    "parent_widget_container": "dnd_area",
+                    "path": "@hubspot/form",
+                    "schema_version": 2,
+                    "sfdc_campaign": "",
+                    "simple_email_for_live_id": "",
+                    "title": ""
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "styles": {},
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "styles": {
+              "verticalAlignment": "MIDDLE"
+            },
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-dnd_partial-2",
+            "params": {
+              "context": {
+                "background_color": "#FFFFFF"
+              },
+              "id": "dnd_area-dnd_partial-2",
+              "parent_widget_container": "dnd_area",
+              "path": "../sections/multi-column-content.html"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "dnd_partial",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "name": "Sem+título",
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "1970-01-01T00:00:00Z",
+  "published": false,
+  "slug": "-temporary-slug-003f1f10-61ad-4c54-b962-8e30740df571",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "cortex/templates/landing-page.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:39:37.904Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/-temporary-slug-003f1f10-61ad-4c54-b962-8e30740df571",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

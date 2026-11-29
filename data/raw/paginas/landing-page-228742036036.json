@@ -1,0 +1,1177 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-07-27T14:49:54.269Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "eBook - Guia completo para a Comunicação Interna na era de dados",
+  "id": "228742036036",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1240
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1240
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1240
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1240
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-module-1",
+            "params": {
+              "css_class": "dnd-module",
+              "horizontal_alignment": "CENTER",
+              "img": {
+                "alt": "Logotipo Cortex",
+                "max_height": 48,
+                "max_width": 150,
+                "size_type": "auto_custom_max",
+                "src": "https://pages.cortex-intelligence.com/hubfs/Cortex/Logos%20Cortex/novos-ees-cortex-logo-1.png"
+              },
+              "path": "@hubspot/linked_image",
+              "schema_version": 2
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-2",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-3",
+                  "params": {
+                    "css": {
+                      "background-color": "#642D96"
+                    },
+                    "css_class": "dnd-module",
+                    "horizontal_alignment": "CENTER",
+                    "img": {
+                      "alt": "pr_ebook_lp_comunicacao_interna",
+                      "height": 1338,
+                      "max_height": 300,
+                      "max_width": 243,
+                      "size_type": "auto_custom_max",
+                      "src": "https://pages.cortex-intelligence.com/hubfs/pr_ebook_lp_comunicacao_interna.png",
+                      "width": 1086
+                    },
+                    "path": "@hubspot/linked_image",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "horizontal_alignment": "CENTER",
+                    "html": "<p style=\"color: #ffffff; font-size: 40px; font-weight: bold; text-align: center; margin-bottom: 10px;\">{{ personalization_token('contact.firstname', '') }},<br>Obrigado por baixar o eBook!</p>\n<p style=\"color: #ffffff; text-align: center;\">O link para baixar o material foi enviado para o e-mail que você cadastrou em nosso formulário ({{ personalization_token('contact.email', '') }}). Não se esqueça de olhar no lixo eletrônico ou caixa de spam para garantir o recebimento do material e mova-o para sua caixa de entrada.&nbsp;</p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-6",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "margin": {
+                        "top": {
+                          "units": "px",
+                          "value": 30
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "widget_1621533472171",
+                  "params": {
+                    "css": {
+                      "padding-top": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "icon-pr-simples",
+                      "height": 189,
+                      "loading": "disabled",
+                      "max_height": 136,
+                      "max_width": 150,
+                      "size_type": "auto_custom_max",
+                      "src": "https://pages.cortex-intelligence.com/hubfs/Academy/icon-pr-simples.png",
+                      "width": 209
+                    },
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-7",
+                  "params": {
+                    "css": {
+                      "padding-top": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "horizontal_alignment": "CENTER",
+                    "html": "<p style=\"color: #642d96; font-size: 40px; font-weight: bold; text-align: center; margin-bottom: 10px;\">Aproveite e...</p>\n<p style=\"color: #642d96; text-align: center;\">- Tire duvidas com nossos especialistas<br>- Marque uma conversa para conhecer melhor nossas soluções</p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-8",
+                  "params": {
+                    "button_text": "AGENDAR CONVERSA",
+                    "css": {
+                      "background-color": "#FF9902",
+                      "border-color": "#FF9902",
+                      "border-style": "solid",
+                      "border-width": "3px",
+                      "padding-bottom": "12px",
+                      "padding-top": "12px"
+                    },
+                    "css_class": "dnd-module",
+                    "horizontal_alignment": "CENTER",
+                    "link": {
+                      "0": "{",
+                      "1": " ",
+                      "2": "\n",
+                      "3": " ",
+                      "4": " ",
+                      "5": " ",
+                      "6": " ",
+                      "7": " ",
+                      "8": " ",
+                      "9": " ",
+                      "10": " ",
+                      "11": " ",
+                      "12": " ",
+                      "13": " ",
+                      "14": " ",
+                      "15": " ",
+                      "16": " ",
+                      "17": "\"",
+                      "18": "u",
+                      "19": "r",
+                      "20": "l",
+                      "21": "\"",
+                      "22": ":",
+                      "23": " ",
+                      "24": "{",
+                      "25": " ",
+                      "26": "\n",
+                      "27": " ",
+                      "28": " ",
+                      "29": " ",
+                      "30": " ",
+                      "31": " ",
+                      "32": " ",
+                      "33": " ",
+                      "34": " ",
+                      "35": " ",
+                      "36": " ",
+                      "37": " ",
+                      "38": " ",
+                      "39": " ",
+                      "40": " ",
+                      "41": " ",
+                      "42": " ",
+                      "43": "\"",
+                      "44": "t",
+                      "45": "y",
+                      "46": "p",
+                      "47": "e",
+                      "48": "\"",
+                      "49": ":",
+                      "50": " ",
+                      "51": "\"",
+                      "52": "E",
+                      "53": "X",
+                      "54": "T",
+                      "55": "E",
+                      "56": "R",
+                      "57": "N",
+                      "58": "A",
+                      "59": "L",
+                      "60": "\"",
+                      "61": ",",
+                      "62": " ",
+                      "63": "\n",
+                      "64": " ",
+                      "65": " ",
+                      "66": " ",
+                      "67": " ",
+                      "68": " ",
+                      "69": " ",
+                      "70": " ",
+                      "71": " ",
+                      "72": " ",
+                      "73": " ",
+                      "74": " ",
+                      "75": " ",
+                      "76": " ",
+                      "77": " ",
+                      "78": " ",
+                      "79": " ",
+                      "80": "\"",
+                      "81": "h",
+                      "82": "r",
+                      "83": "e",
+                      "84": "f",
+                      "85": "\"",
+                      "86": ":",
+                      "87": " ",
+                      "88": "\"",
+                      "89": "h",
+                      "90": "t",
+                      "91": "t",
+                      "92": "p",
+                      "93": "s",
+                      "94": ":",
+                      "95": "/",
+                      "96": "/",
+                      "97": "p",
+                      "98": "a",
+                      "99": "g",
+                      "100": "e",
+                      "101": "s",
+                      "102": ".",
+                      "103": "c",
+                      "104": "o",
+                      "105": "r",
+                      "106": "t",
+                      "107": "e",
+                      "108": "x",
+                      "109": "-",
+                      "110": "i",
+                      "111": "n",
+                      "112": "t",
+                      "113": "e",
+                      "114": "l",
+                      "115": "l",
+                      "116": "i",
+                      "117": "g",
+                      "118": "e",
+                      "119": "n",
+                      "120": "c",
+                      "121": "e",
+                      "122": ".",
+                      "123": "c",
+                      "124": "o",
+                      "125": "m",
+                      "126": "/",
+                      "127": "a",
+                      "128": "g",
+                      "129": "e",
+                      "130": "n",
+                      "131": "d",
+                      "132": "a",
+                      "133": "r",
+                      "134": "-",
+                      "135": "c",
+                      "136": "o",
+                      "137": "n",
+                      "138": "v",
+                      "139": "e",
+                      "140": "r",
+                      "141": "s",
+                      "142": "a",
+                      "143": "-",
+                      "144": "c",
+                      "145": "o",
+                      "146": "m",
+                      "147": "-",
+                      "148": "e",
+                      "149": "s",
+                      "150": "p",
+                      "151": "e",
+                      "152": "c",
+                      "153": "i",
+                      "154": "a",
+                      "155": "l",
+                      "156": "i",
+                      "157": "s",
+                      "158": "t",
+                      "159": "a",
+                      "160": "s",
+                      "161": "-",
+                      "162": "c",
+                      "163": "o",
+                      "164": "r",
+                      "165": "t",
+                      "166": "e",
+                      "167": "x",
+                      "168": "\"",
+                      "169": ",",
+                      "170": " ",
+                      "171": "\n",
+                      "172": " ",
+                      "173": " ",
+                      "174": " ",
+                      "175": " ",
+                      "176": " ",
+                      "177": " ",
+                      "178": " ",
+                      "179": " ",
+                      "180": " ",
+                      "181": " ",
+                      "182": " ",
+                      "183": " ",
+                      "184": " ",
+                      "185": " ",
+                      "186": " ",
+                      "187": " ",
+                      "188": "\"",
+                      "189": "c",
+                      "190": "o",
+                      "191": "n",
+                      "192": "t",
+                      "193": "e",
+                      "194": "n",
+                      "195": "t",
+                      "196": "_",
+                      "197": "i",
+                      "198": "d",
+                      "199": "\"",
+                      "200": ":",
+                      "201": " ",
+                      "202": "n",
+                      "203": "u",
+                      "204": "l",
+                      "205": "l",
+                      "206": " ",
+                      "207": "\n",
+                      "208": " ",
+                      "209": " ",
+                      "210": " ",
+                      "211": " ",
+                      "212": " ",
+                      "213": " ",
+                      "214": " ",
+                      "215": " ",
+                      "216": " ",
+                      "217": " ",
+                      "218": " ",
+                      "219": " ",
+                      "220": " ",
+                      "221": " ",
+                      "222": " ",
+                      "223": " ",
+                      "224": "}",
+                      "225": ",",
+                      "226": " ",
+                      "227": "\n",
+                      "228": " ",
+                      "229": " ",
+                      "230": " ",
+                      "231": " ",
+                      "232": " ",
+                      "233": " ",
+                      "234": " ",
+                      "235": " ",
+                      "236": " ",
+                      "237": " ",
+                      "238": " ",
+                      "239": " ",
+                      "240": " ",
+                      "241": " ",
+                      "242": "\"",
+                      "243": "o",
+                      "244": "p",
+                      "245": "e",
+                      "246": "n",
+                      "247": "_",
+                      "248": "i",
+                      "249": "n",
+                      "250": "_",
+                      "251": "n",
+                      "252": "e",
+                      "253": "w",
+                      "254": "_",
+                      "255": "t",
+                      "256": "a",
+                      "257": "b",
+                      "258": "\"",
+                      "259": ":",
+                      "260": " ",
+                      "261": "f",
+                      "262": "a",
+                      "263": "l",
+                      "264": "s",
+                      "265": "e",
+                      "266": ",",
+                      "267": " ",
+                      "268": "\n",
+                      "269": " ",
+                      "270": " ",
+                      "271": " ",
+                      "272": " ",
+                      "273": " ",
+                      "274": " ",
+                      "275": " ",
+                      "276": " ",
+                      "277": " ",
+                      "278": " ",
+                      "279": " ",
+                      "280": " ",
+                      "281": " ",
+                      "282": " ",
+                      "283": "\"",
+                      "284": "n",
+                      "285": "o",
+                      "286": "_",
+                      "287": "f",
+                      "288": "o",
+                      "289": "l",
+                      "290": "l",
+                      "291": "o",
+                      "292": "w",
+                      "293": "\"",
+                      "294": ":",
+                      "295": " ",
+                      "296": "f",
+                      "297": "a",
+                      "298": "l",
+                      "299": "s",
+                      "300": "e",
+                      "301": " ",
+                      "302": "\n",
+                      "303": " ",
+                      "304": " ",
+                      "305": " ",
+                      "306": " ",
+                      "307": " ",
+                      "308": " ",
+                      "309": " ",
+                      "310": " ",
+                      "311": " ",
+                      "312": " ",
+                      "313": " ",
+                      "314": " ",
+                      "315": "}",
+                      "open_in_new_tab": true,
+                      "url": {
+                        "href": "https://cortex-intelligence.com/?utm_campaign=inbound-lp-gesta-x-gerenciamento-de-crise&utm_source=email-rss&utm_medium=email",
+                        "type": "EXTERNAL"
+                      }
+                    },
+                    "path": "@hubspot/button",
+                    "schema_version": 2,
+                    "style": {
+                      "button_color": {
+                        "color": "#FF9902",
+                        "opacity": 100
+                      },
+                      "button_font": {
+                        "color": "#642D96",
+                        "size_unit": "18px",
+                        "styles": {
+                          "font-style": "normal",
+                          "font-weight": "bold",
+                          "text-decoration": "none"
+                        }
+                      },
+                      "button_hover_color": {
+                        "color": "#FFEBF5",
+                        "opacity": 100
+                      },
+                      "override_default_style": true,
+                      "text_hover_color": {
+                        "color": "#642D96",
+                        "opacity": 100
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-9",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-10",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "horizontal_alignment": "CENTER",
+                    "img": {
+                      "alt": "pr-post-ebook-brand-equity",
+                      "height": 351,
+                      "max_height": 351,
+                      "max_width": 630,
+                      "size_type": "auto_custom_max",
+                      "src": "https://pages.cortex-intelligence.com/hubfs/pr-post-ebook-brand-equity.png",
+                      "width": 630
+                    },
+                    "path": "@hubspot/linked_image",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-11",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row",
+                      "styles": {
+                        "breakpointStyles": {
+                          "default": {
+                            "margin": {
+                              "top": {
+                                "units": "px",
+                                "value": 60
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-12",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "horizontal_alignment": "LEFT",
+                          "html": "<h2 style=\"color: #ffffff; font-size: 40px; font-weight: bold;\">Baixe o eBook!</h2>\n<p style=\"color: #ffffff;\">Entenda o que significa esse termo para a definição do valor da sua marca e saiba como os dados podem te ajudar a mensurá-lo e melhorá-lo</p>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Botão",
+                        "name": "widget_1618416612058",
+                        "params": {
+                          "button_text": "BAIXAR",
+                          "css": {
+                            "background-color": "#FF9902",
+                            "margin-top": "0px",
+                            "padding-bottom": "12px",
+                            "padding-left": "25px",
+                            "padding-right": "25px",
+                            "padding-top": "12px"
+                          },
+                          "css_class": "dnd-module",
+                          "link": {
+                            "no_follow": false,
+                            "open_in_new_tab": true,
+                            "url": {
+                              "content_id": 50893949708,
+                              "type": "CONTENT"
+                            }
+                          },
+                          "module_id": 8243667,
+                          "schema_version": 2,
+                          "style": {
+                            "button_color": {
+                              "color": "#FFA028",
+                              "opacity": 100
+                            },
+                            "button_font": {
+                              "color": "#FFFFFF",
+                              "font_set": "DEFAULT",
+                              "size": 18,
+                              "size_unit": "px"
+                            },
+                            "button_hover_color": {
+                              "color": "#FFA028",
+                              "opacity": 100
+                            },
+                            "override_default_style": true,
+                            "text_hover_color": {
+                              "color": "#FFFFFF",
+                              "opacity": 100
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-14",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-17",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-18",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h2><span style=\"color: #6e3d9c;\">Fique por dentro dos melhores artigos sobre Comunicação!</span></h2>\n<div data-widget-type=\"cell\" data-x=\"0\" data-w=\"8\">\n<div>\n<div>\n<div data-widget-type=\"custom_widget\" data-x=\"0\" data-w=\"12\">\n<p><span style=\"color: #6e3d9c;\">Assine o nosso blog e receba a nossa newsletter.</span></p>\n</div>\n</div>\n</div>\n</div>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 8,
+                  "x": 0
+                },
+                "8": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-19",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Botão",
+                        "name": "widget_1618416698400",
+                        "params": {
+                          "button_text": "ASSINAR",
+                          "css": {
+                            "background-color": "#FF9902",
+                            "border-color": "#FFA028",
+                            "border-style": "solid",
+                            "border-width": "2px",
+                            "padding-bottom": "14px",
+                            "padding-top": "14px"
+                          },
+                          "css_class": "dnd-module",
+                          "link": {
+                            "no_follow": false,
+                            "open_in_new_tab": true,
+                            "url": {
+                              "href": "https://pages.cortex-intelligence.com/receba-nossa-newsletter",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          "module_id": 8243667,
+                          "schema_version": 2,
+                          "style": {
+                            "button_color": {
+                              "color": "#FF9902",
+                              "opacity": 100
+                            },
+                            "button_font": {
+                              "color": "#6E3D9C",
+                              "font_set": "DEFAULT",
+                              "size_unit": "px",
+                              "styles": {
+                                "font-style": "normal",
+                                "font-weight": "bold",
+                                "text-decoration": "none"
+                              }
+                            },
+                            "button_hover_color": {
+                              "color": "#ffebf5",
+                              "opacity": 100
+                            },
+                            "override_default_style": true,
+                            "text_hover_color": {
+                              "color": "#6E3D9C",
+                              "opacity": 100
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 4,
+                  "x": 8
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Entenda como a transformação digital está promovendo inovação e inteligência na Comunicação Interna e como aplicá-la na sua empresa.",
+  "name": "[PR] eBook - TY - Guia completo para a Comunicação Interna na era de dados",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-07-27T14:56:25Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "guia-completo-comunicacao-interna-era-dos-dados-obrigado",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/thank-you.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:30:51.667Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/guia-completo-comunicacao-interna-era-dos-dados-obrigado",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16413937310352": {
+      "body": {
+        "image_field": {
+          "alt": "eBook_LP (8)",
+          "height": 1338,
+          "loading": "lazy",
+          "max_height": 1338,
+          "max_width": 1086,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/eBook_LP%20(8).png",
+          "width": 1086
+        },
+        "p_gina_de_compartilhamento": 228742036034,
+        "subtitulo": "<p>O eBook \"Guia completo para a Comunicação Interna na era de dados\" <span>foi&nbsp;</span><strong>enviado para o e-mail que você cadastrou</strong><span>&nbsp;em nosso formulário</span>.</p>",
+        "tag": "eBook",
+        "title_h1": "Obrigado pelo interesse em<br>nosso conteúdo!"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16413937310352",
+      "label": "ty-main-primary",
+      "module_id": 63148224696,
+      "name": "module_16413937310352",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16413977458682": {
+      "body": {
+        "material": [],
+        "section_title": "Inspire-se com nossos conteúdos sobre Inteligência de Comunicação"
+      },
+      "module_id": 56260690508,
+      "type": "module"
+    },
+    "module_16413980133374": {
+      "body": {
+        "button_cta": {
+          "link_field": {
+            "href": "",
+            "type": "EXTERNAL"
+          },
+          "link_text": "Fale com a gente "
+        },
+        "style": {
+          "brand_light": {
+            "color": "#f6f6fb",
+            "opacity": 100
+          },
+          "brand_official": {
+            "color": "#27213D",
+            "opacity": 100
+          },
+          "brand_spotlight": {
+            "color": "#7a7589",
+            "opacity": 100
+          },
+          "button_style_primary": false,
+          "custom_colors": false,
+          "esconder_elementos": false
+        },
+        "title_field": "Quer tornar a sua marca a líder do mercado?"
+      },
+      "module_id": 55258324833,
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_color_2"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415189198955",
+      "label": "Configurar tema de cores",
+      "module_id": 63321694364,
+      "name": "module_16415189198955",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    }
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-02-24T20:41:37.877Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "id": "228740739903",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 100
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 100
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1140
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-2",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "path": "../modules/banners/banner-primary",
+                    "schema_version": 2,
+                    "texto_do_banner": "<h1 class=\"banner__title\" style=\"text-align: center;\">Título do Caso de Sucesso</h1>\n<p class=\"banner__text\" style=\"text-align: center;\">Subtítulo do caso de sucesso</p>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div id=\"section-form\"></div>\n<h2>Sabia que...</h2><p>Uma das principais características da mudança de mindset do profissional de comunicação é a aproximação entre as Relações Públicas e o Marketing.</p><p>Dado que comprova isto é que pouco mais de 50% dos profissionais destes mercados esperam que, em 5 anos, as duas áreas estejam bem mais integradas, segundo o Global Communications 2019, da USC Annenberg Center.</p><p>Mas como, na prática, se faz essa aproximação? Um dos caminhos que tem se mostrado mais certeiros é investir em estratégias de Inbound PR.</p><p>De forma geral, para entender este conceito, um bom ponto de partida é conhecer as premissas do Inbound Marketing, uma estratégia focada em atrair clientes por meio de conteúdos de valor. No Inbound PR, essa mesma essência se adapta para o universo das Relações Públicas.</p><p>Neste ebook, vamos entender as etapas da criação de uma estratégia de Inbound PR completa, a partir da perspectiva da criadora da metodologia, Ariane Feijó, e da aplicação pela Cortex e pela Otimifica.</p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-5",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "path": "@hubspot/form",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16141994196722",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Seção de depoimento com vídeo",
+                  "name": "widget_1614199419489",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 41859806533,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-8",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "section-brand-cta",
+                  "name": "dnd_area-main-module-9",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "logo": {
+                      "alt": "logotipo-mi-branco-512px-8",
+                      "height": 289,
+                      "loading": "lazy",
+                      "max_height": 289,
+                      "max_width": 513,
+                      "size_type": "auto",
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/logotipo-mi-branco-512px-8.png",
+                      "width": 513
+                    },
+                    "path": "/hs-cortex-theme/modules/components-section/section-brand-cta",
+                    "schema_version": 2,
+                    "texto": "<p style=\"font-size: 24px; text-align: center;\"><span style=\"font-family: arial, helvetica, sans-serif; color: #28c8ff;\"><em>Transforme seu impacto de mídia em inteligência</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #28c8ff;\"><em>Monitore o retorno estratégico da comunicação</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #28c8ff;\"><em>Lidere o crescimento</em></span></p>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "name": "[MI] Case - LP - Modelo Básico",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "1970-01-01T00:00:00Z",
+  "published": false,
+  "slug": "-temporary-slug-cd62331e-9cc6-404d-bc4a-017934dc2498",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/landing-page--case-studies.html",
+  "translations": {},
+  "updatedAt": "2022-06-21T21:33:38.637Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/-temporary-slug-cd62331e-9cc6-404d-bc4a-017934dc2498",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "theme_choice_field": "theme_mi"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

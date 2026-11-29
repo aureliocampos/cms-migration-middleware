@@ -1,0 +1,230 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 4,
+  "createdAt": "2024-11-11T22:47:01.600Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "teste-levantada-de-mao",
+  "id": "228742038335",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Corpo da página",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 80
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 80
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1200
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "dnd-column",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "left": {
+                          "units": "px",
+                          "value": 72
+                        },
+                        "right": {
+                          "units": "%",
+                          "value": 40
+                        }
+                      }
+                    },
+                    "mobile": {
+                      "padding": {
+                        "left": {
+                          "units": "px",
+                          "value": 20
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 20
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {}
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "dnd-module",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-module-2",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html_tag": "h1",
+                    "parent_widget_container": "dnd_area",
+                    "path": "/cortex/modules/title",
+                    "schema_version": 2,
+                    "style": {
+                      "responsive": {
+                        "font_size_mobile": "text-3xl",
+                        "text_align": {
+                          "text_align": "CENTER"
+                        }
+                      },
+                      "spacing": {
+                        "margin_bottom": "mb-0",
+                        "margin_top": "mt-0"
+                      },
+                      "typography": {
+                        "font_color": {
+                          "color": "#27213D",
+                          "opacity": 100
+                        },
+                        "font_size_desktop": "lg:text-5xl",
+                        "font_weight": "font-bold",
+                        "text_align": {}
+                      }
+                    },
+                    "value": "Selecione a solução que mais combina com o seu negócio:"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "styles": {},
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "dnd-module",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-module-3",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "parent_widget_container": "dnd_area",
+                    "path": "/cortex/modules/grid_forms_by_offers",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "styles": {},
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "styles": {
+              "breakpointStyles": {
+                "default": {
+                  "padding": {
+                    "left": {
+                      "units": "px",
+                      "value": 0
+                    },
+                    "right": {
+                      "units": "px",
+                      "value": 0
+                    }
+                  }
+                }
+              }
+            },
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "name": "levantada-de-mao-test",
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2024-11-11T22:57:10Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "teste-levantada-de-mao",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "site_page",
+  "templatePath": "Cortex/templates/levantada-de-mao.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T22:41:00.015Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/teste-levantada-de-mao",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_17302238521304": {
+      "body": {
+        "column_hidden": false
+      },
+      "module_id": 182687749665,
+      "type": "module"
+    },
+    "module_17658239373881": {
+      "body": {
+        "form_field": {
+          "form_id": "9fd05f68-e72f-45b9-8a07-c13614f7053f",
+          "form_type": "HUBSPOT",
+          "message": "Obrigado por enviar o formulário.",
+          "response_type": "inline"
+        },
+        "title_form": "Deseja receber e-mails com novoseventos e conteúdos exclusivos?"
+      },
+      "module_id": 202642234927,
+      "type": "module"
+    }
+  }
+}

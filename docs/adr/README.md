@@ -13,3 +13,6 @@ Formato: [MADR](https://adr.github.io/madr/), em português. Nome dos arquivos: 
 | [005](005-versionar-data-no-repositorio-privado.md) | Versionar `data/` no repositório privado durante a migração | Aceito |
 | [006](006-inventario-e-relatorios-deterministicos.md) | Inventário e relatórios determinísticos, sem LLM lendo JSON bruto | Aceito |
 | [007](007-api-hubspot-versao-2026-09.md) | Usar a versão datada 2026-09 da API do HubSpot | Aceito |
+| [008](008-sqlite-embutido-node.md) | Usar o `node:sqlite` embutido como inventário e controle de estado | Aceito |
+| [009](009-apis-legadas-para-modulos-e-templates.md) | Usar as APIs legadas de módulos (v4) e templates (v2) só para leitura do inventário | Aceito |
+| [010](010-markdown-verificavel-como-formato-de-conteudo.md) | Markdown verificável como formato do conteúdo das páginas | Aceito |

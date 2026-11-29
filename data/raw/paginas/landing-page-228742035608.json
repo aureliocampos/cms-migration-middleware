@@ -1,0 +1,457 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-03-04T21:47:43.755Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "[Meetup] Modelando o futuro data driven",
+  "id": "228742035608",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 227,
+              "g": 116,
+              "r": 53
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 70
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 70
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "maxWidthSectionCentering": 1280
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": true
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1614607582158",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1614622485236",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Logotipo",
+                        "name": "widget_1614607656828",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "logo negativo-2",
+                            "height": 20,
+                            "override_inherited_src": true,
+                            "src": "https://f.hubspotusercontent30.net/hubfs/8917234/logo%20negativo-2.png",
+                            "width": 120
+                          },
+                          "module_id": 1155232,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 7,
+                  "x": 0
+                },
+                "7": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1614622485241",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Logotipo",
+                        "name": "widget_1614622485033",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "override_inherited_src": true,
+                            "suppress_company_name": true
+                          },
+                          "module_id": 1155232,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 5,
+                  "x": 7
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1614607581941",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div style=\"text-align: center; font-size: 20px;\"><span>&nbsp;</span></div>\n<div style=\"text-align: center; font-size: 20px;\"><span style=\"color: #ffffff;\"><strong>Meetup gravado</strong></span></div>\n<div style=\"text-align: center;\">&nbsp;</div>\n<div style=\"text-align: center; font-size: 40px;\"><span style=\"color: #ffffff;\"><strong>Modelando o futuro data driven</strong></span></div>\n<div style=\"text-align: center; font-size: 40px;\">&nbsp;</div>\n<div style=\"text-align: center;\">&nbsp;</div>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16146078992232",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Video",
+                  "name": "widget_1614607899222",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "embed_field": {
+                      "height": 113,
+                      "max_height": 113,
+                      "max_width": 200,
+                      "oembed_response": {
+                        "author_name": "CORTEX INTELLIGENCE",
+                        "author_url": "https://www.youtube.com/channel/UCjdeJIfiL06ytSWxvGTiL5A",
+                        "height": "113",
+                        "html": "<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/WRHsAD47OvU?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>",
+                        "provider_name": "YouTube",
+                        "provider_url": "https://www.youtube.com/",
+                        "thumbnail_height": "360",
+                        "thumbnail_url": "https://i.ytimg.com/vi/WRHsAD47OvU/hqdefault.jpg",
+                        "thumbnail_width": "480",
+                        "title": "Meetup: Modelando o futuro data driven: inteligência para previsão de vendas",
+                        "type": "video",
+                        "version": "1.0",
+                        "width": "200"
+                      },
+                      "oembed_url": "https://www.youtube.com/watch?v=WRHsAD47OvU&feature=youtu.be",
+                      "size_type": "auto_full_width",
+                      "source_type": "oembed",
+                      "width": 200
+                    },
+                    "module_id": 35056501883,
+                    "schema_version": 2,
+                    "video_type": "embed"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-5",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-6",
+                  "params": {
+                    "coluna_de_texto_1": "<h2>Sobre o meetup</h2>\n<p><strong>A previsão de vendas é um dos principais desafios de inteligência apontados por mais de 50% dos profissionais da área</strong><span>, de acordo com o Benchmarking das Áreas de Inteligência 2020, realizado pela Cortex.</span></p>\n<p><span>Considerando não só a crise, mas as </span><strong>mudanças no comportamento de consumo ocasionadas pela Covid-19</strong><span>, é possível que olhar para o passado não seja mais uma solução eficaz para prever vendas futuras e manter a competitividade.</span></p>\n<p><span>Chegar o mais próximo possível da realidade dinâmica em que vivemos é a chave para melhorar a eficiência</span><span>.</span><span> Mas como os dados podem atuar nessa frente? </span></p>",
+                    "coluna_de_texto_2": "<p><span>Para te ajudar a entender esse novo momento, nossos convidados falam sobre: </span></p>\n<p><span>✅ </span><span>Como a automatização de dados pode aumentar a competitividade das empresas;</span></p>\n<p><span>✅ Quais são os atuais riscos de projetar vendas considerando apenas o passado;</span></p>\n<p><span>✅ O papel dos dados externos na nova era das projeções de vendas inteligentes.</span></p>\n<p>&nbsp;</p>",
+                    "css_class": "dnd-module",
+                    "path": "../modules/two-column-text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Convidados",
+            "name": "widget_1614612395833",
+            "params": {
+              "css_class": "dnd-module",
+              "grupo_de_convidados": [
+                {
+                  "border_color": {
+                    "color": "#6E3D9C",
+                    "opacity": 100
+                  },
+                  "border_radius": 100,
+                  "border_size": 5,
+                  "cargo": "Diretor Educacional na Live University",
+                  "image_field": {
+                    "alt": "convidao-live",
+                    "height": 200,
+                    "loading": "lazy",
+                    "max_height": 2400,
+                    "max_width": 2400,
+                    "size_type": "exact",
+                    "src": "https://f.hubspotusercontent30.net/hubfs/8917234/convidao-live.jpg",
+                    "width": 200
+                  },
+                  "nome": "Alex Leite"
+                },
+                {
+                  "border_color": {
+                    "color": "#6E3D9C",
+                    "opacity": 100
+                  },
+                  "border_radius": 100,
+                  "border_size": 5,
+                  "cargo": "Product Marketing Manager na Cortex",
+                  "image_field": {
+                    "alt": "convidado-felipe",
+                    "height": 200,
+                    "loading": "lazy",
+                    "max_height": 600,
+                    "max_width": 600,
+                    "size_type": "exact",
+                    "src": "https://f.hubspotusercontent30.net/hubfs/8917234/convidado-felipe.png",
+                    "width": 200
+                  },
+                  "nome": "Felipe Barbosa"
+                },
+                {
+                  "border_color": {
+                    "color": "#6E3D9C",
+                    "opacity": 100
+                  },
+                  "border_radius": 100,
+                  "border_size": 5,
+                  "cargo": "Head of Onboarding and Professional Services na Cortex",
+                  "image_field": {
+                    "alt": "convidada-patricia",
+                    "height": 200,
+                    "loading": "lazy",
+                    "max_height": 600,
+                    "max_width": 600,
+                    "size_type": "exact",
+                    "src": "https://f.hubspotusercontent30.net/hubfs/8917234/convidada-patricia.jpg",
+                    "width": 200
+                  },
+                  "nome": "Patricia Romancini"
+                }
+              ],
+              "module_id": 41931357770,
+              "schema_version": 2
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Como as empresas podem lidar com o atual desafio de fazer previsões de vendas mais assertivas. ",
+  "name": "[MI] Meetup - TR - 25/11/2020 - Modelando o futuro data driven (obrigado-meetup-modelando-futuro-data-driven)",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-03-05T11:14:54Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "obrigado-meetup-modelando-futuro-data-driven",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/landing-page--meetup.html",
+  "translations": {},
+  "updatedAt": "2025-10-06T06:00:54.378Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/obrigado-meetup-modelando-futuro-data-driven",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_mi"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

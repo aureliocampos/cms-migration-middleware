@@ -1,0 +1,4838 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 4,
+  "createdAt": "2026-02-12T19:33:24.373Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "footerHtml": "",
+  "headHtml": "<style>\n  #whatsapp-float-button {\n    display:none;\n  }\n  #slide-casos-de-uso {\n    display: none;\n  }\n  h2.content__item-title span {\n    color: var(--purple_official) !important;\n}\n  .button--main-solutions,\n  .button--main-solutions:hover{\n    background-color: var(--darkest) ;\n    color: var(--white) ;\n  }\n  .button--main-solutions span:before,\n  .button--main-solutions:hover span:before {\n    color: currentColor ;\n  }\n:root{--brand_official:var(--purple_official);--brand_spotlight:var(--purple_spotlight);--brand_light:var(--purple_light);--brand_lightest:var(--purple_lightest)}\n  \n  .customer-testimonial{--brand_official:var(--purple_official);--brand_spotlight:var(--purple_spotlight);--brand_light:var(--purple_light);--brand_lightest:var(--purple_lightest)}\n</style>",
+  "htmlTitle": "Cortex Brand: analyze, measure and prove the impact of Communication",
+  "id": "228742468913",
+  "language": "en",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 86,
+              "g": 13,
+              "r": 67
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 50
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1280
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 249,
+              "g": 249,
+              "r": 249
+            },
+            "breakpointStyles": {
+              "default": {}
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 93,
+              "g": 10,
+              "r": 76
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 100
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1280
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "margin": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  }
+                },
+                "padding": {
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1280
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 40
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 40
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1280
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 93,
+              "g": 10,
+              "r": 76
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 100
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 50
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1280
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 249,
+              "g": 249,
+              "r": 249
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 100
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 50
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1280
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1280
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17622768162663",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Hero",
+                  "name": "module_17622768162665",
+                  "params": {
+                    "button_config": {
+                      "button_enable": true,
+                      "button_link": {
+                        "href": "#order-a-demonstration-form",
+                        "type": "EXTERNAL"
+                      },
+                      "button_text": "Request a demo"
+                    },
+                    "css_class": "dnd-module",
+                    "image_config": {
+                      "image": {
+                        "alt": "Woman looking at the horizon",
+                        "height": 624,
+                        "loading": "lazy",
+                        "max_height": 624,
+                        "max_width": 504,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Video-frame-M.png",
+                        "width": 504
+                      }
+                    },
+                    "module_id": 198103768884,
+                    "overrideable": true,
+                    "schema_version": 2,
+                    "style": {
+                      "bg_style": {
+                        "bg_color": {},
+                        "bg_color_enable": false
+                      },
+                      "button_style": {
+                        "button_color": "button-light",
+                        "button_size": "button-size-regular",
+                        "button_type": "button-type-outline"
+                      },
+                      "columns_config": {
+                        "row_gap": 50
+                      },
+                      "content_orientation": "content_orientation_text_first",
+                      "content_orientation_mobile": "content_orientation_image_first",
+                      "content_visibility": {
+                        "show_image_in_content": true,
+                        "show_image_in_content_mobile": false,
+                        "show_subtitle_in_content": true,
+                        "show_text_in_content": true,
+                        "show_title_in_content": true,
+                        "show_top_title_in_content": true
+                      },
+                      "image_style": {
+                        "image_size": "regular"
+                      },
+                      "padding_radius_and_shadow": {
+                        "shadow": false
+                      },
+                      "subtitle_style": {
+                        "subtitle_color": {
+                          "color": "#FFFFFF",
+                          "opacity": 100
+                        },
+                        "subtitle_font_size": 18,
+                        "subtitle_tag": "div"
+                      },
+                      "text_style": {
+                        "text_font_color": {
+                          "color": "#FFFFFF",
+                          "opacity": 100
+                        },
+                        "text_font_size": 16
+                      },
+                      "title_style": {
+                        "title_color": {
+                          "color": "#FFFFFF",
+                          "opacity": 100
+                        },
+                        "title_font_size": 40,
+                        "title_tag": "h1"
+                      },
+                      "top_title_style": {
+                        "top_title_color": {
+                          "color": "#71bda3",
+                          "opacity": 100
+                        },
+                        "top_title_font_size": 16,
+                        "top_title_tag": "div"
+                      },
+                      "wrapper_style": {
+                        "bg_color": {},
+                        "spacing_field": {}
+                      }
+                    },
+                    "text_config": {
+                      "subtitle": "With Cortex Brand, the only platform that uses AI agents that analyze, measure and prove the impact of Communication on business results.",
+                      "text": "",
+                      "title": "Analytical management to lead narratives with confidence",
+                      "top_title": "Less risk, more reputation"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17622776039504",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Title",
+                  "name": "widget_1762450390257",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 199210534583,
+                    "schema_version": 2,
+                    "style": {
+                      "title_align": {
+                        "text_align": "CENTER"
+                      },
+                      "title_spacing": {
+                        "margin": {
+                          "bottom": {
+                            "units": "px",
+                            "value": 40
+                          },
+                          "top": {
+                            "units": "px",
+                            "value": 20
+                          }
+                        },
+                        "padding": {
+                          "bottom": {},
+                          "left": {
+                            "units": "px",
+                            "value": 40
+                          },
+                          "right": {
+                            "units": "px",
+                            "value": 40
+                          },
+                          "top": {
+                            "units": "px",
+                            "value": 0
+                          }
+                        }
+                      },
+                      "title_style": {
+                        "font_weight": "bold",
+                        "title_color": {
+                          "color": "#000",
+                          "opacity": 100
+                        },
+                        "title_font_size": 24,
+                        "title_font_size_mobile": 24,
+                        "title_tag": "h2"
+                      }
+                    },
+                    "title_config": {
+                      "title": "The leading companies are with Cortex"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Logos Slider",
+                  "name": "widget_1762277611977",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "images": [
+                      {
+                        "alt": "Google logo",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 141,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Placeholder%20Logo-1.png",
+                        "width": 141
+                      },
+                      {
+                        "alt": "Engie logo",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 141,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/engie.webp",
+                        "width": 141
+                      },
+                      {
+                        "alt": "Blue logo",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 141,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/azul.webp",
+                        "width": 141
+                      },
+                      {
+                        "alt": "McDonalds logo",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 140,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-mcdonalds.png",
+                        "width": 140
+                      },
+                      {
+                        "alt": "L'Oreal logo",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 140,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-LOREAL.png",
+                        "width": 140
+                      },
+                      {
+                        "alt": "Ambev logo",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 140,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-ambev.png",
+                        "width": 140
+                      },
+                      {
+                        "alt": "Danone logo",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 140,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-danone.png",
+                        "width": 140
+                      },
+                      {
+                        "alt": "Flash logo",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 140,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-flash.png",
+                        "width": 140
+                      },
+                      {
+                        "alt": "Purple Nubank logo",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 140,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Placeholder%20Logo.png",
+                        "width": 140
+                      },
+                      {
+                        "alt": "Logo Google",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 141,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Placeholder%20Logo-1.png",
+                        "width": 141
+                      },
+                      {
+                        "alt": "Logo Engie",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 141,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/engie.webp",
+                        "width": 141
+                      },
+                      {
+                        "alt": "Logo Azul",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 141,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/azul.webp",
+                        "width": 141
+                      },
+                      {
+                        "alt": "Logo McDonalds",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 140,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-mcdonalds.png",
+                        "width": 140
+                      },
+                      {
+                        "alt": "Logo L'Oreal",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 140,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-LOREAL.png",
+                        "width": 140
+                      },
+                      {
+                        "alt": "Logo Ambev",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 140,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-ambev.png",
+                        "width": 140
+                      },
+                      {
+                        "alt": "Logo Danone",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 140,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-danone.png",
+                        "width": 140
+                      },
+                      {
+                        "alt": "Logo Flash",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 140,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-flash.png",
+                        "width": 140
+                      },
+                      {
+                        "alt": "Logo Nubank Roxa",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 140,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Placeholder%20Logo.png",
+                        "width": 140
+                      }
+                    ],
+                    "module_id": 198661178788,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17610946356044",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Title",
+                  "name": "widget_1762451152883",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 199210534583,
+                    "schema_version": 2,
+                    "style": {
+                      "title_align": {},
+                      "title_spacing": {},
+                      "title_style": {
+                        "font_weight": "bold",
+                        "title_color": {
+                          "color": "#EAD9ED",
+                          "opacity": 100
+                        },
+                        "title_font_size": 36,
+                        "title_font_size_mobile": 36,
+                        "title_tag": "h2"
+                      }
+                    },
+                    "title_config": {
+                      "title": "In a volatile scenario, communication without intelligence is vulnerability"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 4,
+            "x": 0
+          },
+          "4": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1761125928920",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Cards",
+                  "name": "widget_1761239143836",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "items": [
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "alt": "Negative symbol icon (X)",
+                            "height": 50,
+                            "loading": "lazy",
+                            "max_height": 50,
+                            "max_width": 50,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/nao.png",
+                            "width": 50
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image_type": "icon"
+                        },
+                        "text_config": {
+                          "text": "<span>Communication acts in isolation and disconnected from the company's objectives. Focusing on vanity makes the area be seen as a cost - and not as a strategic driver.</span>",
+                          "title": "Avoid the risk of poor business connection"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "alt": "Documents icon",
+                            "height": 50,
+                            "loading": "lazy",
+                            "max_height": 50,
+                            "max_width": 50,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/documentos.png",
+                            "width": 50
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image_type": "icon"
+                        },
+                        "text_config": {
+                          "text": "<span>The volume of data is immense - impossible to keep track of manually. The team gets lost in the excess and doesn't differentiate noise from what really matters.</span>",
+                          "title": "Manage the large volume of channels"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "alt": "Quick clock icon",
+                            "height": 50,
+                            "loading": "lazy",
+                            "max_height": 50,
+                            "max_width": 50,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/relogio-rapido.png",
+                            "width": 50
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image_type": "icon"
+                        },
+                        "text_config": {
+                          "text": "<span>Conversations go viral too quickly to understand the context in depth.<br>Without understanding causes and patterns, crises and trends go unanswered.<br></span>",
+                          "title": "Control the high speed of information"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "alt": "Arrow icon, indicating a path",
+                            "height": 50,
+                            "loading": "lazy",
+                            "max_height": 50,
+                            "max_width": 50,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/seta-caminho-1.png",
+                            "width": 50
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image_type": "icon"
+                        },
+                        "text_config": {
+                          "text": "<span>Limited and outdated indicators raise doubts about the real impact of communication. Without reliable data, planning is subjective, investments lose discretion and the C-Level disbelieves in the strategy.</span>",
+                          "title": "Overcome decisions based on guesswork"
+                        }
+                      }
+                    ],
+                    "module_id": 198059047966,
+                    "schema_version": 2,
+                    "style": {
+                      "bg_style": {
+                        "bg_color": {},
+                        "bg_color_enable": false
+                      },
+                      "button_style": {
+                        "button_color": "button-light",
+                        "button_type": "button-type-outline"
+                      },
+                      "columns_config": {
+                        "column_gap": 50,
+                        "number_of_columns": 2,
+                        "row_gap": 50
+                      },
+                      "image_style": {
+                        "image_position": "top"
+                      },
+                      "padding_radius_and_shadow": {
+                        "padding": 0,
+                        "shadow": false
+                      },
+                      "text_style": {
+                        "text_font_color": {
+                          "color": "#EAD9ED",
+                          "opacity": 100
+                        },
+                        "text_font_size": 16
+                      },
+                      "title_style": {
+                        "title_color": {
+                          "color": "#EAD9ED",
+                          "opacity": 100
+                        },
+                        "title_font_size": 28,
+                        "title_tag": "h2"
+                      },
+                      "wrapper_style": {
+                        "bg_color": {},
+                        "spacing_field": {}
+                      },
+                      "wrapper_style_mobile": {
+                        "bg_color": {},
+                        "spacing_field": {}
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 8,
+            "x": 4
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17611306192694",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Title",
+                  "name": "widget_1762451250081",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 199210534583,
+                    "schema_version": 2,
+                    "style": {
+                      "title_align": {
+                        "text_align": "CENTER"
+                      },
+                      "title_spacing": {
+                        "margin": {
+                          "bottom": {},
+                          "top": {
+                            "units": "px"
+                          }
+                        }
+                      },
+                      "title_style": {
+                        "font_weight": "bold",
+                        "title_color": {
+                          "color": "#000",
+                          "opacity": 100
+                        },
+                        "title_font_size": 36,
+                        "title_font_size_mobile": 36,
+                        "title_tag": "h2"
+                      }
+                    },
+                    "title_config": {
+                      "title": "Communication management requires more than positioning."
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Title",
+                  "name": "widget_1762451305765",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 199210534583,
+                    "schema_version": 2,
+                    "style": {
+                      "title_align": {
+                        "text_align": "CENTER"
+                      },
+                      "title_spacing": {},
+                      "title_style": {
+                        "font_weight": "bold",
+                        "title_color": {
+                          "color": "#801245",
+                          "opacity": 100
+                        },
+                        "title_font_size": 36,
+                        "title_font_size_mobile": 36,
+                        "title_tag": "h2"
+                      }
+                    },
+                    "title_config": {
+                      "title": "Requires operation"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17611308333873",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Personalizar Colunas",
+                  "name": "widget_1761130908750",
+                  "params": {
+                    "ativo": true,
+                    "css_class": "dnd-module",
+                    "module_id": 182692402027,
+                    "schema_version": 2,
+                    "style": {
+                      "background": {
+                        "background_type": "none",
+                        "color": {},
+                        "gradient": {},
+                        "image": {
+                          "background_position": "MIDDLE_CENTER",
+                          "background_size": "cover",
+                          "src": ""
+                        }
+                      },
+                      "border": {
+                        "border": {
+                          "bottom": {
+                            "color": "#CCCCCC",
+                            "opacity": 100,
+                            "style": "solid",
+                            "width": {
+                              "units": "px",
+                              "value": 1
+                            }
+                          },
+                          "left": {
+                            "color": "#CCCCCC",
+                            "opacity": 100,
+                            "style": "solid",
+                            "width": {
+                              "units": "px",
+                              "value": 1
+                            }
+                          },
+                          "right": {
+                            "color": "#CCCCCC",
+                            "opacity": 100,
+                            "style": "solid",
+                            "width": {
+                              "units": "px",
+                              "value": 1
+                            }
+                          },
+                          "top": {
+                            "color": "#CCCCCC",
+                            "opacity": 100,
+                            "style": "solid",
+                            "width": {
+                              "units": "px",
+                              "value": 1
+                            }
+                          }
+                        }
+                      },
+                      "box_shadow": {
+                        "blur_radius": 0,
+                        "cor": {
+                          "color": "#27213D",
+                          "opacity": 100
+                        },
+                        "horizontal_length": 0,
+                        "opacity": 0,
+                        "spread_radius": 0,
+                        "type": "outline",
+                        "vertical_length": 0
+                      },
+                      "corner": {
+                        "radius": 30
+                      },
+                      "responsivo_mobile": {
+                        "background": {
+                          "background_type": "none",
+                          "color": {},
+                          "gradient": {},
+                          "image": {
+                            "background_position": "MIDDLE_CENTER",
+                            "background_size": "cover",
+                            "src": ""
+                          }
+                        },
+                        "border": {
+                          "border": {}
+                        },
+                        "box_shadow": {
+                          "blur_radius": 0,
+                          "cor": {
+                            "color": "#27213D",
+                            "opacity": 100
+                          },
+                          "horizontal_length": 0,
+                          "opacity": 0,
+                          "spread_radius": 0,
+                          "type": "outline",
+                          "vertical_length": 0
+                        },
+                        "spacing": {
+                          "spacing": {}
+                        }
+                      },
+                      "spacing": {
+                        "spacing": {
+                          "margin": {
+                            "bottom": {},
+                            "top": {
+                              "units": "px",
+                              "value": 0
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Title",
+                  "name": "widget_1762451391814",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 199210534583,
+                    "schema_version": 2,
+                    "style": {
+                      "title_align": {
+                        "text_align": "CENTER"
+                      },
+                      "title_spacing": {
+                        "margin": {
+                          "bottom": {
+                            "units": "px",
+                            "value": 20
+                          },
+                          "top": {}
+                        }
+                      },
+                      "title_style": {
+                        "font_weight": "bold",
+                        "title_color": {
+                          "color": "#801245",
+                          "opacity": 100
+                        },
+                        "title_font_size": 16,
+                        "title_font_size_mobile": 16,
+                        "title_tag": "h2"
+                      }
+                    },
+                    "title_config": {
+                      "title": "Our game-changing approach"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Title",
+                  "name": "widget_1762451438320",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 199210534583,
+                    "schema_version": 2,
+                    "style": {
+                      "title_align": {
+                        "text_align": "CENTER"
+                      },
+                      "title_spacing": {
+                        "margin": {
+                          "bottom": {
+                            "units": "px",
+                            "value": 40
+                          },
+                          "top": {}
+                        }
+                      },
+                      "title_style": {
+                        "font_weight": "bold",
+                        "title_color": {
+                          "color": "#801245",
+                          "opacity": 100
+                        },
+                        "title_font_size": 46,
+                        "title_font_size_mobile": 46,
+                        "title_tag": "h2"
+                      }
+                    },
+                    "title_config": {
+                      "title": "Brand Operations"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Cards",
+                  "name": "widget_1761240012010",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "items": [
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "alt": "Handshake icon",
+                            "height": 52,
+                            "loading": "lazy",
+                            "max_height": 52,
+                            "max_width": 52,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/aperto%20de%20m%C3%A3o-1.svg",
+                            "width": 52
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image_type": "icon"
+                        },
+                        "text_config": {
+                          "text": "<span>We connect C-Level, communication, agencies and channels to ensure that everyone is aligned with the business objectives.</span>",
+                          "title": "Strategic alignment"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "alt": "Two cycles side by side icon",
+                            "height": 52,
+                            "loading": "lazy",
+                            "max_height": 52,
+                            "max_width": 52,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/dois%20ciclos%20lado%20a%20lado-1.svg",
+                            "width": 52
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image_type": "icon"
+                        },
+                        "text_config": {
+                          "text": "<span>Continuous learning model<br>that adjusts strategies based on more than 70 success indicators.<br></span>",
+                          "title": "Double Cycle"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "alt": "Robot icon",
+                            "height": 52,
+                            "loading": "lazy",
+                            "max_height": 52,
+                            "max_width": 52,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/robo-2.svg",
+                            "width": 52
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image_type": "icon"
+                        },
+                        "text_config": {
+                          "text": "<span>AI agents developed for the corporate context that support faster and more accurate decisions.</span>",
+                          "title": "AI applied to communication"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "alt": "Icon of a person's silhouette",
+                            "height": 52,
+                            "loading": "lazy",
+                            "max_height": 52,
+                            "max_width": 52,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/silhueta%20de%20uma%20pessoa-1.svg",
+                            "width": 52
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image_type": "icon"
+                        },
+                        "text_config": {
+                          "text": "<span>Consulting with those who understand reputation, data and business to get the most out of the platform with confidence.<br></span>",
+                          "title": "Dedicated specialists"
+                        }
+                      }
+                    ],
+                    "module_id": 198059047966,
+                    "schema_version": 2,
+                    "style": {
+                      "bg_style": {
+                        "bg_color": {},
+                        "bg_color_enable": false
+                      },
+                      "button_style": {
+                        "button_color": "button-light",
+                        "button_type": "button-type-outline"
+                      },
+                      "columns_config": {
+                        "number_of_columns": 4,
+                        "row_gap": 50
+                      },
+                      "image_style": {
+                        "image_position": "top"
+                      },
+                      "padding_radius_and_shadow": {
+                        "shadow": false
+                      },
+                      "text_style": {
+                        "text_font_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "text_font_size": 16
+                      },
+                      "title_style": {
+                        "title_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "title_font_size": 16,
+                        "title_tag": "div"
+                      },
+                      "wrapper_style": {
+                        "bg_color": {},
+                        "spacing_field": {}
+                      },
+                      "wrapper_style_mobile": {
+                        "bg_color": {},
+                        "spacing_field": {}
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17611508439674",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Title",
+                  "name": "widget_1762451532111",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 199210534583,
+                    "schema_version": 2,
+                    "style": {
+                      "title_align": {
+                        "text_align": "CENTER"
+                      },
+                      "title_spacing": {
+                        "margin": {
+                          "bottom": {
+                            "units": "px",
+                            "value": 20
+                          },
+                          "top": {
+                            "units": "px",
+                            "value": 20
+                          }
+                        }
+                      },
+                      "title_style": {
+                        "font_weight": "bold",
+                        "title_color": {
+                          "color": "#27213D",
+                          "opacity": 100
+                        },
+                        "title_font_size": 32,
+                        "title_font_size_mobile": 32,
+                        "title_tag": "h2"
+                      }
+                    },
+                    "title_config": {
+                      "title": "Complete intelligence for reputation management"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17612472309273",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Tabs",
+                  "name": "widget_1761247234202",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "items": [
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Cortex AI agent",
+                            "height": 640,
+                            "loading": "lazy",
+                            "max_height": 640,
+                            "max_width": 570,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Brand_01.png",
+                            "width": 570
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "subtitle": "Count on agents specially developed for the challenges of corporate communication.",
+                          "text": "",
+                          "title": "AI agents for communicators"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Statement of total communication actions",
+                            "height": 640,
+                            "loading": "lazy",
+                            "max_height": 640,
+                            "max_width": 570,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Brand_02.png",
+                            "width": 570
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "subtitle": "Demonstrate impact with more than 70 indicators. Show PR ROI and connect actions to business results.",
+                          "text": "",
+                          "title": "Proven value for Communication"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Impact of communication actions",
+                            "height": 640,
+                            "loading": "lazy",
+                            "max_height": 640,
+                            "max_width": 570,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Brand_03.png",
+                            "width": 570
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "subtitle": "Find out what generates the most reputation: channels, spokespeople and messages. Optimize your investments and actions.",
+                          "text": "",
+                          "title": "Your strategy at peak performance"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Alert Panel",
+                            "height": 640,
+                            "loading": "lazy",
+                            "max_height": 640,
+                            "max_width": 570,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Brand_04.png",
+                            "width": 570
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "subtitle": "Receive real-time alerts and understand the impact of sensitive issues in minutes to act quickly and accurately.",
+                          "text": "",
+                          "title": "Agility in crises, reputation protected"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Competitor Benchmarking",
+                            "height": 640,
+                            "loading": "lazy",
+                            "max_height": 640,
+                            "max_width": 570,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Brand_05.png",
+                            "width": 570
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "subtitle": "Analyze your competitors' reputation and strategies. Find gaps and opportunities for your brand.",
+                          "text": "",
+                          "title": "Outperform the competition with reputation intelligence"
+                        }
+                      }
+                    ],
+                    "module_id": 198069360925,
+                    "schema_version": 2,
+                    "style": {
+                      "bg_style": {
+                        "bg_color": {},
+                        "bg_color_enable": false
+                      },
+                      "columns_config": {
+                        "number_of_columns": 1,
+                        "row_gap": 50
+                      },
+                      "content_orientation": "content_orientation_image_first",
+                      "content_position": "content_on_the_left",
+                      "content_visibility": {
+                        "show_button_in_accordion": true,
+                        "show_button_in_content": true,
+                        "show_image_in_content": true,
+                        "show_subtitle_in_content": false,
+                        "show_text_in_content": false,
+                        "show_title_in_content": false,
+                        "show_top_title_in_content": true
+                      },
+                      "image_style": {
+                        "image_position": "top"
+                      },
+                      "padding_radius_and_shadow": {
+                        "shadow": false
+                      },
+                      "subtitle_style": {
+                        "subtitle_color": {
+                          "color": "#999999",
+                          "opacity": 100
+                        },
+                        "subtitle_font_size": 18,
+                        "subtitle_tag": "div"
+                      },
+                      "tabs_content_field": "title",
+                      "tabs_position": "on_the_side",
+                      "tabs_type": "tabs",
+                      "text_style": {
+                        "text_font_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "text_font_size": 16
+                      },
+                      "title_style": {
+                        "title_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "title_font_size": 18,
+                        "title_tag": "h2"
+                      },
+                      "top_title_style": {
+                        "top_title_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "top_title_font_size": 18,
+                        "top_title_tag": "div"
+                      },
+                      "wrapper_style": {
+                        "bg_color": {},
+                        "spacing_field": {}
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17611512735944",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "flex-button",
+                  "name": "widget_1764181380220",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 201046446453,
+                    "schema_version": 2,
+                    "style": {
+                      "alignment_field": {
+                        "horizontal_align": "CENTER"
+                      }
+                    },
+                    "target": "_self",
+                    "title": "Request a demo",
+                    "url": {
+                      "href": "#order-a-demonstration-form",
+                      "type": "EXTERNAL"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17611515497933",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Personalizar Colunas",
+                  "name": "widget_1761153860040",
+                  "params": {
+                    "ativo": true,
+                    "css_class": "dnd-module",
+                    "module_id": 182692402027,
+                    "schema_version": 2,
+                    "style": {
+                      "background": {
+                        "background_type": "none",
+                        "color": {},
+                        "gradient": {},
+                        "image": {
+                          "background_position": "MIDDLE_CENTER",
+                          "background_size": "cover",
+                          "src": ""
+                        }
+                      },
+                      "border": {
+                        "border": {}
+                      },
+                      "box_shadow": {
+                        "blur_radius": 0,
+                        "cor": {
+                          "color": "#27213D",
+                          "opacity": 100
+                        },
+                        "horizontal_length": 0,
+                        "opacity": 0,
+                        "spread_radius": 0,
+                        "type": "outline",
+                        "vertical_length": 0
+                      },
+                      "corner": {
+                        "radius": 20
+                      },
+                      "responsivo_mobile": {
+                        "background": {
+                          "background_type": "none",
+                          "color": {},
+                          "gradient": {},
+                          "image": {
+                            "background_position": "MIDDLE_CENTER",
+                            "background_size": "cover",
+                            "src": ""
+                          }
+                        },
+                        "border": {
+                          "border": {}
+                        },
+                        "box_shadow": {
+                          "blur_radius": 0,
+                          "cor": {
+                            "color": "#27213D",
+                            "opacity": 100
+                          },
+                          "horizontal_length": 0,
+                          "opacity": 0,
+                          "spread_radius": 0,
+                          "type": "outline",
+                          "vertical_length": 0
+                        },
+                        "spacing": {
+                          "spacing": {}
+                        }
+                      },
+                      "spacing": {
+                        "spacing": {}
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Title",
+                  "name": "widget_1762451722030",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 199210534583,
+                    "schema_version": 2,
+                    "style": {
+                      "title_align": {
+                        "text_align": "CENTER"
+                      },
+                      "title_spacing": {
+                        "margin": {
+                          "bottom": {
+                            "units": "px",
+                            "value": 10
+                          },
+                          "top": {}
+                        }
+                      },
+                      "title_style": {
+                        "font_weight": "bold",
+                        "title_color": {
+                          "color": "#861345",
+                          "opacity": 100
+                        },
+                        "title_font_size": 16,
+                        "title_font_size_mobile": 18,
+                        "title_tag": "h2"
+                      }
+                    },
+                    "title_config": {
+                      "title": "More than a tool"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Title",
+                  "name": "widget_1762451766252",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 199210534583,
+                    "schema_version": 2,
+                    "style": {
+                      "title_align": {
+                        "text_align": "CENTER"
+                      },
+                      "title_spacing": {
+                        "margin": {
+                          "bottom": {
+                            "units": "px",
+                            "value": 20
+                          },
+                          "top": {}
+                        }
+                      },
+                      "title_style": {
+                        "font_weight": "bold",
+                        "title_color": {
+                          "color": "#27213D",
+                          "opacity": 100
+                        },
+                        "title_font_size": 24,
+                        "title_font_size_mobile": 32,
+                        "title_tag": "h2"
+                      }
+                    },
+                    "title_config": {
+                      "title": "An ecosystem of agents specialized in reputational intelligence."
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Conteúdo (Texto)",
+                  "name": "widget_1761151566346",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div style=\"line-height: 1.5;\">Our new platform uses Artificial Intelligence agents, developed specifically for corporate communication, transforming your business objectives into actionable KPIs to monitor your brand's reputation, visibility and engagement.</div>",
+                    "module_id": 182687749687,
+                    "schema_version": 2,
+                    "style": {
+                      "override_styles": true,
+                      "responsive": {
+                        "text_align": {}
+                      },
+                      "spacing": {
+                        "margin_bottom": "mb-10",
+                        "margin_top": "mt-0"
+                      },
+                      "typography": {
+                        "font_color": {
+                          "color": "#27213D",
+                          "opacity": 100
+                        },
+                        "font_weight": "font-normal",
+                        "text_align": {
+                          "text_align": "CENTER"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Cards",
+                  "name": "widget_1761240402966",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "items": [
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Objectives and Metrics Agent",
+                            "height": 320,
+                            "loading": "lazy",
+                            "max_height": 320,
+                            "max_width": 494,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Agente%20de%20Objetivos%20e%20M%C3%A9tricas.png",
+                            "width": 494
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "text": "<span>Transform your company's business objectives into clear and actionable communication KPIs for reputation, visibility and engagement. We define customized indicators by stakeholder, channel and initiative, ensuring relevance and context. With it, we ensure that each communication action is measured as a strategic asset.</span>",
+                          "title": "Objectives and Metrics Agent"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Monitoring Agent",
+                            "height": 320,
+                            "loading": "lazy",
+                            "max_height": 320,
+                            "max_width": 494,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Agente%20de%20Monitoramento.png",
+                            "width": 494
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "text": "<span>It monitors in real time more than 7.3 million stories per month across 8 types of media (online, print, radio, TV and social networks), and more than 316,000 unique sources. Using AI, it enriches the data, classifies it by sentiment and relevance, ensuring that you never miss the timing of an important conversation. <br></span>",
+                          "title": "Monitoring Agent"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Analysis Agent",
+                            "height": 320,
+                            "loading": "lazy",
+                            "max_height": 320,
+                            "max_width": 494,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Agente%20de%20An%C3%A1lise.png",
+                            "width": 494
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "text": "<span>It delivers intelligent KPIs, integrated directly into your strategic planning and reputation journey, as well as comparative analyses that show the real impact of your communication. All this is presented in clear dashboards adapted for decision-making, transforming raw data into actionable intelligence.</span>",
+                          "title": "Analysis Agent"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Report Agent",
+                            "height": 960,
+                            "loading": "lazy",
+                            "max_height": 960,
+                            "max_width": 1482,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Agente%20de%20Report.png",
+                            "width": 1482
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "text": "<span>It generates reports with executive, operational and agency-specific views, optimizing the flow of information and eliminating rework. With visual triggers and contextual insights, your decisions become faster and more accurate. We provide action-oriented reading, so you can focus on what really matters.</span>",
+                          "title": "Report Agent"
+                        }
+                      }
+                    ],
+                    "module_id": 198059047966,
+                    "schema_version": 2,
+                    "style": {
+                      "bg_style": {
+                        "bg_color": {},
+                        "bg_color_enable": false
+                      },
+                      "button_style": {
+                        "button_color": "button-light",
+                        "button_type": "button-type-outline"
+                      },
+                      "columns_config": {
+                        "number_of_columns": 2,
+                        "row_gap": 50
+                      },
+                      "image_style": {
+                        "image_position": "bottom"
+                      },
+                      "padding_radius_and_shadow": {
+                        "shadow": false
+                      },
+                      "text_style": {
+                        "text_font_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "text_font_size": 16
+                      },
+                      "title_style": {
+                        "title_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "title_font_size": 24,
+                        "title_tag": "h2"
+                      },
+                      "wrapper_style": {
+                        "bg_color": {
+                          "color": "#fff",
+                          "opacity": 100
+                        },
+                        "border_radius": 20,
+                        "spacing_field": {
+                          "margin": {
+                            "bottom": {},
+                            "top": {}
+                          },
+                          "padding": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 70
+                            },
+                            "left": {
+                              "units": "px",
+                              "value": 70
+                            },
+                            "right": {
+                              "units": "px",
+                              "value": 70
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 70
+                            }
+                          }
+                        }
+                      },
+                      "wrapper_style_mobile": {
+                        "bg_color": {
+                          "color": "#fff",
+                          "opacity": 100
+                        },
+                        "border_radius": 20,
+                        "spacing_field": {
+                          "padding": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 20
+                            },
+                            "left": {},
+                            "right": {},
+                            "top": {}
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17613152275642",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Title",
+                  "name": "widget_1762451904432",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 199210534583,
+                    "schema_version": 2,
+                    "style": {
+                      "title_align": {
+                        "text_align": "CENTER"
+                      },
+                      "title_spacing": {
+                        "margin": {
+                          "bottom": {},
+                          "top": {
+                            "units": "px",
+                            "value": 40
+                          }
+                        }
+                      },
+                      "title_style": {
+                        "font_weight": "bold",
+                        "title_color": {
+                          "color": "#27213D",
+                          "opacity": 100
+                        },
+                        "title_font_size": 32,
+                        "title_font_size_mobile": 32,
+                        "title_tag": "h2"
+                      }
+                    },
+                    "title_config": {
+                      "title": "Solutions for different use cases"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17612495388722",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Tabs",
+                  "name": "module_17612495388732",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "items": [
+                      {
+                        "button_config": {
+                          "button_enable": true,
+                          "button_link": {
+                            "href": "https://www.cortex-intelligence.com/en/brand/veiculos-e-jornalistas",
+                            "type": "EXTERNAL"
+                          },
+                          "button_text": "See more"
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Quantitative and real-time visibility",
+                            "height": 270,
+                            "loading": "lazy",
+                            "max_height": 270,
+                            "max_width": 722,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Visibilidade%20quantitativa%20e%20em%20tempo%20real.png",
+                            "width": 722
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "subtitle": "Monitor volume, impressions and coverage by channel. Track themes and campaigns in real time.",
+                          "text": "With the features of this module, your team can:<br><br>\n<ul>\n<li>Measure the volume of publications, impressions and the valuation of your exposure.</li>\n<li>Follow the news with a real-time breaking news feed.</li>\n<li>Monitor strategic themes and specific campaigns quantitatively.</li>\n<li>Understand which channels generate the most coverage for your brand.</li>\n</ul>",
+                          "title": "Quantitative and real-time visibility"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": true,
+                          "button_link": {
+                            "href": "https://www.cortex-intelligence.com/en/brand/canais-proprietarios",
+                            "type": "EXTERNAL"
+                          },
+                          "button_text": "See more"
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Brand reputation under control",
+                            "height": 270,
+                            "loading": "lazy",
+                            "max_height": 270,
+                            "max_width": 722,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Reputa%C3%A7%C3%A3o%20de%20marca%20sob%20controle.png",
+                            "width": 722
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "subtitle": "Analyze sentiment, prominence and comparisons with competitors. Evaluate spokespeople and key media outlets.",
+                          "text": "With the features of this module, your team can:<br><br>\n<ul>\n<li>Track your brand's performance and reach on your own social networks.</li>\n<li>Analyze engagement and follower growth on institutional profiles.</li>\n<li>Understand how their own content contributes to the overall communication strategy.</li>\n<li>Identify the best formats and times for posting.</li>\n</ul>",
+                          "title": "Brand reputation under control"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": true,
+                          "button_link": {
+                            "href": "https://www.cortex-intelligence.com/en/brand/balancos-financeiros",
+                            "type": "EXTERNAL"
+                          },
+                          "button_text": "See more"
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Clear ROI for your communication initiatives",
+                            "height": 270,
+                            "loading": "lazy",
+                            "max_height": 270,
+                            "max_width": 722,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/ROI%20claro%20para%20suas%20iniciativas%20de%20comunica%C3%A7%C3%A3o.png",
+                            "width": 722
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "subtitle": "Measure the impact of campaigns and events, connect them to reputation. Evaluate performance and crises.",
+                          "text": "With the features of this module, your team can:<br><br>\n<ul>\n<li>Evaluate the return on campaigns, events and press releases.</li>\n<li>Adjust strategy based on more than 70 success indicators.</li>\n<li>Monitor the repercussions of financial statements and the impact on investor relations.</li>\n</ul>",
+                          "title": "Clear ROI for your communication initiatives",
+                          "top_title": ""
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": true,
+                          "button_link": {
+                            "href": "https://www.cortex-intelligence.com/en/brand/reputacao-integrada",
+                            "type": "EXTERNAL"
+                          },
+                          "button_text": "See more"
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "360o view of the communications ecosystem",
+                            "height": 270,
+                            "loading": "lazy",
+                            "max_height": 270,
+                            "max_width": 722,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vis%C3%A3o%20360o%20do%20ecossistema%20de%20comunica%C3%A7%C3%A3o.png",
+                            "width": 722
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "subtitle": "Integrate data from the press, opinion leaders and the public. Visualize reverberations across media and social networks.",
+                          "text": "With the features of this module, your team can:<br><br>\n<ul>\n<li>Integrate and analyze data from the press, opinion leaders and the general public.</li>\n<li>Understand how stories originate in the press and reverberate on social media (and vice versa).</li>\n<li>Measure reputation with a unified indicator for different audiences and channels.</li>\n<li>Obtain actionable insights by pillar, theme or audience profile.</li>\n</ul>",
+                          "title": "360º view of the communication ecosystem"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": true,
+                          "button_link": {
+                            "href": "https://www.cortex-intelligence.com/en/brand/gerenciamento-de-crise",
+                            "type": "EXTERNAL"
+                          },
+                          "button_text": "See more"
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Analysis of the impact of a topic over a period of time",
+                            "height": 131,
+                            "loading": "lazy",
+                            "max_height": 131,
+                            "max_width": 359,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Brand_rdp_07.png",
+                            "width": 359
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "subtitle": "Evaluate institutional social networks, engagement, formats and the most effective times.",
+                          "text": "With the features of this module, your team can:<br><br>\n<ul>\n<li>Track your brand's performance and reach on your own social networks.</li>\n<li>Analyze engagement and follower growth on institutional profiles.</li>\n<li>Understand how their own content contributes to the overall communication strategy.</li>\n<li>Identify the best formats and times for posting.</li>\n</ul>",
+                          "title": "Optimized performance of your platforms"
+                        }
+                      }
+                    ],
+                    "module_id": 198069360925,
+                    "schema_version": 2,
+                    "style": {
+                      "bg_style": {
+                        "bg_color": {},
+                        "bg_color_enable": false
+                      },
+                      "columns_config": {
+                        "number_of_columns": 1,
+                        "row_gap": 50
+                      },
+                      "content_orientation": "content_orientation_image_first",
+                      "content_position": "content_on_the_right",
+                      "content_visibility": {
+                        "show_button_in_accordion": true,
+                        "show_button_in_content": true,
+                        "show_image_in_content": true,
+                        "show_subtitle_in_content": true,
+                        "show_text_in_content": true,
+                        "show_title_in_content": true,
+                        "show_top_title_in_content": true
+                      },
+                      "image_style": {
+                        "image_position": "top"
+                      },
+                      "padding_radius_and_shadow": {
+                        "shadow": false
+                      },
+                      "subtitle_style": {
+                        "subtitle_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "subtitle_font_size": 18,
+                        "subtitle_tag": "div"
+                      },
+                      "tabs_content_field": "title",
+                      "tabs_position": "on_the_side",
+                      "tabs_type": "pills",
+                      "text_style": {
+                        "text_font_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "text_font_size": 16
+                      },
+                      "title_style": {
+                        "title_color": {
+                          "color": "#6C1B81",
+                          "opacity": 100
+                        },
+                        "title_font_size": 20,
+                        "title_tag": "h2"
+                      },
+                      "top_title_style": {
+                        "top_title_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "top_title_font_size": 18,
+                        "top_title_tag": "div"
+                      },
+                      "wrapper_style": {
+                        "bg_color": {},
+                        "spacing_field": {}
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17611809682202",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Title",
+                  "name": "widget_1762452010283",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 199210534583,
+                    "schema_version": 2,
+                    "style": {
+                      "title_align": {},
+                      "title_spacing": {},
+                      "title_style": {
+                        "font_weight": "bold",
+                        "title_color": {
+                          "color": "#EAD9ED",
+                          "opacity": 100
+                        },
+                        "title_font_size": 40,
+                        "title_font_size_mobile": 40,
+                        "title_tag": "h2"
+                      }
+                    },
+                    "title_config": {
+                      "title": "Platform features"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Conteúdo (Texto)",
+                  "name": "widget_1761182585162",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div><span style=\"color: #ead9ed;\">Cortex Brand contains features developed specifically to connect your communication challenges with your business objectives.</span></div>",
+                    "module_id": 182687749687,
+                    "schema_version": 2,
+                    "style": {
+                      "override_styles": true,
+                      "responsive": {
+                        "text_align": {}
+                      },
+                      "spacing": {
+                        "margin_bottom": "mb-0",
+                        "margin_top": "mt-5"
+                      },
+                      "typography": {
+                        "font_color": {
+                          "color": "#EAD9ED",
+                          "opacity": 100
+                        },
+                        "font_weight": "font-normal",
+                        "text_align": {}
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 4,
+            "x": 0
+          },
+          "4": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17611809682203",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Cards",
+                  "name": "widget_1761242219540",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "items": [
+                      {
+                        "button_config": {
+                          "button_enable": true,
+                          "button_link": {
+                            "href": "https://www.cortex-intelligence.com/en/brand/veiculos-e-jornalistas",
+                            "type": "EXTERNAL"
+                          },
+                          "button_text": "See more"
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Influence ranking",
+                            "height": 131,
+                            "loading": "lazy",
+                            "max_height": 131,
+                            "max_width": 359,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Brand_rdp_01-1.png",
+                            "width": 359
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "text": "Engage the right opinion leaders.",
+                          "title": "Vehicles and Journalists"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": true,
+                          "button_link": {
+                            "href": "https://www.cortex-intelligence.com/en/brand/benchmark-do-setor",
+                            "type": "EXTERNAL"
+                          },
+                          "button_text": "See more"
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Competitor benchmarking",
+                            "height": 131,
+                            "loading": "lazy",
+                            "max_height": 131,
+                            "max_width": 359,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Brand_rdp_02.png",
+                            "width": 359
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "text": "<p>Intelligence to beat the competition</p>",
+                          "title": "Benchmarking the sector"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": true,
+                          "button_link": {
+                            "href": "https://www.cortex-intelligence.com/en/brand/tendencias-na-midia",
+                            "type": "EXTERNAL"
+                          },
+                          "button_text": "See more"
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Monitoring themes",
+                            "height": 131,
+                            "loading": "lazy",
+                            "max_height": 131,
+                            "max_width": 359,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Brand_rdp_03.png",
+                            "width": 359
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "text": "<p>Intelligence about what matters</p>",
+                          "title": "Monitoring themes"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": true,
+                          "button_link": {
+                            "href": "https://www.cortex-intelligence.com/en/brand/ultimas-noticias",
+                            "type": "EXTERNAL"
+                          },
+                          "button_text": "See more"
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Latest news",
+                            "height": 131,
+                            "loading": "lazy",
+                            "max_height": 131,
+                            "max_width": 359,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Brand_rdp_04.png",
+                            "width": 359
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "text": "<p>Real-time news</p>",
+                          "title": "Latest news"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": true,
+                          "button_link": {
+                            "href": "https://www.cortex-intelligence.com/en/brand/gerenciamento-de-crise",
+                            "type": "EXTERNAL"
+                          },
+                          "button_text": "See more"
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Crisis management",
+                            "height": 131,
+                            "loading": "lazy",
+                            "max_height": 131,
+                            "max_width": 359,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Brand_rdp_05.png",
+                            "width": 359
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "text": "<p>Strategic agility at critical moments</p>",
+                          "title": "Crisis management"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": true,
+                          "button_link": {
+                            "href": "https://www.cortex-intelligence.com/en/brand/balancos-financeiros",
+                            "type": "EXTERNAL"
+                          },
+                          "button_text": "See more"
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Financial statements",
+                            "height": 131,
+                            "loading": "lazy",
+                            "max_height": 131,
+                            "max_width": 359,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Brand_rdp_06.png",
+                            "width": 359
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "text": "<p>Disclose financial results intelligently</p>",
+                          "title": "Financial Statements"
+                        }
+                      }
+                    ],
+                    "module_id": 198059047966,
+                    "schema_version": 2,
+                    "style": {
+                      "bg_style": {
+                        "bg_color": {
+                          "color": "#fff",
+                          "opacity": 100
+                        },
+                        "bg_color_enable": true
+                      },
+                      "button_style": {
+                        "button_color": "button-secondary",
+                        "button_size": "button-size-small",
+                        "button_type": "button-type-outline"
+                      },
+                      "columns_config": {
+                        "column_gap": 20,
+                        "number_of_columns": 2,
+                        "row_gap": 50
+                      },
+                      "image_style": {
+                        "image_position": "top"
+                      },
+                      "padding_radius_and_shadow": {
+                        "border_radius": 15,
+                        "padding": 20,
+                        "shadow": false
+                      },
+                      "text_style": {
+                        "text_font_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "text_font_size": 16
+                      },
+                      "title_style": {
+                        "title_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "title_font_size": 18,
+                        "title_tag": "div"
+                      },
+                      "wrapper_style": {
+                        "bg_color": {},
+                        "spacing_field": {}
+                      },
+                      "wrapper_style_mobile": {
+                        "bg_color": {},
+                        "spacing_field": {}
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 8,
+            "x": 4
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1761211321381",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Title",
+                  "name": "widget_1762452203949",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 199210534583,
+                    "schema_version": 2,
+                    "style": {
+                      "title_align": {},
+                      "title_spacing": {},
+                      "title_style": {
+                        "font_weight": "bold",
+                        "title_color": {
+                          "color": "#27213D",
+                          "opacity": 100
+                        },
+                        "title_font_size": 32,
+                        "title_font_size_mobile": 32,
+                        "title_tag": "h2"
+                      }
+                    },
+                    "title_config": {
+                      "title": "Special Features"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Conteúdo (Texto)",
+                  "name": "module_17612113213816",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "extra_classes": "widget-cortex-rich_text space-y-4 leading-far",
+                    "field_types": {
+                      "html": "richtext",
+                      "style": "group"
+                    },
+                    "html": "<div>Cortex Brand offers special features that take your communications area to maximum performance.</div>",
+                    "module_id": 182687749687,
+                    "path": "/cortex/modules/rich_text",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "style": {
+                      "override_styles": true,
+                      "responsive": {
+                        "text_align": {}
+                      },
+                      "spacing": {
+                        "margin_bottom": "mb-0",
+                        "margin_top": "mt-5"
+                      },
+                      "typography": {
+                        "font_color": {
+                          "color": "#27213D",
+                          "opacity": 100
+                        },
+                        "font_weight": "font-normal",
+                        "text_align": {}
+                      }
+                    },
+                    "tag": "module",
+                    "type": "module",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 4,
+            "x": 0
+          },
+          "4": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17612113213812",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Cards",
+                  "name": "widget_1761241190904",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "items": [
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "alt": "Handshake icon",
+                            "height": 52,
+                            "loading": "lazy",
+                            "max_height": 52,
+                            "max_width": 52,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/aperto%20de%20m%C3%A3o-1.svg",
+                            "width": 52
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image_type": "icon"
+                        },
+                        "text_config": {
+                          "text": "<span>Real-time analysis pilot. Turn graphs into clear insights for reports and strategic decisions.</span>",
+                          "title": "AI Insights"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "alt": "Handshake icon",
+                            "height": 52,
+                            "loading": "lazy",
+                            "max_height": 52,
+                            "max_width": 52,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/aperto%20de%20m%C3%A3o-1.svg",
+                            "width": 52
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image_type": "icon"
+                        },
+                        "text_config": {
+                          "text": "<span>Receive alerts and clippings directly on your cell phone. React quickly to sensitive issues with information in the palm of your hand.</span>",
+                          "title": "WhatsApp alerts"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "alt": "Handshake icon",
+                            "height": 52,
+                            "loading": "lazy",
+                            "max_height": 52,
+                            "max_width": 52,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/aperto%20de%20m%C3%A3o-1.svg",
+                            "width": 52
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image_type": "icon"
+                        },
+                        "text_config": {
+                          "text": "<span>Evaluate the impact of your executives' communication, compare it with market leaders and turn the voice of the C-Level into a competitive advantage.</span>",
+                          "title": "CEO performance"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "alt": "Handshake icon",
+                            "height": 52,
+                            "loading": "lazy",
+                            "max_height": 52,
+                            "max_width": 52,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/aperto%20de%20m%C3%A3o-1.svg",
+                            "width": 52
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image_type": "icon"
+                        },
+                        "text_config": {
+                          "text": "<span>Connect your influencer actions to concrete business results. Monitor, measure and optimize the real impact on brand reputation.</span>",
+                          "title": "Performance of influencers"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "alt": "Handshake icon",
+                            "height": 52,
+                            "loading": "lazy",
+                            "max_height": 52,
+                            "max_width": 52,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/aperto%20de%20m%C3%A3o-1.svg",
+                            "width": 52
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image_type": "icon"
+                        },
+                        "text_config": {
+                          "text": "<span>Integrate your clipping suppliers with Cortex. Boost your monitoring with strategic analysis.</span>",
+                          "title": "Integration with clippers"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "alt": "Handshake icon",
+                            "height": 52,
+                            "loading": "lazy",
+                            "max_height": 52,
+                            "max_width": 52,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/aperto%20de%20m%C3%A3o-1.svg",
+                            "width": 52
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image_type": "icon"
+                        },
+                        "text_config": {
+                          "text": "<span>Customized projects with experts. Dashboards and analysis tailored to your reputation challenges.</span>",
+                          "title": "Professional Services"
+                        }
+                      }
+                    ],
+                    "module_id": 198059047966,
+                    "schema_version": 2,
+                    "style": {
+                      "bg_style": {
+                        "bg_color": {
+                          "color": "#fff",
+                          "opacity": 100
+                        },
+                        "bg_color_enable": true
+                      },
+                      "button_style": {
+                        "button_color": "button-light",
+                        "button_type": "button-type-outline"
+                      },
+                      "columns_config": {
+                        "column_gap": 20,
+                        "number_of_columns": 2,
+                        "row_gap": 20
+                      },
+                      "image_style": {
+                        "image_position": "top"
+                      },
+                      "padding_radius_and_shadow": {
+                        "border_radius": 10,
+                        "padding": 20,
+                        "shadow": true
+                      },
+                      "text_style": {
+                        "text_font_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "text_font_size": 16
+                      },
+                      "title_style": {
+                        "title_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "title_font_size": 16,
+                        "title_tag": "div"
+                      },
+                      "wrapper_style": {
+                        "bg_color": {},
+                        "spacing_field": {}
+                      },
+                      "wrapper_style_mobile": {
+                        "bg_color": {},
+                        "spacing_field": {}
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 8,
+            "x": 4
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1761212851440",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Testimonial",
+                  "name": "widget_1761212868403",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "logo": {
+                      "alt": "Moura Group logo",
+                      "height": 49,
+                      "loading": "lazy",
+                      "max_height": 49,
+                      "max_width": 121,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Placeholder%20Logo-4.png",
+                      "width": 121
+                    },
+                    "module_id": 198037233770,
+                    "name_text": "Juliana Godoy",
+                    "role_text": "Moura Group",
+                    "schema_version": 2,
+                    "testimonial_text": "With Cortex, we can see the impact we have on the public and how they feel about our brand."
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17641630956153",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Anchor",
+                  "name": "widget_1765563216755",
+                  "params": {
+                    "anchor_name": "order-a-demonstration-form",
+                    "css_class": "dnd-module",
+                    "module_id": 202461221670,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Title",
+                  "name": "module_17641630956157",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 199210534583,
+                    "overrideable": true,
+                    "schema_version": 2,
+                    "style": {
+                      "title_align": {},
+                      "title_spacing": {
+                        "margin": {
+                          "bottom": {
+                            "units": "px",
+                            "value": 20
+                          },
+                          "top": {}
+                        }
+                      },
+                      "title_style": {
+                        "font_weight": "bold",
+                        "title_color": {
+                          "color": "#741e91",
+                          "opacity": 100
+                        },
+                        "title_font_size": 28,
+                        "title_font_size_mobile": 28,
+                        "title_tag": "h2"
+                      }
+                    },
+                    "title_config": {
+                      "title": "Cortex Brand"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Conteúdo (Texto)",
+                  "name": "module_17641630956158",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div><span>Fill in the form and one of our experts will contact you to help you boost your journey.</span></div>",
+                    "module_id": 182687749687,
+                    "overrideable": true,
+                    "schema_version": 2,
+                    "style": {
+                      "override_styles": false,
+                      "responsive": {
+                        "text_align": {}
+                      },
+                      "spacing": {
+                        "margin_bottom": "mb-0",
+                        "margin_top": "mt-0"
+                      },
+                      "typography": {
+                        "font_color": {
+                          "color": "#27213D",
+                          "opacity": 100
+                        },
+                        "font_weight": "font-bold",
+                        "text_align": {}
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 4,
+            "x": 0
+          },
+          "4": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17641630956154",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Formulário",
+                  "name": "module_176416309561510",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "form_settings": {
+                      "follow_up_type_simple": false,
+                      "form": {
+                        "form_id": "3d2e3625-8efb-43d6-97c9-d10ced103cf8",
+                        "form_type": "HUBSPOT",
+                        "message": "Obrigado por enviar o formulário.",
+                        "redirect_url": "http://www.google.com",
+                        "response_type": "inline"
+                      },
+                      "notifications_are_overridden": false,
+                      "title": ""
+                    },
+                    "module_id": 182687749670,
+                    "overrideable": true,
+                    "schema_version": 2,
+                    "style": {
+                      "form_style_custom": {
+                        "background": {
+                          "background_type": "none",
+                          "color": {},
+                          "gradient": {},
+                          "image": {
+                            "background_position": "MIDDLE_CENTER",
+                            "background_size": "cover",
+                            "src": ""
+                          }
+                        },
+                        "border": {
+                          "border": {}
+                        },
+                        "input_background": {
+                          "color_field": {}
+                        },
+                        "label_field": {
+                          "color_field": {}
+                        },
+                        "text_field": {
+                          "color_field": {}
+                        },
+                        "title": {
+                          "color_field": {}
+                        }
+                      },
+                      "form_theme_type": "light"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 8,
+            "x": 4
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "metaDescription": "Turn communication into a competitive advantage. Use data intelligence to manage your company's reputation and generate real business results.",
+  "name": "Cortex Brand",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2026-02-25T20:06:37Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "en/brand",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "site_page",
+  "templatePath": "cortex/templates/regular-page.html",
+  "translatedFromId": "228742504209",
+  "translations": {
+    "pt-br": {
+      "archivedInDashboard": false,
+      "createdAt": "2025-10-21T18:00:57.003Z",
+      "id": 228742504209,
+      "name": "Cortex Brand",
+      "publicAccessRules": [],
+      "publicAccessRulesEnabled": false,
+      "publishDate": "2025-12-15T13:06:50Z",
+      "slug": "brand",
+      "state": "PUBLISHED_OR_SCHEDULED",
+      "updatedAt": "2026-11-26T22:31:16.897Z"
+    }
+  },
+  "updatedAt": "2026-11-26T21:13:49.446Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/en/brand",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "16220712136603": {
+      "body": {
+        "button_text": "Fale com um especialista",
+        "choice_button": "secondary",
+        "link": {
+          "no_follow": false,
+          "open_in_new_tab": false,
+          "url": {
+            "href": "https://pages.cortex-intelligence.com/agendar-conversa-com-especialistas-cortex",
+            "type": "EXTERNAL"
+          }
+        },
+        "module_id": 49567828637,
+        "style_secondary": {
+          "button_color": {
+            "color": "#000000",
+            "opacity": 0
+          },
+          "button_font": {
+            "color": "#FFFFFF",
+            "fallback": "sans-serif",
+            "font": "Open Sans",
+            "font_set": "GOOGLE",
+            "size": 1,
+            "size_unit": "em",
+            "styles": {},
+            "variant": "regular"
+          },
+          "button_hover_color": {
+            "color": "#FFFFFF",
+            "opacity": 100
+          },
+          "override_default_style": true,
+          "text_hover_color": {
+            "color": "#37324b",
+            "opacity": 100
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1631633200961,
+      "id": "16220712136603",
+      "label": "Seção Main Solução - CTA",
+      "module_id": 49567828637,
+      "name": "16220712136603",
+      "order": 5,
+      "styles": {},
+      "type": "module"
+    },
+    "162207121366031": {
+      "body": {
+        "button_text": "Quero conhecer",
+        "choice_button": "secondary",
+        "link": {
+          "no_follow": false,
+          "open_in_new_tab": false,
+          "url": {
+            "href": "https://pages.cortex-intelligence.com/agendar-conversa-com-especialistas-cortex",
+            "type": "EXTERNAL"
+          }
+        },
+        "module_id": 49567828637,
+        "style_secondary": {
+          "button_font": {
+            "color": "#37324B",
+            "fallback": "sans-serif",
+            "font": "Open Sans",
+            "font_set": "GOOGLE",
+            "size": 1,
+            "size_unit": "em",
+            "styles": {},
+            "variant": "600"
+          },
+          "button_hover_color": {
+            "color": "#37324b",
+            "opacity": 100
+          },
+          "override_default_style": true,
+          "text_hover_color": {
+            "color": "#FFFFFF",
+            "opacity": 100
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1631633200961,
+      "id": "162207121366031",
+      "label": "Seção CTA - Button",
+      "module_id": 49567828637,
+      "name": "162207121366031",
+      "order": 11,
+      "styles": {},
+      "type": "module"
+    },
+    "main_background_image": {
+      "body": {
+        "src": "https://pages.cortex-intelligence.com/hubfs/XXXL.png"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1631633200961,
+      "id": "main_background_image",
+      "label": "Seção Apresentação Solução - Background Image",
+      "name": "main_background_image",
+      "order": 2,
+      "styles": {},
+      "type": "image_src"
+    },
+    "module_162335586161529": {
+      "body": {
+        "card": [
+          {
+            "color_field": {
+              "color": "#3574E3",
+              "opacity": 100
+            },
+            "link_field": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 49568857932,
+                "type": "CONTENT"
+              }
+            },
+            "text": "Transforme dados em inteligência de vendas. Venda mais e atinja suas metas",
+            "title": "Inteligência de Vendas B2B"
+          },
+          {
+            "color_field": {
+              "color": "#1E9B50",
+              "opacity": 100
+            },
+            "link_field": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 49568805459,
+                "type": "CONTENT"
+              }
+            },
+            "text": "Modelagem customizada para o seu desafio de inteligência de dados",
+            "title": "Inteligência de Mercado"
+          }
+        ],
+        "module_id": 49567764898
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1631633200961,
+      "id": "module_162335586161529",
+      "label": "Outras Soluções",
+      "module_id": 49567764898,
+      "name": "module_162335586161529",
+      "order": 13,
+      "styles": {},
+      "type": "module"
+    },
+    "module_162367810713715": {
+      "body": {
+        "clientes": {
+          "image_field": [
+            {
+              "alt": "clientes_loreal_112px",
+              "height": 112,
+              "max_height": 112,
+              "max_width": 112,
+              "src": "https://pages.cortex-intelligence.com/hubfs/clientes_loreal_112px.png",
+              "width": 112
+            },
+            {
+              "alt": "clientes_ifood_112px",
+              "height": 112,
+              "max_height": 112,
+              "max_width": 112,
+              "src": "https://pages.cortex-intelligence.com/hubfs/clientes_ifood_112px.png",
+              "width": 112
+            },
+            {
+              "alt": "clientes_cpfl-energia_112px",
+              "height": 112,
+              "max_height": 112,
+              "max_width": 112,
+              "src": "https://pages.cortex-intelligence.com/hubfs/clientes_cpfl-energia_112px.png",
+              "width": 112
+            },
+            {
+              "alt": "clientes_btg-pactual_112px",
+              "height": 112,
+              "max_height": 112,
+              "max_width": 112,
+              "src": "https://pages.cortex-intelligence.com/hubfs/clientes_btg-pactual_112px.png",
+              "width": 112
+            },
+            {
+              "alt": "clientes_bradesco_112px",
+              "height": 112,
+              "max_height": 112,
+              "max_width": 112,
+              "src": "https://pages.cortex-intelligence.com/hubfs/clientes_bradesco_112px.png",
+              "width": 112
+            }
+          ]
+        },
+        "module_id": 49567718470,
+        "quotes": {
+          "quotes_text": [
+            "<p><span style=\"color: #7a7589;\">\"Até hoje não conhecia nenhum serviço que conseguisse medir em tempo real o resultado de uma ação. É fundamental para o valor da marca agir a tempo de reverter cenários de baixo impacto na mídia caso eles aconteçam”.</span></p>\n<p>Gestor de Comunicação Corporativa <br><strong>Setor automobilístico</strong></p>",
+            "<p><span style=\"color: #7a7589;\">\"Foi uma bela surpresa. Estávamos acomodados ao que nossos antigos fornecedores entregavam. Cortex PR é a plataforma dos sonhos da comunicação. Com o trabalho da assessoria e da área num único lugar a gente tem um melhor controle e relacionamento com a imprensa e influenciadores”.</span><span></span></p>\n<p>Gerente de Comunicação Corporativa &amp; Marketing de Eventos<br><strong>Setor de bens de consumo</strong></p>",
+            "<p><span style=\"color: #7a7589;\">\"Percebemos um novo patamar de reconhecimento da área de comunicação na empresa com esta nova abordagem de mensuração. Hoje é um reconhecimento muito mais executivo e estratégico do papel da comunicação\".</span><span></span></p>\n<p>Gerente de Relações Públicas e Comunicação Corporativa<br><strong>Setor de ecommerce</strong></p>"
+          ]
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1631633200961,
+      "id": "module_162367810713715",
+      "label": "quotes",
+      "module_id": 49567718470,
+      "name": "module_162367810713715",
+      "order": 9,
+      "styles": {},
+      "type": "module"
+    },
+    "module_162392626326815": {
+      "body": {
+        "imagem_do_workflow": {
+          "alt": "workflows-solucoes-pr-v3",
+          "height": 595,
+          "loading": "lazy",
+          "max_height": 595,
+          "max_width": 2000,
+          "size_type": "auto",
+          "src": "https://pages.cortex-intelligence.com/hubfs/workflows-solucoes-pr-v3.webp",
+          "width": 2000
+        },
+        "images_responsives": {
+          "imagem_desktop": {
+            "alt": "drag-and-drop",
+            "height": 901,
+            "max_height": 901,
+            "max_width": 1440,
+            "size_type": "auto",
+            "src": "https://pages.cortex-intelligence.com/hubfs/drag-and-drop.gif",
+            "width": 1440
+          }
+        },
+        "module_id": 49567765117,
+        "section_part_1": "Nossa solução foi pensada para resolver os principais desafios de Comunicação Integrada existentes no mercado. Por isso, a plataforma pode ser personalizada de acordo com o propósito, as necessidades e as métricas específicas de cada empresa.",
+        "section_title": "Implantação rápida em uma plataforma interativa e fácil de usar",
+        "texto_part_ii": "Além disso, já está pré-configurada, o que garante uma rápida implantação para os nossos clientes, e possui design intuitivo com drag and drop para qualquer usuário poder usá-la."
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1631633200961,
+      "id": "module_162392626326815",
+      "label": "Seção de Workflow",
+      "module_id": 49567765117,
+      "name": "module_162392626326815",
+      "order": 8,
+      "styles": {},
+      "type": "module"
+    },
+    "module_162403400543611": {
+      "body": {
+        "funcionalidades": [
+          {
+            "grupo_de_funcionalidades": [
+              {
+                "func_text": "Monitoramento de mídias de RP",
+                "func_title": "Monitore todas as mídias (digital, impressa, redes sociais, rádio e TV) de forma integrada e reconheça os assuntos mais emergentes em tempo real"
+              },
+              {
+                "func_text": "Análise do ROI das ações",
+                "func_title": "Avalie o resultado das ações por meio de filtros variados e comprove os resultados do seu time"
+              },
+              {
+                "func_text": "Índices de reputação",
+                "func_title": "Meça e acompanhe a reputação da sua marca com métricas próprias para os desafios e particularidades da sua empresa"
+              },
+              {
+                "func_text": "Gestão por pilar estratégico",
+                "func_title": "Monitore os pilares estratégicos e saiba como cada um deles impacta na reputação da marca"
+              }
+            ],
+            "image": {
+              "alt": "Frame 2421",
+              "height": 742,
+              "max_height": 742,
+              "max_width": 2228,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Frame%202421.png",
+              "width": 2228
+            },
+            "image_desktop": {
+              "alt": "Frame 2421",
+              "height": 742,
+              "loading": "lazy",
+              "max_height": 742,
+              "max_width": 2228,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/Frame%202421.png",
+              "width": 2228
+            },
+            "imagem_desktop": {
+              "alt": "Frame 2421",
+              "height": 742,
+              "loading": "lazy",
+              "max_height": 742,
+              "max_width": 2228,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/Frame%202421.png",
+              "width": 2228
+            },
+            "subtitle": "Leve a estratégia da empresa para o dia a dia da Comunicação e do Marketing e garanta que as ações da área estão impactando os resultados do negócio",
+            "title": "Planeje ações alinhadas aos objetivos do negócio"
+          },
+          {
+            "grupo_de_funcionalidades": [
+              {
+                "func_text": "Monitoramento de mídias de RP",
+                "func_title": "Monitore todas as mídias (digital, impressa, redes sociais, rádio e TV) de forma integrada e reconheça os assuntos mais emergentes em tempo real"
+              },
+              {
+                "func_text": "Análise de concorrentes",
+                "func_title": "Entenda como seus concorrentes estão posicionados e crie estratégias para sair na frente"
+              },
+              {
+                "func_text": "Relatórios periódicos",
+                "func_title": "Crie relatórios que falam a linguagem dos negócios e os distribua com a periodicidade ideal para a sua equipe"
+              },
+              {
+                "func_text": "Agendamento temático",
+                "func_title": "Descubra os temas que estão em alta na mídia e identifique oportunidades de pauta"
+              },
+              {
+                "func_text": "Dashboards customizáveis",
+                "func_title": "Tenha acesso a dashboards operacionais, analíticos e estratégicos desenvolvidos de acordo com as necessidades do negócio"
+              }
+            ],
+            "image": {
+              "src": ""
+            },
+            "image_desktop": {
+              "alt": "Antecipe tendências e monitore concorrentes",
+              "height": 1484,
+              "max_height": 1484,
+              "max_width": 4456,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Antecipe%20tend%C3%AAncias%20e%20monitore%20concorrentes.png",
+              "width": 4456
+            },
+            "imagem_desktop": {
+              "alt": "image 66",
+              "height": 704,
+              "max_height": 704,
+              "max_width": 2138,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/image%2066.png",
+              "width": 2138
+            },
+            "subtitle": "Reconheça os assuntos mais emergentes em tempo real e identifique oportunidades de pauta. Entenda também como se comportam seus concorrentes e saia na frente",
+            "title": "Antecipe tendências e monitore seus concorrentes"
+          },
+          {
+            "grupo_de_funcionalidades": [
+              {
+                "func_text": "Monitoramento de mídias de RP",
+                "func_title": "Monitore todas as mídias (digital, impressa, redes sociais, rádio e TV) de forma integrada e reconheça os assuntos mais emergentes em tempo real"
+              },
+              {
+                "func_text": "Índices de reputação",
+                "func_title": "Meça e acompanhe a reputação da sua marca com métricas próprias para os desafios e particularidades da sua empresa"
+              },
+              {
+                "func_text": "Análise do ROI das ações",
+                "func_title": "Avalie o resultado das ações por meio de filtros variados e comprove os resultados do seu time"
+              },
+              {
+                "func_text": "ROI das ações das agências",
+                "func_title": "Acompanhe diariamente o retorno das ações e eventos realizados pela sua agência"
+              }
+            ],
+            "image": {
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": ""
+            },
+            "image_desktop": {
+              "alt": "Frame 2422",
+              "height": 742,
+              "loading": "lazy",
+              "max_height": 742,
+              "max_width": 2228,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/Frame%202422.png",
+              "width": 2228
+            },
+            "subtitle": "Prove o retorno da área e faça mais com menos: invista seus esforços de maneira eficiente",
+            "title": "Comprove o ROI das suas ações"
+          },
+          {
+            "grupo_de_funcionalidades": [
+              {
+                "func_text": "Monitoramento de mídias de RP",
+                "func_title": "Monitore todas as mídias (digital, impressa, redes sociais, rádio e TV) de forma integrada e reconheça os assuntos mais emergentes em tempo real"
+              },
+              {
+                "func_text": "Índices de reputação",
+                "func_title": "Meça e acompanhe a reputação da sua marca com métricas próprias para os desafios e particularidades da sua empresa"
+              },
+              {
+                "func_text": "Gestão por pilar estratégico",
+                "func_title": "Monitore os pilares estratégicos e saiba como cada um deles impacta na reputação da marca"
+              },
+              {
+                "func_text": "Ranking de veículos e especialistas",
+                "func_title": "Descubra como a imprensa e os profissionais da mídia abordam sua marca e explore o perfil completo de cada um para melhorar a gestão de relacionamento"
+              },
+              {
+                "func_text": "Mídias integradas",
+                "func_title": "Centralize as informações estratégicas de todos os canais de comunicação e marketing (imprensa, canais próprios, canais pagos e redes sociais)"
+              }
+            ],
+            "image": {
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": ""
+            },
+            "image_desktop": {
+              "alt": "Frame 2423",
+              "height": 742,
+              "loading": "lazy",
+              "max_height": 742,
+              "max_width": 2228,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/Frame%202423.png",
+              "width": 2228
+            },
+            "subtitle": "Meça e acompanhe a reputação da sua marca com métricas próprias e construídas a partir dos temas e mensagens estratégicos para a sua empresa",
+            "title": "Entenda o valor da sua marca"
+          },
+          {
+            "grupo_de_funcionalidades": [
+              {
+                "func_text": "Mídias integradas",
+                "func_title": "Centralize as informações estratégicas de todos os canais de comunicação e marketing (imprensa, canais próprios, canais pagos e redes sociais)"
+              },
+              {
+                "func_text": "Integração com ferramentas internas",
+                "func_title": "Integre dados e ferramentas internas à plataforma da Cortex de modo fácil e rápido"
+              },
+              {
+                "func_text": "Monitoramento de mídias de RP",
+                "func_title": "Monitore todas as mídias (digital, impressa, redes sociais, rádio e TV) de forma integrada e reconheça os assuntos mais emergentes em tempo real"
+              },
+              {
+                "func_text": "Análise do ROI das ações",
+                "func_title": "Avalie o resultado das ações por meio de filtros variados e comprove os resultados do seu time"
+              },
+              {
+                "func_text": "Dashboards customizáveis",
+                "func_title": "Tenha acesso a dashboards operacionais, analíticos e estratégicos desenvolvidos de acordo com as necessidades do negócio"
+              },
+              {
+                "func_text": "Ranking de veículos e especialistas",
+                "func_title": "Descubra como a imprensa e os profissionais da mídia abordam sua marca e explore o perfil completo de cada um para melhorar a gestão de relacionamento"
+              }
+            ],
+            "image": {
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": ""
+            },
+            "image_desktop": {
+              "alt": "Frame 2424",
+              "height": 742,
+              "loading": "lazy",
+              "max_height": 742,
+              "max_width": 2228,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/Frame%202424.png",
+              "width": 2228
+            },
+            "subtitle": "Centralize as informações estratégicas de todos os canais de comunicação e marketing (imprensa, canais próprios, canais pagos e redes sociais) em um único lugar, integre dados internos e externos na plataforma e conte com o apoio de especialistas em comunicação e dados no seu dia a dia",
+            "title": "Simplifique suas análises"
+          }
+        ],
+        "module_id": 49567718464
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1631633200961,
+      "id": "module_162403400543611",
+      "label": "Seção de Funcionalidades",
+      "module_id": 49567718464,
+      "name": "module_162403400543611",
+      "order": 7,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163163287185410": {
+      "body": {
+        "image_field": {
+          "alt": "main-solucao-comunicacao-e-marketing",
+          "height": 422,
+          "loading": "lazy",
+          "max_height": 422,
+          "max_width": 542,
+          "size_type": "auto",
+          "src": "https://pages.cortex-intelligence.com/hubfs/main-solucao-comunicacao-e-marketing.jpg",
+          "width": 542
+        },
+        "module_id": 55234796827,
+        "solution": "Comunicação & Marketing",
+        "texto": "<p>Gerencie as ações de comunicação num só lugar e meça o seu impacto na estratégia de negócio. Descubra a nossa plataforma inovadora, altamente customizável e conte com o apoio do nosso timaço de especialistas.</p>",
+        "title": "Sua comunicação estratégica mais inteligente e integrada"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1631717601256,
+      "id": "module_163163287185410",
+      "label": "main-solutions",
+      "module_id": 55234796827,
+      "name": "module_163163287185410",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163165255557618": {
+      "body": {
+        "escolha_a_cor_da_marca": "brand_color_3",
+        "module_id": 55259586214
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1631717601256,
+      "id": "module_163165255557618",
+      "label": "style-solutions",
+      "module_id": 55259586214,
+      "name": "module_163165255557618",
+      "order": 5,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163171798122020": {
+      "body": {
+        "escolha_a_cor_da_marca": "brand_color_2",
+        "module_id": 55259586214
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1761071167179,
+      "id": "module_163171798122020",
+      "label": "Definir Cores da Marca",
+      "module_id": 55259586214,
+      "name": "module_163171798122020",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163171799481621": {
+      "body": {
+        "image_field": {
+          "alt": "Cortex Brand (1)",
+          "height": 925,
+          "max_height": 925,
+          "max_width": 1003,
+          "src": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/Cortex%20Brand%20(1).png",
+          "width": 1003
+        },
+        "link_field": {
+          "no_follow": false,
+          "open_in_new_tab": false,
+          "url": {
+            "href": "https://www.cortex-intelligence.com/solicitar-apresentacao-comunicacao-estrategica-e-reputacao",
+            "type": "EXTERNAL"
+          }
+        },
+        "module_id": 55234796827,
+        "solution": "Cortex Brand",
+        "texto": "<div>\n<div data-qa=\"message_content\" role=\"presentation\">\n<div>\n<div data-qa=\"message-text\">\n<div data-qa=\"block-kit-renderer\">\n<div>\n<div dir=\"auto\">\n<div>Monitore a contribuição da comunicação para os indicadores estratégicos do seu negócio, como reputação e desempenho das ações. Esteja à frente dos seus concorrentes, acompanhe tendências e apresente resultados concretos, na língua da alta gestão.</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>",
+        "texto_do_link": "Peça uma demonstração",
+        "title": "Seus resultados com mais impacto no negócio e visibilidade"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1761071167179,
+      "id": "module_163171799481621",
+      "label": "Main Soluções",
+      "module_id": 55234796827,
+      "name": "module_163171799481621",
+      "order": 5,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163171835946125": {
+      "body": {
+        "depoimentos": [
+          {
+            "cargo": "Diretor Global de Estratégia, Planejamento e Performance",
+            "imagem": {
+              "alt": "Fernão Silveira fala sobre a experiência e resultados obtidos pela Stellantis com a solução da Cortex",
+              "height": 1252,
+              "max_height": 1252,
+              "max_width": 1310,
+              "src": "https://pages.cortex-intelligence.com/hubfs/website-cortex/paginas/comunicacao-e-marketing/testemunho-stellantis.png",
+              "width": 1310
+            },
+            "nome": "Fernão Silveira",
+            "texto": "<p><span>“Trabalhamos muito próximos da Cortex e fazemos um monitoramento bastante aprofundado. Efetivamente usamos os insights e as informações geradas para criar e guiar as estratégias de comunicação, tanto em temas corporativos quanto de produto. </span><span>E para nossos diferentes stakeholders, sejam eles jornalistas, influenciadores e até mesmo o cliente final.”</span></p>"
+          },
+          {
+            "cargo": "Superintendente de Marketing e Comunicação",
+            "imagem": {
+              "alt": "Thais Arruda explica como a solução da Cortex ajudou a sua equipe da SulAmerica a atingir melhores resultados em Comunicação",
+              "height": 1252,
+              "max_height": 1252,
+              "max_width": 1310,
+              "src": "https://pages.cortex-intelligence.com/hubfs/website-cortex/paginas/comunicacao-e-marketing/testemunho-sulamerica.png",
+              "width": 1310
+            },
+            "nome": "Thais Arruda",
+            "texto": "<p><span>“Construímos junto com a Cortex três indicadores de reputação para medir os nossos resultados: NPS da marca, pilares temáticos e presença em veículos estratégicos.</span></p>\n<p><span> Com a plataforma, a gente consegue consultar o impacto do nosso trabalho a qualquer momento. Assim, temos tempo de rever e atualizar as ações para atingir os resultados planejados.”</span></p>"
+          },
+          {
+            "cargo": "Gerente de Relações Públicas e Gestão de Risco",
+            "imagem": {
+              "alt": "Manuela Cherobim conta como o Ifood conseguiu mapear e monitorar assuntos de interesse com a Cortex",
+              "height": 1252,
+              "max_height": 1252,
+              "max_width": 1310,
+              "src": "https://pages.cortex-intelligence.com/hubfs/website-cortex/paginas/comunicacao-e-marketing/testemunho-ifood.png",
+              "width": 1310
+            },
+            "nome": "Manuela Cherobim",
+            "texto": "<p><span>“Mapeamos o interesse do assunto pela mídia como um indicador de antecipação sobre o potencial de intensidade das conversas nas redes.&nbsp; </span><span>A informação se torna mais confiável e permanente quando diversos líderes de opinião se engajam. </span>Com o painel de bolhas, conseguimos ver as pautas que ficam mais intensas em função dos influenciadores e audiências.”</p>"
+          }
+        ],
+        "lista_de_logos_dos_clientes": "comunicacao_e_marketing",
+        "module_id": 55312780327
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1761071167179,
+      "id": "module_163171835946125",
+      "label": "Depoimentos dos Clientes",
+      "module_id": 55312780327,
+      "name": "module_163171835946125",
+      "order": 8,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163171836850828": {
+      "body": {
+        "button_cta": {
+          "link_field": {
+            "no_follow": false,
+            "open_in_new_tab": false,
+            "url": {
+              "href": "https://www.cortex-intelligence.com/planos/comunicacao-estrategica",
+              "type": "EXTERNAL"
+            }
+          },
+          "link_text": "Veja os planos"
+        },
+        "link_field": {
+          "no_follow": false,
+          "open_in_new_tab": true,
+          "url": {
+            "href": "https://pages.cortex-intelligence.com/solicitar-apresentacao-comunicacao-e-marketing",
+            "type": "EXTERNAL"
+          }
+        },
+        "module_id": 55258324833,
+        "style": {
+          "brand_light": {
+            "color": "#f6f6fb",
+            "opacity": 100
+          },
+          "brand_spotlight": {
+            "color": "#7a7589",
+            "opacity": 100
+          },
+          "button_style_primary": false,
+          "custom_colors": false
+        },
+        "text_field": ""
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1761071167179,
+      "id": "module_163171836850828",
+      "label": "Call to Action",
+      "module_id": 55258324833,
+      "name": "module_163171836850828",
+      "order": 9,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16325089753409": {
+      "body": {
+        "card_de_conte_do": [
+          {
+            "image": {
+              "alt": "Mask Group-Aug-29-2025-12-37-26-9168-PM",
+              "height": 800,
+              "loading": "lazy",
+              "max_height": 800,
+              "max_width": 840,
+              "size_type": "auto",
+              "src": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/Mask%20Group-Aug-29-2025-12-37-26-9168-PM.png",
+              "width": 840
+            },
+            "link_field": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 80390642288,
+                "type": "CONTENT"
+              }
+            },
+            "texto": "<p>Monitore em tempo real a exposição das suas marcas e de seus concorrentes nas mídias e na imprensa.</p>",
+            "title": "Exposição de marca"
+          },
+          {
+            "image": {
+              "alt": "Mask Group (1)-1",
+              "height": 800,
+              "max_height": 800,
+              "max_width": 840,
+              "src": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/Mask%20Group%20(1)-1.png",
+              "width": 840
+            },
+            "link_field": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 80565777762,
+                "type": "CONTENT"
+              }
+            },
+            "texto": "<p>Acompanhe a reputação diária da sua marca e identifique oportunidades e potenciais riscos de imagem. Entenda como cada pilar estratégico, veículo ou líder de opinião impacta na sua reputação.</p>",
+            "title": "Reputação nas mídias"
+          },
+          {
+            "image": {
+              "alt": "Mask Group (2)-1",
+              "height": 800,
+              "max_height": 800,
+              "max_width": 840,
+              "src": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/Mask%20Group%20(2)-1.png",
+              "width": 840
+            },
+            "link_field": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 80753118096,
+                "type": "CONTENT"
+              }
+            },
+            "texto": "<div data-qa=\"message_content\" role=\"presentation\">\n<div data-qa=\"block-kit-renderer\">\n<div>Meça e comprove os resultados das ações e eventos realizados pela sua área de comunicação e invista recursos com eficiência.</div>\n</div>\n</div>",
+            "title": "Desempenho das ações"
+          },
+          {
+            "image": {
+              "alt": "Mask Group (3)-1",
+              "height": 800,
+              "max_height": 800,
+              "max_width": 840,
+              "src": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/Mask%20Group%20(3)-1.png",
+              "width": 840
+            },
+            "link_field": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 80742651792,
+                "type": "CONTENT"
+              }
+            },
+            "texto": "<p>Compare-se com seus concorrentes. Faça benchmarks por meio de uma visão qualificada da exposição e da reputação das marcas pela lente da imprensa e dos principais formadores de opinião no seu setor.</p>",
+            "title": "Benchmark do setor"
+          }
+        ],
+        "module_id": 55999581707,
+        "title": "Confira como te ajudamos a superar estes desafios"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1761071167179,
+      "id": "module_16325089753409",
+      "label": "Conteúdo da Solução",
+      "module_id": 55999581707,
+      "name": "module_16325089753409",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163284130774212": {
+      "body": {
+        "materiais": [
+          {
+            "categorias": [
+              "inteligência-de-mercado"
+            ],
+            "material": 62149405249,
+            "tag_field": "eBook",
+            "tamanho_do_arquivo": "587 kb"
+          },
+          {
+            "categorias": [
+              "comunicação",
+              "inteligência-de-mercado"
+            ],
+            "material": 61824535823,
+            "tag_field": "Caso de Sucesso",
+            "tamanho_do_arquivo": "1.5 mb"
+          },
+          {
+            "categorias": [
+              "comunicação"
+            ],
+            "material": 47076710485,
+            "tag_field": "eBook",
+            "tamanho_do_arquivo": "429 kb"
+          }
+        ],
+        "material": [
+          62149405249,
+          61824535823,
+          47076710485
+        ],
+        "module_id": 56260690508
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1761071167179,
+      "id": "module_163284130774212",
+      "label": "Materiais Relacionados",
+      "module_id": 56260690508,
+      "name": "module_163284130774212",
+      "order": 10,
+      "styles": {},
+      "type": "module"
+    },
+    "module_17302238521304": {
+      "body": {
+        "column_hidden": false
+      },
+      "module_id": 182687749665,
+      "type": "module"
+    },
+    "section_apresent_solutions": {
+      "body": {
+        "html": "<p>A Cortex possui a única solução feita para a <strong>nova era da Comunicação Integrada</strong>. Leve a estratégia do negócio para o dia a dia do seu time e acompanhe os indicadores da área de forma personalizada para a sua empresa.</p>"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1631633200961,
+      "id": "section_apresent_solutions",
+      "label": "Seção Apresentação Solução - Texto",
+      "name": "section_apresent_solutions",
+      "order": 6,
+      "styles": {},
+      "type": "rich_text"
+    },
+    "section_cta": {
+      "body": {
+        "html": "<h2>Vamos juntos tornar sua marca a <strong>líder</strong> <strong>do mercado</strong>?</h2>\n<p>Nossa solução é usada pelas empresas mais relevantes do Brasil. Não fique para trás!</p>\n<p>Converse com nossos especialistas e veja como empoderar o trabalho de comunicação e marketing dentro da sua companhia!</p>"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1631633200961,
+      "id": "section_cta",
+      "label": "Seção CTA - Texto",
+      "name": "section_cta",
+      "order": 10,
+      "styles": {},
+      "type": "rich_text"
+    },
+    "section_main_solutions": {
+      "body": {
+        "html": "<h2><span style=\"color: #ffffff;\">Comunicação e Marketing</span></h2>\n<p><span style=\"color: #ffffff;\">Gestão integrada da Comunicação: da estratégia do negócio à operação dos canais de RP e marketing</span></p>"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1631633200961,
+      "id": "section_main_solutions",
+      "label": "Seção Main Background - Texto",
+      "name": "section_main_solutions",
+      "order": 4,
+      "styles": {},
+      "type": "rich_text"
+    }
+  }
+}

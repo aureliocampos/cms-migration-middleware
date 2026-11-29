@@ -1,0 +1,569 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2022-02-02T19:25:12.969Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "caso-de-sucesso",
+  "id": "228743873453",
+  "layoutSections": {},
+  "name": "caso-de-sucesso",
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-02-02T19:31:21Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "caso-de-sucesso-dev",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/success-case.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:16:44.860Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/caso-de-sucesso-dev",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_163171835946125": {
+      "body": {
+        "depoimentos": [
+          {
+            "imagem": {
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": ""
+            }
+          }
+        ]
+      },
+      "module_id": 55312780327,
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_color_3",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415189198955",
+      "label": "Configurar tema de cores",
+      "module_id": 63321694364,
+      "name": "module_16415189198955",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    },
+    "module_16431315482639": {
+      "body": {
+        "button": {
+          "link_field": {
+            "href": "#hs_cos_wrapper_module_16438297054173",
+            "type": "EXTERNAL"
+          },
+          "texto_do_link": "Quero enriquecer a minha base!"
+        },
+        "image_field": {
+          "alt": "image 119",
+          "height": 349,
+          "loading": "disabled",
+          "max_height": 349,
+          "max_width": 481,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/image%20119.png",
+          "width": 481
+        },
+        "module_id": 64599988751,
+        "style": {
+          "backgroundimage_field": {
+            "background_position": "MIDDLE_CENTER",
+            "background_size": "cover",
+            "src": ""
+          },
+          "estilo_do_cta": "button--lp-cta",
+          "herdar_estilo_do_template": false
+        },
+        "subtitle_1": "Plataforma de #1 de Sales Inteligence da América Latina",
+        "subtitle_2": "Use nossa solução para ter detalhes sobre os leads mais propensos a comprar",
+        "title": "Enriquecimento de dados para vender mais de forma inteligente",
+        "usar_imagem_como_plano_de_fundo": false
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16431315482639",
+      "label": "Main",
+      "module_id": 64599988751,
+      "name": "module_16431315482639",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_164315616002529": {
+      "body": {
+        "logos": [
+          {
+            "image_field": {
+              "alt": "logo-unilever-svg",
+              "height": 71,
+              "loading": "lazy",
+              "max_height": 71,
+              "max_width": 60,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-unilever-svg.svg",
+              "width": 60
+            }
+          },
+          {
+            "image_field": {
+              "alt": "logo-amazon-svg",
+              "height": 36,
+              "loading": "lazy",
+              "max_height": 36,
+              "max_width": 121,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-amazon-svg.svg",
+              "width": 121
+            }
+          },
+          {
+            "image_field": {
+              "alt": "logo-autodesk-svg",
+              "height": 28,
+              "loading": "lazy",
+              "max_height": 28,
+              "max_width": 166,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-autodesk-svg.svg",
+              "width": 166
+            }
+          },
+          {
+            "image_field": {
+              "alt": "logo-stellantis-svg",
+              "height": 44,
+              "loading": "lazy",
+              "max_height": 44,
+              "max_width": 229,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-stellantis-svg.svg",
+              "width": 229
+            }
+          },
+          {
+            "image_field": {
+              "alt": "logo-ccr-svg",
+              "height": 64,
+              "loading": "lazy",
+              "max_height": 64,
+              "max_width": 52,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-ccr-svg.svg",
+              "width": 52
+            }
+          }
+        ],
+        "module_id": 64729356082,
+        "style": {
+          "background_color": {
+            "color": "#28354C",
+            "opacity": 100
+          },
+          "cor_da_fonte": {
+            "color": "#f6f6fb",
+            "opacity": 100
+          },
+          "gradient_field": {},
+          "personalizar_cor_de_fundo": "color"
+        },
+        "text_field": "As melhores empresas trabalham com a Cortex"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_164315616002529",
+      "label": "Clientes",
+      "module_id": 64729356082,
+      "name": "module_164315616002529",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16433033195526": {
+      "body": {
+        "cards_pr": [
+          {
+            "image": {
+              "alt": "Resultados e insights de Comunicação apresentados em formato de gráfico bolha e percentuais",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/pr-card-1.png"
+            },
+            "texto": "<p>Monitore em tempo real a exposição da marca e seu protagonismo nos temas mais estratégicos para o seu negócio.</p>",
+            "title": "INDICADOR DE REPUTAÇÃO EM TEMPO REAL E POR PILAR ESTRATÉGICO"
+          },
+          {
+            "image": {
+              "alt": "Resultados de investimentos e ações apresentados em numerais e gráficos de coluna e em barra",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/pr-card-4.png"
+            },
+            "texto": "<p>Obtenha métricas concretas de retorno das ações e acompanhe os resultados da área em painéis executivos e operacionais.</p>",
+            "title": "RETORNO DAS AÇÕES E INDICADORES ALINHADOS À ESTRATÉGIA"
+          },
+          {
+            "image": {
+              "alt": "Gráfico e insights do monitoramento de concorrentes e tendências",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Monitoramento%20de%20concorrentes%20e%20tendencias.png"
+            },
+            "texto": "<p>Compare-se com concorrentes e monitore tendências do mercado para obter informações competitivas e estratégicas.</p>",
+            "title": "COMPARAÇÃO COM CONCORRENTES E MONITORAMENTO DE TENDÊNCIAS"
+          },
+          {
+            "image": {
+              "alt": "Gráficos e insights obtidos com a integração de mídias e canais",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Integracao%20de%20midias%20e%20canais.png"
+            },
+            "texto": "<p>Acompanhe indicadores de comunicação e marketing online e offline, integrando canais próprios, pagos e conquistados.</p>",
+            "title": "MENSURAÇÃO MULTIMÍDIA DE CANAIS CONQUISTADOS, PRÓPRIO E PAGOS"
+          }
+        ],
+        "cards_si": [
+          {
+            "image": {
+              "alt": "Visualização de nichos de mercado por segmento e através de gráficos em barra e de bolhas",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vendas-1.png"
+            },
+            "texto": "<p>Entenda o real tamanho de seu mercado e descubra novos nichos. Dimensione o potencial de diferentes segmentos e identifique tendências macroeconômicas.</p>",
+            "title": "IDENTIFICAÇÃO E DIMENSIONAMENTO DE NICHOS DE MERCADO"
+          },
+          {
+            "image": {
+              "alt": "Dados de contato de telefone, e-mail e website de acordo com empresa, faturamento, tendência e índice de adoção",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vendas-2.png"
+            },
+            "texto": "<p>Identifique o seu perfil de cliente ideal, obtenha dados de contato para prospecção e enriqueça seu CRM com informações exclusivas sobre as empresas-alvo.</p>",
+            "title": "BUSCA DE CONTATOS E ENRIQUECIMENTO DE CRM"
+          },
+          {
+            "image": {
+              "alt": "Gráficos em formato de barra e pizza com dados de propensão de compra e previsibilidade de receita",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vendas-3.png"
+            },
+            "texto": "<p>Tenha o apoio de Inteligência Artificial na prospecção para receber sugestões de clientes com potencial, definir prioridades e prever a receita com mais assertividade.</p>",
+            "title": "PROPENSÃO DE COMPRA E PREVISIBILIDADE DE RECEITA"
+          },
+          {
+            "image": {
+              "alt": "Dados estruturados em gráficos da mensuração e monitoramento de performance do funil de vendas, ganhos, perdas e total de oportunidades",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vendas-4.png"
+            },
+            "texto": "<p>Integre seus dados e acompanhe o resultado em tempo real, obtenha insights a partir de painéis flexíveis e dispare ações de melhoria. Tudo em um só lugar.</p>",
+            "title": "MENSURAÇÃO E MONITORAMENTO DE PERFORMANCE"
+          }
+        ],
+        "type_content_change": "cards_si"
+      },
+      "module_id": 64895421080,
+      "type": "module"
+    },
+    "module_164380672287330": {
+      "body": {
+        "cta": {
+          "link_field": {
+            "href": "#hs_cos_wrapper_module_16438297054173",
+            "type": "EXTERNAL"
+          },
+          "texto_do_link": "QUERO GERAR MAIS OPORTUNIDADES"
+        },
+        "item": [
+          {
+            "icon": {
+              "alt": "icon-map",
+              "height": 98,
+              "loading": "lazy",
+              "max_height": 98,
+              "max_width": 98,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icon-map.svg",
+              "width": 98
+            },
+            "texto": "<p>Tenha acesso a dados precisos de mercado de mais de 179 milhões de empresas no mundo todo</p>\n<p>Descubra nichos até então inexplorados</p>\n<p>Calcule o seu potencial de mercado</p>",
+            "title": "Identificação e dimensionamento de nichos de mercado;"
+          },
+          {
+            "icon": {
+              "alt": "icon-lupa",
+              "height": 98,
+              "loading": "lazy",
+              "max_height": 98,
+              "max_width": 98,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icon-lupa.svg",
+              "width": 98
+            },
+            "texto": "<p>Tenha acesso a dados precisos de mercado de mais de 179 milhões de empresas no mundo todo</p>\n<p>Descubra nichos até então inexplorados</p>\n<p>Calcule o seu potencial de mercado</p>",
+            "title": "Identificação e dimensionamento de nichos de mercado;"
+          },
+          {
+            "icon": {
+              "alt": "icon-finance",
+              "height": 98,
+              "loading": "lazy",
+              "max_height": 98,
+              "max_width": 98,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icon-finance.svg",
+              "width": 98
+            },
+            "texto": "<p>Tenha acesso a dados precisos de mercado de mais de 179 milhões de empresas no mundo todo</p>\n<p>Descubra nichos até então inexplorados</p>\n<p>Calcule o seu potencial de mercado</p>",
+            "title": "Identificação e dimensionamento de nichos de mercado;"
+          },
+          {
+            "icon": {
+              "alt": "icon-graphic",
+              "height": 98,
+              "loading": "lazy",
+              "max_height": 98,
+              "max_width": 98,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icon-graphic.svg",
+              "width": 98
+            },
+            "texto": "<p>Tenha acesso a dados precisos de mercado de mais de 179 milhões de empresas no mundo todo</p>\n<p>Descubra nichos até então inexplorados</p>\n<p>Calcule o seu potencial de mercado</p>",
+            "title": "Identificação e dimensionamento de nichos de mercado;"
+          }
+        ],
+        "module_id": 65320189456,
+        "title_section": " Isso significa que somos capazes de proporcionar à sua empresa:"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_164380672287330",
+      "label": "Conteúdo - 4 colunas",
+      "module_id": 65320189456,
+      "name": "module_164380672287330",
+      "order": 5,
+      "styles": {},
+      "type": "module"
+    },
+    "module_164381293109819": {
+      "body": {
+        "conteudo_a": {
+          "image_field": {
+            "alt": "plataforma-cortex-vendas-b2b",
+            "height": 922,
+            "loading": "lazy",
+            "max_height": 922,
+            "max_width": 977,
+            "size_type": "auto",
+            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/plataforma-cortex-vendas-b2b.png",
+            "width": 977
+          },
+          "texto": "<p><strong>Nosso propósito</strong> no Vendas B2B Summit é mostrar como a <strong>inteligência de vendas é uma virada de jogo</strong> para empresas que desejam impulsionar <strong>sua jornada de crescimento</strong>.</p>"
+        },
+        "conteudo_b": {
+          "image_field": {
+            "alt": "plataforma_dashboards-interativos_PT",
+            "height": 646,
+            "loading": "lazy",
+            "max_height": 646,
+            "max_width": 1078,
+            "size_type": "auto",
+            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/plataforma_dashboards-interativos_PT.png",
+            "width": 1078
+          },
+          "texto": "<p>Com a nossa solução em Vendas e Mercado, cumprimos essa missão ao nos tornamos <strong>a plataforma #1 de inteligência de vendas ponta-a-ponta</strong>.</p>"
+        },
+        "conteudo_c": {
+          "image_field": {
+            "src": ""
+          },
+          "texto": ""
+        },
+        "conteudo_d": {
+          "image_field": {
+            "src": ""
+          },
+          "texto": ""
+        },
+        "cta": {
+          "link_field": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "module_id": 65324645281,
+        "style": {
+          "background_color": {},
+          "gradient_field": {
+            "colors": [
+              {
+                "color": {
+                  "a": 1,
+                  "b": 75,
+                  "g": 50,
+                  "r": 55
+                }
+              },
+              {
+                "color": {
+                  "a": 1,
+                  "b": 150,
+                  "g": 45,
+                  "r": 100
+                }
+              }
+            ],
+            "side_or_corner": {
+              "horizontalSide": "RIGHT"
+            }
+          },
+          "plano_de_fundo": "bg_gradient"
+        },
+        "title": "Entenda o que faz a Cortex a solução mais completa do mercado"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_164381293109819",
+      "label": "Sobre a Plataforma",
+      "module_id": 65324645281,
+      "name": "module_164381293109819",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16438297054173": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": false,
+          "form": {
+            "form_id": "e6d612c9-ff1c-4847-ab97-6cf97f17db85",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "response_type": "inline"
+          },
+          "notifications_are_overridden": false,
+          "notifications_override_email_addresses": "",
+          "sfdc_campaign": "",
+          "simple_email_for_live_id": "",
+          "title": ""
+        },
+        "module_id": 62838101512,
+        "richtext_field": "<p>Ao contrário dos departamentos de marketing, que já se deram conta há anos da importância de ser data driven, as áreas de comunicação e relações públicas iniciaram a transformação digital com mais intensidade somente nos últimos anos.</p>\n<p>Agora, esse movimento foi ainda mais intensificado com a pandemia da Covid-19, que forçou as empresas a se adaptarem ao digital do dia para a noite e enxugou os orçamentos das áreas. <strong>Ou seja, não há espaço para erros.</strong> É preciso ser assertivo nas decisões.</p>",
+        "style": {
+          "change_section_custom_form": true,
+          "cor_da_fonte": "white",
+          "form_color": "white",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {
+              "colors": [
+                {
+                  "color": {
+                    "a": 1,
+                    "b": 75,
+                    "g": 50,
+                    "r": 55
+                  }
+                },
+                {
+                  "color": {
+                    "a": 1,
+                    "b": 150,
+                    "g": 45,
+                    "r": 100
+                  }
+                }
+              ],
+              "side_or_corner": {
+                "horizontalSide": "RIGHT"
+              }
+            },
+            "types": "bg_gradient"
+          }
+        },
+        "title": "Neste eBook, vamos te provar que na verdade você está diante de uma grande oportunidade."
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16438297054173",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16438297054173",
+      "order": 10,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

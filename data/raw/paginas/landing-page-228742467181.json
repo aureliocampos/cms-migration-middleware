@@ -1,0 +1,559 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "campaign": "d5fc3fcf-a8e6-4222-82c4-6684dddbc1b1",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2023-01-24T13:32:38.433Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/ebook_post%20-%20relat%C3%B3rio%20de%20comunica%C3%A7%C3%A3o.png",
+  "featuredImageAltText": "Relatório de Comunicação: como construir e quais principais indicadores estratégicos",
+  "htmlTitle": "eBook -  Relatório de Comunicação: como construir e quais principais indicadores estratégicos",
+  "id": "228742467181",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 100
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 100
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1140
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-2",
+                  "params": {
+                    "banner_background": {
+                      "imagem_de_fundo": {
+                        "alt": "pr-lp-ebook-gestacao-da-reputacao-e-crise",
+                        "height": 720,
+                        "loading": "lazy",
+                        "max_height": 720,
+                        "max_width": 2158,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent30.net/hubfs/8917234/pr-lp-ebook-gestacao-da-reputacao-e-crise.png",
+                        "width": 2158
+                      },
+                      "tipo_de_fundo": "background-image"
+                    },
+                    "css_class": "dnd-module",
+                    "logotipo_field": [
+                      {
+                        "alt": "Logo Cortex Branca",
+                        "height": 118,
+                        "loading": "lazy",
+                        "max_height": 118,
+                        "max_width": 581,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent40.net/hub/9391197/hubfs/Marca_Branca.png?width=580&quality=high",
+                        "width": 581
+                      }
+                    ],
+                    "path": "../modules/banners/banner-primary",
+                    "schema_version": 2,
+                    "texto_do_banner": "<h1 class=\"banner__title\" style=\"text-align: center;\">eBook:</h1>\n<h2><strong>Gestão de reputação e crise</strong></h2>\n<h3 style=\"text-align: center;\"><span style=\"color: #ffffff;\">Saiba como usar dados para fortalecer a imagem da sua empresa</span></h3>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p><span>Quem trabalha com comunicação sabe do valor </span><span>da reputação para uma companhia.</span></p>\n<p><span>Não é por acaso que, para 56% dos CCOs (Chief Communications Officer) </span><strong>a imagem corporativa tem impacto nos resultados financeiros da empresa</strong><span>, como revelou uma pesquisa da Reputation Institute.&nbsp;</span></p>\n<p><span>Ao mesmo tempo, esse ativo nunca foi tão frágil como nos dias de hoje. Entre outros fatores,</span><span> </span><strong>o surgimento das redes sociais tornou a imagem das organizações muito mais suscetível ao rápido alastramento de crises</strong><span>.</span></p>\n<p><span>Baixe grátis o eBook “</span><strong>Gestão de Reputação e Crise</strong><span>” e saiba:</span></p>\n<p><span>- </span><span>Como a reputação pode impactar os resultados das organizações;</span></p>\n<p><span>- </span><span>As métricas de mensuração de reputação mais modernas e eficazes;</span></p>\n<p><span>- </span><span>Quais ações tomar diante de crises de imagem;</span></p>\n<p><span>- </span><span>Erros a serem evitados ao gerenciar crises.</span></p>\n<p style=\"font-weight: bold;\">Basta preencher o formulário ao lado!</p>\n<p>&nbsp;</p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-5",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "follow_up_type_automation": true,
+                    "follow_up_type_simple": false,
+                    "form": {
+                      "form_id": "2f634c8a-098c-421f-8b4b-cf8f84504389",
+                      "form_type": "HUBSPOT",
+                      "message": "Thanks for submitting the form.",
+                      "redirect_id": 42347307584,
+                      "response_type": "redirect"
+                    },
+                    "form_follow_ups_workflow_id": 22767131,
+                    "path": "@hubspot/form",
+                    "schema_version": 2,
+                    "title": "Preencha para baixar gratuitamente o eBook"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-6",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-7",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "path": "../modules/components-section/section-video-testimony",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-8",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "section-brand-cta",
+                  "name": "dnd_area-main-module-9",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "path": "/hs-cortex-theme/modules/components-section/section-brand-cta",
+                    "schema_version": 2,
+                    "texto": "<p style=\"font-size: 24px; text-align: center;\"><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Transforme seu impacto de mídia em inteligência</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Monitore o retorno estratégico da comunicação</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Lidere o crescimento</em></span></p>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Veja dicas para facilitar a missão de desenvolver relatórios de Comunicação que mostrem resultados para a alta gestão!",
+  "name": "[PR] eBook - LP - Relatório de Comunicação: como construir e quais principais indicadores estratégicos",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2023-01-24T13:45:15Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "relatorio-de-comunicacao-como-construir",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/ebook.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:08:10.390Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/relatorio-de-comunicacao-como-construir",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_pr"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1648663192019,
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16407979092019": {
+      "body": {
+        "button_cta": {
+          "text_field": "Baixar eBook"
+        },
+        "escolha_o_tipo_de_imagem": "ebook",
+        "image_field": {
+          "alt": "eBook_LP - relatório de comunicação",
+          "height": 1535,
+          "loading": "lazy",
+          "max_height": 1535,
+          "max_width": 1356,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/eBook_LP%20-%20relat%C3%B3rio%20de%20comunica%C3%A7%C3%A3o.png",
+          "width": 1356
+        },
+        "module_id": 62820439703,
+        "tag": "eBook",
+        "title_h1": "<h1>Relatório de Comunicação: como construir e quais principais indicadores estratégicos</h1>"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16407979092019",
+      "label": "Main Landing Page",
+      "module_id": 62820439703,
+      "name": "module_16407979092019",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408033469389": {
+      "body": {
+        "item": [
+          {
+            "image_field": {
+              "alt": "Como fazer um relatório de comunicação eficiente_-1",
+              "height": 548,
+              "max_height": 548,
+              "max_width": 1000,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Como%20fazer%20um%20relat%C3%B3rio%20de%20comunica%C3%A7%C3%A3o%20eficiente_-1-1.png",
+              "width": 1000
+            },
+            "text_field": "",
+            "title": "O que deve ter um relatório de Comunicação"
+          },
+          {
+            "image_field": {
+              "alt": "ROI de Marketing_ aprenda a calcular na sua empresa",
+              "height": 548,
+              "max_height": 548,
+              "max_width": 1000,
+              "src": "https://pages.cortex-intelligence.com/hubfs/ROI%20de%20Marketing_%20aprenda%20a%20calcular%20na%20sua%20empresa.png",
+              "width": 1000
+            },
+            "text_field": "",
+            "title": "Por que o relatório de comunicação não precisa ser uma tarefa manual e trabalhosa"
+          },
+          {
+            "image_field": {
+              "alt": "pr-blog-post-metricas-de-branding",
+              "height": 350,
+              "max_height": 350,
+              "max_width": 630,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/pr-blog-post-metricas-de-branding.jpg",
+              "width": 630
+            },
+            "text_field": "",
+            "title": "Como a inteligência de dados facilita a elaboração de relatórios de Comunicação"
+          },
+          {
+            "image_field": {
+              "alt": "Entenda como avaliar os resultados em comunicação",
+              "height": 548,
+              "max_height": 548,
+              "max_width": 1000,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Entenda%20como%20avaliar%20os%20resultados%20em%20comunica%C3%A7%C3%A3o.png",
+              "width": 1000
+            },
+            "text_field": "",
+            "title": "Como usar a plataforma da Cortex para gerar relatórios personalizados e que comprovem resultados"
+          }
+        ],
+        "module_id": 62827009652,
+        "title_h2": "O que você vai encontrar nesse material:"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408033469389",
+      "label": "Slide de conteúdo do material",
+      "module_id": 62827009652,
+      "name": "module_16408033469389",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408200462891": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": true,
+          "form": {
+            "form_id": "2f634c8a-098c-421f-8b4b-cf8f84504389",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_id": 99700245125,
+            "response_type": "redirect"
+          },
+          "notifications_are_overridden": false,
+          "notifications_override_email_addresses": "",
+          "sfdc_campaign": "",
+          "simple_email_for_live_id": 99703402254,
+          "title": "Cadastre-se para receber nosso eBook"
+        },
+        "module_id": 62838101512,
+        "richtext_field": "<p>Basicamente, os boards executivos têm esperado demonstrativos quantitativos dos resultados obtidos em ações, campanhas e projetos comunicacionais.</p>\n<p>Por isso, seus reports precisam conter informações alicerçadas em dados e, ao mesmo tempo, com narrativas que ampliem a visão do observador.&nbsp;</p>\n<p>Nós queremos te ajudar a aprimorar suas habilidades analíticas para captar, processar e analisar grandes volumes de informações e estruturar relatórios coesos e relevantes em tempo hábil.</p>\n<p>Não deixe que a falta de meios claros de demonstrar o lucro e/ou a economia gerada prejudique o orçamento e a credibilidade de seu departamento.&nbsp;</p>\n<p>Baixe agora este eBook e comece a ampliar sua inteligência de dados para que seus relatórios de Comunicação sejam ainda mais valorizados pelos boards executivos!</p>",
+        "style": {
+          "change_section_custom_form": false,
+          "cor_da_fonte": "black",
+          "form_color": "black",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {},
+            "types": ""
+          }
+        },
+        "title": "Se você lidera ou faz parte de um time de Comunicação, deve ter notado a crescente exigência do nível dos relatórios dessa área."
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408200462891",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16408200462891",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_color_2",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415189198955",
+      "label": "Configurar tema de cores",
+      "module_id": 63321694364,
+      "name": "module_16415189198955",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    }
+  }
+}

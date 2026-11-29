@@ -1,0 +1,388 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-03-02T17:25:21.510Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "https://f.hubspotusercontent30.net/hubfs/8917234/pr-banner-social-meetup-indice-inbound-pr.png",
+  "featuredImageAltText": "Meetup: Transformação digital no trabalho de relações públicas",
+  "htmlTitle": "Meetup: Transformação digital no trabalho de relações públicas ",
+  "id": "228743872600",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 156,
+              "g": 61,
+              "r": 110
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 70
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 70
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1614607582158",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Logotipo",
+                  "name": "widget_1614607656828",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "logo negativo-2",
+                      "height": 20,
+                      "override_inherited_src": true,
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/logo%20negativo-2.png",
+                      "width": 120
+                    },
+                    "module_id": 1155232,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1614607581941",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div style=\"text-align: center; font-size: 20px;\"><span>&nbsp;</span></div>\n<div style=\"text-align: center; font-size: 20px;\"><span style=\"color: #ffffff;\">Meetup gravado</span></div>\n<div style=\"text-align: center;\">&nbsp;</div>\n<div style=\"text-align: center; font-size: 40px;\"><span style=\"color: #ffffff;\"><strong>Transformação digital no trabalho de relações públicas:<br><span style=\"font-size: 30px;\">Prigital, rastros digitais e muito mais!</span></strong></span></div>\n<div style=\"text-align: center;\">&nbsp;</div>\n<div style=\"text-align: center; font-size: 20px;\">&nbsp;</div>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16146078992232",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Video",
+                  "name": "widget_1614607899222",
+                  "params": {
+                    "css": {
+                      "padding-left": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "embed_field": {
+                      "height": 113,
+                      "max_height": 113,
+                      "max_width": 200,
+                      "oembed_response": {
+                        "author_name": "CORTEX INTELLIGENCE",
+                        "author_url": "https://www.youtube.com/channel/UCjdeJIfiL06ytSWxvGTiL5A",
+                        "height": "113",
+                        "html": "<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/RKiQQDANtFE?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>",
+                        "provider_name": "YouTube",
+                        "provider_url": "https://www.youtube.com/",
+                        "thumbnail_height": "360",
+                        "thumbnail_url": "https://i.ytimg.com/vi/RKiQQDANtFE/hqdefault.jpg",
+                        "thumbnail_width": "480",
+                        "title": "Gravação do meetup Transformação digital no trabalho de relações públicas",
+                        "type": "video",
+                        "version": "1.0",
+                        "width": "200"
+                      },
+                      "oembed_url": "https://youtu.be/RKiQQDANtFE",
+                      "size_type": "auto_full_width",
+                      "source_type": "oembed",
+                      "width": 200
+                    },
+                    "module_id": 35056501883,
+                    "schema_version": 2,
+                    "video_type": "embed"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-5",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-6",
+                  "params": {
+                    "coluna_de_texto_1": "<h2>Sobre o meetup</h2>\n<p><span>Muito se fala em transformação digital nas empresas,</span><span> </span><strong>mas o que é, na prática, a transformação digital nas áreas de relações públicas</strong><span>? O que é tendência e o que já é realidade?</span></p>\n<p><span>Para debaterem as novas fronteiras da comunicação corporativa, convidamos dois especialistas no assunto: Risoletta Miranda, sócia-diretora de Digital &amp; Inovação da FSB, e Cláudio Bruno, evangelista de dados na Cortex.</span></p>\n<p>&nbsp;</p>",
+                    "coluna_de_texto_2": "<p><strong>Entre os temas a serem debatidos estão:</strong></p>\n<ul>\n<li><span>Diagnóstico da maturidade digital das áreas de relações públicas no Brasil;</span></li>\n<li><span>Prigital: o que é e sua aplicação;</span></li>\n<li><span>Rastros digitais na rotina do profissional de RP;</span></li>\n<li><span>Mindset data driven aplicado à comunicação corporativa;</span></li>\n<li><span>SEO nas estratégias de comunicação com a imprensa;</span></li>\n<li><span>E muito mais!</span></li>\n</ul>",
+                    "css_class": "dnd-module",
+                    "path": "../modules/two-column-text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "grupo_de_convidados": [
+                      {
+                        "border_radius": 100,
+                        "border_size": 5,
+                        "cargo": "Evangelista de dados na Cortex",
+                        "image_field": {
+                          "alt": "palestrante-webinar-caco",
+                          "height": 180,
+                          "loading": "lazy",
+                          "max_height": 200,
+                          "max_width": 200,
+                          "size_type": "exact",
+                          "src": "https://f.hubspotusercontent30.net/hubfs/8917234/palestrante-webinar-caco.jpg",
+                          "width": 180
+                        },
+                        "nome": "Cláudio Bruno"
+                      },
+                      {
+                        "border_color": {
+                          "color": "#6E3D9C",
+                          "opacity": 100
+                        },
+                        "border_radius": 100,
+                        "border_size": 5,
+                        "cargo": "Sócia-diretora de Digital & Inovação na FSB",
+                        "image_field": {
+                          "alt": "palestrante-risoletta-miranda",
+                          "height": 201,
+                          "loading": "lazy",
+                          "max_height": 829,
+                          "max_width": 823,
+                          "size_type": "exact",
+                          "src": "https://f.hubspotusercontent30.net/hubfs/8917234/palestrante-risoletta-miranda.jfif",
+                          "width": 200
+                        },
+                        "nome": "Risoletta Miranda"
+                      }
+                    ],
+                    "path": "../modules/components/cards-people",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Conheça mais sobre a Transformação digital no trabalho de relações públicas. Prigital, rastros digitais e muito mais! ",
+  "name": "[PR] Webinar - TR - 08/10/2020 - Transformação digital nas relações públicas (transmissao-meetup-transformacao-digital-pr-0810)",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-03-02T17:37:45Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "transmissao-meetup-transformacao-digital-pr-0810",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/landing-page--meetup.html",
+  "translations": {},
+  "updatedAt": "2023-12-13T13:28:19.434Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/transmissao-meetup-transformacao-digital-pr-0810",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_pr"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

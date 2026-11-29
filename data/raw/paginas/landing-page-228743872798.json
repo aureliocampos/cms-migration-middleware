@@ -1,0 +1,343 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-03-05T19:25:23.808Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Artigo do especialista #1 | Cortex ",
+  "id": "228743872798",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 100
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 100
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1140
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-2",
+                  "params": {
+                    "banner_background": {
+                      "imagem_de_fundo": {
+                        "src": ""
+                      },
+                      "tipo_de_fundo": "background-image"
+                    },
+                    "css_class": "dnd-module",
+                    "logotipo_field": [
+                      {
+                        "alt": "Logo Cortex Branca",
+                        "height": 118,
+                        "loading": "lazy",
+                        "max_height": 118,
+                        "max_width": 581,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent40.net/hub/9391197/hubfs/Marca_Branca.png?width=580&quality=high",
+                        "width": 581
+                      }
+                    ],
+                    "path": "../modules/banners/banner-primary",
+                    "schema_version": 2,
+                    "texto_do_banner": "<h1 class=\"banner__title\" style=\"text-align: center;\">Artigo do Especialista:</h1>\n<h2><strong>Como medir o impacto da notícia na era digital</strong></h2>\n<h3 style=\"text-align: center;\"><span style=\"color: #ffffff;\">Geração de dados para gestão de PR num cenário de crise do jornalismo e influência das redes sociais na disseminação das informações.</span></h3>\n<p><strong>Por: </strong><span>Claudio Luiz Bruno, jornalista e head of media analysis da Cortex.</span></p>\n<p><span>Artigo do Especialista nº 1. Rio de Janeiro. Fevereiro/2019</span></p>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p><strong>Você vai ler sobre:</strong></p>\n<ul>\n<li><span>A dinâmica do mercado de análise de mídia no Brasil</span></li>\n<li><span>If it doesn’t spread, it’s dead, a era do user generated-content</span></li>\n<li><span>A mensuração do público atingido e as idiossincrasias de cada rede</span></li>\n<li><span>A curva de impacto da notícia</span></li>\n</ul>\n<p><strong>Resumo:</strong><span> </span><span>A era digital mudou a forma de consumo da informação e impôs </span><span>aos profissionais de comunicação o desafio de criar metodologias ágeis para </span><span>acompanhar essas mudanças. </span></p>\n<p><span>Hoje, além de métricas para mensurar o impacto da informação nas mídias, é preciso compreender ainda o fenômeno do user-generated content, onde os conteúdos ganham um novo valor a partir do seu potencial de disseminação nas redes sociais.</span></p>\n<p><strong>Introdução</strong></p>\n<p><span>A utilização de dados para sustentar estratégias de comunicação tem deixado </span><span>de ser uma macrotendência e, cada vez mais, está se tornando uma ferramenta </span><span>obrigatória para os gestores de relações públicas tomarem decisões mais assertivas </span><span>e compreenderem o resultado de suas ações para o negócio.</span></p>\n<p><span>O caminho para transformar números crus em insights não é simples, mas é </span><span>uma tarefa necessária. Dados precisam ser organizados para virar informação, compreendidos para gerar conhecimento e, assim, tornarem-se base para a realização de um estratégia efetiva, alinhada aos objetivos da organização.</span></p>\n<p><span>Antes de iniciar esta jornada, porém, a primeira pergunta que o comunicador tem de </span><span>fazer é: como tangibilizar em dados algo tão subjetivo como a comunicação?</span></p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-5",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "follow_up_type_automation": true,
+                    "follow_up_type_simple": false,
+                    "form": {
+                      "form_id": "2f634c8a-098c-421f-8b4b-cf8f84504389",
+                      "form_type": "HUBSPOT",
+                      "message": "Thanks for submitting the form.",
+                      "redirect_id": 42545853775,
+                      "response_type": "redirect"
+                    },
+                    "form_follow_ups_workflow_id": 22933053,
+                    "path": "@hubspot/form",
+                    "schema_version": 2,
+                    "title": "Preencha para baixar gratuitamente o Artigo do Especialista"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-6",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-7",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "path": "../modules/components-section/section-video-testimony",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-8",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "section-brand-cta",
+                  "name": "dnd_area-main-module-9",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "path": "/hs-cortex-theme/modules/components-section/section-brand-cta",
+                    "schema_version": 2,
+                    "texto": "<p style=\"font-size: 24px; text-align: center;\"><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Transforme seu impacto de mídia em inteligência</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Monitore o retorno estratégico da comunicação</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Lidere o crescimento</em></span></p>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Como medir o impacto da notícia na era digital ",
+  "name": "[PR] Artigo do Especialista - LP - Como medir o impacto da notícia na era digital (artigo-do-especialista-1-impacto-da-noticia)",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-03-05T19:29:58Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "artigo-do-especialista-1-impacto-da-noticia",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/landing-page--ebook.html",
+  "translations": {},
+  "updatedAt": "2023-12-08T12:45:19.636Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/artigo-do-especialista-1-impacto-da-noticia",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_pr"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "campaign": "3625690e-0278-46da-8629-c82c31d00664",
+  "categoryId": 1,
+  "contentTypeCategory": 4,
+  "createdAt": "2022-11-18T17:04:41.826Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Teste de maturidade de Comunicação",
+  "id": "228742037000",
+  "layoutSections": {
+    "main_teste": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "main",
+      "name": "main_teste",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "hidden": true
+              }
+            }
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "main_teste-module-1",
+            "params": {
+              "button": {
+                "link_field": {
+                  "href": "#section__embed",
+                  "type": "EXTERNAL"
+                },
+                "texto_do_link": "Quero fazer o teste"
+              },
+              "css_class": "dnd-module",
+              "image_field": {
+                "alt": "imagem-de-destaque-mercado-e-vendas",
+                "height": 790,
+                "loading": "disabled",
+                "max_height": 790,
+                "max_width": 986,
+                "size_type": "auto",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/imagem-de-destaque-mercado-e-vendas.jpg",
+                "width": 986
+              },
+              "path": "/cortex-intelligence/sections/landing-pages/main-case-primary",
+              "schema_version": 2,
+              "smart_type": "NOT_SMART",
+              "style": {
+                "backgroundimage_field": {
+                  "background_position": "MIDDLE_CENTER",
+                  "background_size": "cover",
+                  "src": ""
+                },
+                "estilo_do_cta": "button--purple",
+                "herdar_estilo_do_template": false
+              },
+              "subtitle_1": "",
+              "subtitle_2": "A Cortex desenvolveu uma metodologia própria para mensurar o nível de Comunicação das organizações. Faça o teste e descubra em que nível o seu time se encontra",
+              "title": "Descubra agora qual é o nível de maturidade do seu time de Comunicação",
+              "usar_imagem_como_plano_de_fundo": false,
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "main_teste-module-2",
+            "params": {
+              "css_class": "dnd-module",
+              "embed_field": {
+                "embed_html": "<div><div class='op-interactive' id='6374f35a76cf871544a109a3' data-title='Teste de Maturidade em Comunicação | Cortex' data-url='https://cortexintelligence927.outgrow.us/6374f35a76cf871544a109a3?vHeight=1' data-width='100%'></div><script src='//dyv6f9ner1ir9.cloudfront.net/assets/js/nloader.js'></script><script>initIframe('6374f35a76cf871544a109a3');</script></div>",
+                "source_type": "html"
+              },
+              "path": "/teste-de-maturiadade-embed",
+              "schema_version": 2,
+              "smart_type": "NOT_SMART",
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16687929471022",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Produto Cortex",
+                  "name": "widget_1668792947101",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 89446355211,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "metaDescription": "Avalie sua área de comunicação. Faça o teste gratuito e descubra se sua empresa usa dados de forma estratégica em PR ou se há oportunidades de evoluir.",
+  "name": "Teste de maturidade de Comunicação",
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-11-30T18:04:53Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "teste-de-maturidade-de-comunicacao",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "site_page",
+  "templatePath": "cortex-intelligence/templates/teste-de-maturidade.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:26:04.427Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/teste-de-maturidade-de-comunicacao",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

@@ -1,0 +1,431 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-03-02T15:36:38.261Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "https://f.hubspotusercontent30.net/hubfs/8917234/MI-Meetup-imagem-destaque-como-estruturar-uma-%C3%A1rea-de-intelig%C3%AAncia-de-dados.png",
+  "featuredImageAltText": "Meetup Como estruturar uma área de inteligência de dados",
+  "htmlTitle": "Meetup - Como Estruturar uma Área de Inteligência de Dados",
+  "id": "228742035517",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 121,
+              "g": 34,
+              "r": 80
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 100
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 100
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1040
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-2",
+                  "params": {
+                    "banner_background": {
+                      "imagem_de_fundo": {
+                        "alt": "mi-banner-meetup-inteligencia-de-marketing-vendas-ramper",
+                        "height": 720,
+                        "loading": "lazy",
+                        "max_height": 720,
+                        "max_width": 2158,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent30.net/hubfs/8917234/mi-banner-meetup-inteligencia-de-marketing-vendas-ramper.jpg",
+                        "width": 2158
+                      },
+                      "tipo_de_fundo": "background-image"
+                    },
+                    "button_link_anchor": {
+                      "texto_do_link": "Inscreva-se"
+                    },
+                    "css_class": "dnd-module",
+                    "logotipo_field": [
+                      {
+                        "alt": "Logo Cortex Branca",
+                        "height": 118,
+                        "loading": "lazy",
+                        "max_height": 118,
+                        "max_width": 581,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent40.net/hub/9391197/hubfs/Marca_Branca.png?width=580&quality=high",
+                        "width": 581
+                      },
+                      {
+                        "alt": "logo-kepler-weber",
+                        "height": 368,
+                        "loading": "lazy",
+                        "max_height": 368,
+                        "max_width": 2080,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent30.net/hubfs/8917234/Cortex/Logos%20Clientes%20e%20Parceiros/logo-kepler-weber.png",
+                        "width": 2080
+                      }
+                    ],
+                    "path": "../modules/banners/banner-primary",
+                    "schema_version": 2,
+                    "texto_do_banner": "<p class=\"banner__title\" style=\"text-align: center;\">&nbsp;</p>\n<p class=\"banner__title\" style=\"text-align: center;\">Meetup gravado - 26/01/2021</p>\n<h1 class=\"banner__title\" style=\"text-align: center;\">Como estruturar uma área de inteligência de dados</h1>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Convidados",
+            "name": "widget_1614623600035",
+            "params": {
+              "css_class": "dnd-module",
+              "grupo_de_convidados": [
+                {
+                  "border_color": {
+                    "color": "#6E3D9C",
+                    "opacity": 100
+                  },
+                  "border_radius": 100,
+                  "border_size": 5,
+                  "cargo": "Analista de Marketing Sênior na Kepler Weber",
+                  "image_field": {
+                    "alt": "palestrante-caio-terlera-2",
+                    "height": 200,
+                    "loading": "lazy",
+                    "max_height": 200,
+                    "max_width": 200,
+                    "size_type": "auto_custom_max",
+                    "src": "https://f.hubspotusercontent30.net/hubfs/8917234/palestrante-caio-terlera-2.jfif",
+                    "width": 200
+                  },
+                  "nome": "Caio Terlera"
+                },
+                {
+                  "border_color": {
+                    "color": "#6E3D9C",
+                    "opacity": 100
+                  },
+                  "border_radius": 100,
+                  "border_size": 5,
+                  "cargo": "Diretora de Customer Success na Cortex",
+                  "image_field": {
+                    "alt": "palestrante-leila-cardoso-1",
+                    "height": 800,
+                    "loading": "lazy",
+                    "max_height": 200,
+                    "max_width": 200,
+                    "size_type": "auto_custom_max",
+                    "src": "https://f.hubspotusercontent30.net/hubfs/8917234/palestrante-leila-cardoso-1.jfif",
+                    "width": 800
+                  },
+                  "nome": "Leila Cardoso"
+                },
+                {
+                  "border_color": {
+                    "color": "#6E3D9C",
+                    "opacity": 100
+                  },
+                  "border_radius": 100,
+                  "border_size": 5,
+                  "cargo": "Product Marketing Manager na Cortex (mediador)",
+                  "image_field": {
+                    "alt": "palestrante-felipe-barbosa-cortex",
+                    "height": 685,
+                    "loading": "lazy",
+                    "max_height": 200,
+                    "max_width": 200,
+                    "size_type": "auto_custom_max",
+                    "src": "https://f.hubspotusercontent30.net/hubfs/8917234/palestrante-felipe-barbosa-cortex.jpg",
+                    "width": 685
+                  },
+                  "nome": "Felipe Barbosa"
+                }
+              ],
+              "module_id": 41931357770,
+              "schema_version": 2
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-5",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-6",
+                  "params": {
+                    "coluna_de_texto_1": "<h2>Quanto tempo a sua empresa perde tentando decidir os próximos passos do negócio?</h2>\n<p><span>À medida que as formas de consumir produtos ou serviços se modificam, </span><strong>é mandatório que as empresas estejam mais cientes e preparadas</strong><span> para agir nessas circunstâncias.</span></p>\n<p><span>Na maioria das vezes isso demanda a modernização de processos internos. Um bom exemplo disso é o </span><strong>uso de dados para orientar tomadas de decisão mais consistentes</strong><span>. </span></p>\n<p><span>Entretanto, existem muitos desafios associados a essa prática, sendo o processo de </span><strong>transformação digital</strong><span> um deles. Isso ocorre porque inúmeros setores do mercado ainda não estão habituados a gerir e analisar dados.</span></p>",
+                    "coluna_de_texto_2": "<p><span>Sabendo da importância da cultura data driven nas empresas, convidamos o </span><strong>Caio Terlera, analista de Marketing sênior na Kepler Weber</strong><span> para um bate-papo com a </span><strong>Leila Cardoso, diretora de Customer Success na Cortex</strong><span>.</span></p>\n<p><span>Neste evento, nosso convidado vai compartilhar suas experiências a partir da </span><strong>estruturação da área de inteligência de dados na Kepler Weber</strong><span>.&nbsp;</span></p>\n<p><span>Serão abordados tópicos como:</span></p>\n<p><span>✅ Fatores associados ao desafio de implementar a cultura data driven;</span></p>\n<p><span>✅ A relevância dos dados no dia a dia da companhia;</span></p>\n<p><span>✅ Resultados que a empresa obteve em nível gerencial.</span></p>",
+                    "css_class": "dnd-module",
+                    "path": "../modules/two-column-text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-7",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-8",
+                  "params": {
+                    "coluna_de_texto": "<h2>Não se esqueça!</h2>\n<p>Data: 26/01/2020 (meetup gravado)</p>\n<p>Duração: aproximadamente 1 hora</p>",
+                    "css_class": "dnd-module",
+                    "path": "../modules/form-date-and-time",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-9",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-10",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "follow_up_type_automation": true,
+                    "form": {
+                      "form_id": "dcb0a050-f2a6-4a99-a559-7f9769ae7600",
+                      "form_type": "HUBSPOT",
+                      "message": "Obrigado por enviar o formulário.",
+                      "redirect_id": 42313647540,
+                      "response_type": "redirect"
+                    },
+                    "form_follow_ups_workflow_id": 22756306,
+                    "path": "@hubspot/form",
+                    "schema_version": 2,
+                    "title": "Preencha o formulário para assistir à gravação"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Neste evento você poderá saber mais sobre como estruturar uma área de inteligência de dados - desde a importância da tarefa até os desafios associados.",
+  "name": "[MI] Webinar - LP - 26/01/2021 - Como estruturar uma área de inteligência de dados (webinar-como-estruturar-uma-area-de-inteligencia-de-dados)",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-03-02T16:04:00Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "webinar-como-estruturar-uma-area-de-inteligencia-de-dados",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/landing-page--meetup.html",
+  "translations": {},
+  "updatedAt": "2025-10-06T06:01:01.486Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/webinar-como-estruturar-uma-area-de-inteligencia-de-dados",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_mi"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

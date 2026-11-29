@@ -1,0 +1,1217 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "campaign": "9d2d7117-8faf-4758-8e1f-82a00478e09b",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2026-11-19T13:08:28.972Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "enableDomainStylesheets": false,
+  "featuredImage": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/header-email-divulgacao%20%283%29.png",
+  "featuredImageAltText": "Raio-X do Mercado de Food Service 2026 | Report interativo",
+  "htmlTitle": "Raio-X do Mercado de Food Service 2026 | Report interativo",
+  "id": "228742504851",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Seções da página",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/banner%20hero-3.png"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 32
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 64
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1147
+          }
+        },
+        {
+          "cssClass": "dnd-section content-slides__stage-card--light",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 40
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1114
+          }
+        },
+        {
+          "cssClass": "dnd-section form__content-sticky",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/Bg-Webinar-081025.png"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 64
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 64
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 40
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1150
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16988697387484",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16988697387486",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row",
+                      "styles": {
+                        "breakpointStyles": {
+                          "default": {
+                            "padding": {
+                              "top": {
+                                "units": "px",
+                                "value": 16
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Título",
+                        "name": "module_1760465980954",
+                        "params": {
+                          "atomic__title_group": {
+                            "choice_format": "simple",
+                            "header_tag": "h1",
+                            "title_rich_text": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                            "title_simple": "Raio-X do Mercado de Food Service 2026"
+                          },
+                          "css_class": "dnd-module",
+                          "field_types": {
+                            "atomic__title_group": "group",
+                            "seo_props": "group",
+                            "style": "group"
+                          },
+                          "module_id": 143161589426,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicTitle",
+                          "schema_version": 2,
+                          "smart_objects": [],
+                          "smart_type": "NOT_SMART",
+                          "style": {
+                            "atomic_style__title_group": {
+                              "atomic_style__overwrite": true,
+                              "font": {
+                                "color": "#FFFFFF",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "spacing": {
+                                "margin": {
+                                  "bottom": {
+                                    "units": "px",
+                                    "value": 22
+                                  },
+                                  "top": {
+                                    "units": "px",
+                                    "value": 3
+                                  }
+                                }
+                              },
+                              "text_alignment": {
+                                "text_align": "LEFT"
+                              }
+                            }
+                          },
+                          "tag": "module",
+                          "type": "module",
+                          "wrap_field_tag": "div"
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Subtítulo",
+                        "name": "module_169886973874816",
+                        "params": {
+                          "atomic__text_group": {
+                            "choice_format": "default",
+                            "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                            "editor_default": "<p style=\"font-size: 24px;\"><span style=\"color: #fea931;\">Um panorama de oportunidades para indústrias de bens de consumo.</span></p>",
+                            "editor_full": "<p style=\"font-size: 24px;\"><span style=\"color: #fea931;\">Dos 2,4 milhões de pontos ao pedido: descubra onde o seu portfólio ainda pode vender mais em food service.</span></p>"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 143175829004,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicRichText",
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__text_group": {
+                              "atomic_style__overwrite": true,
+                              "font": {
+                                "color": "#27213d",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "font_size": 24,
+                              "spacing": {},
+                              "text_alignment": {
+                                "text_align": "LEFT"
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Botão (cta)",
+                        "name": "module_169886973874817",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "label_field": "Acessar report",
+                          "link": {
+                            "href": "https://reach.cortex-intelligence.com/mercado-food-service-2026#page-form",
+                            "type": "EXTERNAL"
+                          },
+                          "module_id": 143175829011,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/ButtonLink",
+                          "schema_version": 2,
+                          "settings": {
+                            "show_icon": true
+                          },
+                          "style": {
+                            "alignment_and_spacing": {
+                              "alignment": {
+                                "css": "",
+                                "horizontal_align": "LEFT"
+                              },
+                              "spacing": {}
+                            },
+                            "colors": {
+                              "choice_type": "primary",
+                              "preset_colors": "neutral",
+                              "secondary_choice_type": "orange"
+                            },
+                            "width_full_mobile": true
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16988697387487",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem de destaque",
+                        "name": "module_169886973874819",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "mockup-tablet-lp-sem-fundo",
+                            "height": 3030,
+                            "loading": "disabled",
+                            "max_height": 2000,
+                            "max_width": 1932.6732673267327,
+                            "size_type": "auto_custom_max",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/mockup-tablet-lp-sem-fundo.png",
+                            "width": 2928
+                          },
+                          "link": "",
+                          "module_id": 143175828917,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicFeaturedImage",
+                          "schema_version": 2,
+                          "style": {
+                            "alinhamento": "center",
+                            "override_styles": true
+                          },
+                          "target": false
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16988704274984",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "margin": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 40
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "margin": {
+                        "top": {
+                          "units": "px",
+                          "value": 24
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Título da seção",
+                  "name": "module_16988704274988",
+                  "params": {
+                    "atomic__title_group": {
+                      "choice_format": "simple",
+                      "header_tag": "h2",
+                      "title_rich_text": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "title_simple": "O que você vai encontrar neste material"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143161589426,
+                    "overrideable": true,
+                    "path": "/cortex-intelligence/components/AtomicTitle",
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__title_group": {
+                        "atomic_style__overwrite": true,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "spacing": {},
+                        "text_alignment": {
+                          "text_align": "CENTER"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_16988704274989",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "extra_classes": "cortex-stage-card",
+                    "field_types": {
+                      "slides_settings": "group",
+                      "stage_card": "group",
+                      "styles": "group"
+                    },
+                    "module_id": 143181369487,
+                    "overrideable": true,
+                    "path": "/cortex-intelligence/components/StageCard",
+                    "schema_version": 2,
+                    "slides_settings": {
+                      "autoplay": false,
+                      "loop": true,
+                      "navigation": true,
+                      "navigation_style": {
+                        "navigation_color": {
+                          "color": "#9692A3",
+                          "opacity": 100
+                        }
+                      },
+                      "pagination": true,
+                      "pagination_styles": {
+                        "bullet_active_color": {
+                          "color": "#6A667C",
+                          "opacity": 100
+                        },
+                        "bullet_inative_color": {
+                          "color": "#B4B6C8",
+                          "opacity": 100
+                        }
+                      }
+                    },
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "stage_card": [
+                      {
+                        "featured_image_group": {
+                          "image_field": {
+                            "alt": "NEWS Agente de IA para Vendas",
+                            "height": 768,
+                            "loading": "lazy",
+                            "size_type": "exact",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/NEWS%20Agente%20de%20IA%20para%20Vendas.png",
+                            "width": 768
+                          }
+                        },
+                        "settings": {
+                          "show_date": false,
+                          "show_image": true,
+                          "show_text": true,
+                          "show_title": true
+                        },
+                        "text_group": {
+                          "choice_format": "full",
+                          "editor_full": "Veja as cinco categorias, o porte dos estabelecimentos e como a base mudou desde a edição de 2025. Clique nas barras para cruzar categoria e porte."
+                        },
+                        "title_group": {
+                          "choice_format": "simple",
+                          "title_simple": "O universo do food service: 2,4 milhões de pontos"
+                        }
+                      },
+                      {
+                        "featured_image_group": {
+                          "image_field": {
+                            "alt": "Os 27 estados em detalhe",
+                            "height": 768,
+                            "loading": "lazy",
+                            "size_type": "exact",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/NEWS_%20%5B3%5D%20Engenharia%20de%20prompt_%20o%20que%20%C3%A9%20e%20como%20funciona_.png",
+                            "width": 768
+                          }
+                        },
+                        "settings": {
+                          "show_date": false,
+                          "show_image": true,
+                          "show_text": true,
+                          "show_title": true
+                        },
+                        "text_group": {
+                          "choice_format": "full",
+                          "editor_full": "Mapa interativo com cinco métricas e tabela ordenável. Descubra onde está o volume e onde está o consumo por habitante."
+                        },
+                        "title_group": {
+                          "choice_format": "simple",
+                          "title_simple": "Os 27 estados em detalhe"
+                        }
+                      },
+                      {
+                        "featured_image_group": {
+                          "image_field": {
+                            "alt": "Onde o potencial supera a presença",
+                            "height": 768,
+                            "loading": "lazy",
+                            "size_type": "exact",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/NEWS_%20Rota%20de%20vendas_%20como%20fazer%20com%20geomarketing.png",
+                            "width": 768
+                          }
+                        },
+                        "settings": {
+                          "show_date": false,
+                          "show_image": true,
+                          "show_text": true,
+                          "show_title": true
+                        },
+                        "text_group": {
+                          "choice_format": "full",
+                          "editor_full": "Encontre os estados com alto consumo por habitante e poucos estabelecimentos por 10 mil habitantes, e priorize onde entrar primeiro."
+                        },
+                        "title_group": {
+                          "choice_format": "simple",
+                          "title_simple": "Onde o potencial supera a presença"
+                        }
+                      },
+                      {
+                        "featured_image_group": {
+                          "image_field": {
+                            "alt": "NEWS Comunicação institucional regionalizada",
+                            "height": 768,
+                            "loading": "lazy",
+                            "size_type": "exact",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/NEWS%20Comunica%C3%A7%C3%A3o%20institucional%20regionalizada.png",
+                            "width": 768
+                          }
+                        },
+                        "settings": {
+                          "show_date": false,
+                          "show_image": true,
+                          "show_text": true,
+                          "show_title": true
+                        },
+                        "text_group": {
+                          "choice_format": "full",
+                          "editor_full": "Entenda cobertura, cross-sell e up-sell e teste na calculadora a diferença entre estar em muitos pontos e vender mais em cada um."
+                        },
+                        "title_group": {
+                          "choice_format": "simple",
+                          "title_simple": "Do número ao pedido: o PMI"
+                        }
+                      },
+                      {
+                        "featured_image_group": {
+                          "image_field": {
+                            "alt": "NEWS [Criação] automação vendas vs ia agêntica",
+                            "height": 768,
+                            "loading": "lazy",
+                            "size_type": "exact",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/NEWS%20%5BCria%C3%A7%C3%A3o%5D%20automa%C3%A7%C3%A3o%20vendas%20vs%20ia%20ag%C3%AAntica.png",
+                            "width": 768
+                          }
+                        },
+                        "settings": {
+                          "show_date": false,
+                          "show_image": true,
+                          "show_text": true,
+                          "show_title": true
+                        },
+                        "text_group": {
+                          "choice_format": "full",
+                          "editor_full": "Veja como o Cortex Reach leva o cálculo ao agente de IA no WhatsApp e leve cinco decisões para o plano comercial de 2027."
+                        },
+                        "title_group": {
+                          "choice_format": "simple",
+                          "title_simple": "Do dado ao WhatsApp do vendedor"
+                        }
+                      }
+                    ],
+                    "styles": {
+                      "card": {
+                        "align_and_spacing": {
+                          "alignment_field": {},
+                          "spacing_field": {}
+                        },
+                        "background": {
+                          "background_type": "none",
+                          "color": {},
+                          "gradient": {},
+                          "image": {
+                            "background_position": "MIDDLE_CENTER",
+                            "background_size": "cover",
+                            "src": ""
+                          }
+                        },
+                        "border": {
+                          "border": {
+                            "bottom": {
+                              "color": "#666666",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 2
+                              }
+                            },
+                            "left": {
+                              "color": "#666666",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 2
+                              }
+                            },
+                            "right": {
+                              "color": "#666666",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 2
+                              }
+                            },
+                            "top": {
+                              "color": "#666666",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 2
+                              }
+                            }
+                          }
+                        },
+                        "corner": {
+                          "radius": 8
+                        }
+                      },
+                      "overwirte_styles": true,
+                      "text": {
+                        "font": {}
+                      },
+                      "title": {
+                        "font": {}
+                      }
+                    },
+                    "tag": "module",
+                    "type": "module",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Botão (cta)",
+                  "name": "module_169887042749810",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "label_field": "Acessar report",
+                    "link": {
+                      "href": "https://reach.cortex-intelligence.com/mercado-food-service-2026#page-form",
+                      "type": "EXTERNAL"
+                    },
+                    "module_id": 143175829011,
+                    "overrideable": true,
+                    "path": "/cortex-intelligence/components/ButtonLink",
+                    "schema_version": 2,
+                    "settings": {
+                      "show_icon": true
+                    },
+                    "style": {
+                      "alignment_and_spacing": {
+                        "alignment": {},
+                        "spacing": {}
+                      },
+                      "colors": {
+                        "choice_type": "secondary",
+                        "preset_colors": "neutral",
+                        "secondary_choice_type": "orange"
+                      },
+                      "width_full_mobile": true
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1699551790000",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16995517900004",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Subtítulo",
+                        "name": "module_16995517900008",
+                        "params": {
+                          "atomic__text_group": {
+                            "choice_format": "full",
+                            "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                            "editor_default": "<a id=\"page-form\" data-hs-anchor=\"true\"></a>\n<p><strong><span style=\"color: #ffffff;\">Você sabe quanto vendeu para o food service. Sabe quanto ainda pode vender?</span></strong></p>\n<p><span style=\"color: #ffffff;\">Em 2025, a indústria de alimentos vendeu R$ 287,9 bilhões ao canal, segundo a ABIA. Esse volume está espalhado por milhões de pontos pequenos, que abrem e fecham o tempo todo: cerca de 420 mil negócios de food service abriram em 2025.</span></p>\n<p><span style=\"color: #ffffff;\">Nesse cenário, a pergunta mudou. Deixou de ser quantos estabelecimentos existem. Passou a ser <strong>em qual deles o seu vendedor precisa entrar amanhã e o que ele deve oferecer</strong>.</span></p>\n<p><span style=\"color: #ffffff;\">Neste report interativo, você explora a base Cortex de 2026 e chega a um recorte para começar:</span></p>\n<ul>\n<li style=\"color: #ffffff;\"><strong>Estados e categorias:</strong> filtre 27 estados e 5 categorias e veja onde está o volume e onde está o consumo por habitante.</li>\n<li style=\"color: #ffffff;\"><strong>Mercados subatendidos:</strong> ache os estados com consumo alto por habitante e poucos estabelecimentos por 10 mil habitantes.</li>\n<li style=\"color: #ffffff;\"><strong>PMI:</strong> entenda cobertura, cross-sell e up-sell e por que o potencial se mede no nível do PDV e da SKU.</li>\n<li style=\"color: #ffffff;\"><strong>Plano de 2027:</strong> leve para a reunião de metas cinco decisões para começar um piloto pequeno.</li>\n</ul>\n<p><span style=\"color: #ffffff;\">O report também mostra como o Cortex Reach leva esse cálculo ao agente de IA no WhatsApp do vendedor. <strong>Acesse gratuitamente.</strong></span></p>\n<p><span style=\"color: #ffffff; font-size: 14px;\">Base Cortex 2026: 2,43 milhões de estabelecimentos, 27 estados, 5 categorias e 5 portes, do MEI à grande empresa.</span></p>\n<h3><span style=\"color: #ffffff;\">Perguntas rápidas</span></h3>\n<p><span style=\"color: #ffffff;\"><strong>O material é gratuito?</strong><br>Sim, é 100% gratuito. O acesso é liberado assim que você preencher o formulário.</span></p>\n<p><span style=\"color: #ffffff;\"><strong>Preciso instalar algo ou baixar um arquivo?</strong><br>Não. O report é interativo e abre no navegador, no computador ou no celular.</span></p>\n<p><span style=\"color: #ffffff;\"><strong>Vou receber e-mails de vendas?</strong><br>Você recebe o material e, eventualmente, conteúdos relacionados. Pode cancelar quando quiser.</span></p>",
+                            "editor_full": "<a id=\"page-form\" data-hs-anchor=\"true\"></a>\n<p><strong><span style=\"color: #ffffff;\">Você sabe quanto vendeu para o food service. Sabe quanto ainda pode vender?</span></strong></p>\n<p><span style=\"color: #ffffff;\">Em 2025, a indústria de alimentos vendeu R$ 287,9 bilhões ao canal, segundo a ABIA. Esse volume está espalhado por milhões de pontos pequenos, que abrem e fecham o tempo todo: cerca de 420 mil negócios de food service abriram em 2025.</span></p>\n<p><span style=\"color: #ffffff;\">Nesse cenário, a pergunta mudou. Deixou de ser quantos estabelecimentos existem. Passou a ser <strong>em qual deles o seu vendedor precisa entrar amanhã e o que ele deve oferecer</strong>.</span></p>\n<p><span style=\"color: #ffffff;\">Neste report interativo, você explora a base Cortex de 2026 e vê:</span></p>\n<ul>\n<li style=\"color: #ffffff;\"><strong>Estados e categorias:</strong> filtre 27 estados e 5 categorias e veja onde está o volume e onde está o consumo por habitante.</li>\n<li style=\"color: #ffffff;\"><strong>Mercados subatendidos:</strong> ache os estados com consumo alto por habitante e poucos estabelecimentos por 10 mil habitantes.</li>\n<li style=\"color: #ffffff;\"><strong>PMI:</strong> entenda cobertura, cross-sell e up-sell e por que o potencial se mede no nível do PDV e da SKU.</li>\n<li style=\"color: #ffffff;\"><strong>Plano de 2027:</strong> leve para a reunião de metas cinco decisões para começar um piloto pequeno.</li>\n</ul>\n<p><span style=\"color: #ffffff;\"><strong>Preencha o formulário e acesse gratuitamente o report agora!&nbsp;</strong></span></p>"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 143175829004,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicRichText",
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__text_group": {
+                              "atomic_style__overwrite": true,
+                              "font": {
+                                "color": "#27213d",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "font_size": 18,
+                              "spacing": {},
+                              "text_alignment": {
+                                "text_align": "LEFT"
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16995517900002",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto comum",
+                  "name": "widget_1775831650000",
+                  "params": {
+                    "atomic__text_group": {
+                      "choice_format": "default",
+                      "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_default": "<a id=\"page-form1\" data-hs-anchor=\"true\"></a>\n<p>&nbsp;</p>",
+                      "editor_full": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143175829004,
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__text_group": {
+                        "atomic_style__overwrite": false,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "spacing": {},
+                        "text_alignment": {
+                          "text_align": "LEFT"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Formulário",
+                  "name": "module_169955179000010",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "form_settings": {
+                      "follow_up_type_simple": false,
+                      "form": {
+                        "form_id": "1993ec4a-14b6-4ca2-a7cb-97aee99dc93f",
+                        "form_type": "HUBSPOT",
+                        "message": "Obrigado",
+                        "redirect_url": "http://www.google.com",
+                        "response_type": "inline"
+                      },
+                      "notifications_are_overridden": false,
+                      "title": "Cadastre-se para acessar o report!"
+                    },
+                    "module_id": 143175829015,
+                    "overrideable": true,
+                    "path": "/cortex-intelligence/components/Form",
+                    "schema_version": 2,
+                    "style": {
+                      "form_style_custom": {
+                        "background": {
+                          "background_type": "none",
+                          "color": {},
+                          "gradient": {},
+                          "image": {
+                            "background_position": "MIDDLE_CENTER",
+                            "background_size": "cover",
+                            "src": ""
+                          }
+                        },
+                        "border": {
+                          "border": {}
+                        },
+                        "input_background": {
+                          "color_field": {}
+                        },
+                        "label_field": {
+                          "color_field": {}
+                        },
+                        "text_field": {
+                          "color_field": {}
+                        },
+                        "title": {
+                          "color_field": {}
+                        }
+                      },
+                      "form_theme_type": "light"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "header": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Header",
+      "name": "header",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": true
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "header-module-1",
+            "params": {
+              "add_menu": false,
+              "adicionar_logo_do_cliente": false,
+              "button_cta": {
+                "link": {
+                  "href": "https://otimifica.com.br/",
+                  "type": "EXTERNAL"
+                }
+              },
+              "child_css": {},
+              "css": {},
+              "css_class": "dnd-module",
+              "link_field": {
+                "href": "https://www.cortex-intelligence.com/",
+                "type": "EXTERNAL"
+              },
+              "link_logo_do_cliente": {
+                "href": "https://otimifica.com.br/",
+                "type": "EXTERNAL"
+              },
+              "logo_cliente": [
+                {
+                  "0": {
+                    "alt": "logo-cliente-ploomes",
+                    "height": 39,
+                    "max_height": 39,
+                    "max_width": 220,
+                    "size_type": "auto",
+                    "src": "https://pages.cortex-intelligence.com/hubfs/logo-cliente-ploomes.png",
+                    "width": 220
+                  },
+                  "alt": "aberje-logo",
+                  "height": 81,
+                  "max_height": 81,
+                  "max_width": 108,
+                  "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/aberje-logo.svg",
+                  "width": 108
+                }
+              ],
+              "logo_cortex": {
+                "alt": "logo-cortex",
+                "height": 60,
+                "loading": "disabled",
+                "max_height": 60,
+                "max_width": 300,
+                "size_type": "auto",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cortex.svg",
+                "width": 300
+              },
+              "path": "/cortex-intelligence/modules/landing-pages-header",
+              "schema_version": 2,
+              "simplemenu_field": [
+                {
+                  "children": [],
+                  "isPublished": false,
+                  "linkLabel": "Sobre o evento",
+                  "linkUrl": "#sobre-o-evento",
+                  "type": "URL_LINK"
+                },
+                {
+                  "children": [],
+                  "isPublished": false,
+                  "linkLabel": "Programação",
+                  "linkUrl": "#programacao",
+                  "type": "URL_LINK"
+                }
+              ],
+              "smart_objects": [],
+              "smart_type": "NOT_SMART",
+              "style": {
+                "alignment_field": {
+                  "horizontal_align": "CENTER",
+                  "vertical_align": "MIDDLE"
+                }
+              },
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "metaDescription": "Sabe quanto ainda pode vender no food service? Acesse o report interativo da Cortex, filtre estados e categorias e trace a rota certa para sua equipe.",
+  "name": "[Reach] LP - report - Raio-X do Mercado de Food Service 2026",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2026-11-19T17:39:00Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "mercado-food-service-2026",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/ebook-v2.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T22:26:45.091Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/mercado-food-service-2026",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16415250535541": {
+      "body": {
+        "adicionar_logo_do_cliente": true,
+        "logo_cliente": {
+          "alt": "HubSpot-Logo",
+          "height": 2160,
+          "max_height": 1125,
+          "max_width": 2000,
+          "size_type": "auto_custom_max",
+          "src": "https://pages.cortex-intelligence.com/hubfs/HubSpot-Logo.png",
+          "width": 3840
+        },
+        "logo_cortex": {
+          "alt": "logotipo cortex",
+          "height": 59,
+          "loading": "disabled",
+          "max_height": 59,
+          "max_width": 339,
+          "size_type": "auto",
+          "src": "https://pages.cortex-intelligence.com/hubfs/group.webp",
+          "width": 339
+        },
+        "module_id": 101084289897
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1703009185154,
+      "id": "module_16415250535541",
+      "label": "Header",
+      "module_id": 101084289897,
+      "name": "module_16415250535541",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

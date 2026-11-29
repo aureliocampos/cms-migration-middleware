@@ -1,0 +1,345 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 4,
+  "createdAt": "2022-07-28T00:39:21.146Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/destaque-caso-de-uso-servico-de-recrutamento.png",
+  "featuredImageAltText": "",
+  "htmlTitle": "Melhore a sua geração de oportunidades nas empresas com vagas ativas",
+  "id": "228742036596",
+  "language": "pt-br",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Main",
+            "name": "dnd_area-module-1",
+            "params": {
+              "button": {
+                "link_field": {
+                  "href": "#section-form",
+                  "type": "EXTERNAL"
+                },
+                "texto_do_link": "Quero falar com um consultor"
+              },
+              "css_class": "dnd-module",
+              "image_field": {
+                "alt": "caso de uso - recrutamento",
+                "height": 418,
+                "loading": "disabled",
+                "max_height": 418,
+                "max_width": 541,
+                "size_type": "auto",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/caso%20de%20uso%20-%20recrutamento.png",
+                "width": 541
+              },
+              "path": "/cortex-intelligence/sections/pages/use-case/main-case",
+              "schema_version": 2,
+              "smart_type": "NOT_SMART",
+              "style": {
+                "backgroundimage_field": {
+                  "background_position": "MIDDLE_CENTER",
+                  "background_size": "cover",
+                  "src": ""
+                }
+              },
+              "subtitle_2": "Use a Inteligência Artificial para identificar e mapear organizações com vagas ativas nos principais portais de emprego do Brasil e oferte seus serviços de recrutamento e seleção.",
+              "tag": "Recrutamento e seleção",
+              "title": "Trabalha com serviços de recrutamento? Melhore a sua geração de oportunidades e taxa de conversão com mais assertividade nas informações de contato de empresas com vagas ativas",
+              "usar_imagem_como_plano_de_fundo": false,
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Trabalha com serviços de recrutamento? Melhore a sua geração de oportunidades e taxa de conversão com mais assertividade nas informações de contato de empresas com vagas ativas\n",
+  "name": "[SI] Por Caso de uso - Recrutamento e seleção",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-08-01T20:04:29Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "inteligencia-de-vendas-b2b/recrutamento-e-selecao",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "site_page",
+  "templatePath": "cortex-intelligence/templates/use-case.html",
+  "translations": {
+    "en": {
+      "archivedInDashboard": false,
+      "createdAt": "2022-12-22T16:27:55.654Z",
+      "id": 228742037039,
+      "name": "[SI] Por Caso de uso - Recrutamento e seleção",
+      "publicAccessRules": [],
+      "publicAccessRulesEnabled": false,
+      "publishDate": "2022-12-22T16:40:29Z",
+      "slug": "en/b2b-sales-intelligence/recruitment-and-selection",
+      "state": "PUBLISHED_OR_SCHEDULED",
+      "updatedAt": "2026-11-26T22:06:34.371Z"
+    }
+  },
+  "updatedAt": "2026-11-26T20:36:40.378Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/inteligencia-de-vendas-b2b/recrutamento-e-selecao",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_163171835946125": {
+      "body": {
+        "depoimentos": [
+          {
+            "cargo": "Head of Marketing Analytics",
+            "imagem": {
+              "alt": "testemunho-microsoft",
+              "height": 1252,
+              "loading": "lazy",
+              "max_height": 1252,
+              "max_width": 1310,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-microsoft.png",
+              "width": 1310
+            },
+            "nome": "Flavio Godinho ",
+            "texto": "<p>\"A partir do momento que começamos a usar os serviços da Cortex, notamos uma melhora muito grande na qualidade dos dados. Chegamos a 90% de acuracidade dos dados recebidos, o que impactou diretamente nos resultados das nossas campanhas.\"</p>"
+          },
+          {
+            "cargo": "Coordenador de Product Marketing",
+            "imagem": {
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": ""
+            },
+            "nome": "Irving Prochnow ",
+            "texto": "<p>\"Estamos conseguindo ganhar muita escala na nossa operação de dados. Já trabalhamos com dados há 10 anos, mas somente conseguimos este nível de escala depois de começar a trabalhar com a solução Cortex.\"</p>"
+          }
+        ],
+        "lista_de_logos_dos_clientes": "inteligencia_de_vendas_b2b",
+        "module_id": 55312780327
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_163171835946125",
+      "label": "Depoimentos dos Clientes",
+      "module_id": 55312780327,
+      "name": "module_163171835946125",
+      "order": 11,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408200462891": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": false,
+          "form": {
+            "form_id": "1bde6606-cb42-4965-af12-26ab3753adb9",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_url": "https://pages.cortex-intelligence.com/obrigado-solucao-sales-intelligence-b2b",
+            "response_type": "redirect"
+          },
+          "notifications_are_overridden": false,
+          "title": "Preencha o formulário e fale com um especialista!"
+        },
+        "module_id": 62838101512,
+        "richtext_field": "",
+        "style": {
+          "change_section_custom_form": false,
+          "cor_da_fonte": "black",
+          "form_color": "black",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {}
+          }
+        },
+        "title": "Quer bater suas metas com metade do esforço e muito mais previsibilidade?"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408200462891",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16408200462891",
+      "order": 13,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16557416269253": {
+      "body": {
+        "color_theming": "brand_color_3",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16557416269253",
+      "label": "color-theme-config",
+      "module_id": 63321694364,
+      "name": "module_16557416269253",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_165575221356411": {
+      "body": {
+        "intro": "<p><span>O Brasil é o país com a maior fatia de consultorias de RH na América Latina, respondendo por 75% do faturamento na região*. Em um momento de estagnação econômica, com organizações buscando ser mais certeiras em suas contratações, empresas especializadas em Recrutamento e Seleção podem contornar seus desafios com a inteligência de vendas B2B ao mapear mercado e identificar potenciais clientes com vagas ativas no perfil desejado.</span></p>\n<p style=\"font-size: 12px;\"><span>*Fonte: Instituto Na Prática</span></p>",
+        "item": [
+          {
+            "icon": {
+              "alt": "icone-recrut-sec1-1",
+              "height": 46,
+              "loading": "lazy",
+              "max_height": 46,
+              "max_width": 46,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone-recrut-sec1-1.png",
+              "width": 46
+            },
+            "texto_do_item": "<p><span>Dificuldade em gerar leads para alimentar o pipeline, impossibilitando o time de vendas na geração do volume de oportunidades suficiente para entregar suas metas.</span></p>"
+          },
+          {
+            "icon": {
+              "alt": "icone-recrut-sec1-3",
+              "height": 48,
+              "loading": "lazy",
+              "max_height": 48,
+              "max_width": 48,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone-recrut-sec1-3.png",
+              "width": 48
+            },
+            "texto_do_item": "<p><span>Na tentativa de minimizar os impactos do baixo volume de leads, os times de Outbound e Inbound usam informações desestruturadas dos portais de vagas, o que impacta diretamente nos resultados de conversão da equipe.</span></p>"
+          }
+        ],
+        "module_id": 76935915816,
+        "texto": "Essa é a realidade da sua empresa? Então você precisa saber como uma solução de inteligência de vendas B2B vai trazer muito mais qualidade e precisão para a sua análise.",
+        "title": "Estes são alguns desafios no setor de recrutamento e seleção:"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_165575221356411",
+      "label": "Desafios",
+      "module_id": 76935915816,
+      "name": "module_165575221356411",
+      "order": 8,
+      "styles": {},
+      "type": "module"
+    },
+    "module_165575257626612": {
+      "body": {
+        "file_field": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Recrutamento.mp4",
+        "item": [
+          {
+            "icon": {
+              "alt": "icones-canisindiretos-sec2-1",
+              "height": 80,
+              "loading": "lazy",
+              "max_height": 80,
+              "max_width": 80,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icones-canisindiretos-sec2-1.png",
+              "width": 80
+            },
+            "texto": "<p><span>Confira a representação gráfica de dados coletados nos mais de 20 dos maiores portais de vagas do Brasil e personalize a sua análise. Use parâmetros para refinar o perfil de cliente ideal (ICP), como: nome da vaga, localização, faixa salarial, tipo de contrato e jornada, exigências e competências descritas, entre outros conjuntos de dados.</span></p>",
+            "title": "Painel analítico de mercado com informações de vagas e suas descrições"
+          },
+          {
+            "icon": {
+              "alt": "icone-marketplace-sec2-3",
+              "height": 80,
+              "loading": "lazy",
+              "max_height": 80,
+              "max_width": 80,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone-marketplace-sec2-3.png",
+              "width": 80
+            },
+            "texto": "<p><span>Descubra as informações de contato de decisores das empresas com vagas cadastradas nos principais portais de emprego. Além disso, enriqueça a sua base com contatos nos cargos desejados e tenha mais assertividade em sua oferta.</span></p>",
+            "title": "Exportação de contatos profissionais B2B"
+          },
+          {
+            "icon": {
+              "alt": "icone-pagonline-sec2-2",
+              "height": 80,
+              "loading": "lazy",
+              "max_height": 80,
+              "max_width": 80,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone-pagonline-sec2-2.png",
+              "width": 80
+            },
+            "texto": "<p><span>Integre seus dados e acompanhe o resultado em tempo real, obtenha insights a partir de painéis flexíveis e dispare ações de melhoria. Tudo em um só lugar.</span></p>",
+            "title": "Integração com CRM e fontes de dados internos com API"
+          },
+          {
+            "icon": {
+              "alt": "icone-marketplace-sec2-4",
+              "height": 80,
+              "loading": "lazy",
+              "max_height": 80,
+              "max_width": 80,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone-marketplace-sec2-4.png",
+              "width": 80
+            },
+            "texto": "<p><span>Tenha acesso às informações detalhadas das empresas com vagas ativas cadastradas nos principais portais de emprego do Brasil.</span></p>",
+            "title": "Exportação de dados sobre as empresas"
+          }
+        ],
+        "module_id": 76939244401,
+        "resultados": {
+          "texto": [
+            "<h3 style=\"font-size: 16px;\">Melhoria na taxa de conversão</h3>\n<p style=\"font-size: 16px;\">Com <strong>a identificação de empresas com vagas ativas nos principais portais de empregos</strong> e assertividade nas informações de contato de decisores.</p>\n<h3 style=\"font-size: 16px;\">Aumento na <strong>geração de oportunidades e de receita</strong></h3>\n<p style=\"font-size: 16px;\">Ao identificar potenciais clientes com parâmetros de definição de ICP adequados para os serviços e/ou produtos ofertados.</p>\n<h3 style=\"font-size: 16px;\"><strong>Mais assertividade na alocação de recursos e ganho de produtividade</strong></h3>\n<p style=\"font-size: 16px;\">Automatizando processos e criando estratégias para minimizar custos e aumentar a receita.</p>"
+          ],
+          "title": "Veja como tornamos mais simples o seu crescimento:"
+        },
+        "title": "Entenda como a Cortex ajuda a solucionar estes desafios:"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_165575257626612",
+      "label": "Como a Cortex",
+      "module_id": 76939244401,
+      "name": "module_165575257626612",
+      "order": 10,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

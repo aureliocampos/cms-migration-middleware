@@ -1,0 +1,226 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 4,
+  "createdAt": "2022-04-19T13:28:00.460Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/Group%202595@2x.png",
+  "featuredImageAltText": "",
+  "htmlTitle": "Fale com um especialista da Cortex | Cortex Intelligence",
+  "id": "228743873591",
+  "language": "en",
+  "layoutSections": {},
+  "metaDescription": "Entre em contato conosco hoje para saber como a Cortex pode entregar soluções de inteligência de dados para toda a jornada de crescimento da sua empresa.",
+  "name": "[Todas as audiências] Site Cortex BR - LP - Levantada de Mão - Agendar Conversa (agendar-conversa-com-especialistas-cortex) V3",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-04-19T13:32:47Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "en/schedule-a-meeting-1",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "site_page",
+  "templatePath": "cortex-intelligence/templates/levantada-de-mao-cortex.html",
+  "translatedFromId": "228743873588",
+  "translations": {
+    "pt-br": {
+      "archivedInDashboard": false,
+      "createdAt": "2022-04-19T12:29:21.444Z",
+      "id": 228743873588,
+      "name": "[Todas as audiências] Site Cortex BR - LP - Levantada de Mão - Agendar Conversa (agendar-conversa-com-especialistas-cortex) V3",
+      "publicAccessRules": [],
+      "publicAccessRulesEnabled": false,
+      "publishDate": "2022-07-05T12:38:54Z",
+      "slug": "agendar-conversa-com-especialistas-cortex",
+      "state": "PUBLISHED_OR_SCHEDULED",
+      "updatedAt": "2026-11-26T21:58:28.225Z"
+    }
+  },
+  "updatedAt": "2026-11-26T21:58:07.611Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/en/schedule-a-meeting-1",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_165037112173629": {
+      "body": {
+        "form": {
+          "form": {
+            "form_id": "862f1ef7-431c-4836-8f3b-06f629e14f6f",
+            "form_type": "HUBSPOT",
+            "message": "Thanks for submitting the form.",
+            "response_type": "inline"
+          },
+          "title": ""
+        },
+        "imagem_clients": {
+          "alt": "LP Levantada de mao",
+          "height": 438,
+          "loading": "disabled",
+          "max_height": 438,
+          "max_width": 613,
+          "size_type": "auto",
+          "src": "https://pages.cortex-intelligence.com/hubfs/LP%20Levantada%20de%20mao.png",
+          "width": 613
+        },
+        "main": {
+          "cta_button": {
+            "text_link": "I want to schedule a meeting"
+          },
+          "image_field": {
+            "alt": "Group 2595@2x",
+            "height": 962,
+            "loading": "disabled",
+            "max_height": 962,
+            "max_width": 1318,
+            "size_type": "auto",
+            "src": "https://pages.cortex-intelligence.com/hubfs/Group%202595@2x.png",
+            "width": 1318
+          },
+          "richtext_field": "<span>Fill out the form below and one of our experts will show you how our solutions can help you lead growth.</span>"
+        },
+        "module_id": 71409423933
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_165037112173629",
+      "label": "Campos personalizados",
+      "module_id": 71409423933,
+      "name": "module_165037112173629",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_165037116264030": {
+      "body": {
+        "card_solutions": [
+          {
+            "card_items": [
+              {
+                "card_item": "Realtime reputation",
+                "card_item_icon": {
+                  "alt": "icon-liderança-em-reputacao",
+                  "height": 65,
+                  "loading": "lazy",
+                  "max_height": 65,
+                  "max_width": 81,
+                  "size_type": "auto",
+                  "src": "https://pages.cortex-intelligence.com/hubfs/icon-lideran%C3%A7a-em-reputacao.svg",
+                  "width": 81
+                }
+              },
+              {
+                "card_item": "ROI of campaigns",
+                "card_item_icon": {
+                  "alt": "icon-retorno-das-acoes",
+                  "height": 65,
+                  "loading": "lazy",
+                  "max_height": 65,
+                  "max_width": 81,
+                  "size_type": "auto",
+                  "src": "https://pages.cortex-intelligence.com/hubfs/icon-retorno-das-acoes.svg",
+                  "width": 81
+                }
+              },
+              {
+                "card_item": "Competitors and trends",
+                "card_item_icon": {
+                  "alt": "icon-concorrentes-e-tendências",
+                  "height": 64,
+                  "loading": "lazy",
+                  "max_height": 64,
+                  "max_width": 81,
+                  "size_type": "auto",
+                  "src": "https://pages.cortex-intelligence.com/hubfs/icon-concorrentes-e-tend%C3%AAncias.svg",
+                  "width": 81
+                }
+              }
+            ],
+            "card_text": "Your results with more business impact and visibility",
+            "card_title": "strategic communication and reputation",
+            "link_do_card": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 71120849306,
+                "type": "CONTENT"
+              }
+            },
+            "texto_do_link": " Discover the Solution"
+          },
+          {
+            "card_items": [
+              {
+                "card_item": "New market niches",
+                "card_item_icon": {
+                  "alt": "icon-inteligencia-de-mercado",
+                  "height": 65,
+                  "loading": "lazy",
+                  "max_height": 65,
+                  "max_width": 80,
+                  "size_type": "auto",
+                  "src": "https://pages.cortex-intelligence.com/hubfs/icon-inteligencia-de-mercado.svg",
+                  "width": 80
+                }
+              },
+              {
+                "card_item": "Contacts enrichment",
+                "card_item_icon": {
+                  "alt": "icon-enriquecimento-de-contatos",
+                  "height": 65,
+                  "loading": "lazy",
+                  "max_height": 65,
+                  "max_width": 81,
+                  "size_type": "auto",
+                  "src": "https://pages.cortex-intelligence.com/hubfs/icon-enriquecimento-de-contatos.svg",
+                  "width": 81
+                }
+              },
+              {
+                "card_item": "Buying propensity",
+                "card_item_icon": {
+                  "alt": "icon- vendas-assertiva",
+                  "height": 65,
+                  "loading": "lazy",
+                  "max_height": 65,
+                  "max_width": 80,
+                  "size_type": "auto",
+                  "src": "https://pages.cortex-intelligence.com/hubfs/icon-%20vendas-assertiva.svg",
+                  "width": 80
+                }
+              }
+            ],
+            "card_text": "The fastest way to find opportunities and increase sales",
+            "card_title": "B2b sales intelligence",
+            "link_do_card": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 71346391674,
+                "type": "CONTENT"
+              }
+            },
+            "texto_do_link": "Discover the Solution"
+          }
+        ],
+        "module_id": 58159074820
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_165037116264030",
+      "label": "Cartões das soluções",
+      "module_id": 58159074820,
+      "name": "module_165037116264030",
+      "order": 5,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2022-04-07T12:17:26.517Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/ebook_post%20%283%29-1.png",
+  "featuredImageAltText": "Glossário além da sigla ESG: os principais termos associados à essa tendência",
+  "htmlTitle": "Glossário além da sigla ESG: os principais termos associados à essa tendência",
+  "id": "228742036382",
+  "layoutSections": {},
+  "metaDescription": "Conheço todos os principais termos associados à essa tendência fundamental para a gestão de reputação corporativa!",
+  "name": "[PR] eBook - LP - Glossário além da sigla ESG: os principais termos associados à essa tendência",
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-04-07T12:56:03Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "glossario-alem-da-sigla-esg",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/ebook.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:52:03.565Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/glossario-alem-da-sigla-esg",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16407979092019": {
+      "body": {
+        "button_cta": {
+          "text_field": "Baixar Ebook"
+        },
+        "escolha_o_tipo_de_imagem": "ebook",
+        "image_field": {
+          "alt": "Mockup LP-case-de-sucesso-fechado-1",
+          "height": 923,
+          "loading": "lazy",
+          "max_height": 923,
+          "max_width": 1441,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Mockup%20LP-case-de-sucesso-fechado-1.png",
+          "width": 1441
+        },
+        "module_id": 62820439703,
+        "tag": "eBook",
+        "title_h1": "<h1>Glossário além da sigla ESG: os principais termos associados à essa tendência</h1>"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16407979092019",
+      "label": "Main Landing Page",
+      "module_id": 62820439703,
+      "name": "module_16407979092019",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408033469389": {
+      "body": {
+        "item": [
+          {
+            "image_field": {
+              "alt": "O-que-e-ESG-e-como-trabalhar-o-tema-na-Comunicacao_-1",
+              "height": 350,
+              "max_height": 350,
+              "max_width": 630,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/O-que-e-ESG-e-como-trabalhar-o-tema-na-Comunicacao_-1.jpg",
+              "width": 630
+            },
+            "text_field": "",
+            "title": "Os principais termos do universo ESG"
+          }
+        ],
+        "module_id": 62827009652,
+        "title_h2": "O que você vai encontrar nesse material"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408033469389",
+      "label": "Slide de conteúdo do material",
+      "module_id": 62827009652,
+      "name": "module_16408033469389",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408200462891": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": false,
+          "form": {
+            "followup_email_id": 70516199077,
+            "form_id": "2f634c8a-098c-421f-8b4b-cf8f84504389",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_id": 70513901083,
+            "response_type": "redirect"
+          },
+          "notifications_are_overridden": false,
+          "notifications_override_email_addresses": "",
+          "sfdc_campaign": "",
+          "simple_email_for_live_id": "",
+          "title": "Cadastre-se para receber o glossário!"
+        },
+        "module_id": 62838101512,
+        "richtext_field": "<p>Então esse glossário é para você!</p>\n<p>Criamos um conteúdo que aborda os significados dos principais temas sociais, de sustentabilidade e governança que o mundo corporativo deve acompanhar.&nbsp;</p>\n<p>Afinal, nos dias de hoje, uma parte considerável da reputação de uma empresa passa pelas iniciativas de ESG.</p>\n<p>Por isso, se a sua empresa está buscando se tornar mais socioambientalmente responsável, é fundamental conhecer os termos associados a esse objetivo.</p>\n<p>Portanto, baixe o nosso material para cumprir essa missão. Basta preencher o formulário ao lado!&nbsp;👉</p>",
+        "style": {
+          "change_section_custom_form": false,
+          "cor_da_fonte": "black",
+          "form_color": "black",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {},
+            "types": ""
+          }
+        },
+        "title": "Você conhece o termo ESG mas não está por dentro do universo associado a essa tendência?"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408200462891",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16408200462891",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_neutral"
+      },
+      "module_id": 63321694364,
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    }
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 4,
+  "createdAt": "2022-03-11T12:54:48.605Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/banner-LP-curso-pr.png",
+  "featuredImageAltText": "Curso de Introdução à comunicação baseada em dados",
+  "htmlTitle": "Curso de Introdução à Comunicação Baseada em Dados",
+  "id": "228742036374",
+  "layoutSections": {},
+  "linkRelCanonicalUrl": "",
+  "metaDescription": "Aprenda os fundamentos do Data-Driven PR e comece a utilizar métricas e dados para guiar suas estratégias de assessoria e comunicação.",
+  "name": "[PR] Inscrição - Curso MVP Introdução à comunicação baseada em dados",
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-04-18T20:38:03Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "pr-inscricao-curso-introducao-a-comunicacao-baseada-em-dados-1",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "site_page",
+  "templatePath": "cortex-intelligence/templates/course-pr.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:59:38.789Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/pr-inscricao-curso-introducao-a-comunicacao-baseada-em-dados-1",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16408200462891": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": false,
+          "form": {
+            "followup_email_id": 61561158484,
+            "form_id": "218bfc94-3d0d-4947-bb01-1f480b20138d",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_id": 70825759865,
+            "response_type": "redirect"
+          },
+          "notifications_are_overridden": false,
+          "notifications_override_email_addresses": "",
+          "sfdc_campaign": "",
+          "simple_email_for_live_id": "",
+          "title": "Cadastre-se para receber nossos conteúdos do curso"
+        },
+        "module_id": 62838101512,
+        "richtext_field": "",
+        "style": {
+          "change_section_custom_form": true,
+          "cor_da_fonte": "white",
+          "form_color": "white",
+          "plano_de_fundo": {
+            "background_color": {
+              "color": "#28354C",
+              "opacity": 100
+            },
+            "gradient": {},
+            "types": "bg_color"
+          }
+        },
+        "title": "Quer conhecer a plataforma que é a principal referência em analytics e inteligência artificial da América Latina?"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408200462891",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16408200462891",
+      "order": 8,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16470032038398": {
+      "body": {
+        "button_cta": {
+          "link": {
+            "href": "#section-form",
+            "type": "EXTERNAL"
+          },
+          "text": "Inscreva-se gratuitamente"
+        },
+        "image_field": {
+          "alt": "smartphone com a tela branca e uma mão com um megafone saindo de seu interior.",
+          "height": 726,
+          "loading": "lazy",
+          "max_height": 726,
+          "max_width": 1000,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/banner-LP-curso-pr.png",
+          "width": 1000
+        },
+        "module_id": 68287275057,
+        "tag": "Curso online",
+        "title": "Introdução à comunicação baseada em dados"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16470032038398",
+      "label": "Main",
+      "module_id": 68287275057,
+      "name": "module_16470032038398",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_164727614695115": {
+      "body": {
+        "detalhes": {
+          "categoria": "Comunicação",
+          "duration": "2 horas",
+          "investimento": "gratuito",
+          "metodo": "video-aula e apostila",
+          "objetivo": [
+            "Fundamentos do RP baseado em dados",
+            "Contexto da área de RP na era dos dados e seus desafios e oportunidades",
+            "Quais análises básicas realizar para mensurar e comprovar o trabalho de RP"
+          ],
+          "produto_utilizado": "Comunicação estratégica e reputação"
+        },
+        "module_id": 68496757781,
+        "section_title": "Para quem é recomendado",
+        "texto": "<p>O curso de introdução à comunicação baseada em dados é recomendado para lideranças e profissionais que trabalham com assessoria de imprensa e relações com a mídia nas áreas de comunicação corporativa.</p>"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_164727614695115",
+      "label": "Pra quem é recomendado",
+      "module_id": 68496757781,
+      "name": "module_164727614695115",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_164935222681818": {
+      "body": {
+        "bot_o_cta": {
+          "link_field": {
+            "href": "#section-form",
+            "type": "EXTERNAL"
+          },
+          "texto_do_link": "Inscreva-se gratuitamente"
+        },
+        "description": "<p>Os dados estão provocando uma revolução sem precedentes na comunicação empresarial. Hoje, profissionais da área têm o desafio de gerir a reputação das marcas num mundo extremamente volátil, incerto, complexo e ambíguo.</p>\n<p>Não por acaso, 87% dos executivos de relações públicas acreditam que, em cinco anos, esse termo não será mais suficiente para descrever seu trabalho.</p>\n<p>Diante desse contexto, espera-se cada vez mais dos profissionais de comunicação que sejam analíticos e orientados para resultados. Analytics, Big Data e ciência de dados deixaram de ser uma tendência. São, agora, fatores determinantes para o sucesso de quem atua nesse mercado.<br><br>O curso de Introdução à Comunicação Baseada em Dados vai apresentar os principais fundamentos da comunicação corporativa data driven, explorando como profissionais de relações públicas e jornalistas podem tirar valor do analytics e tornar seu trabalho ainda mais relevante nas organizações.</p>",
+        "instrutor": {
+          "bio": "<p>Jornalista de formação, especializado em ciência de dados. Tem trabalhado com mensuração e análise de mídia para estratégia de comunicação desde 2006. Ocupou cargo de coordenador em análise de mídia na CDN e foi diretor da .Map, do Grupo In Press. Hoje, tem o desafio de ser Evangelista na Cortex Intelligence, usando inteligência de dados - ciência de dados e Big Data - para ajudar executivos na tomada de decisões. Atende atualmente grandes clientes, como Stellantis, SulAmérica, Grupo Boticário, Grupo CPFL, entre outros.</p>",
+          "cargo": "Evangelista de dados na Cortex",
+          "image_field": {
+            "alt": "PR-palestrante-Claudio-Bruno-Cortex",
+            "height": 3364,
+            "loading": "lazy",
+            "max_height": 3364,
+            "max_width": 3364,
+            "size_type": "auto",
+            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/PR-palestrante-Claudio-Bruno-Cortex.jpg",
+            "width": 3364
+          },
+          "name_field": "Cláudio Bruno",
+          "social": [
+            {
+              "icon_social": {
+                "alt": "logo-linkedin",
+                "height": 28,
+                "loading": "lazy",
+                "max_height": 28,
+                "max_width": 29,
+                "size_type": "auto",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-linkedin.svg",
+                "width": 29
+              },
+              "link_social": {
+                "href": "#link-linkedin",
+                "type": "EXTERNAL"
+              }
+            },
+            {
+              "icon_social": {
+                "alt": "logo-facebook",
+                "height": 28,
+                "loading": "lazy",
+                "max_height": 28,
+                "max_width": 30,
+                "size_type": "auto",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-facebook.svg",
+                "width": 30
+              },
+              "link_social": {
+                "href": "#link-facebook",
+                "type": "EXTERNAL"
+              }
+            },
+            {
+              "icon_social": {
+                "alt": "logo-instagram",
+                "height": 28,
+                "loading": "lazy",
+                "max_height": 28,
+                "max_width": 30,
+                "size_type": "auto",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-instagram.svg",
+                "width": 30
+              },
+              "link_social": {
+                "href": "#link-instagram",
+                "type": "EXTERNAL"
+              }
+            }
+          ]
+        },
+        "module_id": 70543715957,
+        "section_title": "Sobre o curso",
+        "style": {
+          "background": {
+            "color": "#fff",
+            "opacity": 100
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_164935222681818",
+      "label": "Sobre o Curso",
+      "module_id": 70543715957,
+      "name": "module_164935222681818",
+      "order": 5,
+      "styles": {},
+      "type": "module"
+    },
+    "module_164935961575921": {
+      "body": {
+        "module_id": 70555408508,
+        "modules": [
+          {
+            "name_field": "MÓDULO",
+            "submodule": [
+              "Dados e comunicação institucional",
+              "Consumo de informação na era dos dados",
+              "Qual o papel do RP hoje?",
+              "Como mensurar o trabalho de RP"
+            ],
+            "title_module": "Dados e comunicação institucional"
+          },
+          {
+            "name_field": "MÓDULO",
+            "submodule": [
+              "﻿Framework de Dados e Reputação",
+              "﻿Agendamento Temático",
+              "Influenciadores",
+              "Frequência de Exposição",
+              "Gestão da Reputação",
+              "Inbound PR"
+            ],
+            "title_module": "Framework de Dados e Reputação"
+          },
+          {
+            "name_field": "MÓDULO",
+            "submodule": [
+              "Inteligência de comunicação",
+              "Highlights e insights (parte 1)",
+              "Highlights e insights (parte 2)",
+              "Comunicando com dados"
+            ],
+            "title_module": " Inteligência de comunicação"
+          }
+        ],
+        "title": "Conteúdo"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_164935961575921",
+      "label": "Conteúdo",
+      "module_id": 70555408508,
+      "name": "module_164935961575921",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

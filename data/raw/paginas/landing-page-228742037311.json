@@ -1,0 +1,449 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "campaign": "b31cdc15-28c4-4e75-854a-9d6b31e93eb9",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2023-06-20T19:35:15.447Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "[Evento] Comunicação Disruptiva e dados para inovação ",
+  "id": "228742037311",
+  "language": "pt-br",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Main\n        Landing Page",
+            "name": "dnd_area-module-1",
+            "params": {
+              "button_cta": {
+                "text_field": "Quero me inscrever"
+              },
+              "child_css": {},
+              "css": {},
+              "css_class": "dnd-module",
+              "escolha_o_tipo_de_imagem": "ebook",
+              "image_field": {
+                "alt": "Comunicação Disruptiva e dados para inovação",
+                "height": 1508,
+                "loading": "lazy",
+                "max_height": 1508,
+                "max_width": 1839,
+                "size_type": "auto",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Comunica%C3%A7%C3%A3o%20Disruptiva%20e%20dados%20para%20inova%C3%A7%C3%A3o.png",
+                "width": 1839
+              },
+              "path": "/cortex-intelligence/sections/landing-pages/lp-main-primary",
+              "schema_version": 2,
+              "smart_type": "NOT_SMART",
+              "tag": "Evento",
+              "title_h1": "<strong>Comunicação Disruptiva</strong> e dados para inovação",
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1687297654270",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Intro",
+                  "name": "widget_1687297654245",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "image_field": {
+                      "loading": "lazy",
+                      "size_type": "auto",
+                      "src": ""
+                    },
+                    "module_id": 64703636584,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Palestrantes",
+                  "name": "dnd_area-module-2",
+                  "params": {
+                    "child_css": {},
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "path": "/cortex-intelligence/sections/landing-pages/person-profiles",
+                    "perfil": [
+                      {
+                        "cargo": {
+                          "cargo_descritivo": "Head CS PR",
+                          "empresa": "na Cortex"
+                        },
+                        "foto": {
+                          "alt": "Amanda Sena",
+                          "height": 999,
+                          "loading": "lazy",
+                          "max_height": 999,
+                          "max_width": 999,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Amanda%20Sena.jpg",
+                          "width": 999
+                        },
+                        "nome": "Amanda Sena",
+                        "redes_sociais": {
+                          "facebook": {
+                            "deseja_adicionar": false,
+                            "url_field": {
+                              "href": "",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          "instagram": {
+                            "deseja_adicionar": false,
+                            "url_field": {
+                              "href": "",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          "linkedin": {
+                            "deseja_adicionar": true,
+                            "url_field": {
+                              "href": "https://www.linkedin.com/in/amandasenamartins/",
+                              "type": "EXTERNAL"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "cargo": {
+                          "cargo_descritivo": " Product Manager",
+                          "empresa": "na Cortex"
+                        },
+                        "foto": {
+                          "alt": "claudia",
+                          "height": 560,
+                          "loading": "lazy",
+                          "max_height": 560,
+                          "max_width": 560,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/claudia.jpg",
+                          "width": 560
+                        },
+                        "nome": "Claudia Bogossian",
+                        "redes_sociais": {
+                          "facebook": {
+                            "deseja_adicionar": false,
+                            "url_field": {
+                              "href": "",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          "instagram": {
+                            "deseja_adicionar": false,
+                            "url_field": {
+                              "href": "",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          "linkedin": {
+                            "deseja_adicionar": true,
+                            "url_field": {
+                              "href": "https://www.linkedin.com/in/claudia-bogossian-23883048/",
+                              "type": "EXTERNAL"
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "richtext_field": "Trilha de maturidade e Inovação em Dados para Comunicação",
+                    "schema_version": 2,
+                    "smart_type": "NOT_SMART",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Palestrantes",
+                  "name": "module_1687297855949",
+                  "params": {
+                    "child_css": {},
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "path": "/cortex-intelligence/sections/landing-pages/person-profiles",
+                    "perfil": [
+                      {
+                        "cargo": {
+                          "cargo_descritivo": "Data and Insights Coordinator",
+                          "empresa": "no iFood"
+                        },
+                        "foto": {
+                          "alt": "Carolina",
+                          "height": 1426,
+                          "loading": "lazy",
+                          "max_height": 1426,
+                          "max_width": 1427,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Carolina.png",
+                          "width": 1427
+                        },
+                        "nome": "Carolina Guimarães",
+                        "redes_sociais": {
+                          "facebook": {
+                            "deseja_adicionar": false,
+                            "url_field": {
+                              "href": "",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          "instagram": {
+                            "deseja_adicionar": false,
+                            "url_field": {
+                              "href": "",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          "linkedin": {
+                            "deseja_adicionar": true,
+                            "url_field": {
+                              "href": "https://www.linkedin.com/in/carolinalomelino/",
+                              "type": "EXTERNAL"
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "richtext_field": "<p><span>Comunicação Disruptiva e dados para inovação</span></p>",
+                    "schema_version": 2,
+                    "smart_type": "NOT_SMART",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Formulário",
+            "name": "dnd_area-module-3",
+            "params": {
+              "child_css": {},
+              "css": {},
+              "css_class": "dnd-module",
+              "extra_classes": "widget-type-form",
+              "form": {
+                "follow_up_type_automation": false,
+                "follow_up_type_simple": false,
+                "form": {
+                  "form_id": "fd67f8cc-ade4-4938-bcd5-44f308810bc6",
+                  "form_type": "HUBSPOT",
+                  "message": "Obrigado por enviar o formulário.",
+                  "redirect_id": 121484967560,
+                  "response_type": "redirect"
+                },
+                "notifications_are_overridden": false,
+                "title": "Preencha o cadastro para participar do evento"
+              },
+              "path": "/cortex-intelligence/modules/form-content-sticky",
+              "richtext_field": "<p><span>Espera-se, cada vez mais, que a Comunicação entregue resultados palpáveis e contribua com os objetivos do negócio. Mas isso não vem sem desafios:<strong> é preciso pensar e agir tendo os dados como eixo direcionador da área para inovar.<br></strong></span></p>\n<p><span>Preparamos uma tarde imperdível, no próximo dia <strong>6 de julho</strong>, para ajudar sua empresa a avançar nesse tema <strong>com conteúdos da Cortex e do iFood. Vamos juntos?</strong></span></p>\n<p><span><strong>Data: </strong>06/07<br></span><span><strong>Horário: </strong>11h30<br><strong>Local: </strong>Barolo Trattoria<br><strong>Endereço: </strong>Rua Padre João Manuel, 1249 - Jardins - São Paulo</span></p>\n<p><span><span aria-label=\"\" data-stringify-type=\"paragraph-break\"></span><strong data-stringify-type=\"bold\">Confira a programação completa:</strong><br><strong>11h30 - 12h:</strong> Welcome Coffee<br><strong>12h -12h05: </strong>Abertura<br><strong>12h05 - 12h20: </strong>Trilha de maturidade e Inovação em Dados para Comunicação, Amanda Sena, Head CS PR na Cortex, e Claudia Bogossian, Product Manager na Cortex<br><strong>12h20 - 12h50: </strong>Comunicação Disruptiva e dados para inovação, Carolina Guimarães, Data and Insights Coordinator no iFood<br><strong>12h50 - 13h00: </strong>Perguntas e Respostas<br><strong>13h00 - 14h30:</strong> Almoço, café e networking<br><strong>14h30:</strong> Encerramento</span><span></span></p>\n<p><span>*Convite pessoal e intransferível.</span><br><span>**Sua participação será confirmada após o preenchimento do formulário.<br><br></span><strong>Evento gratuito e com vagas limitadas. Inscreva-se já!</strong></p>",
+              "schema_version": 2,
+              "smart_objects": [],
+              "smart_type": "NOT_SMART",
+              "style": {
+                "change_section_custom_form": false,
+                "cor_da_fonte": "black",
+                "form_color": "black",
+                "plano_de_fundo": {
+                  "background_color": {},
+                  "gradient": {}
+                }
+              },
+              "title": "Os dados estão provocando uma revolução na comunicação corporativa. Sua empresa tem explorado esse potencial?",
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Participe do evento da Cortex com muito conteúdo sobre como transformar sua área de Comunicação com inteligência! ",
+  "name": "[PR] Evento - LP - Comunicação Disruptiva e dados para inovação NOVA",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2023-06-20T21:56:44Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "evento-comunicacao-disruptiva-e-dados-para-inovacao",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/eventos.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:40:57.110Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/evento-comunicacao-disruptiva-e-dados-para-inovacao",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_neutral"
+      },
+      "module_id": 63321694364,
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    }
+  }
+}

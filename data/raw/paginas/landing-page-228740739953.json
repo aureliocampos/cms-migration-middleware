@@ -1,0 +1,368 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-03-01T14:18:15.177Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "https://f.hubspotusercontent30.net/hubfs/8917234/pr-banner-social-meetup-indice-inbound-pr.png",
+  "featuredImageAltText": "[webinar] Índice Inbound PR",
+  "htmlTitle": "[webinar] Índice Inbound PR",
+  "id": "228740739953",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 156,
+              "g": 61,
+              "r": 110
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 70
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 70
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1614607582158",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Logotipo",
+                  "name": "widget_1614607656828",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "logo negativo-2",
+                      "height": 20,
+                      "override_inherited_src": true,
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/logo%20negativo-2.png",
+                      "width": 120
+                    },
+                    "module_id": 1155232,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1614607581941",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div style=\"text-align: center; font-size: 20px;\"><span>&nbsp;</span></div>\n<div style=\"text-align: center; font-size: 20px;\"><span style=\"color: #ffffff;\">Meetup gravado</span></div>\n<div style=\"text-align: center;\">&nbsp;</div>\n<div style=\"text-align: center; font-size: 40px;\"><span style=\"color: #ffffff;\"><strong>Índice </strong></span><strong><span style=\"color: #ff3c82;\">Inbound PR:</span></strong></div>\n<div style=\"text-align: center; font-size: 40px;\"><span style=\"color: #ffffff;\">o que é e como aplicar o Inbound PR na prática</span></div>\n<div style=\"text-align: center;\">&nbsp;</div>\n<div style=\"text-align: center; font-size: 20px;\"><span style=\"color: #ff3c82;\"><strong>Com apresentação de dados exclusivos</strong></span></div>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16146078992232",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Video",
+                  "name": "widget_1614607899222",
+                  "params": {
+                    "css": {
+                      "padding-left": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "embed_field": {
+                      "height": 339,
+                      "max_height": 113,
+                      "max_width": 200,
+                      "oembed_response": {
+                        "author_name": "CORTEX INTELLIGENCE",
+                        "author_url": "https://www.youtube.com/channel/UCjdeJIfiL06ytSWxvGTiL5A",
+                        "height": "113",
+                        "html": "<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/k3Io0EVEkFI?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>",
+                        "provider_name": "YouTube",
+                        "provider_url": "https://www.youtube.com/",
+                        "thumbnail_height": "360",
+                        "thumbnail_url": "https://i.ytimg.com/vi/k3Io0EVEkFI/hqdefault.jpg",
+                        "thumbnail_width": "480",
+                        "title": "Webinar: Índice Inbound PR",
+                        "type": "video",
+                        "version": "1.0",
+                        "width": "200"
+                      },
+                      "oembed_url": "https://youtu.be/k3Io0EVEkFI",
+                      "size_type": "auto_full_width",
+                      "source_type": "oembed",
+                      "width": 600
+                    },
+                    "module_id": 35056501883,
+                    "schema_version": 2,
+                    "video_type": "embed"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-5",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-6",
+                  "params": {
+                    "coluna_de_texto_1": "<h2>Sobre o meetup</h2>\n<p><span>Nosso evangelista de dados, Cláudio Bruno, apresentou o Índice Inbound PR, metodologia da Cortex que desenvolve um ranking das empresas que adotam as melhores estratégias de SEO e Inbound PR.</span></p>\n<p><span>Além apresentar o Índice e a </span><span>metodologia utilizada para construí-lo, o webinar:</span></p>",
+                    "coluna_de_texto_2": "<p><span>✅ Explicou insights gerais sobre o que funciona na estratégia de Inbound PR;</span></p>\n<p><span>✅ Informou que métricas devem ser utilizadas para avaliar a efetividade dessas ações;<br><br></span><span>✅ Trouxe cases de empresas que se destacaram em Inbound PR no Natal e na Black Friday.</span></p>\n<p>&nbsp;</p>",
+                    "css_class": "dnd-module",
+                    "path": "../modules/two-column-text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "grupo_de_convidados": [
+                      {
+                        "border_radius": 100,
+                        "border_size": 5,
+                        "cargo": "Evangelista de dados na Cortex",
+                        "image_field": {
+                          "alt": "palestrante-webinar-caco",
+                          "height": 180,
+                          "loading": "lazy",
+                          "max_height": 200,
+                          "max_width": 200,
+                          "size_type": "exact",
+                          "src": "https://f.hubspotusercontent30.net/hubfs/8917234/palestrante-webinar-caco.jpg",
+                          "width": 180
+                        },
+                        "nome": "Cláudio Bruno"
+                      }
+                    ],
+                    "path": "../modules/components/cards-people",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "O que é e como aplicar o conceito de Inbound PR na prática",
+  "name": "[PR] Meetup - TR - 19/01/2021 - Índice de Inbound PR (webinar-indice-inbound-pr-tr)",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-03-01T17:09:05Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "webinar-indice-inbound-pr-tr",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/landing-page--meetup.html",
+  "translations": {},
+  "updatedAt": "2023-12-13T13:27:39.261Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/webinar-indice-inbound-pr-tr",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_pr"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

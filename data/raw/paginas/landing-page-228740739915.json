@@ -1,0 +1,363 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-02-25T15:01:51.838Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Cortex Research - O novo protagonismo da comunicação empresarial",
+  "id": "228740739915",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 100
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 100
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1140
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-2",
+                  "params": {
+                    "banner_background": {
+                      "imagem_de_fundo": {
+                        "alt": "Banner-PR-research-LP-novo-protagonismo-comunicacao-empresarial",
+                        "height": 1181,
+                        "max_height": 1181,
+                        "max_width": 1920,
+                        "src": "https://f.hubspotusercontent30.net/hubfs/8917234/Banner-PR-research-LP-novo-protagonismo-comunicacao-empresarial.png",
+                        "width": 1920
+                      },
+                      "tipo_de_fundo": "background-image"
+                    },
+                    "css_class": "dnd-module",
+                    "logotipo_field": [
+                      {
+                        "alt": "logo-cortex-research",
+                        "height": 400,
+                        "loading": "lazy",
+                        "max_height": 400,
+                        "max_width": 400,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent30.net/hubfs/8917234/logo-cortex-research.svg",
+                        "width": 400
+                      }
+                    ],
+                    "path": "../modules/banners/banner-primary",
+                    "schema_version": 2,
+                    "texto_do_banner": "<h1 class=\"banner__title\" style=\"text-align: center;\">O novo protagonismo <br>da imprensa</h1>\n<p><strong>Conheça o estudo </strong><span>que mostra o novo protagonismo do jornalismo e das relações públicas nessa nova era.</span></p>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p><span style=\"font-size: 18px;\"><strong>Saiba mais sobre o estudo</strong></span></p>\n<p><span>Teria a mídia tradicional menos impacto sobre a opinião pública atualmente? <br><br>O estudo \"Cortex Research: o novo protagonismo da imprensa\" revela que, ao contrário da percepção compartilhada por grande parte das pessoas, a grande mídia é um meio ainda mais relevante para construir reputação nos dias de hoje.<br><br>O relatório foi apresentado em primeira mão no evento <span style=\"font-weight: bold;\">Cortex Research</span>, promovido pela Cortex com apoio da Aberje. A ação reuniu especialistas e gestores de comunicação para discutir o novo papel da imprensa em 11 de abril, em São Paulo, depois no Rio, em 24 de junho de 2019.</span></p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-5",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "follow_up_type_automation": true,
+                    "follow_up_type_simple": false,
+                    "form": {
+                      "form_id": "2f634c8a-098c-421f-8b4b-cf8f84504389",
+                      "form_type": "HUBSPOT",
+                      "message": "Thanks for submitting the form.",
+                      "redirect_id": 41965193574,
+                      "response_type": "redirect"
+                    },
+                    "form_follow_ups_workflow_id": 22575472,
+                    "path": "@hubspot/form",
+                    "schema_version": 2,
+                    "title": "Preencha para baixar gratuitamente o eBook"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {},
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16141065839932",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Video PR",
+                  "name": "widget_1614106583546",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 41734544187,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-8",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "section-brand-cta",
+                  "name": "dnd_area-main-module-9",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "logo": {
+                      "alt": "logotipo-pr-branco-128px-8",
+                      "height": 68,
+                      "loading": "lazy",
+                      "max_height": 68,
+                      "max_width": 129,
+                      "size_type": "auto",
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/logotipo-pr-branco-128px-8.png",
+                      "width": 129
+                    },
+                    "path": "/hs-cortex-theme/modules/components-section/section-brand-cta",
+                    "schema_version": 2,
+                    "texto": "<p style=\"font-size: 24px; text-align: center;\"><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Transforme dados em inteligência de vendas</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Obtenha respostas preditivas</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Lidere o</em> crescimento</span></p>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Entenda sobre o novo protagonismo da imprensa na era dos dados.",
+  "name": "[PR] Research - LP - O novo protagonismo da comunicação empresarial (cortex-research-resumo-executivo)",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-02-25T15:18:48Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "cortex-research-resumo-executivo",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/landing-page--ebook.html",
+  "translations": {},
+  "updatedAt": "2023-12-11T12:24:09.308Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/cortex-research-resumo-executivo",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_pr"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

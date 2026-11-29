@@ -1,0 +1,552 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-03-08T19:21:44.873Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Semana do Profissional de RP",
+  "id": "228743872800",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 0.2,
+              "b": 156,
+              "g": 61,
+              "r": 110
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 80
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 80
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-5",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1615233621878",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "30px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<p style=\"text-align: center; font-size: 30px;\"><span>Você está inscrito para participar da </span><strong>Semana do Profissional de </strong><span style=\"color: #ff425b;\"><strong>RP</strong></span><span>!</span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Button",
+                  "name": "widget_1615236429858",
+                  "params": {
+                    "button_text": "Adicionar dia 1 ao Google Agenda",
+                    "css": {
+                      "background-color": "#ff425b",
+                      "padding-bottom": "15px",
+                      "padding-left": "15px",
+                      "padding-right": "15px",
+                      "padding-top": "15px"
+                    },
+                    "css_class": "dnd-module",
+                    "link": {
+                      "no_follow": false,
+                      "open_in_new_tab": false,
+                      "url": {
+                        "href": "https://www.google.com/calendar/render?action=TEMPLATE&text=Semana+do+Profissional+de+RP%3A+O+novo+perfil+do+profissional+de+RP&details=O+Dia+Nacional+das+Rela%C3%A7%C3%B5es+P%C3%BAblicas%2C+em+02%2F12%2C+j%C3%A1+est%C3%A1+chegando.+Ent%C3%A3o%2C+nada+melhor+para+valorizar+essa+data+do+que+promover+a+Semana+do+Profissional+de+RP%21%0A%0AV%C3%A3o+ser+tr%C3%AAs+dias+de+palestras+com+convidados+para+l%C3%A1+de+especiais.+Especialistas+e+empresas+renomadas+no+mercado+v%C3%A3o+debater+sobre+o+novo+perfil+do+profissional+de+RP%2C+as+m%C3%A9tricas+que+estar%C3%A3o+em+evid%C3%AAncia+em+2021+e+fazer+uma+an%C3%A1lise+sobre+como+a+comunica%C3%A7%C3%A3o+corporativa+lidou+com+a+crise+da+Covid-19%2C+bem+como+o+que+pode+fazer+para+se+preparar+para+uma+poss%C3%ADvel+segunda+onda.%0A%0A%0A%0AID+da+reuni%C3%A3o%3A+813+3047+9721%0ASenha%3A+311095&location=https%3A%2F%2Fus02web.zoom.us%2Fmeeting%2Fregister%2FtZUudOmsqTItGNVZ930gHAo_PwIGPbjbHShW&dates=20201201T120000Z%2F20201201T130000Z&tmeid=Nmx1aWlkNmxjdnE5cThjZHZzOHV0M2tpY3YgY181cmpxOTFnOXQ3ZW1zMGloNjEwbWFqaXNhOEBn&tmsrc=c_5rjq91g9t7ems0ih610majisa8%40group.calendar.google.com",
+                        "type": "EXTERNAL"
+                      }
+                    },
+                    "module_id": 8243667,
+                    "schema_version": 2,
+                    "style": {
+                      "button_color": {
+                        "color": "#000000",
+                        "opacity": 0
+                      },
+                      "button_font": {
+                        "color": "#FFFFFF",
+                        "fallback": "sans-serif",
+                        "font": "Open Sans",
+                        "font_set": "GOOGLE",
+                        "size": 18,
+                        "size_unit": "px",
+                        "styles": {},
+                        "variant": "600"
+                      },
+                      "button_hover_color": {
+                        "color": "#CCCCCC",
+                        "opacity": 0
+                      },
+                      "override_default_style": true,
+                      "text_hover_color": {
+                        "color": "#FFFFFF",
+                        "opacity": 100
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Button",
+                  "name": "module_1615236643180",
+                  "params": {
+                    "button_text": "Adicionar dia 2 ao Google Agenda",
+                    "css": {
+                      "background-color": "#ff425b",
+                      "margin-bottom": "0px",
+                      "margin-top": "20px",
+                      "padding-bottom": "15px",
+                      "padding-left": "15px",
+                      "padding-right": "15px",
+                      "padding-top": "15px"
+                    },
+                    "css_class": "dnd-module",
+                    "link": {
+                      "no_follow": false,
+                      "open_in_new_tab": false,
+                      "url": {
+                        "href": "https://www.google.com/calendar/render?action=TEMPLATE&text=Semana+do+Profissional+de+RP%3A+Principais+m%C3%A9tricas+de+RP+para+2021&details=O+Dia+Nacional+das+Rela%C3%A7%C3%B5es+P%C3%BAblicas%2C+em+02%2F12%2C+j%C3%A1+est%C3%A1+chegando.+Ent%C3%A3o%2C+nada+melhor+para+valorizar+essa+data+do+que+promover+a+Semana+do+Profissional+de+RP%21%0A%0AV%C3%A3o+ser+tr%C3%AAs+dias+de+palestras+com+convidados+para+l%C3%A1+de+especiais.+Especialistas+e+empresas+renomadas+no+mercado+v%C3%A3o+debater+sobre+o+novo+perfil+do+profissional+de+RP%2C+as+m%C3%A9tricas+que+estar%C3%A3o+em+evid%C3%AAncia+em+2021+e+fazer+uma+an%C3%A1lise+sobre+como+a+comunica%C3%A7%C3%A3o+corporativa+lidou+com+a+crise+da+Covid-19%2C+bem+como+o+que+pode+fazer+para+se+preparar+para+uma+poss%C3%ADvel+segunda+onda.%0A%0A%0A%0AID+da+reuni%C3%A3o%3A+817+0090+2937%0ASenha%3A+217589&location=https%3A%2F%2Fus02web.zoom.us%2Fmeeting%2Fregister%2FtZUqd-mhrjkjGdMJzSDV6n-RtqVOLzGzToc3&dates=20201202T120000Z%2F20201202T130000Z&tmeid=NnJ0cGdwNXR1ODZ0YzNhcmluMTAxaDk1N3IgY181cmpxOTFnOXQ3ZW1zMGloNjEwbWFqaXNhOEBn&tmsrc=c_5rjq91g9t7ems0ih610majisa8%40group.calendar.google.com",
+                        "type": "EXTERNAL"
+                      }
+                    },
+                    "module_id": 8243667,
+                    "schema_version": 2,
+                    "style": {
+                      "button_color": {
+                        "color": "#000000",
+                        "opacity": 0
+                      },
+                      "button_font": {
+                        "color": "#FFFFFF",
+                        "fallback": "sans-serif",
+                        "font": "Open Sans",
+                        "font_set": "GOOGLE",
+                        "size": 18,
+                        "size_unit": "px",
+                        "styles": {},
+                        "variant": "600"
+                      },
+                      "button_hover_color": {
+                        "color": "#CCCCCC",
+                        "opacity": 0
+                      },
+                      "override_default_style": true,
+                      "text_hover_color": {
+                        "color": "#FFFFFF",
+                        "opacity": 100
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Button",
+                  "name": "module_1615236681814",
+                  "params": {
+                    "button_text": "Adicionar dia 3 ao Google Agenda",
+                    "css": {
+                      "background-color": "#ff425b",
+                      "margin-bottom": "20px",
+                      "margin-top": "20px",
+                      "padding-bottom": "15px",
+                      "padding-left": "15px",
+                      "padding-right": "15px",
+                      "padding-top": "15px"
+                    },
+                    "css_class": "dnd-module",
+                    "link": {
+                      "no_follow": false,
+                      "open_in_new_tab": false,
+                      "url": {
+                        "href": "https://www.google.com/calendar/render?action=TEMPLATE&text=Semana+do+Profissional+de+RP%3A+Covid-19%3A+retrospectiva%2C+retomada+e+planejamento+para+a+segunda+onda&details=O+Dia+Nacional+das+Rela%C3%A7%C3%B5es+P%C3%BAblicas%2C+em+02%2F12%2C+j%C3%A1+est%C3%A1+chegando.+Ent%C3%A3o%2C+nada+melhor+para+valorizar+essa+data+do+que+promover+a+Semana+do+Profissional+de+RP%21%0A%0AV%C3%A3o+ser+tr%C3%AAs+dias+de+palestras+com+convidados+para+l%C3%A1+de+especiais.+Especialistas+e+empresas+renomadas+no+mercado+v%C3%A3o+debater+sobre+o+novo+perfil+do+profissional+de+RP%2C+as+m%C3%A9tricas+que+estar%C3%A3o+em+evid%C3%AAncia+em+2021+e+fazer+uma+an%C3%A1lise+sobre+como+a+comunica%C3%A7%C3%A3o+corporativa+lidou+com+a+crise+da+Covid-19%2C+bem+como+o+que+pode+fazer+para+se+preparar+para+uma+poss%C3%ADvel+segunda+onda.%0A%0A%0A%0AID+da+reuni%C3%A3o%3A+831+8696+3805%0ASenha%3A+607702&location=https%3A%2F%2Fus02web.zoom.us%2Fmeeting%2Fregister%2FtZcsf--hqDgiGtEODeR-cdmi9eJQxPFrtJYY&dates=20201203T120000Z%2F20201203T130000Z&tmeid=NmFjYTBiMXJpZzhmcnE3aGdydWcxNnI2dTYgY181cmpxOTFnOXQ3ZW1zMGloNjEwbWFqaXNhOEBn&tmsrc=c_5rjq91g9t7ems0ih610majisa8%40group.calendar.google.com",
+                        "type": "EXTERNAL"
+                      }
+                    },
+                    "module_id": 8243667,
+                    "schema_version": 2,
+                    "style": {
+                      "button_color": {
+                        "color": "#000000",
+                        "opacity": 0
+                      },
+                      "button_font": {
+                        "color": "#FFFFFF",
+                        "fallback": "sans-serif",
+                        "font": "Open Sans",
+                        "font_set": "GOOGLE",
+                        "size": 18,
+                        "size_unit": "px",
+                        "styles": {},
+                        "variant": "600"
+                      },
+                      "button_hover_color": {
+                        "color": "#CCCCCC",
+                        "opacity": 0
+                      },
+                      "override_default_style": true,
+                      "text_hover_color": {
+                        "color": "#FFFFFF",
+                        "opacity": 100
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1615236737329",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<h2 style=\"text-align: left;\"><span>Mas não se preocupe, um dia antes de cada palestra vamos te lembrar do nosso encontro.</span></h2>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16152365830462",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-6",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<h2 style=\"text-align: center;\">VEJA O QUE TEMOS DE MAIS RECENTE EM CONTEÚDOS</h2>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-7",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-8",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "path": "../modules/components/separator-content",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-9",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "path": "../modules/components/cards-resources",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-10",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-11",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "path": "../modules/components/separator-content-mi",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-12",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "path": "../modules/components/cards-resources-mi",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Impulsione seus resultados de comunicação em 2021 e leve seu departamento para a era dos dados!",
+  "name": "[PR] Evento - TY - 01/12/2020 - Semana do Profissiona de RP #1",
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-03-08T20:54:04Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "obrigado-semana-do-profissional-de-rp-dezembro",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/thank-you-page.html",
+  "translations": {},
+  "updatedAt": "2025-10-06T06:21:35.306Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/obrigado-semana-do-profissional-de-rp-dezembro",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

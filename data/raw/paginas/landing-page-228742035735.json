@@ -1,0 +1,427 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-03-11T21:33:27.642Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Meetup: O mindset data driven",
+  "id": "228742035735",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://f.hubspotusercontent30.net/hubfs/8917234/MI-headerlp-meetup-mindset.jpg"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 70
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 70
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1614607582158",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Logotipo",
+                  "name": "widget_1614607656828",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "logo negativo-2",
+                      "height": 20,
+                      "override_inherited_src": true,
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/logo%20negativo-2.png",
+                      "width": 120
+                    },
+                    "module_id": 1155232,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1614607581941",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div style=\"text-align: center; font-size: 20px;\"><span>&nbsp;</span></div>\n<div style=\"text-align: center; font-size: 20px;\"><span style=\"color: #ffffff;\">Meetup gravado - 24/09/2020</span></div>\n<div style=\"text-align: center;\">&nbsp;</div>\n<div style=\"text-align: center; font-size: 40px;\"><span style=\"color: #ffffff;\"><strong>O mindset data driven<br></strong></span></div>\n<div style=\"text-align: center; font-size: 20px;\">&nbsp;</div>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16146078992232",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Video",
+                  "name": "widget_1614607899222",
+                  "params": {
+                    "css": {
+                      "padding-left": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "embed_field": {
+                      "height": 113,
+                      "max_height": 113,
+                      "max_width": 200,
+                      "oembed_response": {
+                        "author_name": "CORTEX INTELLIGENCE",
+                        "author_url": "https://www.youtube.com/channel/UCjdeJIfiL06ytSWxvGTiL5A",
+                        "height": "113",
+                        "html": "<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/W0DwX_3s9BA?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>",
+                        "provider_name": "YouTube",
+                        "provider_url": "https://www.youtube.com/",
+                        "thumbnail_height": "360",
+                        "thumbnail_url": "https://i.ytimg.com/vi/W0DwX_3s9BA/hqdefault.jpg",
+                        "thumbnail_width": "480",
+                        "title": "Gravação do meetup O Mindset Data Driven - 24/09",
+                        "type": "video",
+                        "version": "1.0",
+                        "width": "200"
+                      },
+                      "oembed_url": "https://youtu.be/W0DwX_3s9BA",
+                      "size_type": "auto_full_width",
+                      "source_type": "oembed",
+                      "width": 200
+                    },
+                    "module_id": 35056501883,
+                    "schema_version": 2,
+                    "video_type": "embed"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-5",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-6",
+                  "params": {
+                    "coluna_de_texto_1": "<h2>Sobre o meetup</h2>\n<p><span>A necessidade das empresas em relação ao quadro de funcionários mudou. Agora, profissionais com perfis analíticos são requeridos em praticamente todas as áreas da empresa, seja na comunicação corporativa, na área de inteligência de mercado ou no setor de vendas.</span></p>\n<p><span>Essa necessidade se intensificou ainda mais com a crise da Covid-19. Os orçamentos enxutos não deixam mais espaço para achismos. </span><strong>As decisões precisam ser baseadas em dados para serem mais assertivas.</strong></p>",
+                    "coluna_de_texto_2": "<p><span>Por isso, a Cortex decidiu promover um meetup para debater sobre o assunto. Entre os temas, serão abordados:</span></p>\n<ul>\n<li><span>Como e por que os profissionais devem desenvolver um mindset data driven;</span></li>\n<li><span>Como as empresas estão se estruturando para receber novos perfis de colaboradores, orientados por dados;</span></li>\n<li><span>Como </span><strong>criar uma cultura analítica</strong><span> que preze por ver o filme do seu mercado, não apenas retratos esporádicos;</span></li>\n<li><strong>Dicas práticas</strong><span> para aplicar na sua empresa e muito mais!</span></li>\n</ul>",
+                    "css_class": "dnd-module",
+                    "path": "../modules/two-column-text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "grupo_de_convidados": [
+                      {
+                        "border_color": {
+                          "color": "#6E3D9C",
+                          "opacity": 100
+                        },
+                        "border_radius": 100,
+                        "border_size": 5,
+                        "cargo": "Business Analytics & Pricing Sr. Manager Latam na GE Healthcare",
+                        "image_field": {
+                          "alt": "MI-palestrante-jonatas-veloso",
+                          "height": 199,
+                          "loading": "lazy",
+                          "max_height": 199,
+                          "max_width": 199,
+                          "size_type": "exact",
+                          "src": "https://f.hubspotusercontent30.net/hubfs/8917234/MI-palestrante-jonatas-veloso.jpg",
+                          "width": 199
+                        },
+                        "nome": "Jônatas Veloso"
+                      },
+                      {
+                        "border_radius": 100,
+                        "border_size": 5,
+                        "cargo": "Diretor Executivo de Marketing e Serviços ao Trabalhador na VR Benefícios                      ",
+                        "image_field": {
+                          "alt": "MI-palestrante-paulo-grigorosvisk",
+                          "height": 201,
+                          "loading": "lazy",
+                          "max_height": 3149,
+                          "max_width": 3127,
+                          "size_type": "exact",
+                          "src": "https://f.hubspotusercontent30.net/hubfs/8917234/MI-palestrante-paulo-grigorosvisk.jpg",
+                          "width": 200
+                        },
+                        "nome": "Paulo Grigorovski"
+                      },
+                      {
+                        "border_color": {
+                          "color": "#6E3D9C",
+                          "opacity": 100
+                        },
+                        "border_radius": 100,
+                        "border_size": 5,
+                        "cargo": "Head of Onboarding and Professional Services na Cortex",
+                        "image_field": {
+                          "alt": "convidada-patricia",
+                          "height": 600,
+                          "loading": "lazy",
+                          "max_height": 200,
+                          "max_width": 200,
+                          "size_type": "auto_custom_max",
+                          "src": "https://f.hubspotusercontent30.net/hubfs/8917234/convidada-patricia.jpg",
+                          "width": 600
+                        },
+                        "nome": "Patricia Romancini"
+                      },
+                      {
+                        "border_color": {
+                          "color": "#6E3D9C",
+                          "opacity": 100
+                        },
+                        "border_radius": 100,
+                        "border_size": 5,
+                        "cargo": "Evangelista de dados na Cortex",
+                        "image_field": {
+                          "alt": "palestrante-webinar-caco-1",
+                          "height": 200,
+                          "loading": "lazy",
+                          "max_height": 200,
+                          "max_width": 200,
+                          "size_type": "auto_custom_max",
+                          "src": "https://f.hubspotusercontent30.net/hubfs/8917234/palestrante-webinar-caco-1.jpg",
+                          "width": 200
+                        },
+                        "nome": "Cláudio Bruno"
+                      }
+                    ],
+                    "path": "../modules/components/cards-people",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Como as empresas estão se preparando para desenvolver estratégias orientadas por dados",
+  "name": "[PR] Meetup - TY - 24/09/2020 - O mindset data driven (obrigado-meetup-mindset-datadrive-2409)",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-03-11T21:45:43Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "obrigado-meetup-mindset-datadrive-2409",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/landing-page--meetup.html",
+  "translations": {},
+  "updatedAt": "2025-10-06T06:21:57.294Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/obrigado-meetup-mindset-datadrive-2409",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_pr"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

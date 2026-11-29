@@ -60,13 +60,60 @@ As decisões de nível de projeto estão detalhadas nos ADRs em [docs/adr/](../d
 - **Date**: 2026-11-27
 - **Status**: active
 
+### AD-008
+- **Decision**: `node:sqlite` embutido, com `--disable-warning=ExperimentalWarning` nos scripts e todo o uso isolado em `src/store/`. Ver [ADR-008](../docs/adr/008-sqlite-embutido-node.md)
+- **Reason**: mantém zero dependências (AD-001)
+- **Trade-off**: o módulo é experimental no Node 24
+- **Scope**: `src/store/` e `package.json`
+- **Date**: 2026-11-28
+- **Status**: active
+
+### AD-009
+- **Decision**: APIs legadas `GET /content/api/v4/custom_widgets` (mapa `moduleId → path`) e `GET /content/api/v2/templates` (lista de templates), só leitura e com queda controlada. Ver [ADR-009](../docs/adr/009-apis-legadas-para-modulos-e-templates.md)
+- **Reason**: são as únicas fontes encontradas para resolver o `module_id` e listar os órfãos
+- **Trade-off**: são APIs legadas, sem data de desativação documentada
+- **Scope**: `src/extract/` e `config/hubspot.json`
+- **Date**: 2026-11-28
+- **Status**: active
+
+### AD-010
+- **Decision**: o MD de cada página tem front matter com valores em JSON e um bloco ` ```json bloco ` por módulo, verificado na leitura de volta. Ver [ADR-010](../docs/adr/010-markdown-verificavel-como-formato-de-conteudo.md)
+- **Reason**: o MD recria as páginas sem revisão humana
+- **Trade-off**: o arquivo fica maior
+- **Scope**: `src/transform/` e as fases seguintes
+- **Date**: 2026-11-28
+- **Status**: active
+
+### AD-011
+- **Decision**: `@marketplace` entra em `temasNativos` (`config/migracao.json`), junto com o `@hubspot`. Sem ADR próprio: é um valor de configuração previsto na DEP-09
+- **Reason**: decisão do usuário depois da execução real da Fase 1
+- **Trade-off**: os módulos do `@marketplace` saem da regra de legado e dos candidatos à exclusão; os templates dele seguem como candidatos, porque a REP-04 só filtra os nativos nos módulos
+- **Scope**: `config/migracao.json`, `report` e o cálculo de legado
+- **Date**: 2026-11-28
+- **Status**: active
+
 ## Handoff
 
-- **Feature**: `.specs/features/fase-0-validacao-api`
-- **Phase / Task**: Execute concluído — T1 a T14, Verifier PASS na iteração 2 ([validation.md](features/fase-0-validacao-api/validation.md))
-- **Completed**: T1 a T14; segurança S1 a S7 corrigidos ou aplicados; correções do Verifier em `5b76053`, `a789661` e `224f989`
+- **Feature**: `.specs/features/fase-1-inventario-extracao`
+- **Phase / Task**: Execute concluído (T1 a T27). Execução real na sandbox concluída em 2026-11-28 (`89f9eff`)
+- **Completed**:
+  - T1 a T20 em 4 lotes, com a validação de borda entre os lotes;
+  - 3 rodadas do Verifier (FAIL, FAIL e 44/44 com 2 lacunas Minor, fechadas pelo orquestrador; ver `validation.md`);
+  - Fase E (T21 a T24: E4 e E6) e Fase F (T25 a T27 mais `80ae60f` e `c0031b0`: E8, a partir da execução real);
+  - correções `edaaf58` (`createdAt`) e `357ed6b` (`published`);
+  - 369 testes.
+- **Resultado real**:
+  - 1.841 páginas, que batem com o `total` da API, todas em `md_gerado`;
+  - 1.778 páginas dependem de legado (1.381 das 1.442 não arquivadas);
+  - 63 páginas estão só em `cortex`;
+  - 627 templates e 311 módulos são candidatos à exclusão.
 - **In-progress** (file:line): nenhum
-- **Next step**: F5 e F6 aplicados em 2026-11-28. Etapa 5: o usuário cola o token no `.env`, roda `check-token` e `amostras`, informa 4 IDs e 2 caminhos; gerar o relatório e ler só `data/raw/relatorio-campos.md`
-- **Blockers**: token da sandbox e IDs/caminhos reais (usuário)
+- **Next step**: o usuário revisa o painel e decide os pontos em aberto:
+  - se `@marketplace` entra em `temasNativos`;
+  - 39 `module_id` fora da listagem v4, provavelmente nativos, como `1155639`;
+  - os módulos nativos contados em "módulos não encontrados";
+  - os relativos que não existem mais;
+  - o merge da branch.
+- **Blockers**: nenhum
 - **Uncommitted files**: nenhum
-- **Branch**: fase-0/validacao-api (push até `e30b8f8` feito pelo usuário; correções do Verifier e este registro ainda locais)
+- **Branch**: `fase-1/inventario-extracao` (commits depois do último push do usuário ainda locais)

@@ -78,3 +78,33 @@ export async function fetchPageById({ client, types, id, typeId, outDir }) {
   }
   throw new PageNotFoundError(idValido, candidatos.map((t) => t.id));
 }
+
+// INV-07: o erro da listagem leva o tipo e o número da página da paginação. A mensagem do
+// cliente já vem mascarada; o erro original fica em cause.
+export class ListagemError extends Error {
+  constructor(tipo, numeroPagina, causa) {
+    super(`Falha na listagem de ${tipo}, página ${numeroPagina}: ${causa?.message}`, { cause: causa });
+    this.name = 'ListagemError';
+    this.tipo = tipo;
+    this.numeroPagina = numeroPagina;
+  }
+}
+
+// INV-01: percorre a listagem seguindo paging.next.after até ele não vir mais. Devolve cada página
+// com o número da página da paginação. A deduplicação por (tipo, id) fica com quem chama.
+export async function* listAllPages({ client, type, pageSize = 100 }) {
+  let after;
+  for (let numeroPagina = 1; ; numeroPagina++) {
+    const query = after === undefined ? { limit: pageSize } : { limit: pageSize, after };
+    let resposta;
+    try {
+      resposta = await client.get(type.listPath, query);
+    } catch (erro) {
+      throw new ListagemError(type.id, numeroPagina, erro);
+    }
+    const { results = [], total, paging } = resposta.body ?? {};
+    for (const pagina of results) yield { pagina, numeroPagina, total };
+    after = paging?.next?.after;
+    if (after === undefined || after === null) return;
+  }
+}

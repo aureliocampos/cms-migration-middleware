@@ -1,0 +1,1088 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2023-12-14T18:36:01.459Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Conheça, na prática, nossa solução de Comunicação Estratégica e Reputação",
+  "id": "228742037567",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Body",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundGradient": {
+              "colors": [
+                {
+                  "color": {
+                    "a": 1,
+                    "b": 216,
+                    "g": 27,
+                    "r": 133
+                  }
+                },
+                {
+                  "color": {
+                    "a": 1,
+                    "b": 162,
+                    "g": 20,
+                    "r": 100
+                  }
+                }
+              ],
+              "sideOrCorner": {
+                "horizontalSide": "RIGHT",
+                "verticalSide": "BOTTOM"
+              }
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 64
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 64
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1147
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section form__content-sticky",
+          "styles": {
+            "backgroundGradient": {
+              "colors": [
+                {
+                  "color": {
+                    "a": 1,
+                    "b": 216,
+                    "g": 27,
+                    "r": 133
+                  }
+                },
+                {
+                  "color": {
+                    "a": 1,
+                    "b": 162,
+                    "g": 20,
+                    "r": 100
+                  }
+                }
+              ],
+              "sideOrCorner": {
+                "horizontalSide": "RIGHT",
+                "verticalSide": "BOTTOM"
+              }
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 64
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 64
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 40
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1150
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1702579037885",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_17025790378853",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Tag",
+                        "name": "module_170257903788510",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "module_id": 143181371244,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/Tag",
+                          "schema_version": 2,
+                          "styles": {
+                            "alignment_and_spacing": {
+                              "alignment_field": {}
+                            },
+                            "tag": {
+                              "background": {
+                                "background_type": "none",
+                                "color": {},
+                                "gradient": {},
+                                "image": {
+                                  "background_position": "MIDDLE_CENTER",
+                                  "background_size": "cover",
+                                  "src": ""
+                                }
+                              },
+                              "border": {
+                                "border": {}
+                              }
+                            },
+                            "text": {
+                              "font": {}
+                            },
+                            "theme_type_idv": "border border-solid"
+                          },
+                          "tag_group": {
+                            "tag_text": "DEMO"
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Pré título (UpperTitle)",
+                        "name": "module_170257903788511",
+                        "params": {
+                          "atomic__text_group": {
+                            "choice_format": "full",
+                            "editor_basic": "<p>Plataforma de #1 de Sales Inteligence da América Latina</p>",
+                            "editor_default": "<p><span style=\"color: #f6f7fc;\">Plataforma de #1 de Sales Inteligence da América Latina</span></p>",
+                            "editor_full": "<h1 style=\"font-size: 48px; line-height: 1.15;\"><span style=\"color: #ffffff;\">Assista ao vídeo de demonstração da nossa solução de Comunicação!</span></h1>"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 143175829004,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicRichText",
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__text_group": {
+                              "atomic_style__overwrite": true,
+                              "font": {
+                                "color": "#27213d",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "font_size": 18,
+                              "spacing": {
+                                "margin": {
+                                  "bottom": {},
+                                  "top": {
+                                    "units": "px",
+                                    "value": 24
+                                  }
+                                }
+                              },
+                              "text_alignment": {
+                                "text_align": "LEFT"
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Pré título (UpperTitle)",
+                        "name": "module_1702579597300",
+                        "params": {
+                          "atomic__text_group": {
+                            "choice_format": "full",
+                            "editor_basic": "<p>Plataforma de #1 de Sales Inteligence da América Latina</p>",
+                            "editor_default": "<p><span style=\"color: #f6f7fc;\">Plataforma de #1 de Sales Inteligence da América Latina</span></p>",
+                            "editor_full": "<p style=\"font-size: 16px; line-height: 1.15;\"><span style=\"color: #ffffff;\">Você vai ver:</span><span style=\"color: #ffffff;\"></span></p>\n<p style=\"font-size: 16px; line-height: 1.15;\"><span style=\"color: #ffffff;\">00:00 - Por que a Cortex é diferente?<br>01:46 - Notícias ao vivo<br>03:18 - Exposição da marca<br>06:57 - Reputação nas mídias<br>13:16 - Benchmark do setor<br>16:09 - Desempenho das ações<br>18:27 - Divulgação de Balanços Financeiros&nbsp;</span></p>"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 143175829004,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicRichText",
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__text_group": {
+                              "atomic_style__overwrite": true,
+                              "font": {
+                                "color": "#27213d",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "font_size": 18,
+                              "spacing": {
+                                "margin": {
+                                  "bottom": {
+                                    "units": "px",
+                                    "value": 24
+                                  },
+                                  "top": {
+                                    "units": "px",
+                                    "value": 24
+                                  }
+                                }
+                              },
+                              "text_alignment": {
+                                "text_align": "LEFT"
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Botão (cta)",
+                        "name": "module_1702579037886",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "label_field": "Quero falar com um especialista",
+                          "link": {
+                            "href": "#hs_cos_wrapper_widget_1702581172137_",
+                            "type": "EXTERNAL"
+                          },
+                          "module_id": 143175829011,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/ButtonLink",
+                          "schema_version": 2,
+                          "settings": {
+                            "show_icon": false
+                          },
+                          "style": {
+                            "alignment_and_spacing": {
+                              "alignment": {
+                                "css": "",
+                                "horizontal_align": "LEFT"
+                              },
+                              "spacing": {}
+                            },
+                            "colors": {
+                              "choice_type": "primary",
+                              "preset_colors": "aux",
+                              "secondary_choice_type": "orange"
+                            },
+                            "width_full_mobile": false
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1702579784132",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Vídeo",
+                  "name": "widget_1702579784092",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "embed_field": {
+                      "source_type": "oembed"
+                    },
+                    "hubspot_video": {
+                      "autoplay": true,
+                      "conversion_asset": {},
+                      "height": 1080,
+                      "player_id": 228744811408,
+                      "player_type": "hsvideo2",
+                      "size_type": "auto_full_width",
+                      "width": 1920
+                    },
+                    "module_id": 145493747566,
+                    "oembed_thumbnail": {
+                      "loading": "disabled",
+                      "src": ""
+                    },
+                    "schema_version": 2,
+                    "style_options": {
+                      "oembed_thumbnail_play_button_color": {
+                        "color": "#ffffff"
+                      }
+                    },
+                    "video_type": "hubspot_video"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17025808086832",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto comum",
+                  "name": "widget_1702580561112",
+                  "params": {
+                    "atomic__text_group": {
+                      "choice_format": "full",
+                      "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_default": "<p><strong>Conheça algumas histórias de sucesso</strong></p>",
+                      "editor_full": "<h2 style=\"text-align: center;\"><strong>Conheça algumas histórias de sucesso</strong></h2>"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143175829004,
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__text_group": {
+                        "atomic_style__overwrite": true,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "font_size": 32,
+                        "spacing": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 40
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 40
+                            }
+                          }
+                        },
+                        "text_alignment": {
+                          "text_align": "LEFT"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1702580963361",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "[CARD] Material (Conteúdo)",
+                        "name": "widget_1702580962972",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "dynamic_registration": {
+                            "content": 114667748648
+                          },
+                          "manual_registration": {
+                            "featured_image": {
+                              "image_field": {
+                                "alt": "icon-card-feature-v2",
+                                "height": 104,
+                                "loading": "lazy",
+                                "max_height": 104,
+                                "max_width": 104,
+                                "size_type": "exact",
+                                "src": "https://21650114.fs1.hubspotusercontent-na1.net/hub/21650114/hubfs/CDN/web-components-lib/dist/assets/images/card-frame-feature-image.png",
+                                "width": 104
+                              }
+                            },
+                            "link_group": {
+                              "link": {
+                                "href": "",
+                                "type": "EXTERNAL"
+                              }
+                            },
+                            "settings": {
+                              "show_image": true,
+                              "show_tag": false,
+                              "show_text": true,
+                              "show_title": true
+                            },
+                            "text_group": {
+                              "editor_default": "<p>Como a Flash usou a solução de Inteligência de Vendas B2B para qualificar leads, melhorar a prospecção e, consequentemente, aumentar seu market share.</p>"
+                            },
+                            "title_group": {
+                              "title_simple": "Como a Flash melhorou a prospecção com qualificação de leads e aumentou seu market share"
+                            }
+                          },
+                          "module_id": 144521636435,
+                          "registration_type": "dynamic",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 4,
+                  "x": 0
+                },
+                "4": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1702580975667",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "[CARD] Material (Conteúdo)",
+                        "name": "module_1702580975668",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "dynamic_registration": {
+                            "content": 106456892788
+                          },
+                          "manual_registration": {
+                            "featured_image": {
+                              "image_field": {
+                                "alt": "icon-card-feature-v2",
+                                "height": 104,
+                                "loading": "lazy",
+                                "max_height": 104,
+                                "max_width": 104,
+                                "size_type": "exact",
+                                "src": "https://21650114.fs1.hubspotusercontent-na1.net/hub/21650114/hubfs/CDN/web-components-lib/dist/assets/images/card-frame-feature-image.png",
+                                "width": 104
+                              }
+                            },
+                            "link_group": {
+                              "link": {
+                                "href": "",
+                                "type": "EXTERNAL"
+                              }
+                            },
+                            "settings": {
+                              "show_image": true,
+                              "show_tag": false,
+                              "show_text": true,
+                              "show_title": true
+                            },
+                            "text_group": {
+                              "editor_default": "<p>Como a Flash usou a solução de Inteligência de Vendas B2B para qualificar leads, melhorar a prospecção e, consequentemente, aumentar seu market share.</p>"
+                            },
+                            "title_group": {
+                              "title_simple": "Como a Flash melhorou a prospecção com qualificação de leads e aumentou seu market share"
+                            }
+                          },
+                          "module_id": 144521636435,
+                          "registration_type": "dynamic",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 4,
+                  "x": 4
+                },
+                "8": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1702580977317",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "[CARD] Material (Conteúdo)",
+                        "name": "module_17025809773173",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "dynamic_registration": {
+                            "content": 101682608026
+                          },
+                          "manual_registration": {
+                            "featured_image": {
+                              "image_field": {
+                                "alt": "icon-card-feature-v2",
+                                "height": 104,
+                                "loading": "lazy",
+                                "max_height": 104,
+                                "max_width": 104,
+                                "size_type": "exact",
+                                "src": "https://21650114.fs1.hubspotusercontent-na1.net/hub/21650114/hubfs/CDN/web-components-lib/dist/assets/images/card-frame-feature-image.png",
+                                "width": 104
+                              }
+                            },
+                            "link_group": {
+                              "link": {
+                                "href": "",
+                                "type": "EXTERNAL"
+                              }
+                            },
+                            "settings": {
+                              "show_image": true,
+                              "show_tag": false,
+                              "show_text": true,
+                              "show_title": true
+                            },
+                            "text_group": {
+                              "editor_default": "<p>Como a Flash usou a solução de Inteligência de Vendas B2B para qualificar leads, melhorar a prospecção e, consequentemente, aumentar seu market share.</p>"
+                            },
+                            "title_group": {
+                              "title_simple": "Como a Flash melhorou a prospecção com qualificação de leads e aumentou seu market share"
+                            }
+                          },
+                          "module_id": 144521636435,
+                          "registration_type": "dynamic",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 4,
+                  "x": 8
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17025811334972",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto comum",
+                  "name": "module_1702581287914",
+                  "params": {
+                    "atomic__text_group": {
+                      "choice_format": "full",
+                      "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_default": "<p><strong>Conheça algumas histórias de sucesso</strong></p>",
+                      "editor_full": "<a id=\"form\" data-hs-anchor=\"true\"></a>\n<p><span style=\"color: #ffffff;\"><strong>Preencha o formulário que um&nbsp; especialista entrará em contato para te ajudar a transformar sua Comunicação!</strong></span></p>"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143175829004,
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__text_group": {
+                        "atomic_style__overwrite": true,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "font_size": 32,
+                        "spacing": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 40
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 40
+                            }
+                          }
+                        },
+                        "text_alignment": {
+                          "text_align": "LEFT"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1702581172516",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Formulário",
+                  "name": "widget_1702581172137",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "form_settings": {
+                      "follow_up_type_simple": false,
+                      "form": {
+                        "form_id": "3d520c4d-9630-4e72-bedb-f96a5c2bb5ba",
+                        "form_type": "HUBSPOT",
+                        "message": "Obrigado por enviar o formulário.",
+                        "redirect_url": "http://www.google.com",
+                        "response_type": "inline"
+                      },
+                      "notifications_are_overridden": false,
+                      "title": ""
+                    },
+                    "module_id": 143175829015,
+                    "schema_version": 2,
+                    "style": {
+                      "form_style_custom": {
+                        "background": {
+                          "background_type": "none",
+                          "color": {},
+                          "gradient": {},
+                          "image": {
+                            "background_position": "MIDDLE_CENTER",
+                            "background_size": "cover",
+                            "src": ""
+                          }
+                        },
+                        "border": {
+                          "border": {}
+                        },
+                        "input_background": {
+                          "color_field": {}
+                        },
+                        "label_field": {
+                          "color_field": {}
+                        },
+                        "text_field": {
+                          "color_field": {}
+                        },
+                        "title": {
+                          "color_field": {}
+                        }
+                      },
+                      "form_theme_type": "light"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "header": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Header",
+      "name": "header",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": true
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "header-module-1",
+            "params": {
+              "add_menu": false,
+              "adicionar_logo_do_cliente": false,
+              "button_cta": {
+                "link": {
+                  "href": "",
+                  "type": "EXTERNAL"
+                }
+              },
+              "child_css": {},
+              "css": {},
+              "css_class": "dnd-module",
+              "link_field": {
+                "href": "https://www.cortex-intelligence.com/",
+                "type": "EXTERNAL"
+              },
+              "link_logo_do_cliente": {
+                "href": "",
+                "type": "EXTERNAL"
+              },
+              "logo_cliente": [
+                {
+                  "alt": "logo-cliente-ploomes",
+                  "height": 39,
+                  "max_height": 39,
+                  "max_width": 220,
+                  "size_type": "auto",
+                  "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+                  "width": 220
+                }
+              ],
+              "logo_cortex": {
+                "alt": "logo-cortex_136x24",
+                "height": 24,
+                "loading": "disabled",
+                "max_height": 24,
+                "max_width": 136,
+                "size_type": "auto",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cortex_136x24.png",
+                "width": 136
+              },
+              "path": "/cortex-intelligence/modules/landing-pages-header",
+              "schema_version": 2,
+              "simplemenu_field": [
+                {
+                  "children": [],
+                  "isPublished": false,
+                  "linkLabel": "Sobre o evento",
+                  "linkUrl": "#sobre-o-evento",
+                  "type": "URL_LINK"
+                },
+                {
+                  "children": [],
+                  "isPublished": false,
+                  "linkLabel": "Programação",
+                  "linkUrl": "#programacao",
+                  "type": "URL_LINK"
+                }
+              ],
+              "smart_objects": [],
+              "smart_type": "NOT_SMART",
+              "style": {
+                "alignment_field": {
+                  "horizontal_align": "CENTER",
+                  "vertical_align": "MIDDLE"
+                }
+              },
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "name": "[PR] Demo - Página de transmissão - Conheça, na prática, nossa solução de Comunicação Estratégica e Reputação",
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2023-12-14T19:32:10Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "obrigado-conheca-na-pratica-nossa-solucao-de-comunicacao-estrategica-e-reputacao",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/landing-page.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T20:32:32.273Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/obrigado-conheca-na-pratica-nossa-solucao-de-comunicacao-estrategica-e-reputacao",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

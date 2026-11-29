@@ -1,0 +1,1821 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-02-26T14:01:55.730Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "headHtml": "<style>\n  body {\n    background-image: url(https://f.hubspotusercontent30.net/hubfs/8917234/background-image-a-nova-era-da-inteligencia.webp);\n    background-attachment: fixed;\n    background-position: center;\n    background-size: cover;\n  }\n</style>",
+  "htmlTitle": "Ebook - A nova era da inteligência | Cortex",
+  "id": "228743872558",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 70
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 100
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1040
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 750
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 900
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 249,
+              "g": 246,
+              "r": 244
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 50
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 255,
+              "g": 255,
+              "r": 255
+            },
+            "breakpointStyles": {
+              "default": {},
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 255,
+              "g": 255,
+              "r": 255
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 255,
+              "g": 255,
+              "r": 255
+            },
+            "breakpointStyles": {
+              "default": {},
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://f.hubspotusercontent30.net/hubfs/8917234/oque-os-clientes-dizem-mi.jpg"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 50
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 160,
+              "g": 84,
+              "r": 32
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 100
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 100
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16143482354972",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Logotipo",
+                  "name": "widget_1614348245239",
+                  "params": {
+                    "css": {
+                      "padding-top": "50px"
+                    },
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "logo negativo-2",
+                      "height": 25,
+                      "override_inherited_src": true,
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/logo%20negativo-2.png",
+                      "width": 150
+                    },
+                    "module_id": 1155232,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Cabeçalho",
+                  "name": "widget_1614348235110",
+                  "params": {
+                    "css": {
+                      "color": "#FFFFFF",
+                      "font-size": "60px",
+                      "font-weight": "bold",
+                      "line-height": "60px",
+                      "text-align": "left"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 1155826,
+                    "schema_version": 2,
+                    "value": "\n\n\n\nA nova era da inteligência."
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1614348723827",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div id=\"rd-text-joq3m2m0\">\n<p style=\"font-size: 22px;\"><span style=\"color: #ffffff;\">Ágil, descentralizada e orientada ao crescimento</span></p>\n</div>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Button",
+                  "name": "widget_1614348797276",
+                  "params": {
+                    "button_text": "Baixar eBook",
+                    "css": {
+                      "background-color": "#ff6d11",
+                      "border-radius": "50px",
+                      "padding-bottom": "14px",
+                      "padding-left": "50px",
+                      "padding-right": "50px",
+                      "padding-top": "14px"
+                    },
+                    "css_class": "dnd-module",
+                    "link": {
+                      "no_follow": false,
+                      "open_in_new_tab": false,
+                      "url": {
+                        "href": "#hs_cos_wrapper_widget_1614372212062",
+                        "type": "EXTERNAL"
+                      }
+                    },
+                    "module_id": 8243667,
+                    "schema_version": 2,
+                    "style": {
+                      "button_color": {
+                        "color": "#000000",
+                        "opacity": 0
+                      },
+                      "button_font": {
+                        "color": "#FFFFFF",
+                        "fallback": "sans-serif",
+                        "font": "Open Sans",
+                        "font_set": "GOOGLE",
+                        "size": 20,
+                        "size_unit": "px",
+                        "styles": {},
+                        "variant": "regular"
+                      },
+                      "button_hover_color": {
+                        "color": "#CCCCCC",
+                        "opacity": 0
+                      },
+                      "override_default_style": true,
+                      "text_hover_color": {
+                        "color": "#FFFFFF",
+                        "opacity": 100
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1614372643705",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Logotipo",
+                  "name": "module_1614372643706",
+                  "params": {
+                    "css": {
+                      "padding-top": "50px"
+                    },
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "logo negativo-2",
+                      "height": 25,
+                      "override_inherited_src": true,
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/logo%20negativo-2.png",
+                      "width": 150
+                    },
+                    "module_id": 1155232,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16143489910272",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "widget_1614348954896",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "imagem-plataforma-a-nova-era-da-inteligencia",
+                      "height": 854,
+                      "loading": "disabled",
+                      "max_height": 854,
+                      "max_width": 900,
+                      "size_type": "auto",
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/imagem-plataforma-a-nova-era-da-inteligencia.png",
+                      "width": 900
+                    },
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16143498659562",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1614349865771",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p style=\"font-size: 42px; text-align: center;\"><span style=\"color: #ffffff; font-family: verdana, geneva;\">Uma <strong>plataforma</strong>, diversos <strong>casos de uso</strong></span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16143500689082",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1614350068692",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<span style=\"font-size: 18px;\"><span style=\"color: #ffffff;\">Vendas diretas B2B e B2C<br></span><span style=\"color: #ffffff;\">Marketing<br></span><span style=\"color: #ffffff;\">Comunicação<br></span><span style=\"color: #ffffff;\">Varejo<br></span><span style=\"color: #ffffff;\">Leis e regulamentações<br></span><span style=\"color: #ffffff;\">Educação<br></span><span style=\"color: #ffffff;\">Controle de Projetos<br></span><span style=\"color: #ffffff;\">Suprimentos</span></span>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 4,
+            "x": 0
+          },
+          "4": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1614350074827",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_1614350074828",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p style=\"font-size: 18px;\"><span style=\"color: #ffffff;\">Importação<br>Customer Experience<br>Clientes<br>Stakeholders<br>Forecast<br>S&amp;OP<br>Performance<br></span><span style=\"color: #ffffff;\">E outros</span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 8,
+            "x": 4
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16143693255362",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Cabeçalho",
+                  "name": "widget_1614369325341",
+                  "params": {
+                    "css": {
+                      "font-size": "40px",
+                      "font-weight": "bold",
+                      "text-align": "center"
+                    },
+                    "css_class": "dnd-module",
+                    "header_tag": "h2",
+                    "module_id": 1155826,
+                    "schema_version": 2,
+                    "value": "Os 3 pilares da nova era da inteligência\n\n"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1614369425255",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "10px",
+                      "padding-left": "10px",
+                      "padding-right": "10px",
+                      "padding-top": "10px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<h2><span style=\"color: #3574e3;\">Descentralização&nbsp;</span></h2>\n<p>Antes centralizada, a inteligência de mercado mudou. Agora ela tem um papel multiplicador, orquestrando funções de inteligência locais em cada área de negócio.</p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 4,
+                  "x": 0
+                },
+                "4": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_1614369428030",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "10px",
+                      "padding-left": "10px",
+                      "padding-right": "10px",
+                      "padding-top": "10px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<h2><span style=\"color: #3574e3;\">Cultura Ágil</span></h2>\n<p><span>Inspirada no lean startup, a inteligência está incorporando conceitos como aprendizagem validada e ciclos curtos de melhoria com foco em entregas rápidas de valor.</span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 4,
+                  "x": 4
+                },
+                "8": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_1614369428605",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "10px",
+                      "padding-left": "10px",
+                      "padding-right": "10px",
+                      "padding-top": "10px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<h2><span style=\"color: #3574e3;\">Crescimento&nbsp;</span></h2>\n<p><span>O papel da inteligência hoje passa </span><span>por apoiar decisões que efetivamente causem impacto no crescimento\u0003e resultem em ganhos concretos para </span><span>o negócio.</span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 4,
+                  "x": 8
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16143696889362",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1614370857023",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<h2 style=\"text-align: center; font-size: 48px;\">A Cortex promove <br>a cultura analítica na sua empresa</h2>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1614369931005",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "widget_1614369930802",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "icon-dados-de-mercado",
+                      "height": 220,
+                      "loading": "lazy",
+                      "max_height": 141,
+                      "max_width": 160,
+                      "size_type": "auto_custom_max",
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/icon-dados-de-mercado.webp",
+                      "width": 250
+                    },
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_16143699147302",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "10px",
+                      "padding-left": "10px",
+                      "padding-right": "10px",
+                      "padding-top": "10px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<h2><span style=\"color: #3574e3;\">Dados de Mercado</span></h2>\n<p><span>Tecnologia de Big Data para captura e organização de dados da internet e feeds de informação.</span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 3,
+            "x": 0
+          },
+          "3": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1614369934384",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "module_1614370181125",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "Ícone de um banco de dados, para o card de dados da empresa",
+                      "height": 220,
+                      "loading": "lazy",
+                      "max_height": 141,
+                      "max_width": 160,
+                      "size_type": "auto_custom_max",
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/icon-dados-da-empresa.webp",
+                      "width": 250
+                    },
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_16143699147303",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "10px",
+                      "padding-left": "10px",
+                      "padding-right": "10px",
+                      "padding-top": "10px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<h2><span style=\"color: #3574e3;\">Dados da Empresa</span></h2>\n<p>Ícone de um Robô, para o card de dados de mercado</p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 3,
+            "x": 3
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1614370191591",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "module_1614370189401",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "Ícone de um cérebro, para o card de analytics e inteligência",
+                      "height": 220,
+                      "loading": "lazy",
+                      "max_height": 141,
+                      "max_width": 160,
+                      "size_type": "auto_custom_max",
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/icon-analytics-e-inteligencia.webp",
+                      "width": 250
+                    },
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_16143699147304",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "10px",
+                      "padding-left": "10px",
+                      "padding-right": "10px",
+                      "padding-top": "10px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<h2><span style=\"color: #3574e3;\">Analytics &amp; Inteligência</span></h2>\n<p><span>Ciência de dados para geração de insights em marketing, vendas e dezenas </span><span>de casos de uso.</span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 3,
+            "x": 6
+          },
+          "9": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1614370201552",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "module_1614370194284",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "Ícone de uma seta com X e 0, para o card de ação e growth",
+                      "height": 220,
+                      "loading": "lazy",
+                      "max_height": 141,
+                      "max_width": 160,
+                      "size_type": "auto_custom_max",
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/icon-acao-e-growth.webp",
+                      "width": 250
+                    },
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_1614369966052",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "10px",
+                      "padding-left": "10px",
+                      "padding-right": "10px",
+                      "padding-top": "10px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<h2><span style=\"color: #3574e3;\">Ação &amp; Growth</span></h2>\n<p><span>Análises flexíveis e workflows ágeis que disparam as ações certas para alavancar o crescimento.</span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 3,
+            "x": 9
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1614370685497",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1614370926596",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "30px",
+                      "padding-left": "20px",
+                      "padding-right": "20px",
+                      "padding-top": "20px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<h2 style=\"font-weight: normal; text-align: center; font-size: 36px;\">Conheça a solução.<br>Assista a depoimentos de casos de sucesso</h2>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Video",
+                  "name": "widget_1614370784124",
+                  "params": {
+                    "css": {
+                      "text-align": "center"
+                    },
+                    "css_class": "dnd-module",
+                    "embed_field": {
+                      "height": 240,
+                      "max_height": 406,
+                      "max_width": 720,
+                      "oembed_response": {
+                        "author_name": "Rodrigo Marins",
+                        "author_url": "https://vimeo.com/user100218063",
+                        "height": "240",
+                        "html": "<iframe src=\"https://player.vimeo.com/video/345748336?app_id=122963\" width=\"426\" height=\"240\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen title=\"Casos de Sucesso - Depoimentos\"></iframe>",
+                        "provider_name": "Vimeo",
+                        "provider_url": "https://vimeo.com/",
+                        "thumbnail_height": "166",
+                        "thumbnail_url": "https://i.vimeocdn.com/video/795606708_295x166.jpg",
+                        "thumbnail_width": "295",
+                        "title": "Casos de Sucesso - Depoimentos",
+                        "type": "video",
+                        "version": "1.0",
+                        "width": "426"
+                      },
+                      "oembed_url": "https://vimeo.com/345748336",
+                      "size_type": "auto_custom_max",
+                      "source_type": "oembed",
+                      "width": 426
+                    },
+                    "module_id": 35056501883,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1614371128632",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem",
+                        "name": "widget_1614371128291",
+                        "params": {
+                          "css": {
+                            "margin-bottom": "30px",
+                            "margin-top": "30px"
+                          },
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "imagem-logos-de-empresas-lp-a-nova-era-da-inteligencia",
+                            "height": 302,
+                            "loading": "disabled",
+                            "max_height": 302,
+                            "max_width": 1091,
+                            "size_type": "auto",
+                            "src": "https://f.hubspotusercontent30.net/hubfs/8917234/imagem-logos-de-empresas-lp-a-nova-era-da-inteligencia.png",
+                            "width": 1091
+                          },
+                          "module_id": 1155231,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16143717513952",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1614371751106",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "20px",
+                      "padding-top": "30px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<p style=\"text-align: center; font-size: 36px;\"><span style=\"font-family: verdana, geneva; color: #ffffff;\">O que o mercado está dizendo</span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1614371902053",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p><span style=\"color: #e3e330;\"><strong>\"</strong></span><span style=\"color: #ffffff;\">Por conta das informações não estarem todas centralizadas, antes da Cortex, nosso time usava muitas ferramentas e perdia muito tempo fazendo trabalho operacional, perdendo foco no estratégico.</span><span style=\"color: #e3e330;\"><strong>\"</strong></span></p>\n<p><span style=\"color: #e3e330;\">Global Market and Competitive Intelligence Manager<br></span><span style=\"color: #e3e330;\">Setor do Agronegócio</span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_1614372018192",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p><span style=\"color: #e3e330;\"><strong>\"</strong><span style=\"color: #ffffff; font-weight: normal;\">Ainda não tinha visto uma plataforma tão completa para a área de Inteligência Competitiva. Antes, o trabalho estava disperso em vários lugares: Excel, BI, PowerPoint, inúmeros e-mails, Intranet, etc. Hoje, temos dados internos e externos, primários e secundários, todos sistematizados e integrados numa plataforma.</span></span><span style=\"color: #e3e330;\"><strong>\"</strong></span></p>\n<p><span style=\"color: #e3e330;\">Gerente de Inteligência Competitiva<br></span><span style=\"color: #e3e330;\">Setor de Mineração</span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16143721484952",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Cabeçalho",
+                  "name": "widget_1614372148260",
+                  "params": {
+                    "css": {
+                      "color": "#FFFFFF",
+                      "font-size": "30px",
+                      "padding-bottom": "20px",
+                      "padding-left": "20px",
+                      "padding-right": "20px",
+                      "padding-top": "-20px",
+                      "text-align": "left"
+                    },
+                    "css_class": "dnd-module",
+                    "header_tag": "h2",
+                    "module_id": 1155826,
+                    "schema_version": 2,
+                    "value": "Preencha o formulário para baixar o eBook"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "widget_1614372252011",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "20px",
+                      "padding-left": "20px",
+                      "padding-right": "20px",
+                      "padding-top": "20px"
+                    },
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "Capa-eBook-a-nova-era-da-inteligencia",
+                      "height": 608,
+                      "loading": "disabled",
+                      "max_height": 360,
+                      "max_width": 278,
+                      "size_type": "auto_custom_max",
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/Capa-eBook-a-nova-era-da-inteligencia.png",
+                      "width": 469
+                    },
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1614372279769",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "20px",
+                      "padding-left": "20px",
+                      "padding-right": "20px",
+                      "padding-top": "20px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<p style=\"font-size: 18px;\"><span style=\"color: #ffffff;\">Conheça a nova era da inteligência.</span></p>\n<p style=\"font-size: 18px;\"><span style=\"color: #ffffff;\">Baixe o eBook \"<strong>A nova era da inteligência</strong>\" e saiba tudo sobre as 3 inovações da nova era da inteligência de negócios.</span></p>\n<h2 style=\"font-size: 18px;\">&nbsp;</h2>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1614372212294",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Formulário",
+                  "name": "widget_1614372212062",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "follow_up_type_automation": true,
+                    "form": {
+                      "form_id": "2f634c8a-098c-421f-8b4b-cf8f84504389",
+                      "form_type": "HUBSPOT",
+                      "message": "Obrigado por enviar o formulário.",
+                      "redirect_id": 42234066523,
+                      "response_type": "redirect"
+                    },
+                    "form_follow_ups_workflow_id": 22926401,
+                    "module_id": 1155238,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Saiba como se prepara para as mudanças que a transformação digital tem trazido para o mundo corporativo, a nova era da inteligência!",
+  "name": "[MI] Ebook - LP - A nova era da inteligência (a-nova-era-da-inteligencia)",
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-02-26T14:21:22Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "a-nova-era-da-inteligencia",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/ebook.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:02:23.407Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/a-nova-era-da-inteligencia",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_mi"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1647362709017,
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16407979092019": {
+      "body": {
+        "button_cta": {
+          "text_field": "Baixar Ebook"
+        },
+        "escolha_o_tipo_de_imagem": "ebook",
+        "image_field": {
+          "alt": "capa-lp",
+          "height": 1160,
+          "loading": "lazy",
+          "max_height": 1160,
+          "max_width": 1028,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/capa-lp.png",
+          "width": 1028
+        },
+        "module_id": 62820439703,
+        "tag": "eBook",
+        "title_h1": "<div>\n<div>\n<div data-widget-type=\"custom_widget\" data-x=\"0\" data-w=\"12\">\n<h1 style=\"font-size: 36px;\">A nova era da inteligência</h1>\n</div>\n</div>\n</div>\n<div>\n<div>\n<div data-widget-type=\"custom_widget\" data-x=\"0\" data-w=\"12\">\n<div id=\"rd-text-joq3m2m0\">\n<p style=\"font-size: 18px;\"><span>Ágil, descentralizada e orientada ao crescimento</span></p>\n</div>\n</div>\n</div>\n</div>"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16407979092019",
+      "label": "Main Landing Page",
+      "module_id": 62820439703,
+      "name": "module_16407979092019",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408033469389": {
+      "body": {
+        "item": [
+          {
+            "image_field": {
+              "alt": "SI-MI_blog-post_coleta-de-dados-1",
+              "height": 350,
+              "max_height": 350,
+              "max_width": 630,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/SI-MI_blog-post_coleta-de-dados-1.png",
+              "width": 630
+            },
+            "text_field": "Antes centralizada, a inteligência de mercado mudou. Agora ela tem um papel multiplicador, orquestrando funções de inteligência locais em cada área de negócio.",
+            "title": "Descentralização "
+          },
+          {
+            "image_field": {
+              "alt": "[Tecnologia] Como uma empresa de software tem ganhado agilidade nas estratégias de qualificação de leads e geração de demanda com a solução Cortex-1",
+              "height": 548,
+              "max_height": 548,
+              "max_width": 1000,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/%5BTecnologia%5D%20Como%20uma%20empresa%20de%20software%20tem%20ganhado%20agilidade%20nas%20estrat%C3%A9gias%20de%20qualifica%C3%A7%C3%A3o%20de%20leads%20e%20gera%C3%A7%C3%A3o%20de%20demanda%20com%20a%20solu%C3%A7%C3%A3o%20Cortex-1.png",
+              "width": 1000
+            },
+            "text_field": "Inspirada no lean startup, a inteligência está incorporando conceitos como aprendizagem validada e ciclos curtos de melhoria com foco em entregas rápidas de valor.",
+            "title": "Cultura Ágil"
+          },
+          {
+            "image_field": {
+              "alt": "[Tecnologia] Como uma Big Tech aumentou em 7x a precisão dos dados de contato e subiu para 90_ de acurácia nos dados enriquecidos",
+              "height": 548,
+              "max_height": 548,
+              "max_width": 1000,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/%5BTecnologia%5D%20Como%20uma%20Big%20Tech%20aumentou%20em%207x%20a%20precis%C3%A3o%20dos%20dados%20de%20contato%20e%20subiu%20para%2090_%20de%20acur%C3%A1cia%20nos%20dados%20enriquecidos.png",
+              "width": 1000
+            },
+            "text_field": "O papel da inteligência hoje passa por apoiar decisões que efetivamente causem impacto no crescimento e resultem em ganhos concretos para o negócio.",
+            "title": "Crescimento "
+          }
+        ],
+        "title_h2": "Os 3 pilares da nova era da inteligência"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408033469389",
+      "label": "Slide de conteúdo do material",
+      "module_id": 62827009652,
+      "name": "module_16408033469389",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408200462891": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": true,
+          "form": {
+            "form_id": "89fdc313-280f-4a22-8020-f5a0c8447e55",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_id": 42234066523,
+            "response_type": "redirect"
+          },
+          "notifications_are_overridden": false,
+          "notifications_override_email_addresses": "",
+          "sfdc_campaign": "",
+          "simple_email_for_live_id": 108875192190,
+          "title": "Cadastre-se para receber o eBook"
+        },
+        "richtext_field": "<p>A área tem hoje o desafio de, num cenário de grande competitividade entre as empresas, transformar um infinito volume de dados em informações que apoiem concretamente as decisões de negócio.</p>\n<p>Para entender como a inteligência alcançou esse protagonismo nas estratégias das empresas, é preciso dar alguns passos atrás. Longe de ser uma novidade, a inteligência foi por muito tempo composta de enxutas equipes alocadas em um único departamento.</p>\n<p>Com a transformação digital, porém, isso vem mudando. A era dos dados e o surgimento da internet imprimiram um novo ritmo à economia global. Como consequência, as empresas precisam desenvolver a capacidade de serem competitivas num contexto de maior volatilidade.</p>\n<p>A sua empresa precisa de ajuda para se adaptar à essa nova realidade? Então esse eBook é para você!</p>\n<p>Baixe gratuitamente o conteúdo preenchendo o formulário!</p>\n<p>&nbsp;</p>",
+        "style": {
+          "change_section_custom_form": false,
+          "cor_da_fonte": "black",
+          "form_color": "black",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {},
+            "types": ""
+          }
+        },
+        "title": "A inteligência de mercado evoluiu e ganhou um papel fundamental nas organizações."
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408200462891",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16408200462891",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_neutral"
+      },
+      "module_id": 63321694364,
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    }
+  }
+}

@@ -1,0 +1,1265 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-04-14T16:16:04.050Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "id": "228743873049",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 156,
+              "g": 61,
+              "r": 110
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1030
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1030
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 245,
+              "g": 235,
+              "r": 255
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1030
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 121,
+              "g": 34,
+              "r": 80
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 50
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 150,
+              "g": 45,
+              "r": 100
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1000
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "margin": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 30
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 10
+                        }
+                      },
+                      "padding": {
+                        "left": {
+                          "units": "px",
+                          "value": 25
+                        }
+                      }
+                    },
+                    "mobile": {
+                      "padding": {
+                        "left": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-2",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "path": "/",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 4,
+                  "x": 0
+                },
+                "4": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-3",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "horizontal_alignment": "LEFT",
+                    "img": {
+                      "alt": "Logotipo Cortex",
+                      "max_height": 21,
+                      "max_width": 120,
+                      "size_type": "auto_custom_max",
+                      "src": "https://pages.cortex-intelligence.com/hubfs/Cortex/Logos%20Cortex/logo%20negativo.png"
+                    },
+                    "path": "@hubspot/linked_image",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 8,
+                  "x": 4
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-4",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-5",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "horizontal_alignment": "CENTER",
+                          "img": {
+                            "alt": "placeholder_250x324, Imagem ilustrativa para capa do eBook.",
+                            "max_height": 324,
+                            "max_width": 250,
+                            "size_type": "auto_custom_max",
+                            "src": "https://f.hubspotusercontent40.net/hubfs/9391197/image-placeholder-capa-ebook.png"
+                          },
+                          "path": "@hubspot/linked_image",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 4,
+                  "x": 0
+                },
+                "4": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-6",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row",
+                      "styles": {
+                        "breakpointStyles": {
+                          "default": {
+                            "margin": {
+                              "top": {
+                                "units": "px",
+                                "value": 20
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-7",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h1><span style=\"color: #ffebf5;\">Something Powerful</span></h1>\n<h3><span style=\"color: #ffebf5;\">Tell The Reader More</span></h3>\n<p><span style=\"color: #ffebf5;\">The headline and subheader tells us what you're <a href=\"#\" style=\"color: #ffebf5;\">offering</a>, and the form header closes the deal. Over here you can explain why your offer is so great it's worth filling out a form for.</span></p>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-8",
+                        "params": {
+                          "button_text": "BAIXAR",
+                          "css": {
+                            "background-color": "#FFA028",
+                            "padding-bottom": "14px",
+                            "padding-left": "25px",
+                            "padding-right": "25px",
+                            "padding-top": "14px"
+                          },
+                          "css_class": "dnd-module",
+                          "link": {
+                            "no_follow": false,
+                            "open_in_new_tab": false,
+                            "url": {
+                              "href": "#form",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          "path": "@hubspot/button",
+                          "schema_version": 2,
+                          "style": {
+                            "button_color": {
+                              "color": "#FFA028",
+                              "css": "#FFA028",
+                              "opacity": 100
+                            },
+                            "button_font": {
+                              "color": "#FFFFFF",
+                              "font_set": "DEFAULT",
+                              "size_unit": "18px"
+                            },
+                            "button_hover_color": {
+                              "color": "#FFA028",
+                              "css": "#FFA028",
+                              "opacity": 100
+                            },
+                            "override_default_style": true,
+                            "text_hover_color": {
+                              "color": "#FFFFFF",
+                              "css": "#FFFFFF",
+                              "opacity": 100
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 8,
+                  "x": 4
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-9",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-10",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-11",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "header_tag": "h2",
+                          "path": "@hubspot/header",
+                          "schema_version": 2,
+                          "value": "Sabia que..."
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 6,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-12",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-13",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p><span>Uma das principais características da mudança de mindset do profissional de comunicação é a aproximação entre as Relações Públicas e o Marketing. <br><br>Dado que comprova isto é que pouco mais de 50% dos profissionais destes mercados esperam que, em 5 anos, as duas áreas estejam bem mais integradas, segundo o Global Communications 2019, da USC Annenberg Center. <br><br>Mas como, na prática, se faz essa aproximação? Um dos caminhos que tem se mostrado mais certeiros é investir em estratégias de Inbound PR.<br></span></p>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-14",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-15",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p><span>De forma geral, para entender este conceito, um bom ponto de partida é conhecer as premissas do Inbound Marketing, uma estratégia focada em atrair clientes por meio de conteúdos de valor. No Inbound PR, essa mesma essência se adapta para o universo das Relações Públicas. <br><br>Neste ebook, vamos entender as etapas da criação de uma estratégia de Inbound PR completa, a partir da perspectiva da criadora da metodologia, Ariane Feijó, e da aplicação pela Cortex e pela Otimifica.</span></p>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-16",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "margin": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 30
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 30
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "margin": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 30
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 30
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-17",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-18",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h2 style=\"font-size:36px;color:#642d96;\">O que você vai encontrar nesse conteúdo?</h2>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-19",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-20",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size:72px;color:#642d96;font-weight:800;margin: 0;\">1</p>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 3,
+                        "x": 0
+                      },
+                      "3": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-21",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h2 style=\"font-size:24px;color:#4B475A;font-weight:400;\">Métricas são um meio, não um fim em si</h2>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 9,
+                        "x": 3
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 4,
+                  "x": 0
+                },
+                "4": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-22",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-23",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size:72px;color:#642d96;font-weight:800;margin: 0;\">2</p>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 3,
+                        "x": 0
+                      },
+                      "3": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-24",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h2 style=\"font-size:24px;color:#4B475A;font-weight:400;\">Métricas são um meio, não um fim em si</h2>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 9,
+                        "x": 3
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 4,
+                  "x": 4
+                },
+                "8": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-25",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-26",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size:72px;color:#642d96;font-weight:800;margin: 0;\">3</p>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 3,
+                        "x": 0
+                      },
+                      "3": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-27",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h2 style=\"font-size:24px;color:#4B475A;font-weight:400;\">Métricas são um meio, não um fim em si</h2>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 9,
+                        "x": 3
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 4,
+                  "x": 8
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-28",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-29",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size:72px;color:#642d96;font-weight:800;margin: 0;\">4</p>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 3,
+                        "x": 0
+                      },
+                      "3": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-30",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h2 style=\"font-size:24px;color:#4B475A;font-weight:400;\">Métricas são um meio, não um fim em si</h2>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 9,
+                        "x": 3
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 4,
+                  "x": 0
+                },
+                "4": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-31",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-32",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size:72px;color:#642d96;font-weight:800;margin: 0;\">5</p>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 3,
+                        "x": 0
+                      },
+                      "3": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-33",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h2 style=\"font-size:24px;color:#4B475A;font-weight:400;\">Métricas são um meio, não um fim em si</h2>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 9,
+                        "x": 3
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 4,
+                  "x": 4
+                },
+                "8": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-34",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-35",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size:72px;color:#642d96;font-weight:800;margin: 0;\">6</p>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 3,
+                        "x": 0
+                      },
+                      "3": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-36",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h2 style=\"font-size:24px;color:#4B475A;font-weight:400;\">Métricas são um meio, não um fim em si</h2>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 9,
+                        "x": 3
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 4,
+                  "x": 8
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-module-37",
+            "params": {
+              "css_class": "dnd-module",
+              "html": "<a id=\"form\" data-hs-anchor=\"true\"></a>\n<h2><span style=\"color: #ffffff;\"><span style=\"font-size: 36px;\">Não se esqueça!</span><br><br>Data: 25/02/2021 <br>Horário: 9h às 10h <br>Plataforma: Zoom</span></h2>",
+              "path": "@hubspot/rich_text",
+              "schema_version": 2
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1621621020397",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-38",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "form": "{ \n        \"form_id\": \"9eea0ea6-f27d-4e01-aee1-b708ce3463c7\", \n        \"response_type\": \"redirect\", \n        \"message\": \"Thanks for submitting the form.\", \n        \"redirect_id\": null, \n        \"redirect_url\": \"http://www.google.com\" \n        }",
+                    "path": "@hubspot/form",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Formulário",
+                  "name": "widget_1621621020192",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 1155238,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-39",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-40",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<h2 style=\"text-align: center;\"><span style=\"color: #ff3c82;\"><em><img src=\"https://pages.cortex-intelligence.com/hubfs/Cortex/Logos%20Cortex/logotipo-pr-branco-128px-8.png\" alt=\"logotipo-pr-branco-128px-8\" width=\"129\" loading=\"lazy\" style=\"width: 129px;\"></em></span></h2>\n<h2 style=\"text-align: center;\"><span style=\"color: #ff3c82;\"><em>Transforme seu impacto de mídia em inteligência<br>Monitore o retorno estratégico da comunicação <br>Lidere o crescimento</em></span><span style=\"color: #ff3c82;\"></span></h2>\n<p>&nbsp;</p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Botão",
+                  "name": "widget_1618417121831",
+                  "params": {
+                    "button_text": "QUERO CONHECER",
+                    "css": {
+                      "border-color": "#FFFFFF",
+                      "border-style": "solid",
+                      "border-width": "1px",
+                      "padding-bottom": "14px",
+                      "padding-left": "25px",
+                      "padding-right": "25px",
+                      "padding-top": "14px"
+                    },
+                    "css_class": "dnd-module",
+                    "link": {
+                      "no_follow": false,
+                      "open_in_new_tab": false,
+                      "url": {
+                        "href": "https://cortex-intelligence.com/solucoes/cortexpr/",
+                        "type": "EXTERNAL"
+                      }
+                    },
+                    "module_id": 8243667,
+                    "schema_version": 2,
+                    "style": {
+                      "button_color": {
+                        "color": "#0",
+                        "opacity": 0
+                      },
+                      "button_hover_color": {
+                        "color": "#CCCCCC",
+                        "opacity": 0
+                      },
+                      "override_default_style": true,
+                      "text_hover_color": {
+                        "color": "#FFFFFF",
+                        "opacity": 100
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "name": "[PR] Trends - LP - Nome do Material",
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "1970-01-01T00:00:00Z",
+  "published": false,
+  "slug": "-temporary-slug-ef9e91e1-7501-475e-9f00-a3802441e2dc",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/landing-page--trends_v2.html",
+  "translations": {},
+  "updatedAt": "2022-06-21T21:33:36.799Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/-temporary-slug-ef9e91e1-7501-475e-9f00-a3802441e2dc",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

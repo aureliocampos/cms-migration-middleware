@@ -1,0 +1,332 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2026-11-23T18:48:11.318Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "enableDomainStylesheets": false,
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Comunidade Comunicação e PR | Novidades, Conteúdos e Eventos",
+  "id": "228742504869",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Seções da página",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": true
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "LP de Produto · 08 Formulário",
+            "name": "widget_cx_comunidade_form",
+            "params": {
+              "aviso": "",
+              "blobs": true,
+              "css_class": "dnd-module",
+              "form_texto": "As vagas são limitadas, nominais e sujeitas à confirmação.",
+              "form_titulo": "Quero entrar na comunidade",
+              "formulario": {
+                "form_id": "bf6ccc96-b6eb-43ff-9704-a4c93bdb0dae",
+                "form_type": "HUBSPOT",
+                "message": "Obrigado por enviar o formulário.",
+                "redirect_id": 228418662461,
+                "response_type": "redirect"
+              },
+              "id_secao": "form",
+              "itens": [
+                {
+                  "texto": "Notícias e movimentos relevantes do mercado de Comunicação e Relações Públicas"
+                },
+                {
+                  "texto": "Conteúdos e materiais exclusivos"
+                },
+                {
+                  "texto": "Convites para eventos e webinars"
+                },
+                {
+                  "texto": "Cobertura exclusiva de eventos do setor"
+                },
+                {
+                  "texto": "Novidades e lançamentos da Cortex"
+                }
+              ],
+              "module_id": 225319609885,
+              "path": "/cortex/modules/cx-lp-produto-08-formulario",
+              "schema_version": 2,
+              "texto": "Fique por dentro das novidades do mercado e da Cortex, com conteúdo para quem quer fazer da comunicação uma área cada vez mais estratégica, orientada por dados e IA.",
+              "titulo": "A comunidade no WhatsApp de quem vive e respira Comunicação e PR"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "footer": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Footer",
+      "name": "footer",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": true
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Footer",
+            "name": "footer-module-1",
+            "params": {
+              "child_css": {},
+              "css": {},
+              "css_class": "dnd-module",
+              "path": "/cortex-intelligence/sections/footers/lp-footer-primary",
+              "schema_version": 2,
+              "smart_objects": [],
+              "smart_type": "NOT_SMART",
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "header": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Header",
+      "name": "header",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": true
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "header-module-1",
+            "params": {
+              "add_menu": false,
+              "adicionar_logo_do_cliente": false,
+              "button_cta": {
+                "link": {
+                  "href": "https://otimifica.com.br/",
+                  "type": "EXTERNAL"
+                }
+              },
+              "child_css": {},
+              "css": {},
+              "css_class": "dnd-module",
+              "link_field": {
+                "href": "https://www.cortex-intelligence.com/",
+                "type": "EXTERNAL"
+              },
+              "link_logo_do_cliente": {
+                "href": "https://otimifica.com.br/",
+                "type": "EXTERNAL"
+              },
+              "logo_cliente": [
+                {
+                  "0": {
+                    "alt": "logo-cliente-ploomes",
+                    "height": 39,
+                    "max_height": 39,
+                    "max_width": 220,
+                    "size_type": "auto",
+                    "src": "https://pages.cortex-intelligence.com/hubfs/logo-cliente-ploomes.png",
+                    "width": 220
+                  },
+                  "alt": "aberje-logo",
+                  "height": 81,
+                  "max_height": 81,
+                  "max_width": 108,
+                  "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/aberje-logo.svg",
+                  "width": 108
+                }
+              ],
+              "logo_cortex": {
+                "alt": "logo-cortex",
+                "height": 60,
+                "loading": "disabled",
+                "max_height": 60,
+                "max_width": 300,
+                "size_type": "auto",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cortex.svg",
+                "width": 300
+              },
+              "path": "/cortex-intelligence/modules/landing-pages-header",
+              "schema_version": 2,
+              "simplemenu_field": [
+                {
+                  "children": [],
+                  "isPublished": false,
+                  "linkLabel": "Sobre o evento",
+                  "linkUrl": "#sobre-o-evento",
+                  "type": "URL_LINK"
+                },
+                {
+                  "children": [],
+                  "isPublished": false,
+                  "linkLabel": "Programação",
+                  "linkUrl": "#programacao",
+                  "type": "URL_LINK"
+                }
+              ],
+              "smart_objects": [],
+              "smart_type": "NOT_SMART",
+              "style": {
+                "alignment_field": {
+                  "horizontal_align": "CENTER",
+                  "vertical_align": "MIDDLE"
+                }
+              },
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "metaDescription": "Fique atualizado sobre o mercado de Comunicação e PR com notícias, conteúdos exclusivos, eventos e novidades da Cortex. Junte-se à nossa comunidade!",
+  "name": "[BRAND] LP - Comunidade WhatsApp",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2026-11-23T19:23:29Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "comunidade-whatsapp",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/ebook-v2.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T20:08:34.505Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/comunidade-whatsapp",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16415250535541": {
+      "body": {
+        "adicionar_logo_do_cliente": true,
+        "logo_cliente": {
+          "alt": "HubSpot-Logo",
+          "height": 2160,
+          "max_height": 1125,
+          "max_width": 2000,
+          "size_type": "auto_custom_max",
+          "src": "https://pages.cortex-intelligence.com/hubfs/HubSpot-Logo.png",
+          "width": 3840
+        },
+        "logo_cortex": {
+          "alt": "logotipo cortex",
+          "height": 59,
+          "loading": "disabled",
+          "max_height": 59,
+          "max_width": 339,
+          "size_type": "auto",
+          "src": "https://pages.cortex-intelligence.com/hubfs/group.webp",
+          "width": 339
+        },
+        "module_id": 101084289897
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1703009185154,
+      "id": "module_16415250535541",
+      "label": "Header",
+      "module_id": 101084289897,
+      "name": "module_16415250535541",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

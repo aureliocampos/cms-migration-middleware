@@ -1,0 +1,521 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-03-09T16:27:46.836Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Ebook - Licitações: estatísticas de Vendas para Governo | Cortex",
+  "id": "228743872816",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 100
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 100
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1140
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-2",
+                  "params": {
+                    "banner_background": {
+                      "imagem_de_fundo": {
+                        "alt": "B2GOV-headerlp-casodesucesso-energia",
+                        "height": 1024,
+                        "loading": "lazy",
+                        "max_height": 1024,
+                        "max_width": 1821,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent30.net/hubfs/8917234/B2GOV-headerlp-casodesucesso-energia.jpg",
+                        "width": 1821
+                      },
+                      "tipo_de_fundo": "background-color"
+                    },
+                    "css_class": "dnd-module",
+                    "path": "../modules/banners/banner-primary",
+                    "schema_version": 2,
+                    "texto_do_banner": "<p class=\"banner__title\" style=\"text-align: center;\"><span>eBook</span></p>\n<h1><span style=\"font-family: 'Open Sans', sans-serif; font-size: 36px;\">30 Estatísticas de Vendas para Governo</span></h1>\n<p class=\"banner__text\" style=\"text-align: center;\">Clique no link abaixo e baixe o material.</p>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div id=\"section-form\">\n<h1 style=\"font-size: 30px;\"><span style=\"font-family: 'Open Sans', sans-serif;\">Baixe o eBook Grátis e conheça 24 informações essenciais para vender mais para o governo</span></h1>\n<p style=\"font-size: 18px;\"><span style=\"font-family: 'Open Sans', sans-serif;\"><strong>O que o governo compra?</strong>&nbsp;Saiba das últimas informações sobre movimentação de compras do governo.</span><br><br><span style=\"font-family: 'Open Sans', sans-serif;\"><strong>Quais os tipos de aquisição?</strong> Tenha acesso as informações sobre contratos e&nbsp;compras por região.</span><br><br><span style=\"font-family: 'Open Sans', sans-serif;\"><strong>Quais órgãos que mais compram?</strong> Saiba quem mais comprou em 2017 e&nbsp;não perca oportunidades de negócio com o governo.</span></p>\n</div>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-5",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "follow_up_type_automation": true,
+                    "form": {
+                      "form_id": "2f634c8a-098c-421f-8b4b-cf8f84504389",
+                      "form_type": "HUBSPOT",
+                      "message": "Obrigado por enviar o formulário.",
+                      "redirect_id": 42763381889,
+                      "response_type": "redirect"
+                    },
+                    "form_follow_ups_workflow_id": 23098671,
+                    "path": "@hubspot/form",
+                    "schema_version": 2,
+                    "title": "Preencha para baixar gratuitamente o eBook"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-6",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-7",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "path": "../modules/components-section/section-video-testimony",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-8",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "section-brand-cta",
+                  "name": "dnd_area-main-module-9",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "path": "/hs-cortex-theme/modules/components-section/section-brand-cta",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Informações imperdíveis para empresas que visam participar licitações ou desejam ter noção das oportunidades geradas pelo mercado de vendas para o governo.",
+  "name": "[B2Gov] Ebook - LP - 30 Estatísticas de Vendas para Governo (ebook-estatisticas-b2gov)",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-03-09T16:31:31Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "ebook-estatisticas-b2gov",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/ebook.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T22:20:18.482Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/ebook-estatisticas-b2gov",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_sales"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1689276213521,
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16407979092019": {
+      "body": {
+        "button_cta": {
+          "text_field": "Baixar eBook"
+        },
+        "escolha_o_tipo_de_imagem": "ebook",
+        "image_field": {
+          "alt": "eBook_LP-1 (2)",
+          "height": 1566,
+          "loading": "lazy",
+          "max_height": 1566,
+          "max_width": 1388,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/eBook_LP-1%20(2).png",
+          "width": 1388
+        },
+        "tag": "eBook",
+        "title_h1": "<strong>Licitações: </strong>estatísticas para quem deseja vender para o governo"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16407979092019",
+      "label": "Main Landing Page",
+      "module_id": 62820439703,
+      "name": "module_16407979092019",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408033469389": {
+      "body": {
+        "item": [
+          {
+            "image_field": {
+              "alt": "Os desafios de encontrar empresas com potencial de contratação de benefícios",
+              "height": 548,
+              "max_height": 548,
+              "max_width": 1000,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Os%20desafios%20de%20encontrar%20empresas%20com%20potencial%20de%20contrata%C3%A7%C3%A3o%20de%20benef%C3%ADcios.png",
+              "width": 1000
+            },
+            "text_field": "",
+            "title": "Informações sobre contratos"
+          },
+          {
+            "image_field": {
+              "alt": "Papel da geolocalização na exploração de novos mercados",
+              "height": 548,
+              "max_height": 548,
+              "max_width": 1000,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Papel%20da%20geolocaliza%C3%A7%C3%A3o%20na%20explora%C3%A7%C3%A3o%20de%20novos%20mercados.png",
+              "width": 1000
+            },
+            "text_field": "",
+            "title": "Informações sobre compras regionais"
+          },
+          {
+            "image_field": {
+              "alt": "Compra de leads_ entenda se a prática é válida para o seu negócio",
+              "height": 548,
+              "max_height": 548,
+              "max_width": 1000,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Compra%20de%20leads_%20entenda%20se%20a%20pr%C3%A1tica%20%C3%A9%20v%C3%A1lida%20para%20o%20seu%20neg%C3%B3cio.jpg",
+              "width": 1000
+            },
+            "text_field": "",
+            "title": "Informações gerais sobre o mercado de licitações"
+          }
+        ],
+        "title_h2": "O que você vai encontrar nesse material"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408033469389",
+      "label": "Slide de conteúdo do material",
+      "module_id": 62827009652,
+      "name": "module_16408033469389",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408200462891": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": true,
+          "form": {
+            "form_id": "89fdc313-280f-4a22-8020-f5a0c8447e55",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_id": 42763381889,
+            "response_type": "redirect"
+          },
+          "notifications_are_overridden": false,
+          "notifications_override_email_addresses": "",
+          "sfdc_campaign": "",
+          "simple_email_for_live_id": 124621968498,
+          "title": "Preencha para receber o eBook gratuitamente"
+        },
+        "richtext_field": "<p><span><strong>O que o governo compra?</strong>&nbsp;Saiba das últimas informações sobre movimentação de compras do governo.</span><br><br><span><strong>Quais os tipos de aquisição?</strong>&nbsp;Tenha acesso as informações sobre contratos e&nbsp;compras por região.</span><br><br><span><strong>Quais órgãos que mais compram?</strong>&nbsp;Saiba quem mais comprou em 2017 e&nbsp;não perca oportunidades de negócio com o governo.</span></p>\n<p><strong>Preencha o formulário e acesse agora o eBook gratuito!&nbsp;</strong></p>",
+        "style": {
+          "change_section_custom_form": false,
+          "cor_da_fonte": "black",
+          "form_color": "black",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {},
+            "types": ""
+          }
+        },
+        "title": "Quer ter acesso a informações essenciais para vender mais para o governo?"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408200462891",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16408200462891",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_neutral"
+      },
+      "module_id": 63321694364,
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    }
+  }
+}

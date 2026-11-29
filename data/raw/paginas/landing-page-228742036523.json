@@ -1,0 +1,969 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2022-06-03T19:09:57.312Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "headHtml": "<script>\n  const section = document.querySelector('#hs_cos_wrapper_module_164381293109819 .section__plataform-with-clients');\n  const newText = `<div style=\"padding: 2em 2em 4em;\"><h2 style=\"font:600 28px /148% var(--secondary-font);text-align:center;color:var(--white);\" >Seus desafios de prospecção no setor de recrutamento e seleção passam por:</h2></div>`;\n\n  document.addEventListener('DOMContentLoaded', () => \n  section.insertAdjacentHTML('afterbegin', newText))\n</script>",
+  "htmlTitle": "Ferramenta de Tendências de Mídia e Bolhas de Informação da Cortex",
+  "id": "228742036523",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Main",
+            "name": "dnd_area-module-1",
+            "params": {
+              "button": {
+                "link_field": {
+                  "href": "#section-form",
+                  "type": "EXTERNAL"
+                },
+                "texto_do_link": "Quero falar com um especialista"
+              },
+              "css_class": "dnd-module",
+              "image_field": {
+                "alt": "banner-LP-tendencias e bolhas",
+                "height": 726,
+                "loading": "disabled",
+                "max_height": 726,
+                "max_width": 1000,
+                "size_type": "auto",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/banner-LP-tendencias%20e%20bolhas.png",
+                "width": 1000
+              },
+              "path": "/cortex-intelligence/sections/landing-pages/main-case-primary",
+              "schema_version": 2,
+              "smart_type": "NOT_SMART",
+              "style": {
+                "backgroundimage_field": {
+                  "background_position": "MIDDLE_CENTER",
+                  "background_size": "cover",
+                  "src": "https://pages.cortex-intelligence.com/hubfs/Background%20blur-Jun-03-2022-03-09-05-92-PM.png"
+                },
+                "estilo_do_cta": "button--lp-cta",
+                "herdar_estilo_do_template": false
+              },
+              "subtitle_1": "",
+              "subtitle_2": "Nossa solução te dá a habilidade de controlar a narrativa da sua marca dentro do seu ambiente de negócio, por meio de análises e indicadores antecedentes",
+              "title": "Analise a percepção da sua marca em cada bolha ideológica e os principais temas de interesse da sociedade na imprensa e nas redes sociais dos líderes de opinião",
+              "usar_imagem_como_plano_de_fundo": false,
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16512500729412",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Seção de blocos imagem e texto",
+                  "name": "widget_1651686445618",
+                  "params": {
+                    "bloco": [
+                      {
+                        "image_field": {
+                          "alt": "plataforma-dados-inteligencia",
+                          "height": 269,
+                          "max_height": 269,
+                          "max_width": 438,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/plataforma-dados-inteligencia.png",
+                          "width": 438
+                        },
+                        "texto": "<p style=\"font-size: 20px;\"><strong>A imprensa não é mais o único ponto focal dos debates que definem a opinião pública. As entidades políticas e a sociedade civil ganharam mais força à medida que as redes sociais se expandiram. E se levarmos em conta a polarização ideológica que vivemos atualmente, é preciso analisar como os temas repercutem em cada bolha social.</strong></p>"
+                      },
+                      {
+                        "image_field": {
+                          "alt": "sobre-secao-plataforma-PT",
+                          "height": 840,
+                          "max_height": 840,
+                          "max_width": 1270,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/sobre-secao-plataforma-PT.png",
+                          "width": 1270
+                        },
+                        "texto": "<p><strong>Isso nos coloca em uma constante arena, dificultando a assertividade do trabalho das áreas de Comunicação Corporativa e Relações Institucionais. Então, se a sua empresa está buscando atingir um novo estágio de Comunicação Estratégica e Gestão da Reputação, os desafios abaixo provavelmente fazem parte da sua rotina.</strong></p>"
+                      }
+                    ],
+                    "css_class": "dnd-module",
+                    "module_id": 72279250182,
+                    "schema_version": 2,
+                    "style": {
+                      "cor": {
+                        "color": "#FFFFFF",
+                        "opacity": 100
+                      },
+                      "gradient_field": {
+                        "colors": [
+                          {
+                            "color": {
+                              "a": 1,
+                              "b": 75,
+                              "g": 50,
+                              "r": 55
+                            }
+                          },
+                          {
+                            "color": {
+                              "a": 1,
+                              "b": 150,
+                              "g": 45,
+                              "r": 100
+                            }
+                          }
+                        ],
+                        "side_or_corner": {
+                          "horizontalSide": "LEFT"
+                        }
+                      },
+                      "plano_de_fundo": "gradiente"
+                    },
+                    "subtitle": "",
+                    "title": ""
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16545333193582",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "context",
+                  "name": "widget_1654533319062",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 69105014418,
+                    "schema_version": 2,
+                    "style": {
+                      "display_none": false
+                    },
+                    "texto": "<h2 style=\"font-size: 30px; text-align: center; line-height: 1.25;\">&nbsp;</h2>\n<h2 style=\"font-size: 30px; text-align: center; line-height: 1.25;\"><strong>Esses são os principais desafios ao se lidar </strong><br><strong>com o ecossistema de mídia digital:</strong></h2>",
+                    "title": ""
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16542846523382",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "content-pillars",
+                  "name": "widget_1654284651774",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "cta": {
+                      "link_field": {
+                        "href": "#section-form",
+                        "type": "EXTERNAL"
+                      },
+                      "text_field": "Converse com um consultor"
+                    },
+                    "item": [
+                      {
+                        "icon": {
+                          "alt": "Group 2937-1",
+                          "height": 112,
+                          "max_height": 112,
+                          "max_width": 112,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%202937-1.png",
+                          "width": 112
+                        },
+                        "texto": "<ul>\n<li aria-level=\"1\">Fontes de dados diversas que não possibilitam uma visualização integrada.</li>\n</ul>\n<ul>\n<li aria-level=\"1\">Grande quantidade de notícias irrelevantes para o negócio.</li>\n</ul>\n<ul>\n<li aria-level=\"1\">Dificuldade em acompanhar as movimentações do ecossistema de mídia digital.</li>\n</ul>",
+                        "title": "Pulverização da informação"
+                      },
+                      {
+                        "icon": {
+                          "alt": "Group 2939-1",
+                          "height": 112,
+                          "max_height": 112,
+                          "max_width": 112,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%202939-1.png",
+                          "width": 112
+                        },
+                        "texto": "<ul>\n<li aria-level=\"1\">Pouco conhecimento dos rumos que os assuntos relevantes para a empresa tomam no ambiente digital.</li>\n<li aria-level=\"1\">Dificuldade de furar a bolha que a marca está inserida ao acompanhar tendências da sociedade.</li>\n<li aria-level=\"1\">Pouca atenção às manifestações de líderes de opinião em comunidades sobre temas sensíveis para o negócio.</li>\n</ul>",
+                        "title": "Monitoramento pouco estratégico"
+                      },
+                      {
+                        "icon": {
+                          "alt": "Group 2941",
+                          "height": 112,
+                          "max_height": 112,
+                          "max_width": 113,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%202941.png",
+                          "width": 113
+                        },
+                        "texto": "<ul>\n<li aria-level=\"1\">Falta de embasamento para se comunicar assertivamente com os stakeholders de acordo com cada posicionamento.&nbsp;</li>\n<li aria-level=\"1\">Necessidade de justificar campanhas e ações baseadas em números para a alta gestão.</li>\n<li aria-level=\"1\">Pouca integração entre as ações de comunicação e as áreas de relações institucionais.</li>\n</ul>",
+                        "title": "Comunicação limitada"
+                      }
+                    ],
+                    "module_id": 64727255832,
+                    "schema_version": 2,
+                    "section_title": "Conheça nossas soluções de ponta a ponta"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16545268504392",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "solution-description",
+                  "name": "widget_1654526850174",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "description": [
+                      {
+                        "icon": {
+                          "alt": "Icone seta",
+                          "loading": "lazy",
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%202907.png"
+                        },
+                        "texto": "<ul>\n<li aria-level=\"1\">&nbsp;</li>\n<li aria-level=\"1\"><span>✔&nbsp; </span>Acompanhe como os temas estratégicos para o negócio estão sendo percebidos pela imprensa, líderes de opinião e entre a concorrência.<br><br></li>\n<li aria-level=\"1\"><span>✔&nbsp; </span>Verifique as tendências mais faladas entre os líderes de opinião e analise o interesse e a percepção deles em relação às temáticas relevantes para a marca.<br>&nbsp;</li>\n<li aria-level=\"1\"><span>✔&nbsp; </span>Monitore quais são as empresas em destaque nas pautas de interesse e como estão se posicionando sobre os assuntos.&nbsp;<br><br></li>\n<li aria-level=\"1\"><span>✔&nbsp; </span>Entenda as estratégias utilizadas pelas marcas para conquistar interesse da imprensa sobre determinado tema.<br><br></li>\n<li aria-level=\"1\"><span>✔&nbsp; </span>Identifique os espaços, veículos, mídias, jornalistas ou líderes de opinião com maior aderência aos temas a serem trabalhados pela sua marca.&nbsp;<br><br></li>\n<li aria-level=\"1\"><span>✔&nbsp; </span>Justifique campanhas e ações com base em dados concretos.</li>\n</ul>",
+                        "title": "Tendências na mídia"
+                      },
+                      {
+                        "icon": {
+                          "alt": "Ícone bolhas",
+                          "loading": "lazy",
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%202905-1.png"
+                        },
+                        "texto": "<ul>\n<li aria-level=\"1\">&nbsp;</li>\n<li aria-level=\"1\"><span>✔&nbsp; </span>Monitore em tempo real a intensidade das pautas nas redes sociais conforme a tendência do debate no dia.<br><br></li>\n<li aria-level=\"1\"><span>✔&nbsp; </span>Verifique quais bolhas ideológicas estão mais ativas nas redes no momento.&nbsp;<br><br></li>\n<li aria-level=\"1\"><span>✔&nbsp; </span>Identifique possíveis riscos e oportunidades envolvidos ao se inserir no debate público, acompanhando as conversas nas redes sociais dos principais líderes de opinião.<br><br></li>\n<li aria-level=\"1\"><span>✔&nbsp; </span>Entenda em quais bolhas de informação a sua marca e outras empresas estão expostas.<br><br></li>\n<li aria-level=\"1\"><span>✔&nbsp; </span>Compreenda como cada polo ideológico está se posicionando em relação aos temas de interesse para o seu negócio.&nbsp;<br><br></li>\n<li aria-level=\"1\"><span>✔&nbsp; </span>Mapeie como o público-alvo da empresa está sendo impactado pelos conteúdos com base nas bolhas de informação.</li>\n</ul>",
+                        "title": "Bolhas ideológicas"
+                      }
+                    ],
+                    "module_id": 72000709219,
+                    "schema_version": 2,
+                    "section_text": "",
+                    "section_title": "A Cortex tem a solução para mapear assuntos estratégicos para a sua marca, assim como o posicionamento dos stakeholders em cada um deles"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Image",
+                  "name": "widget_1654616781215",
+                  "params": {
+                    "css": {
+                      "background-color": "#fafafa"
+                    },
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "[PR] Animação dos Casos de Uso",
+                      "height": 418,
+                      "loading": "eager",
+                      "max_height": 418,
+                      "max_width": 540,
+                      "size_type": "auto_custom_max",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/%5BPR%5D%20Anima%C3%A7%C3%A3o%20dos%20Casos%20de%20Uso.gif",
+                      "width": 540
+                    },
+                    "link": "",
+                    "module_id": 1155231,
+                    "schema_version": 2,
+                    "target": false
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "clients",
+            "name": "widget_1651700118976",
+            "params": {
+              "css_class": "dnd-module",
+              "logos": [
+                {
+                  "image_field": {
+                    "alt": "xp",
+                    "height": 203,
+                    "loading": "lazy",
+                    "max_height": 203,
+                    "max_width": 230,
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/xp.png",
+                    "width": 230
+                  }
+                },
+                {
+                  "image_field": {
+                    "alt": "visa",
+                    "height": 203,
+                    "loading": "lazy",
+                    "max_height": 203,
+                    "max_width": 230,
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/visa.png",
+                    "width": 230
+                  }
+                },
+                {
+                  "image_field": {
+                    "alt": "vivo-1",
+                    "height": 203,
+                    "loading": "lazy",
+                    "max_height": 203,
+                    "max_width": 230,
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/vivo-1.png",
+                    "width": 230
+                  }
+                },
+                {
+                  "image_field": {
+                    "src": ""
+                  }
+                },
+                {
+                  "image_field": {
+                    "loading": "lazy",
+                    "src": ""
+                  }
+                }
+              ],
+              "module_id": 64729356082,
+              "schema_version": 2,
+              "style": {
+                "background_color": {
+                  "color": "#28354C",
+                  "opacity": 100
+                },
+                "cor_da_fonte": {
+                  "color": "#f6f6fb",
+                  "opacity": 100
+                },
+                "gradient_field": {
+                  "colors": [
+                    {
+                      "color": {
+                        "a": 1,
+                        "b": 150,
+                        "g": 45,
+                        "r": 100
+                      }
+                    },
+                    {
+                      "color": {
+                        "a": 1,
+                        "b": 75,
+                        "g": 50,
+                        "r": 55
+                      }
+                    }
+                  ],
+                  "side_or_corner": {
+                    "horizontalSide": "RIGHT"
+                  }
+                },
+                "personalizar_cor_de_fundo": "gradient"
+              },
+              "text_field": "As melhores empresas trabalham com a Cortex"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16517002517512",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto Simples",
+                  "name": "widget_1651700251345",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 72279249796,
+                    "schema_version": 2,
+                    "texto": "<h2 style=\"text-align: center; line-height: 1.15;\"><span style=\"font-size: 30px;\">A plataforma Cortex pode ser configurada para solucionar diferentes desafios-chave de inteligência </span></h2>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "content-solutions-slide",
+            "name": "widget_1651700208757",
+            "params": {
+              "cards_pr": [
+                {
+                  "image": {
+                    "alt": "Resultados e insights de Comunicação apresentados em formato de gráfico bolha e percentuais",
+                    "loading": "lazy",
+                    "size_type": "auto",
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/pr-card-1.png"
+                  },
+                  "texto": "<p>Monitore em tempo real a exposição da marca e seu protagonismo nos temas mais estratégicos para o seu negócio.</p>",
+                  "title": "INDICADOR DE REPUTAÇÃO EM TEMPO REAL E POR PILAR ESTRATÉGICO"
+                },
+                {
+                  "image": {
+                    "alt": "Resultados de investimentos e ações apresentados em numerais e gráficos de coluna e em barra",
+                    "loading": "lazy",
+                    "size_type": "auto",
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/pr-card-4.png"
+                  },
+                  "texto": "<p>Obtenha métricas concretas de retorno das ações e acompanhe os resultados da área em painéis executivos e operacionais.</p>",
+                  "title": "RETORNO DAS AÇÕES E INDICADORES ALINHADOS À ESTRATÉGIA"
+                },
+                {
+                  "image": {
+                    "alt": "Gráfico e insights do monitoramento de concorrentes e tendências",
+                    "loading": "lazy",
+                    "size_type": "auto",
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Monitoramento%20de%20concorrentes%20e%20tendencias.png"
+                  },
+                  "texto": "<p>Compare-se com concorrentes e monitore tendências do mercado para obter informações competitivas e estratégicas.</p>",
+                  "title": "COMPARAÇÃO COM CONCORRENTES E MONITORAMENTO DE TENDÊNCIAS"
+                },
+                {
+                  "image": {
+                    "alt": "Gráficos e insights obtidos com a integração de mídias e canais",
+                    "loading": "lazy",
+                    "size_type": "auto",
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Integracao%20de%20midias%20e%20canais.png"
+                  },
+                  "texto": "<p>Acompanhe indicadores de comunicação e marketing online e offline, integrando canais próprios, pagos e conquistados.</p>",
+                  "title": "MENSURAÇÃO MULTIMÍDIA DE CANAIS CONQUISTADOS, PRÓPRIO E PAGOS"
+                }
+              ],
+              "cards_si": [
+                {
+                  "image": {
+                    "alt": "Visualização de nichos de mercado por segmento e através de gráficos em barra e de bolhas",
+                    "loading": "lazy",
+                    "size_type": "auto",
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vendas-1.png"
+                  },
+                  "texto": "<p>Entenda o real tamanho de seu mercado e descubra novos nichos. Dimensione o potencial de diferentes segmentos e identifique tendências macroeconômicas.</p>",
+                  "title": "IDENTIFICAÇÃO E DIMENSIONAMENTO DE NICHOS DE MERCADO"
+                },
+                {
+                  "image": {
+                    "alt": "Dados de contato de telefone, e-mail e website de acordo com empresa, faturamento, tendência e índice de adoção",
+                    "loading": "lazy",
+                    "size_type": "auto",
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vendas-2.png"
+                  },
+                  "texto": "<p>Identifique o seu perfil de cliente ideal, obtenha dados de contato para prospecção e enriqueça seu CRM com informações exclusivas sobre as empresas-alvo.</p>",
+                  "title": "BUSCA DE CONTATOS E ENRIQUECIMENTO DE CRM"
+                },
+                {
+                  "image": {
+                    "alt": "Gráficos em formato de barra e pizza com dados de propensão de compra e previsibilidade de receita",
+                    "loading": "lazy",
+                    "size_type": "auto",
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vendas-3.png"
+                  },
+                  "texto": "<p>Tenha o apoio de Inteligência Artificial na prospecção para receber sugestões de clientes com potencial, definir prioridades e prever a receita com mais assertividade.</p>",
+                  "title": "PROPENSÃO DE COMPRA E PREVISIBILIDADE DE RECEITA"
+                },
+                {
+                  "image": {
+                    "alt": "Dados estruturados em gráficos da mensuração e monitoramento de performance do funil de vendas, ganhos, perdas e total de oportunidades",
+                    "loading": "lazy",
+                    "size_type": "auto",
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vendas-4.png"
+                  },
+                  "texto": "<p>Integre seus dados e acompanhe o resultado em tempo real, obtenha insights a partir de painéis flexíveis e dispare ações de melhoria. Tudo em um só lugar.</p>",
+                  "title": "MENSURAÇÃO E MONITORAMENTO DE PERFORMANCE"
+                }
+              ],
+              "css_class": "dnd-module",
+              "module_id": 64895421080,
+              "schema_version": 2,
+              "type_content_change": "cards_pr"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16547813609402",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Depoimentos dos Clientes",
+                  "name": "widget_1654781360913",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "depoimentos": [
+                      {
+                        "cargo": "Superintendente de Marketing e Comunicação",
+                        "imagem": {
+                          "alt": "Homem abraçando sua filha e esposa com a logo da Sulamérica no rodapé",
+                          "height": 1252,
+                          "loading": "lazy",
+                          "max_height": 1252,
+                          "max_width": 1310,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-sulamerica.png",
+                          "width": 1310
+                        },
+                        "nome": "Thais Arruda",
+                        "texto": "<p>\"Contruímos juntos com a Cortex três indicadores de reputação para medir os nossos resultados: NPS da marca, pilares temáticos e presença em veículos estratégicos.</p>\n<p>Com a plataforma, a gente consegue consultar o impacto do nosso trabalho a qualuqer momento.<br>Assim, temos tempo de rever e atualizar as ações para atingir os resultados planejados.\"</p>"
+                      },
+                      {
+                        "cargo": "Gerente de Relações Públicas e Gestão de Risco",
+                        "imagem": {
+                          "alt": "Entregador de delivery montado em sua bicicleta com a logo do Ifood no rodapé",
+                          "height": 1252,
+                          "loading": "lazy",
+                          "max_height": 1252,
+                          "max_width": 1310,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-ifood.png",
+                          "width": 1310
+                        },
+                        "nome": "Manuela Cherobim",
+                        "texto": "<p>\"Mapeamos o interesse do assunto pela mídia como um indicador de antecipação sobre o pontencial de intensidade das conversas nas redes. A informação se torna mais confiável e permanente quando diversos líderes de opinião se engajam. Com o painel de bolhas, conseguimos ver as pautas que ficam mais intensas em função dos influenciadores e audiências.\"</p>"
+                      },
+                      {
+                        "cargo": "Diretor Global de Estratégia, Planejamento e Performance",
+                        "imagem": {
+                          "alt": "Carro 4 por 4 passando por uma estrada de terra chuvosa com a logo da Stellantis no rodapé",
+                          "height": 1252,
+                          "loading": "lazy",
+                          "max_height": 1252,
+                          "max_width": 1310,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-stellantis.png",
+                          "width": 1310
+                        },
+                        "nome": "Fernão Silveira",
+                        "texto": "<p>\"Trabalhamos muito próximos da Cortex e fazemos um monitoramento bastante aprofundado. Efetivamente usamos os insights e as informações geradas para criar e guiar as estratégias de comunicação, tanto em temas corporativos quanto de produto. E para nossos diferentes stakeholders, sejam eles jornalistas, influenciadores e até mesmo o cliente final.\"</p>"
+                      }
+                    ],
+                    "module_id": 55312780327,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Formulário",
+            "name": "dnd_area-module-6",
+            "params": {
+              "css_class": "dnd-module",
+              "extra_classes": "widget-type-form",
+              "form": {
+                "follow_up_type_automation": false,
+                "follow_up_type_simple": false,
+                "form": {
+                  "form_id": "3d520c4d-9630-4e72-bedb-f96a5c2bb5ba",
+                  "form_type": "HUBSPOT",
+                  "message": "Obrigado por enviar o formulário.",
+                  "redirect_id": 42331450731,
+                  "response_type": "redirect"
+                },
+                "notifications_are_overridden": false,
+                "notifications_override_email_addresses": "",
+                "sfdc_campaign": "",
+                "simple_email_for_live_id": "",
+                "title": "Quero falar com um especialista!"
+              },
+              "path": "/cortex-intelligence/modules/form-content-sticky",
+              "richtext_field": "<p>Tenha mais estratégia e assertividade com a nossa solução de Comunicação Estratégica e Reputação.</p>",
+              "schema_version": 2,
+              "smart_objects": [],
+              "smart_type": "NOT_SMART",
+              "style": {
+                "change_section_custom_form": true,
+                "cor_da_fonte": "white",
+                "form_color": "white",
+                "plano_de_fundo": {
+                  "background_color": {},
+                  "gradient": {
+                    "colors": [
+                      {
+                        "color": {
+                          "a": 1,
+                          "b": 150,
+                          "g": 45,
+                          "r": 100
+                        }
+                      },
+                      {
+                        "color": {
+                          "a": 1,
+                          "b": 75,
+                          "g": 50,
+                          "r": 55
+                        }
+                      }
+                    ],
+                    "side_or_corner": {
+                      "horizontalSide": "RIGHT"
+                    }
+                  },
+                  "types": "bg_gradient"
+                }
+              },
+              "title": "Quer conhecer a plataforma que é a principal referência em Analytics e Inteligência Artificial da América Latina?",
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Descubra como uma ferramenta de Comunicação Estratégica e Reputação pode ajudá-lo a mapear tendências de mídia e bolhas de informação!",
+  "name": "[PR] Caso de Uso - Tendências de Mídia e Bolhas de Informação",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-06-07T15:37:14Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "tendencias-de-midia-e-bolhas-de-informacao",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/merco-type-2.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:45:18.953Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/tendencias-de-midia-e-bolhas-de-informacao",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_color_2",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415189198955",
+      "label": "Configurar tema de cores",
+      "module_id": 63321694364,
+      "name": "module_16415189198955",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    }
+  }
+}

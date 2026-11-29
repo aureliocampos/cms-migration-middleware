@@ -1,0 +1,363 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-03-05T14:47:07.963Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Kit: meetups mais assistidos em 2020",
+  "id": "228743872768",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 100
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 100
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1140
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-2",
+                  "params": {
+                    "banner_background": {
+                      "imagem_de_fundo": {
+                        "alt": "PR-header-meetups-mais-assistidos-2020",
+                        "height": 720,
+                        "max_height": 720,
+                        "max_width": 2158,
+                        "src": "https://f.hubspotusercontent30.net/hubfs/8917234/PR-header-meetups-mais-assistidos-2020.png",
+                        "width": 2158
+                      },
+                      "tipo_de_fundo": "background-image"
+                    },
+                    "css_class": "dnd-module",
+                    "logotipo_field": [
+                      {
+                        "alt": "Logo Cortex Branca",
+                        "height": 118,
+                        "loading": "lazy",
+                        "max_height": 118,
+                        "max_width": 581,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent40.net/hub/9391197/hubfs/Marca_Branca.png?width=580&quality=high",
+                        "width": 581
+                      }
+                    ],
+                    "path": "../modules/banners/banner-primary",
+                    "schema_version": 2,
+                    "texto_do_banner": "<h2><span>Kit</span></h2>\n<h1 class=\"banner__title\" style=\"text-align: center;\"><strong>Top 3 meetups mais assistidos em 2020</strong></h1>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<h4><strong>Ao longo de 2020, </strong></h4>\n<p><span>promovemos uma série de meetups com a participação de especialistas internos e profissionais do mercado.</span></p>\n<p><span>A</span><strong> troca de experiências nesses encontros</strong><span> </span><span>foi fundamental</span><span> </span><span>em um ano marcado pelo distanciamento social. Não nos deixamos abalar!</span></p>\n<p><span>Por isso, decidimos preparar um kit com os 3 eventos mais assistidos e concorridos deste ano. São eles:</span></p>\n<p><span>👉&nbsp;</span><strong>Novas métricas de comunicação</strong></p>\n<p><span>A transformação digital trouxe métricas de comunicação projetadas para agregar atributos qualitativos a medidores quantitativos. Por isso, essas novas formas de mensurar as ações de RP foram </span><span>assunto neste meetup.</span></p>\n<p><span>👉&nbsp;</span><strong>Semana do profissional de RP</strong></p>\n<p><span>Profissionais renomados no mercado abordaram o novo perfil das Relações Públicas e as métricas que estarão em evidência em 2021. Além disso, também foi feita uma análise sobre como a comunicação corporativa lidou com a crise da Covid-19.</span></p>\n<p><span>👉 </span><strong>Inbound PR: Comunicação e Marketing integrados</strong></p>\n<p><span>O conceito que une Marketing e RP foi abordado em detalhes. Neste evento, você descobre como alinhar SEO, uso de dados e comprovação de resultados em uma comunicação integrada.</span></p>\n<p><strong>Para baixar gratuitamente, preencha o formulário!</strong></p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-5",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "follow_up_type_automation": true,
+                    "follow_up_type_simple": false,
+                    "form": {
+                      "form_id": "79c7e7c3-c931-4382-8de2-b35664c8f1ed",
+                      "form_type": "HUBSPOT",
+                      "message": "Obrigado por enviar o formulário.",
+                      "redirect_id": 42527885235,
+                      "response_type": "redirect"
+                    },
+                    "form_follow_ups_workflow_id": 22923239,
+                    "path": "@hubspot/form",
+                    "schema_version": 2,
+                    "title": "Preencha para baixar gratuitamente o kit"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16141065839932",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Video PR",
+                  "name": "widget_1614106583546",
+                  "params": {
+                    "block_testimony": {
+                      "autor": "",
+                      "cargo": "Global Market and CompetitiveIntelligence Manager Setor do Agronegócio",
+                      "text_field": "<p><span>\"Por conta das informações não estarem todas centralizadas,&nbsp;</span><strong data-stringify-type=\"bold\">antes da Cortex, nosso time usava muitas ferramentas e perdia muito tempo</strong><span>&nbsp;fazendo trabalho operacional, perdendo foco no estratégico.\"</span></p>"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 41734544187,
+                    "schema_version": 2,
+                    "section_title": "Confira alguns depoimentos de clientes da Cortex",
+                    "video_embed": "<div class=\"hs-embed-wrapper\" data-service=\"vimeo\" data-responsive=\"true\" style=\"position: relative; overflow: hidden; width: 100%; height: auto; padding: 0px; max-width: 600px; max-height: 338.028px; min-width: 256px; display: block; margin: auto;\"><div class=\"hs-embed-content-wrapper\"><div style=\"position: relative; overflow: hidden; max-width: 100%; padding-bottom: 56.34%; margin: 0px;\"><iframe src=\"https://player.vimeo.com/video/345748336?app_id=122963\" width=\"426\" height=\"240\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen=\"\" title=\"Casos de Sucesso - Depoimentos\" style=\"position: absolute; top: 0px; left: 0px; width: 100%; height: 100%; border: none;\"></iframe></div></div></div>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-8",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "section-brand-cta",
+                  "name": "dnd_area-main-module-9",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "logo": {
+                      "alt": "logotipo-mi-branco-512px-8",
+                      "height": 289,
+                      "loading": "lazy",
+                      "max_height": 289,
+                      "max_width": 513,
+                      "size_type": "auto",
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/Cortex/Logos%20Cortex/logotipo-mi-branco-512px-8.png",
+                      "width": 513
+                    },
+                    "path": "/hs-cortex-theme/modules/components-section/section-brand-cta",
+                    "schema_version": 2,
+                    "texto": "<p style=\"font-size: 24px; text-align: center;\"><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Transforme dados em inteligência de vendas</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Obtenha respostas preditivas</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Lidere o</em> crescimento</span></p>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Confira os meetups mais assistidos do ano neste kit!",
+  "name": "[PR] Kit - LP - Kit Top 3 meetups mais assistidos em 2020 (kit-top-3-meetups-mais-assistidos-2020)",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-03-05T14:56:04Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "kit-top-3-meetups-mais-assistidos-2020",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/landing-page--ebook.html",
+  "translations": {},
+  "updatedAt": "2023-12-08T13:07:56.711Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/kit-top-3-meetups-mais-assistidos-2020",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_pr"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

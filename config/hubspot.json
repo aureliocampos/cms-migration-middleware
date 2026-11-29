@@ -11,5 +11,8 @@
     "maxBackoffMs": 30000,
     "maxRetryAfterMs": 60000,
     "timeoutMs": 30000
-  }
+  },
+  "pageSize": 100,
+  "modulesListPath": "/content/api/v4/custom_widgets",
+  "templatesListPath": "/content/api/v2/templates"
 }

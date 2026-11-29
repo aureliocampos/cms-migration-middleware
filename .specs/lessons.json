@@ -3,7 +3,7 @@
   "promote_threshold": 2,
   "window_days": 45,
   "quarantine_threshold": 2,
-  "next_id": 12,
+  "next_id": 27,
   "lessons": [
     {
       "id": "L-001",
@@ -202,6 +202,276 @@
       ],
       "created": "2026-11-27T20:39:02Z",
       "last_seen": "2026-11-27T20:39:02Z"
+    },
+    {
+      "id": "L-012",
+      "key": "surviving_mutant::para cada regra de ordem entre arquivo e estado injete uma falha na escrita do arquivo e confira que o estado n o mudou",
+      "text": "Para cada regra de ordem entre arquivo e estado, injete uma falha na escrita do arquivo e confira que o estado não mudou.",
+      "signal": "surviving_mutant",
+      "scope": "commands",
+      "status": "candidate",
+      "features": [
+        "fase-1-inventario-extracao"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "M38 src/commands/extract.js:124-130 (EST-03) (commands)"
+      ],
+      "created": "2026-11-28T16:29:25Z",
+      "last_seen": "2026-11-28T16:29:25Z"
+    },
+    {
+      "id": "L-013",
+      "key": "surviving_mutant::numa lista de chaves permitidas teste cada chave com uma string direta sob ela sem outra chave permitida no caminho",
+      "text": "Numa lista de chaves permitidas, teste cada chave com uma string direta sob ela, sem outra chave permitida no caminho.",
+      "signal": "surviving_mutant",
+      "scope": "transform",
+      "status": "candidate",
+      "features": [
+        "fase-1-inventario-extracao"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "M11 test/transform/coverage.test.js:39-43 (VER-04) (transform)"
+      ],
+      "created": "2026-11-28T16:29:25Z",
+      "last_seen": "2026-11-28T16:29:25Z"
+    },
+    {
+      "id": "L-014",
+      "key": "surviving_mutant::quando v rias entradas compartilham um recurso checado uma vez afirme tamb m as contagens do resumo n o s as chamadas api",
+      "text": "Quando várias entradas compartilham um recurso checado uma vez, afirme também as contagens do resumo, não só as chamadas à API.",
+      "signal": "surviving_mutant",
+      "scope": "commands",
+      "status": "candidate",
+      "features": [
+        "fase-1-inventario-extracao"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "M40 test/commands/extract.test.js:165-168 (OBS-01) (commands)"
+      ],
+      "created": "2026-11-28T16:29:25Z",
+      "last_seen": "2026-11-28T16:29:25Z"
+    },
+    {
+      "id": "L-015",
+      "key": "spec_precision_gap::quando a spec manda tratar uma entrada como inv lida defina na spec o valor gravado e o motivo exatos",
+      "text": "Quando a spec manda tratar uma entrada como inválida, defina na spec o valor gravado e o motivo exatos.",
+      "signal": "spec_precision_gap",
+      "scope": "spec",
+      "status": "candidate",
+      "features": [
+        "fase-1-inventario-extracao"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "SPG-1 spec.md casos de borda (caminho com . ou ..) (spec)"
+      ],
+      "created": "2026-11-28T16:29:25Z",
+      "last_seen": "2026-11-28T16:29:25Z"
+    },
+    {
+      "id": "L-016",
+      "key": "spec_precision_gap::uma verifica o de round trip deve montar o valor esperado por um caminho independente da fun o que gera a sa da",
+      "text": "Uma verificação de round-trip deve montar o valor esperado por um caminho independente da função que gera a saída.",
+      "signal": "spec_precision_gap",
+      "scope": "transform",
+      "status": "candidate",
+      "features": [
+        "fase-1-inventario-extracao"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "SPG-2 VER-01, src/commands/transform.js:85 (transform)"
+      ],
+      "created": "2026-11-28T16:29:25Z",
+      "last_seen": "2026-11-28T16:29:25Z"
+    },
+    {
+      "id": "L-017",
+      "key": "spec_precision_gap::quando a spec agrupa estados sob um r tulo como ausente ou n o encontrado liste na spec quais valores entram",
+      "text": "Quando a spec agrupa estados sob um rótulo como ausente ou não encontrado, liste na spec quais valores entram.",
+      "signal": "spec_precision_gap",
+      "scope": "spec",
+      "status": "candidate",
+      "features": [
+        "fase-1-inventario-extracao"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "SPG-3 MD-02 modulos_ausentes, src/transform/to-markdown.js:150 (spec)"
+      ],
+      "created": "2026-11-28T16:29:25Z",
+      "last_seen": "2026-11-28T16:29:25Z"
+    },
+    {
+      "id": "L-018",
+      "key": "spec_precision_gap::para cada total de relat rio defina na spec se ele conta itens distintos ou ocorr ncias",
+      "text": "Para cada total de relatório, defina na spec se ele conta itens distintos ou ocorrências.",
+      "signal": "spec_precision_gap",
+      "scope": "report",
+      "status": "candidate",
+      "features": [
+        "fase-1-inventario-extracao"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "SPG-4 REP-03 totais, src/store/inventory-store.js:203-206 (report)"
+      ],
+      "created": "2026-11-28T16:29:25Z",
+      "last_seen": "2026-11-28T16:29:25Z"
+    },
+    {
+      "id": "L-019",
+      "key": "spec_precision_gap::quando a spec define uma sa da derivada ou um resumo liste na spec as exclus es e as categorias exibidas",
+      "text": "Quando a spec define uma saída derivada ou um resumo, liste na spec as exclusões e as categorias exibidas.",
+      "signal": "spec_precision_gap",
+      "scope": "spec",
+      "status": "candidate",
+      "features": [
+        "fase-1-inventario-extracao"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "SPG-5 MD-03 parte legível e OBS-01 resumo, src/transform/to-markdown.js:153-155 (spec)"
+      ],
+      "created": "2026-11-28T16:29:25Z",
+      "last_seen": "2026-11-28T16:29:25Z"
+    },
+    {
+      "id": "L-020",
+      "key": "spec_deviation::carregue a configura o espec fica de uma fase sob demanda para n o quebrar comandos de fases anteriores que n o a usam",
+      "text": "Carregue a configuração específica de uma fase sob demanda, para não quebrar comandos de fases anteriores que não a usam.",
+      "signal": "spec_deviation",
+      "scope": "core/config",
+      "status": "candidate",
+      "features": [
+        "fase-1-inventario-extracao"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "SPEC_DEVIATION src/core/bootstrap.js:301-303 (core/config)"
+      ],
+      "created": "2026-11-28T16:29:25Z",
+      "last_seen": "2026-11-28T16:29:25Z"
+    },
+    {
+      "id": "L-021",
+      "key": "ac_gap::ao classificar uma refer ncia por formato trate qualquer esquema de uri fora da lista aceita como formato n o reconhecido e teste um esquema fora da lista",
+      "text": "Ao classificar uma referência por formato, trate qualquer esquema de URI fora da lista aceita como formato não reconhecido e teste um esquema fora da lista.",
+      "signal": "ac_gap",
+      "scope": "extract",
+      "status": "candidate",
+      "features": [
+        "fase-1-inventario-extracao"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "DEP-11 src/extract/dependencies.js:96-109 (rodada 2, lacuna 1) (extract)"
+      ],
+      "created": "2026-11-28T19:09:41Z",
+      "last_seen": "2026-11-28T19:09:41Z"
+    },
+    {
+      "id": "L-022",
+      "key": "surviving_mutant::teste pelo comando que ele repassa camada de dados cada par metro de configura o sem depender de um valor padr o que esconda a omiss o",
+      "text": "Teste pelo comando que ele repassa à camada de dados cada parâmetro de configuração, sem depender de um valor padrão que esconda a omissão.",
+      "signal": "surviving_mutant",
+      "scope": "commands",
+      "status": "candidate",
+      "features": [
+        "fase-1-inventario-extracao"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "R01-c src/commands/report.js:21 (REP-01) (commands)"
+      ],
+      "created": "2026-11-28T19:09:41Z",
+      "last_seen": "2026-11-28T19:09:41Z"
+    },
+    {
+      "id": "L-023",
+      "key": "spec_precision_gap::quando uma regra de exclus o vale para um crit rio diga na spec se ela vale tamb m para as colunas e totais derivados dele",
+      "text": "Quando uma regra de exclusão vale para um critério, diga na spec se ela vale também para as colunas e totais derivados dele.",
+      "signal": "spec_precision_gap",
+      "scope": "spec",
+      "status": "candidate",
+      "features": [
+        "fase-1-inventario-extracao"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "SPG-6 REP-01 folhas de estilo com problema, src/store/inventory-store.js:284-293 (spec)"
+      ],
+      "created": "2026-11-28T19:09:41Z",
+      "last_seen": "2026-11-28T19:09:41Z"
+    },
+    {
+      "id": "L-024",
+      "key": "spec_precision_gap::numa emenda que fixa o comportamento atual confira cada valor do texto contra o c digo e os testes antes de aprovar",
+      "text": "Numa emenda que fixa o comportamento atual, confira cada valor do texto contra o código e os testes antes de aprovar.",
+      "signal": "spec_precision_gap",
+      "scope": "spec",
+      "status": "candidate",
+      "features": [
+        "fase-1-inventario-extracao"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "SPG-7 E5 caminho inválido, src/extract/dependencies.js:47 (spec)"
+      ],
+      "created": "2026-11-28T19:09:41Z",
+      "last_seen": "2026-11-28T19:09:41Z"
+    },
+    {
+      "id": "L-025",
+      "key": "surviving_mutant::ao testar um regex que reconhece uma gram tica inclua casos com mai sculas e com cada classe de caractere permitida n o s exemplos min sculos de letras",
+      "text": "Ao testar um regex que reconhece uma gramática, inclua casos com maiúsculas e com cada classe de caractere permitida, não só exemplos minúsculos de letras.",
+      "signal": "surviving_mutant",
+      "scope": "extract",
+      "status": "candidate",
+      "features": [
+        "fase-1-inventario-extracao"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "D11-l e D11-o src/extract/dependencies.js:82 (DEP-11, rodada 3) (extract)"
+      ],
+      "created": "2026-11-28T19:19:48Z",
+      "last_seen": "2026-11-28T19:19:48Z"
+    },
+    {
+      "id": "L-026",
+      "key": "surviving_mutant::quando uma verifica o compara uma lista de campos da spec teste a diverg ncia de cada campo numa tabela n o s de alguns",
+      "text": "Quando uma verificação compara uma lista de campos da spec, teste a divergência de cada campo numa tabela, não só de alguns.",
+      "signal": "surviving_mutant",
+      "scope": "transform",
+      "status": "candidate",
+      "features": [
+        "fase-1-inventario-extracao"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "OLD-h src/transform/md-verify.js:35 (VER-01, rodada 3) (transform)"
+      ],
+      "created": "2026-11-28T19:19:48Z",
+      "last_seen": "2026-11-28T19:19:48Z"
     }
   ]
 }

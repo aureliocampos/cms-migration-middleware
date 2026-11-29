@@ -1,0 +1,562 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2022-02-17T19:35:34.063Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "enableDomainStylesheets": false,
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/Header_landing-page-2.png",
+  "featuredImageAltText": "",
+  "htmlTitle": "Atinja suas metas com campanhas focadas em PDVs e canais indiretos de distribuição",
+  "id": "228742036361",
+  "layoutSections": {},
+  "metaDescription": "Use a inteligência de dados para atingir suas metas de trade com campanhas focadas nos seus PDVs e canais indiretos de distribuição.\n",
+  "name": "[SI] ABM - Caso de Uso - Canais de Distribuição",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-02-18T19:50:36Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "gerencie-pdvs-e-canais-indiretos-distribuicao",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/use-case.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:06:37.468Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/gerencie-pdvs-e-canais-indiretos-distribuicao",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_163171835946125": {
+      "body": {
+        "depoimentos": [
+          {
+            "cargo": "Coordenador de Product Marketing",
+            "imagem": {
+              "alt": "Irving Prochnow explica como a solução da Cortex ajudou a Neogrid a aumentar sua escala na operação de dados",
+              "height": 1252,
+              "loading": "lazy",
+              "max_height": 1252,
+              "max_width": 1310,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-neogrid.png",
+              "width": 1310
+            },
+            "nome": "Irving Prochnow",
+            "texto": "<p><span>\"Estamos conseguindo ganhar muita escala na nossa operação de dados.&nbsp; Já trabalhamos com dados há 10 anos, mas somente conseguimos este nível de escala depois de começar a trabalhar com a solução Cortex.\"</span></p>"
+          },
+          {
+            "cargo": "Head of Marketing Analytics",
+            "imagem": {
+              "alt": "testemunho-microsoft",
+              "height": 1252,
+              "loading": "lazy",
+              "max_height": 1252,
+              "max_width": 1310,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-microsoft.png",
+              "width": 1310
+            },
+            "nome": "Flavio Godinho",
+            "texto": "<p><span>\"A partir do momento que começamos a usar os serviços da Cortex, notamos uma melhora muito grande na qualidade dos dados. Chegamos a 90% de acuracidade dos dados recebidos, o que impactou diretamente nos resultados das nossas campanhas.</span><span>\"</span></p>"
+          },
+          {
+            "cargo": "Head de Vendas",
+            "imagem": {
+              "alt": "testemunho-autodesk",
+              "height": 1252,
+              "loading": "lazy",
+              "max_height": 1252,
+              "max_width": 1310,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-autodesk.png",
+              "width": 1310
+            },
+            "nome": "Flavio Godinho",
+            "texto": "<p><span>\"Percebemos que as taxas de conversão de leads aumentaram significativamente após o uso de filtros específicos gerados para o nosso mercado.\"</span></p>"
+          }
+        ],
+        "lista_de_logos_dos_clientes": "inteligencia_de_vendas_b2b",
+        "module_id": 55312780327
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_163171835946125",
+      "label": "Depoimentos dos Clientes",
+      "module_id": 55312780327,
+      "name": "module_163171835946125",
+      "order": 8,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408200462891": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": false,
+          "form": {
+            "form_id": "1bde6606-cb42-4965-af12-26ab3753adb9",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_id": 43150766340,
+            "response_type": "redirect"
+          },
+          "notifications_are_overridden": false,
+          "notifications_override_email_addresses": "",
+          "sfdc_campaign": "",
+          "simple_email_for_live_id": "",
+          "title": "Tenha inteligência de dados na hora de criar suas campanhas de trade!"
+        },
+        "module_id": 62838101512,
+        "richtext_field": "",
+        "style": {
+          "change_section_custom_form": false,
+          "cor_da_fonte": "black",
+          "form_color": "black",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {},
+            "types": ""
+          }
+        },
+        "title": "Quer conhecer a plataforma que é a principal referência em Analytics e Inteligência Artificial da América Latina?"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408200462891",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16408200462891",
+      "order": 10,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_color_3",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415189198955",
+      "label": "Configurar tema de cores",
+      "module_id": 63321694364,
+      "name": "module_16415189198955",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "module_id": 63326322746,
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415250535541",
+      "label": "Header",
+      "module_id": 63326322746,
+      "name": "module_16415250535541",
+      "order": 1,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16431315482639": {
+      "body": {
+        "button": {
+          "link_field": {
+            "href": "#section-form",
+            "type": "EXTERNAL"
+          },
+          "texto_do_link": "Quero falar com um consultor!"
+        },
+        "image_field": {
+          "alt": "Header_landing-page-2",
+          "height": 783,
+          "loading": "disabled",
+          "max_height": 783,
+          "max_width": 1000,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Header_landing-page-2.png",
+          "width": 1000
+        },
+        "module_id": 64599988751,
+        "style": {
+          "backgroundimage_field": {
+            "background_position": "MIDDLE_CENTER",
+            "background_size": "cover",
+            "src": ""
+          },
+          "estilo_do_cta": "button--lp-cta",
+          "herdar_estilo_do_template": false
+        },
+        "subtitle_1": "Plataforma de #1 de Sales Inteligence da América Latina",
+        "subtitle_2": "Elabore campanhas de trade com mais inteligência a partir da segmentação dos canais indiretos e PDVs, além de visualizar o forecast e antecipar desafios para o atingimento de metas.",
+        "title": "Atinja agora suas metas de trade com campanhas focadas nos seus PDVs e canais indiretos de distribuição",
+        "usar_imagem_como_plano_de_fundo": false
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16431315482639",
+      "label": "Main",
+      "module_id": 64599988751,
+      "name": "module_16431315482639",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_164313465653315": {
+      "body": {
+        "image_field": {
+          "alt": "Plataforma de Sales Intelligence",
+          "height": 470,
+          "loading": "lazy",
+          "max_height": 470,
+          "max_width": 670,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Plataforma%20de%20Sales%20Intelligence.gif",
+          "width": 670
+        },
+        "module_id": 64703636584,
+        "texto": "<div id=\"formula-bar-name-box-wrapper\">\n<div id=\"formula-bar\">\n<div id=\"t-formula-bar-input-container\">\n<div dir=\"ltr\">\n<div spellcheck=\"false\" id=\"t-formula-bar-input\">\n<div contenteditable=\"false\" dir=\"ltr\" aria-autocomplete=\"list\" tabindex=\"0\" role=\"combobox\" docs-unhandledkeys=\"\">Quer gerenciar PDVs e canais indiretos de distribução de forma mais inteligente?</div>\n</div>\n</div>\n</div>\n</div>\n</div>"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_164313465653315",
+      "label": "Intro",
+      "module_id": 64703636584,
+      "name": "module_164313465653315",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_164315425614921": {
+      "body": {
+        "cta": {
+          "link_field": {
+            "href": "#section-form",
+            "type": "EXTERNAL"
+          },
+          "text_field": "Quero enriquecer a minha base!"
+        },
+        "item": [
+          {
+            "icon": {
+              "alt": "icone-finalidade-lgpd",
+              "height": 82,
+              "loading": "lazy",
+              "max_height": 82,
+              "max_width": 81,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone-finalidade-lgpd.png",
+              "width": 81
+            },
+            "texto": "<ul>\n<li style=\"text-align: left;\">Tenha estatísticas de visitação, tráfego e horários de pico de mais de 21 milhões de empresas</li>\n<li style=\"text-align: left;\">Obtenha informações automatizadas de faturamento por endereçamento</li>\n<li style=\"text-align: left;\"><span>Monitore os principais PDVs do mercado e faça uma análise da concorrência</span></li>\n</ul>",
+            "title": "Informações de PDVs"
+          },
+          {
+            "icon": {
+              "alt": "icone-necessidade-1",
+              "height": 81,
+              "loading": "lazy",
+              "max_height": 81,
+              "max_width": 95,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone-necessidade-1.png",
+              "width": 95
+            },
+            "texto": "<ul>\n<li><span>Saiba qual é o PVD recomendado para seu negócio</span></li>\n<li><span>Descubra a probabilidade de conversão&nbsp;</span></li>\n<li><span>Tenha métricas de vendas em tempo real</span></li>\n</ul>",
+            "title": "Propensão de compra"
+          },
+          {
+            "icon": {
+              "alt": "icone-finalizade-lgpd",
+              "height": 82,
+              "loading": "lazy",
+              "max_height": 82,
+              "max_width": 81,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone-finalizade-lgpd.png",
+              "width": 81
+            },
+            "texto": "<ul>\n<li>Descubra as empresas ideais para distribuir seus produtos a um clique</li>\n<li>Os principais PDVs do mercado em um só painel</li>\n<li>Crie relatórios customizados para o seu mercado</li>\n</ul>",
+            "title": "Dashboards interativos"
+          },
+          {
+            "icon": {
+              "alt": "icone robô",
+              "height": 280,
+              "loading": "lazy",
+              "max_height": 280,
+              "max_width": 276,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone%20rob%C3%B4.png",
+              "width": 276
+            },
+            "texto": "<ul>\n<li>Segmente os canais indiretos e PDVs</li>\n<li>Visualize o Forecast e antecipe desafios ao atingimento de metas</li>\n<li>Melhore seus resultados com o auxilio de dados</li>\n</ul>",
+            "title": "Campanhas inteligentes"
+          }
+        ],
+        "module_id": 64727255832,
+        "section_title": "Conheça nossas soluções de ponta a ponta"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_164315425614921",
+      "label": "Conteúdo",
+      "module_id": 64727255832,
+      "name": "module_164315425614921",
+      "order": 5,
+      "styles": {},
+      "type": "module"
+    },
+    "module_164315616002529": {
+      "body": {
+        "logos": [
+          {
+            "image_field": {
+              "alt": "Logo Unilever",
+              "height": 71,
+              "loading": "lazy",
+              "max_height": 71,
+              "max_width": 60,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%202542.png",
+              "width": 60
+            }
+          },
+          {
+            "image_field": {
+              "alt": "Logo Amazon",
+              "height": 36,
+              "loading": "lazy",
+              "max_height": 36,
+              "max_width": 121,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%202543.png",
+              "width": 121
+            }
+          },
+          {
+            "image_field": {
+              "alt": "Logo Autodesk",
+              "height": 28,
+              "loading": "lazy",
+              "max_height": 28,
+              "max_width": 166,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group-4.png",
+              "width": 166
+            }
+          },
+          {
+            "image_field": {
+              "alt": "Logo Stellantis",
+              "height": 44,
+              "loading": "lazy",
+              "max_height": 44,
+              "max_width": 229,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vector.png",
+              "width": 229
+            }
+          },
+          {
+            "image_field": {
+              "alt": "Logo CCR",
+              "height": 64,
+              "loading": "lazy",
+              "max_height": 64,
+              "max_width": 52,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group-1-1.png",
+              "width": 52
+            }
+          }
+        ],
+        "module_id": 64729356082,
+        "style": {
+          "background_color": {
+            "color": "#28354C",
+            "opacity": 100
+          },
+          "cor_da_fonte": {
+            "color": "#f6f6fb",
+            "opacity": 100
+          },
+          "gradient_field": {},
+          "personalizar_cor_de_fundo": "color"
+        },
+        "text_field": "As melhores empresas trabalham com a Cortex"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_164315616002529",
+      "label": "Clientes",
+      "module_id": 64729356082,
+      "name": "module_164315616002529",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16433033195526": {
+      "body": {
+        "card_de_conte_do": [
+          {
+            "image": {
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": ""
+            }
+          }
+        ],
+        "cards_pr": [
+          {
+            "image": {
+              "alt": "Resultados e insights de Comunicação apresentados em formato de gráfico bolha e percentuais",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/pr-card-1.png"
+            },
+            "texto": "<p>Monitore em tempo real a exposição da marca e seu protagonismo nos temas mais estratégicos para o seu negócio.</p>",
+            "title": "INDICADOR DE REPUTAÇÃO EM TEMPO REAL E POR PILAR ESTRATÉGICO"
+          },
+          {
+            "image": {
+              "alt": "Resultados de investimentos e ações apresentados em numerais e gráficos de coluna e em barra",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/pr-card-4.png"
+            },
+            "texto": "<p>Obtenha métricas concretas de retorno das ações e acompanhe os resultados da área em painéis executivos e operacionais.</p>",
+            "title": "RETORNO DAS AÇÕES E INDICADORES ALINHADOS À ESTRATÉGIA"
+          },
+          {
+            "image": {
+              "alt": "Gráfico e insights do monitoramento de concorrentes e tendências",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Monitoramento%20de%20concorrentes%20e%20tendencias.png"
+            },
+            "texto": "<p>Compare-se com concorrentes e monitore tendências do mercado para obter informações competitivas e estratégicas.</p>",
+            "title": "COMPARAÇÃO COM CONCORRENTES E MONITORAMENTO DE TENDÊNCIAS"
+          },
+          {
+            "image": {
+              "alt": "Gráficos e insights obtidos com a integração de mídias e canais",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Integracao%20de%20midias%20e%20canais.png"
+            },
+            "texto": "<p>Acompanhe indicadores de comunicação e marketing online e offline, integrando canais próprios, pagos e conquistados.</p>",
+            "title": "MENSURAÇÃO MULTIMÍDIA DE CANAIS CONQUISTADOS, PRÓPRIO E PAGOS"
+          }
+        ],
+        "cards_si": [
+          {
+            "image": {
+              "alt": "Visualização de nichos de mercado por segmento e através de gráficos em barra e de bolhas",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vendas-1.png"
+            },
+            "texto": "<p>Entenda o real tamanho de seu mercado e descubra novos nichos. Dimensione o potencial de diferentes segmentos e identifique tendências macroeconômicas.</p>",
+            "title": "IDENTIFICAÇÃO E DIMENSIONAMENTO DE NICHOS DE MERCADO"
+          },
+          {
+            "image": {
+              "alt": "Dados de contato de telefone, e-mail e website de acordo com empresa, faturamento, tendência e índice de adoção",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vendas-2.png"
+            },
+            "texto": "<p>Identifique o seu perfil de cliente ideal, obtenha dados de contato para prospecção e enriqueça seu CRM com informações exclusivas sobre as empresas-alvo.</p>",
+            "title": "BUSCA DE CONTATOS E ENRIQUECIMENTO DE CRM"
+          },
+          {
+            "image": {
+              "alt": "Gráficos em formato de barra e pizza com dados de propensão de compra e previsibilidade de receita",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vendas-3.png"
+            },
+            "texto": "<p>Tenha o apoio de Inteligência Artificial na prospecção para receber sugestões de clientes com potencial, definir prioridades e prever a receita com mais assertividade.</p>",
+            "title": "PROPENSÃO DE COMPRA E PREVISIBILIDADE DE RECEITA"
+          },
+          {
+            "image": {
+              "alt": "Dados estruturados em gráficos da mensuração e monitoramento de performance do funil de vendas, ganhos, perdas e total de oportunidades",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vendas-4.png"
+            },
+            "texto": "<p>Integre seus dados e acompanhe o resultado em tempo real, obtenha insights a partir de painéis flexíveis e dispare ações de melhoria. Tudo em um só lugar.</p>",
+            "title": "MENSURAÇÃO E MONITORAMENTO DE PERFORMANCE"
+          }
+        ],
+        "module_id": 64895421080,
+        "type_content_change": "cards_si"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16433033195526",
+      "label": "Soluções da plataforma Slides",
+      "module_id": 64895421080,
+      "name": "module_16433033195526",
+      "order": 7,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

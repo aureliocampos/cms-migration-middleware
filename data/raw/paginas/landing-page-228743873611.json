@@ -1,0 +1,788 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2022-05-10T19:17:12.311Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Renner, torne-se líder em reputação de marca no Brasil",
+  "id": "228743873611",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1651588596248",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Main",
+                  "name": "module_1651588596249",
+                  "params": {
+                    "button": {
+                      "link_field": {
+                        "href": "#section-form",
+                        "type": "EXTERNAL"
+                      },
+                      "texto_do_link": "QUERO CONHECER A CORTEX"
+                    },
+                    "css_class": "dnd-module",
+                    "field_types": {
+                      "button": "group",
+                      "image_field": "image",
+                      "style": "group",
+                      "subtitle_1": "text",
+                      "subtitle_2": "text",
+                      "title": "text",
+                      "usar_imagem_como_plano_de_fundo": "boolean"
+                    },
+                    "image_field": {
+                      "alt": "banner-LP-renner",
+                      "height": 726,
+                      "loading": "disabled",
+                      "max_height": 726,
+                      "max_width": 1000,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/banner-LP-renner.png",
+                      "width": 1000
+                    },
+                    "module_id": 64599988751,
+                    "path": "/cortex-intelligence/sections/landing-pages/main-case-primary",
+                    "schema_version": 2,
+                    "style": {
+                      "backgroundimage_field": {
+                        "background_position": "MIDDLE_CENTER",
+                        "background_size": "cover",
+                        "src": "https://pages.cortex-intelligence.com/hubfs/Background%20blur-1.png"
+                      },
+                      "estilo_do_cta": "button--lp-cta",
+                      "herdar_estilo_do_template": false
+                    },
+                    "subtitle_1": "",
+                    "subtitle_2": "Analise a qualidade da sua exposição vis-à-vis seus concorrentes. Descubra em que pilares de comunicação a empresa está melhor ou pior. Entenda o seu share of voice de forma específica em cada pilar interessante para o seu setor",
+                    "tag": "module",
+                    "title": "Renner, destaque-se em seu setor e seja líder em reputação e exposição de mídia em temas estratégicos, utilizando inteligência de dados Cortex",
+                    "type": "module",
+                    "usar_imagem_como_plano_de_fundo": false,
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1651248579294",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Intro",
+                  "name": "widget_1651248579046",
+                  "params": {
+                    "css": {},
+                    "css_class": "dnd-module",
+                    "image_field": {
+                      "alt": "Gif da plataforma de Comunicação e Marketing da Cortex",
+                      "height": 810,
+                      "loading": "lazy",
+                      "max_height": 810,
+                      "max_width": 1440,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Design%20sem%20nome.gif",
+                      "width": 1440
+                    },
+                    "module_id": 64703636584,
+                    "schema_version": 2,
+                    "texto": "<p><span>Como a Cortex vai ajudar você a se tornar líder em reputação organizacional</span></p>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16512484977642",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "content-pillars",
+                  "name": "widget_1651248497538",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "cta": {
+                      "link_field": {
+                        "href": "#section-form",
+                        "type": "EXTERNAL"
+                      },
+                      "text_field": "Quero enriquecer a minha base!"
+                    },
+                    "item": [
+                      {
+                        "icon": {
+                          "alt": "Group 2908",
+                          "height": 76,
+                          "loading": "lazy",
+                          "max_height": 173,
+                          "max_width": 174,
+                          "size_type": "exact",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%202908-2.png",
+                          "width": 76
+                        },
+                        "texto": "<p><span>Ao utilizar a solução integrada da Cortex, você conseguirá cruzar diferentes tipos de ações de comunicação, com o objetivo de monitorar a exposição promotora da marca. </span></p>\n<p><span>Obtendo os indicadores, de quais ações estão sendo mais efetivas para a exposição positiva da marca. Permitindo que a área de comunicação possa comprovar seus resultados baseando-se em dados como as demais áreas da companhia.</span></p>",
+                        "title": "Exposição promotora de marca"
+                      },
+                      {
+                        "icon": {
+                          "alt": "Group 2906",
+                          "height": 76,
+                          "loading": "lazy",
+                          "max_height": 173,
+                          "max_width": 174,
+                          "size_type": "exact",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%202906.png",
+                          "width": 76
+                        },
+                        "texto": "<p><span>Construímos indicadores antecedentes e KPIs que se correlacionam com os objetivos do C-Level. Nossos Reports têm atualização automática em painéis acessíveis para qualquer pessoa da empresa que deseje acompanhar a evolução dos resultados, aumentando a visibilidade da contribuição estratégica da área de comunicação.</span></p>",
+                        "title": "Revolucionamos a maneira de se “Reportar para Board + C-Level”"
+                      },
+                      {
+                        "icon": {
+                          "alt": "Group 2907",
+                          "height": 76,
+                          "loading": "lazy",
+                          "max_height": 173,
+                          "max_width": 174,
+                          "size_type": "exact",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%202907-2.png",
+                          "width": 76
+                        },
+                        "texto": "<p><span><strong>Monitoramento em tempo real:</strong> Acompanhe em tempo real o que a imprensa está dizendo sobre a sua companhia e monitore a exposição da sua marca nas mídias.</span></p>\n<p><span><strong>Monitoramento da concorrência: </strong>Saiba como sua empresa e concorrentes estão se comportando na imprensa e impactando o mercado.</span></p>",
+                        "title": "Monitoramento de volumetria, valoração e impacto"
+                      }
+                    ],
+                    "module_id": 64727255832,
+                    "schema_version": 2,
+                    "section_title": "Conheça nossas soluções de ponta a ponta"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Texto Simples",
+            "name": "widget_1651504231795",
+            "params": {
+              "css_class": "dnd-module",
+              "module_id": 72279249796,
+              "schema_version": 2,
+              "texto": "<h2 style=\"text-align: center;\"><span>Para se destacar você precisa ter os parceiros certos é a Cortex pode te ajudar quando o assunto é gestão estratégica de comunicação</span></h2>"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "content-solutions-slide",
+            "name": "widget_1651503916183",
+            "params": {
+              "cards_pr": [
+                {
+                  "image": {
+                    "alt": "Resultados e insights de Comunicação apresentados em formato de gráfico bolha e percentuais",
+                    "loading": "lazy",
+                    "size_type": "auto",
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/pr-card-1.png"
+                  },
+                  "texto": "<p>Monitore em tempo real a exposição da marca e seu protagonismo nos temas mais estratégicos para o seu negócio.</p>",
+                  "title": "INDICADOR DE REPUTAÇÃO EM TEMPO REAL E POR PILAR ESTRATÉGICO"
+                },
+                {
+                  "image": {
+                    "alt": "Resultados de investimentos e ações apresentados em numerais e gráficos de coluna e em barra",
+                    "loading": "lazy",
+                    "size_type": "auto",
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/pr-card-4.png"
+                  },
+                  "texto": "<p>Obtenha métricas concretas de retorno das ações e acompanhe os resultados da área em painéis executivos e operacionais.</p>",
+                  "title": "RETORNO DAS AÇÕES E INDICADORES ALINHADOS À ESTRATÉGIA"
+                },
+                {
+                  "image": {
+                    "alt": "Gráfico e insights do monitoramento de concorrentes e tendências",
+                    "loading": "lazy",
+                    "size_type": "auto",
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Monitoramento%20de%20concorrentes%20e%20tendencias.png"
+                  },
+                  "texto": "<p>Compare-se com concorrentes e monitore tendências do mercado para obter informações competitivas e estratégicas.</p>",
+                  "title": "COMPARAÇÃO COM CONCORRENTES E MONITORAMENTO DE TENDÊNCIAS"
+                },
+                {
+                  "image": {
+                    "alt": "Gráficos e insights obtidos com a integração de mídias e canais",
+                    "loading": "lazy",
+                    "size_type": "auto",
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Integracao%20de%20midias%20e%20canais.png"
+                  },
+                  "texto": "<p>Acompanhe indicadores de comunicação e marketing online e offline, integrando canais próprios, pagos e conquistados.</p>",
+                  "title": "MENSURAÇÃO MULTIMÍDIA DE CANAIS CONQUISTADOS, PRÓPRIO E PAGOS"
+                }
+              ],
+              "cards_si": [
+                {
+                  "image": {
+                    "alt": "Visualização de nichos de mercado por segmento e através de gráficos em barra e de bolhas",
+                    "loading": "lazy",
+                    "size_type": "auto",
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vendas-1.png"
+                  },
+                  "texto": "<p>Entenda o real tamanho de seu mercado e descubra novos nichos. Dimensione o potencial de diferentes segmentos e identifique tendências macroeconômicas.</p>",
+                  "title": "IDENTIFICAÇÃO E DIMENSIONAMENTO DE NICHOS DE MERCADO"
+                },
+                {
+                  "image": {
+                    "alt": "Dados de contato de telefone, e-mail e website de acordo com empresa, faturamento, tendência e índice de adoção",
+                    "loading": "lazy",
+                    "size_type": "auto",
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vendas-2.png"
+                  },
+                  "texto": "<p>Identifique o seu perfil de cliente ideal, obtenha dados de contato para prospecção e enriqueça seu CRM com informações exclusivas sobre as empresas-alvo.</p>",
+                  "title": "BUSCA DE CONTATOS E ENRIQUECIMENTO DE CRM"
+                },
+                {
+                  "image": {
+                    "alt": "Gráficos em formato de barra e pizza com dados de propensão de compra e previsibilidade de receita",
+                    "loading": "lazy",
+                    "size_type": "auto",
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vendas-3.png"
+                  },
+                  "texto": "<p>Tenha o apoio de Inteligência Artificial na prospecção para receber sugestões de clientes com potencial, definir prioridades e prever a receita com mais assertividade.</p>",
+                  "title": "PROPENSÃO DE COMPRA E PREVISIBILIDADE DE RECEITA"
+                },
+                {
+                  "image": {
+                    "alt": "Dados estruturados em gráficos da mensuração e monitoramento de performance do funil de vendas, ganhos, perdas e total de oportunidades",
+                    "loading": "lazy",
+                    "size_type": "auto",
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vendas-4.png"
+                  },
+                  "texto": "<p>Integre seus dados e acompanhe o resultado em tempo real, obtenha insights a partir de painéis flexíveis e dispare ações de melhoria. Tudo em um só lugar.</p>",
+                  "title": "MENSURAÇÃO E MONITORAMENTO DE PERFORMANCE"
+                }
+              ],
+              "css_class": "dnd-module",
+              "module_id": 64895421080,
+              "schema_version": 2,
+              "type_content_change": "cards_pr"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16515043924222",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Depoimentos dos Clientes",
+                  "name": "widget_1651504392410",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "depoimentos": [
+                      {
+                        "cargo": "Superintendente de Marketing e Comunicação",
+                        "imagem": {
+                          "alt": "testemunho-sulamerica",
+                          "height": 1252,
+                          "loading": "lazy",
+                          "max_height": 1252,
+                          "max_width": 1310,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-sulamerica.png",
+                          "width": 1310
+                        },
+                        "nome": "Thais Arruda",
+                        "texto": "<p>\"Contruímos juntos com a Cortex três indicadores de reputação para medir os nossos resultados: NPS da marca, pilares temáticos e presença em veículos estratégicos.</p>\n<p>Com a plataforma, a gente consegue consultar o impacto do nosso trabalho a qualuqer momento.<br>Assim, temos tempo de rever e atualizar as ações para atingir os resultados planejados.\"</p>"
+                      },
+                      {
+                        "cargo": "Gerente de Relações Públicas e Gestão de Risco",
+                        "imagem": {
+                          "alt": "testemunho-ifood",
+                          "height": 1252,
+                          "loading": "lazy",
+                          "max_height": 1252,
+                          "max_width": 1310,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-ifood.png",
+                          "width": 1310
+                        },
+                        "nome": "Manuela Cherobim",
+                        "texto": "<p>\"Mapeamos o interesse do assunto pela mídia como um indicador de antecipação sobre o pontencial de intensidade das conversas nas redes. A informação se torna mais confiável e permanente quando diversos líderes de opinião se engajam. Com o painel de bolhas, conseguimos ver as pautas que ficam mais intensas em função dos influenciadores e audiências.\"</p>"
+                      },
+                      {
+                        "cargo": "Diretor Global de Estratégia, Planejamento e Performance",
+                        "imagem": {
+                          "alt": "testemunho-stellantis",
+                          "height": 1252,
+                          "loading": "lazy",
+                          "max_height": 1252,
+                          "max_width": 1310,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-stellantis.png",
+                          "width": 1310
+                        },
+                        "nome": "Fernão Silveira",
+                        "texto": "<p>\"Trabalhamos muito próximos da Cortex e fazemos um monitoramento bastante aprofundado. Efetivamente usamos os insights e as informações geradas para criar e guiar as estratégias de comunicação, tanto em temas corporativos quanto de produto. E para nossos diferentes stakeholders, sejam eles jornalistas, influenciadores e até mesmo o cliente final.\"</p>"
+                      }
+                    ],
+                    "lista_de_logos_dos_clientes": "",
+                    "module_id": 55312780327,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1651587901497",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "clients",
+                  "name": "widget_1651505415384",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "logos": [
+                      {
+                        "image_field": {
+                          "alt": "logo-xp-investimentos",
+                          "height": 180,
+                          "loading": "lazy",
+                          "max_height": 180,
+                          "max_width": 300,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-xp-investimentos.png",
+                          "width": 300
+                        }
+                      },
+                      {
+                        "image_field": {
+                          "alt": "logo-vivo",
+                          "height": 180,
+                          "loading": "lazy",
+                          "max_height": 180,
+                          "max_width": 300,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-vivo.png",
+                          "width": 300
+                        }
+                      },
+                      {
+                        "image_field": {
+                          "alt": "logo-visa",
+                          "height": 180,
+                          "loading": "lazy",
+                          "max_height": 180,
+                          "max_width": 300,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-visa.png",
+                          "width": 300
+                        }
+                      },
+                      {
+                        "image_field": {
+                          "loading": "lazy",
+                          "src": ""
+                        }
+                      },
+                      {
+                        "image_field": {
+                          "loading": "lazy",
+                          "src": ""
+                        }
+                      }
+                    ],
+                    "module_id": 64729356082,
+                    "schema_version": 2,
+                    "style": {
+                      "background_color": {
+                        "color": "#f1f1fa",
+                        "opacity": 100
+                      },
+                      "cor_da_fonte": {
+                        "color": "#37324B",
+                        "opacity": 100
+                      },
+                      "gradient_field": {},
+                      "personalizar_cor_de_fundo": "color"
+                    },
+                    "text_field": "Conheça algumas marcas que já utilizam Cortex e estão liderando em rankings setoriais"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Formulário",
+            "name": "dnd_area-module-5",
+            "params": {
+              "css_class": "dnd-module",
+              "definition_id": "null",
+              "extra_classes": "widget-type-form",
+              "field_types": {
+                "form": "group",
+                "richtext_field": "richtext",
+                "style": "group",
+                "title": "text"
+              },
+              "form": {
+                "follow_up_type_automation": false,
+                "follow_up_type_simple": false,
+                "form": {
+                  "form_id": "3d520c4d-9630-4e72-bedb-f96a5c2bb5ba",
+                  "form_type": "HUBSPOT",
+                  "message": "Obrigado por enviar o formulário.",
+                  "redirect_url": "https://pages.cortex-intelligence.com/obrigado-cortex-pr-ads",
+                  "response_type": "redirect"
+                },
+                "notifications_are_overridden": false,
+                "notifications_override_email_addresses": "",
+                "sfdc_campaign": "",
+                "simple_email_for_live_id": "",
+                "title": "Fale com um de nossos especialistas"
+              },
+              "module_id": 62838101512,
+              "path": "/cortex-intelligence/modules/form-content-sticky",
+              "richtext_field": "",
+              "schema_version": 2,
+              "smart_objects": [],
+              "smart_type": "NOT_SMART",
+              "style": {
+                "change_section_custom_form": true,
+                "cor_da_fonte": "white",
+                "form_color": "white",
+                "plano_de_fundo": {
+                  "background_color": {
+                    "color": "#81000A",
+                    "opacity": 100
+                  },
+                  "gradient": {},
+                  "types": "bg_color"
+                }
+              },
+              "tag": "module",
+              "title": "Conheça a solução #1 para Gestão integrada da Comunicação e potencialize a estratégia para o dia a dia de todos os canais!",
+              "type": "module",
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Utilize ciência de dados e analytics para monitorar, analisar e desenvolver estratégias que elevem a reputação de marca, seja um campeão no Ranking Merco.",
+  "name": "[PR] ABM - Levantada de Mão - Campanha Renner 1:1 (form simplificado)",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-05-10T19:28:10Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "lider-reputacao-renner-1",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/merco.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:47:53.394Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/lider-reputacao-renner-1",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_color_2",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415189198955",
+      "label": "Configurar tema de cores",
+      "module_id": 63321694364,
+      "name": "module_16415189198955",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": true,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "renner logo",
+          "height": 22,
+          "max_height": 22,
+          "max_width": 122,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/renner%20logo.png",
+          "width": 122
+        },
+        "logo_cortex": {
+          "alt": "novos-ees-cortex-logo-1",
+          "height": 160,
+          "loading": "disabled",
+          "max_height": 160,
+          "max_width": 500,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/novos-ees-cortex-logo-1.png",
+          "width": 500
+        },
+        "module_id": 63326322746,
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415250535541",
+      "label": "Header",
+      "module_id": 63326322746,
+      "name": "module_16415250535541",
+      "order": 1,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

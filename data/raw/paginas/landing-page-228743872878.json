@@ -1,0 +1,327 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-03-12T12:13:36.196Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Cortex Academy",
+  "id": "228743872878",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://f.hubspotusercontent30.net/hubfs/8917234/background-image-cortex-academy.png"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 300
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 300
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 70
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 70
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        }
+      ],
+      "rows": [
+        {},
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16155514560332",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "widget_1615551455843",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "cortex-academy-icon-1",
+                      "height": 834,
+                      "max_height": 100,
+                      "max_width": 100,
+                      "size_type": "auto_custom_max",
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/cortex-academy-icon-1.png",
+                      "width": 834
+                    },
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1615551500993",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<h2 style=\"font-size: 30px;\"><strong>Cursos e certificações</strong></h2>\n<p><a href=\"https://pages.cortex-intelligence.com/pr-inscricao-curso-mvp-introducao-a-comunicacao-baseada-em-dados\" rel=\"noopener noreferrer\" target=\"_self\" title=\"\"><u>Curso de Introdução à comunicação baseada em dados</u></a></p>\n<p><span style=\"color: #999999;\"><u>PR Analytics</u></span></p>\n<p>&nbsp;</p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 4,
+            "x": 0
+          },
+          "4": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1615551603913",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "module_1615551603919",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "cortex-academy-icon-2",
+                      "height": 834,
+                      "max_height": 100,
+                      "max_width": 100,
+                      "size_type": "auto_custom_max",
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/cortex-academy-icon-2.png",
+                      "width": 834
+                    },
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_16155516039192",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<h2 style=\"font-size: 30px;\"><strong>Biblioteca de conteúdo</strong></h2>\n<p><a href=\"https://cortex-intelligence.com/blog/\" rel=\"noopener noreferrer\" target=\"_self\" title=\"\"><u>Blog da Cortex</u></a></p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 4,
+            "x": 4
+          },
+          "8": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1615551607216",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "module_16155516072164",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "cortex-academy-icon-3",
+                      "height": 834,
+                      "max_height": 100,
+                      "max_width": 100,
+                      "size_type": "auto_custom_max",
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/cortex-academy-icon-3.png",
+                      "width": 834
+                    },
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_16155516072165",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<h2 style=\"font-size: 30px;\"><strong>Base de conhecimento</strong></h2>\n<p><span style=\"color: #6e3d9c;\"><a href=\"https://atendimentocortex.zendesk.com/\" rel=\"noopener noreferrer\" target=\"_self\" title=\"\" style=\"color: #6e3d9c;\"><u>C</u></a><u>entral de Ajuda</u></span></p>\n<p>&nbsp;</p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 4,
+            "x": 8
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "name": "[Institucional] MVP Academy",
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-03-12T12:22:06Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "institucional-mvp-academy",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/empty-template.html",
+  "translations": {},
+  "updatedAt": "2025-10-06T05:56:19.470Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/institucional-mvp-academy",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

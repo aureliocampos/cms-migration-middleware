@@ -1,0 +1,428 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-03-03T23:27:38.415Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "https://f.hubspotusercontent30.net/hubfs/8917234/Banner-PR-meetup-novas-metricas-de-comunicacao-1.png",
+  "featuredImageAltText": "Meetup: Novas métricas de comunicação",
+  "htmlTitle": "Meetup: Novas métricas de comunicação | Cortex",
+  "id": "228742035577",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 121,
+              "g": 34,
+              "r": 80
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 100
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 100
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1040
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-2",
+                  "params": {
+                    "banner_background": {
+                      "imagem_de_fundo": {
+                        "alt": "Banner-PR-meetup-novas-metricas-de-comunicacao",
+                        "height": 350,
+                        "loading": "lazy",
+                        "max_height": 350,
+                        "max_width": 630,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent30.net/hubfs/8917234/Banner-PR-meetup-novas-metricas-de-comunicacao.png",
+                        "width": 630
+                      },
+                      "tipo_de_fundo": "background-image"
+                    },
+                    "button_link_anchor": {
+                      "texto_do_link": "Assistir à gravação"
+                    },
+                    "css_class": "dnd-module",
+                    "path": "../modules/banners/banner-primary",
+                    "schema_version": 2,
+                    "texto_do_banner": "<p><strong><br></strong>Meetup gravado - 08/10/2020</p>\n<h1>Novas métricas de comunicação</h1>\n<h1>Um bate-papo sobre como mensurar a reputação da sua marca na Era dos Dados</h1>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16146194709422",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-6",
+                  "params": {
+                    "coluna_de_texto_1": "<h2>Sobre o meetup:</h2>\n<p><span>Você sabia que quase </span><strong>60% dos profissionais de comunicação dizem ter dificuldade para escolher as métricas que devem adotar</strong><span>, segundo o Relatório Global de Comunicação, da USC Annenberg?</span></p>\n<p><span>Se você se identificou com a situação, temos uma boa notícia para você. </span><strong>Na esteira da transformação digital surgiram métricas e indicadores de comunicação projetados para agregar atributos qualitativos a medidores quantitativos. </strong><span>Então, hoje já é possível trabalhar com o cruzamento de um grande volume de dados de forma simples e ágil.</span></p>",
+                    "coluna_de_texto_2": "<p><span>Por isso, nesse meetup nossos convidados vão debater sobre</span><span>:</span></p>\n<ul>\n<li><span>As novas métricas de comunicação na Era Digital;</span></li>\n<li><span>Como a metodologia impacta no resultado efetivo do negócio;</span></li>\n<li><span>Como empresas modernas estão falando a linguagem do CEO na comunicação;</span></li>\n<li><span>Quais são os erros mais comuns ao trabalhar com métricas e indicadores;</span></li>\n<li><span>Dúvidas dos participantes e muito mais!</span></li>\n</ul>",
+                    "css_class": "dnd-module",
+                    "path": "../modules/two-column-text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "grupo_de_convidados": [
+                      {
+                        "border_color": {
+                          "color": "#6E3D9C",
+                          "opacity": 100
+                        },
+                        "border_radius": 100,
+                        "border_size": 5,
+                        "cargo": "Head de Relações Públicas da XP Inc.",
+                        "image_field": {
+                          "alt": "palestrante-matheus-lombardi-xp-1",
+                          "height": 200,
+                          "loading": "lazy",
+                          "max_height": 500,
+                          "max_width": 500,
+                          "size_type": "exact",
+                          "src": "https://f.hubspotusercontent30.net/hubfs/8917234/palestrante-matheus-lombardi-xp-1.jfif",
+                          "width": 200
+                        },
+                        "nome": "Matheus Lombardi"
+                      },
+                      {
+                        "border_color": {
+                          "color": "#6E3D9C",
+                          "opacity": 100
+                        },
+                        "border_radius": 100,
+                        "border_size": 5,
+                        "cargo": "Sócia-Diretora de Operações do IBPAD﻿",
+                        "image_field": {
+                          "alt": "palestrante-jaqueline-buckstegge-1",
+                          "height": 260,
+                          "loading": "lazy",
+                          "max_height": 200,
+                          "max_width": 200,
+                          "size_type": "auto_custom_max",
+                          "src": "https://f.hubspotusercontent30.net/hubfs/8917234/palestrante-jaqueline-buckstegge-1.jfif",
+                          "width": 260
+                        },
+                        "nome": "Jaqueline Buckstegge"
+                      },
+                      {
+                        "border_color": {
+                          "color": "#6E3D9C",
+                          "opacity": 100
+                        },
+                        "border_radius": 100,
+                        "border_size": 5,
+                        "cargo": "Customer Success PR Manager da Cortex",
+                        "image_field": {
+                          "alt": "palestrante-amanda-sena-cortex-2",
+                          "height": 500,
+                          "loading": "lazy",
+                          "max_height": 200,
+                          "max_width": 200,
+                          "size_type": "auto_custom_max",
+                          "src": "https://f.hubspotusercontent30.net/hubfs/8917234/palestrante-amanda-sena-cortex-2.jfif",
+                          "width": 500
+                        },
+                        "nome": "Amanda Sena"
+                      }
+                    ],
+                    "path": "../modules/components/cards-people",
+                    "schema_version": 2,
+                    "t_tulo": "Convidados:"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-7",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-8",
+                  "params": {
+                    "coluna_de_texto": "",
+                    "css_class": "dnd-module",
+                    "path": "../modules/form-date-and-time",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-9",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-10",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "follow_up_type_automation": true,
+                    "form": {
+                      "form_id": "dcb0a050-f2a6-4a99-a559-7f9769ae7600",
+                      "form_type": "HUBSPOT",
+                      "message": "Obrigado por enviar o formulário.",
+                      "redirect_id": 42417494429,
+                      "response_type": "redirect"
+                    },
+                    "form_follow_ups_workflow_id": 22832460,
+                    "path": "@hubspot/form",
+                    "schema_version": 2,
+                    "title": "Preencha o formulário para assistir à gravação"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Descubra como mensurar a reputação da sua marca na Era dos Dados.",
+  "name": "[PR] Meetup - LP - 03/09/2020 - Novas métricas de comunicação (meetup-novas-metricas-0309)",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-03-03T23:39:21Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "meetup-novas-metricas-0309",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/landing-page--meetup.html",
+  "translations": {},
+  "updatedAt": "2023-12-06T21:05:08.249Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/meetup-novas-metricas-0309",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_pr"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

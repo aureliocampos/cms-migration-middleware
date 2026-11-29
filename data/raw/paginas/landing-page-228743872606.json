@@ -1,0 +1,457 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-03-02T18:52:17.265Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "https://f.hubspotusercontent30.net/hubfs/8917234/MI-destaque-meetup-pesquisa-digital.png",
+  "featuredImageAltText": "meetup pesquisa digital cortex e mindminers",
+  "htmlTitle": "[Meetup] Pesquisa Digital: como esses dados podem gerar inteligência para empresas",
+  "id": "228743872606",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://f.hubspotusercontent30.net/hubfs/8917234/mi-banner-meetup-inteligencia-de-marketing-vendas-ramper.jpg"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 70
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 70
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "maxWidthSectionCentering": 1280
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": true
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1614607582158",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1614622485236",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Logotipo",
+                        "name": "widget_1614607656828",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "logo negativo-2",
+                            "height": 20,
+                            "override_inherited_src": true,
+                            "src": "https://f.hubspotusercontent30.net/hubfs/8917234/logo%20negativo-2.png",
+                            "width": 120
+                          },
+                          "module_id": 1155232,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1614698077850",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Logotipo",
+                        "name": "module_1614698077851",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "logo-mindminers-1",
+                            "height": 37,
+                            "override_inherited_src": true,
+                            "src": "https://f.hubspotusercontent30.net/hubfs/8917234/logo-mindminers-1.png",
+                            "width": 150
+                          },
+                          "module_id": 1155232,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1614607581941",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div style=\"text-align: center; font-size: 20px;\"><span>&nbsp;</span></div>\n<div style=\"text-align: center; font-size: 20px;\"><span style=\"color: #ffffff;\"><strong>Meetup gravado</strong></span></div>\n<div style=\"text-align: center;\">&nbsp;</div>\n<div style=\"text-align: center; font-size: 40px;\"><span style=\"color: #ffffff;\"><strong>Pesquisa digital: como esse dados podem gerar inteligência para as empresas</strong></span></div>\n<div style=\"text-align: center;\">&nbsp;</div>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16146078992232",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Video",
+                  "name": "widget_1614607899222",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "embed_field": {
+                      "height": 283,
+                      "max_height": 113,
+                      "max_width": 200,
+                      "oembed_response": {
+                        "author_name": "CORTEX INTELLIGENCE",
+                        "author_url": "https://www.youtube.com/channel/UCjdeJIfiL06ytSWxvGTiL5A",
+                        "height": "113",
+                        "html": "<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/hBrInNiUbqI?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>",
+                        "provider_name": "YouTube",
+                        "provider_url": "https://www.youtube.com/",
+                        "thumbnail_height": "360",
+                        "thumbnail_url": "https://i.ytimg.com/vi/hBrInNiUbqI/hqdefault.jpg",
+                        "thumbnail_width": "480",
+                        "title": "Meetup - Pesquisa digital: ﻿como esses dados podem garantir inteligência e agilidade para empresas",
+                        "type": "video",
+                        "version": "1.0",
+                        "width": "200"
+                      },
+                      "oembed_url": "https://youtu.be/hBrInNiUbqI",
+                      "size_type": "auto_full_width",
+                      "source_type": "oembed",
+                      "width": 500
+                    },
+                    "module_id": 35056501883,
+                    "schema_version": 2,
+                    "video_type": "embed"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-5",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-6",
+                  "params": {
+                    "coluna_de_texto_1": "<p><span>Considerando as contínuas </span><strong>mudanças no comportamento de consumo e do mercado em geral</strong><span>,</span><span> é seguro dizer que as empresas que desejam se manter competitivas devem ampliar sua visão de negócios.&nbsp;</span></p>\n<p><span>Cada vez mais se torna essencial </span><strong>acompanhar tendências, analisar ecossistemas de mercado, se atentar a demanda por novos produtos e serviços</strong><span> e, principalmente, reagir mais rapidamente às necessidades de clientes e consumidores.&nbsp;</span></p>\n<p><span>Nesse sentido, dados oriundos de pesquisas de mercado se tornam insumos valiosos para responder às questões formuladas por áreas de marketing e vendas.</span></p>\n<p>&nbsp;</p>",
+                    "coluna_de_texto_2": "<p><span>Mas como utilizar essas informações com o viés da inteligência de mercado, ou seja, integradas aos atuais resultados da companhia?</span></p>\n<p><span>Neste meetup realizado em parceria com a MindMiners, nossas convidadas </span><strong>Flávia Cruz, head de Pesquisa na MindMiners,</strong><span> e </span><strong>Leila Cardoso, diretora de Customer Success na Cortex</strong><span>, vão explorar os principais benefícios do uso de dados sobre o consumidor dentro das empresas. Você vai conferir assuntos como:</span></p>\n<p><span>✅ O uso de dados externos e de pesquisa como apoio para a tomada de decisão;</span></p>\n<p><span>✅ De que forma é possível desburocratizar e agilizar pesquisas;&nbsp;</span></p>\n<p><span>✅ Como a pesquisa contínua pode contribuir com a melhoria da experiência do consumidor.</span></p>",
+                    "css_class": "dnd-module",
+                    "path": "../modules/two-column-text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Convidados",
+            "name": "widget_1614612395833",
+            "params": {
+              "css_class": "dnd-module",
+              "grupo_de_convidados": [
+                {
+                  "border_color": {
+                    "color": "#6E3D9C",
+                    "opacity": 100
+                  },
+                  "border_radius": 100,
+                  "border_size": 5,
+                  "cargo": "Head de Pesquisa na MindMiners",
+                  "image_field": {
+                    "alt": "MI-palestrante-flavia-cruz-meetup-pesquisa-digital",
+                    "height": 200,
+                    "max_height": 500,
+                    "max_width": 500,
+                    "src": "https://f.hubspotusercontent30.net/hubfs/8917234/MI-palestrante-flavia-cruz-meetup-pesquisa-digital.jpg",
+                    "width": 200
+                  },
+                  "nome": "Flávia Cruz"
+                },
+                {
+                  "border_color": {
+                    "color": "#6E3D9C",
+                    "opacity": 100
+                  },
+                  "border_radius": 100,
+                  "border_size": 5,
+                  "cargo": "Diretora de Customer Success na Cortex",
+                  "image_field": {
+                    "alt": "palestrante-leila-cardoso",
+                    "height": 800,
+                    "loading": "lazy",
+                    "max_height": 200,
+                    "max_width": 200,
+                    "size_type": "auto_custom_max",
+                    "src": "https://f.hubspotusercontent30.net/hubfs/8917234/palestrante-leila-cardoso.jfif",
+                    "width": 800
+                  },
+                  "nome": "Leila Cardoso"
+                },
+                {
+                  "border_color": {
+                    "color": "#6E3D9C",
+                    "opacity": 100
+                  },
+                  "border_radius": 100,
+                  "border_size": 5,
+                  "cargo": "Product Marketing Manager na Cortex (mediador)",
+                  "image_field": {
+                    "alt": "palestrante-felipe-barbosa-cortex",
+                    "height": 200,
+                    "loading": "lazy",
+                    "max_height": 685,
+                    "max_width": 685,
+                    "size_type": "exact",
+                    "src": "https://f.hubspotusercontent30.net/hubfs/8917234/palestrante-felipe-barbosa-cortex.jpg",
+                    "width": 200
+                  },
+                  "nome": "Felipe Barbosa"
+                }
+              ],
+              "module_id": 41931357770,
+              "schema_version": 2
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Neste evento em parceria com a MindMiners, nossas convidadas vão explorar os benefícios do uso de dados sobre o consumidor dentro das empresas.",
+  "name": "[MI] Meetup - TR - 09/12/2020 - Pesquisa Digital: como esses dados podem gerar inteligência para empresas (pesquisa-digital-dados-para-gerar-inteligencia-obrigado)",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-03-02T19:20:05Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "pesquisa-digital-dados-para-gerar-inteligencia-obrigado",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/landing-page--meetup.html",
+  "translations": {},
+  "updatedAt": "2025-10-06T06:00:51.843Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/pesquisa-digital-dados-para-gerar-inteligencia-obrigado",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_mi"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

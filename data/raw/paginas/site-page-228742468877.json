@@ -1,0 +1,3186 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 4,
+  "createdAt": "2026-02-12T12:50:40.817Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "footerHtml": "<script>\n  const title = document.getElementById(\"slide-casos-de-uso\").querySelector(\".section__title\");\n\ntitle.textContent = \"\"\ntitle.insertAdjacentHTML(\"beforeend\", \"Nossa solução aplicada em diferentes <strong>indústrias</strong>\")\n</script>",
+  "headHtml": "<style>\n  @font-face {\n  font-family: \"REM\";\n  src: url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-Bold.woff2\")\n      format(\"woff2\"),\n    url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-Bold.woff\")\n      format(\"woff\");\n  font-weight: bold;\n  font-style: normal;\n  font-display: swap;\n}\n\n@font-face {\n  font-family: \"REM\";\n  src: url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-Black.woff2\")\n      format(\"woff2\"),\n    url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-Black.woff\")\n      format(\"woff\");\n  font-weight: 900;\n  font-style: normal;\n  font-display: swap;\n}\n\n@font-face {\n  font-family: \"REM\";\n  src: url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-BlackItalic.woff2\")\n      format(\"woff2\"),\n    url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-BlackItalic.woff\")\n      format(\"woff\");\n  font-weight: 900;\n  font-style: italic;\n  font-display: swap;\n}\n\n@font-face {\n  font-family: \"REM\";\n  src: url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-ExtraLight.woff2\")\n      format(\"woff2\"),\n    url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-ExtraLight.woff\")\n      format(\"woff\");\n  font-weight: 200;\n  font-style: normal;\n  font-display: swap;\n}\n\n@font-face {\n  font-family: \"REM\";\n  src: url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-ExtraBoldItalic.woff2\")\n      format(\"woff2\"),\n    url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-ExtraBoldItalic.woff\")\n      format(\"woff\");\n  font-weight: bold;\n  font-style: italic;\n  font-display: swap;\n}\n\n@font-face {\n  font-family: \"REM\";\n  src: url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-Italic.woff2\")\n      format(\"woff2\"),\n    url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-Italic.woff\")\n      format(\"woff\");\n  font-weight: normal;\n  font-style: italic;\n  font-display: swap;\n}\n\n@font-face {\n  font-family: \"REM\";\n  src: url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-ExtraBold.woff2\")\n      format(\"woff2\"),\n    url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-ExtraBold.woff\")\n      format(\"woff\");\n  font-weight: bold;\n  font-style: normal;\n  font-display: swap;\n}\n\n@font-face {\n  font-family: \"REM\";\n  src: url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-BoldItalic.woff2\")\n      format(\"woff2\"),\n    url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-BoldItalic.woff\")\n      format(\"woff\");\n  font-weight: bold;\n  font-style: italic;\n  font-display: swap;\n}\n\n@font-face {\n  font-family: \"REM\";\n  src: url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-ExtraLightItalic.woff2\")\n      format(\"woff2\"),\n    url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-ExtraLightItalic.woff\")\n      format(\"woff\");\n  font-weight: 200;\n  font-style: italic;\n  font-display: swap;\n}\n\n@font-face {\n  font-family: \"REM\";\n  src: url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-Regular.woff2\")\n      format(\"woff2\"),\n    url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-Regular.woff\")\n      format(\"woff\");\n  font-weight: normal;\n  font-style: normal;\n  font-display: swap;\n}\n\n@font-face {\n  font-family: \"REM\";\n  src: url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-Light.woff2\")\n      format(\"woff2\"),\n    url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-Light.woff\")\n      format(\"woff\");\n  font-weight: 300;\n  font-style: normal;\n  font-display: swap;\n}\n\n@font-face {\n  font-family: \"REM\";\n  src: url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-Medium.woff2\")\n      format(\"woff2\"),\n    url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-Medium.woff\")\n      format(\"woff\");\n  font-weight: 500;\n  font-style: normal;\n  font-display: swap;\n}\n\n@font-face {\n  font-family: \"REM\";\n  src: url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-MediumItalic.woff2\")\n      format(\"woff2\"),\n    url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-MediumItalic.woff\")\n      format(\"woff\");\n  font-weight: 500;\n  font-style: italic;\n  font-display: swap;\n}\n\n@font-face {\n  font-family: \"REM\";\n  src: url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-LightItalic.woff2\")\n      format(\"woff2\"),\n    url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-LightItalic.woff\")\n      format(\"woff\");\n  font-weight: 300;\n  font-style: italic;\n  font-display: swap;\n}\n\n@font-face {\n  font-family: \"REM\";\n  src: url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-SemiBold.woff2\")\n      format(\"woff2\"),\n    url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-SemiBold.woff\")\n      format(\"woff\");\n  font-weight: 600;\n  font-style: normal;\n  font-display: swap;\n}\n\n@font-face {\n  font-family: \"REM\";\n  src: url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-ThinItalic.woff2\")\n      format(\"woff2\"),\n    url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-ThinItalic.woff\")\n      format(\"woff\");\n  font-weight: 100;\n  font-style: italic;\n  font-display: swap;\n}\n\n@font-face {\n  font-family: \"REM\";\n  src: url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-SemiBoldItalic.woff2\")\n      format(\"woff2\"),\n    url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-SemiBoldItalic.woff\")\n      format(\"woff\");\n  font-weight: 600;\n  font-style: italic;\n  font-display: swap;\n}\n\n@font-face {\n  font-family: \"REM\";\n  src: url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-Thin.woff2\")\n      format(\"woff2\"),\n    url(\"https://pages.cortex-intelligence.com/hubfs/CDN/font/rem/REM-Thin.woff\")\n      format(\"woff\");\n  font-weight: 100;\n  font-style: normal;\n  font-display: swap;\n}\n\n:root {\n  --font-family: \"REM\" !important;\n  --font: \"REM\" !important;\n  --cortex: #37324b !important;\n  --darkest: #37324b !important;\n  --fw-bold: 700 !important;\n}\nhtml,\nbody {\n  font-family: \"REM\" !important;\n}\n\n  \n  @media (max-width: 768px) {\n    #hs_cos_wrapper_module_1725989106846 .ctx__features-card--module_1725989106846 {\n\t\tpadding: 32px 20px;\n    \t\n      & div > p:nth-child(1) {\n        font-size: 18px !important;\n      }\n    } \n  }\n  /* para componentes legados */\n  .customer-testimonial {\n  \tmargin-bottom: 3em;  \n  }\n  .button--main-solutions {\n    background: var(--green_lightest);\n    color: var(--green_official);\n  }\n  .button--main-solutions span {\n      font-size: .6rem;\n      margin-left: .5em;\n  }\n  .button--main-solutions:hover {\n    background-color: var(--green_official);\n    color: var(--white);\n\t}\n  .cell_17259888523862-row-2-padding .ctx__features-card .title {\n    font-size: 18px;\n  }\n  .customer-testimonial {\n    --brand_official: #28b86f !important;\n    --brand_spotlight: #5eca93 !important;\n    --brand_light: #a9e3c5 !important;\n    --brand_lightest: #dff5ea !important;\n  }\n  .case-card__title {\n    background: var(--green_lightest) !important;\n}\n\n.case-card__title>h2 {\n    color: var(--green_official) !important;\n}\n\n.case-card__title>p {\n    color: var(--green_official) !important;\n}\n  \n  #whatsapp-float-button {\n    display:none;\n  }\n</style>",
+  "htmlTitle": "[Cortex Reach] Connect the strategy to the salesperson in the field",
+  "id": "228742468877",
+  "language": "en",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 86,
+              "g": 13,
+              "r": 67
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 50
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1280
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 249,
+              "g": 249,
+              "r": 249
+            },
+            "breakpointStyles": {
+              "default": {}
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 71,
+              "g": 9,
+              "r": 55
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1280
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 71,
+              "g": 9,
+              "r": 55
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1280
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundGradient": {
+              "colors": [
+                {
+                  "color": {
+                    "a": 1,
+                    "b": 69,
+                    "g": 19,
+                    "r": 134
+                  }
+                },
+                {
+                  "color": {
+                    "a": 1,
+                    "b": 145,
+                    "g": 30,
+                    "r": 116
+                  }
+                }
+              ],
+              "sideOrCorner": {
+                "horizontalSide": "RIGHT"
+              }
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 100
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 100
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1280
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1280
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1280
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "hidden": true
+              }
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "hidden": true
+              }
+            }
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17616622925083",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Hero",
+                  "name": "module_17616622925092",
+                  "params": {
+                    "button_config": {
+                      "button_enable": true,
+                      "button_link": {
+                        "href": "#order-a-demonstration-form",
+                        "type": "EXTERNAL"
+                      },
+                      "button_text": "Request a demo"
+                    },
+                    "css_class": "dnd-module",
+                    "image_config": {
+                      "image": {
+                        "alt": "Group 4011",
+                        "height": 419,
+                        "loading": "lazy",
+                        "max_height": 419,
+                        "max_width": 404,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%204011.png",
+                        "width": 404
+                      }
+                    },
+                    "module_id": 198103768884,
+                    "overrideable": true,
+                    "schema_version": 2,
+                    "style": {
+                      "bg_style": {
+                        "bg_color": {},
+                        "bg_color_enable": false
+                      },
+                      "button_style": {
+                        "button_color": "button-light",
+                        "button_size": "button-size-regular",
+                        "button_type": "button-type-outline"
+                      },
+                      "columns_config": {
+                        "row_gap": 50
+                      },
+                      "content_orientation": "content_orientation_text_first",
+                      "content_orientation_mobile": "content_orientation_image_first",
+                      "content_visibility": {
+                        "show_image_in_content": true,
+                        "show_image_in_content_mobile": false,
+                        "show_subtitle_in_content": true,
+                        "show_text_in_content": true,
+                        "show_title_in_content": true,
+                        "show_top_title_in_content": true
+                      },
+                      "image_style": {
+                        "image_size": "regular"
+                      },
+                      "padding_radius_and_shadow": {
+                        "shadow": false
+                      },
+                      "subtitle_style": {
+                        "subtitle_color": {
+                          "color": "#FFFFFF",
+                          "opacity": 100
+                        },
+                        "subtitle_font_size": 18,
+                        "subtitle_tag": "div"
+                      },
+                      "text_style": {
+                        "text_font_color": {
+                          "color": "#FFFFFF",
+                          "opacity": 100
+                        },
+                        "text_font_size": 16
+                      },
+                      "title_style": {
+                        "title_color": {
+                          "color": "#FFFFFF",
+                          "opacity": 100
+                        },
+                        "title_font_size": 40,
+                        "title_tag": "h1"
+                      },
+                      "top_title_style": {
+                        "top_title_color": {
+                          "color": "#FFFFFF",
+                          "opacity": 100
+                        },
+                        "top_title_font_size": 16,
+                        "top_title_tag": "div"
+                      },
+                      "wrapper_style": {
+                        "bg_color": {},
+                        "spacing_field": {}
+                      }
+                    },
+                    "text_config": {
+                      "subtitle": "From Untapped Potential to Point-of-Sale: the first solution that connects the strategy to the salesperson at the exact moment of the sale",
+                      "text": "",
+                      "title": "Intelligence that turns your market potential into growth",
+                      "top_title": ""
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17646729995303",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Title",
+                  "name": "module_17646729995306",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 199210534583,
+                    "overrideable": true,
+                    "schema_version": 2,
+                    "style": {
+                      "title_align": {
+                        "text_align": "CENTER"
+                      },
+                      "title_spacing": {
+                        "margin": {
+                          "bottom": {
+                            "units": "px",
+                            "value": 40
+                          },
+                          "top": {
+                            "units": "px",
+                            "value": 20
+                          }
+                        },
+                        "padding": {
+                          "bottom": {},
+                          "left": {
+                            "units": "px",
+                            "value": 40
+                          },
+                          "right": {
+                            "units": "px",
+                            "value": 40
+                          },
+                          "top": {
+                            "units": "px",
+                            "value": 0
+                          }
+                        }
+                      },
+                      "title_style": {
+                        "font_weight": "bold",
+                        "title_color": {
+                          "color": "#000",
+                          "opacity": 100
+                        },
+                        "title_font_size": 24,
+                        "title_font_size_mobile": 24,
+                        "title_tag": "h2"
+                      }
+                    },
+                    "title_config": {
+                      "title": "The leading companies are with Cortex"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Logos Slider",
+                  "name": "module_17646729995307",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "images": [
+                      {
+                        "alt": "Placeholder Logo-1",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 141,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Placeholder%20Logo-1.png",
+                        "width": 141
+                      },
+                      {
+                        "alt": "engie",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 141,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/engie.webp",
+                        "width": 141
+                      },
+                      {
+                        "alt": "blue",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 141,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/azul.webp",
+                        "width": 141
+                      },
+                      {
+                        "alt": "mcdonalds logo",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 140,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-mcdonalds.png",
+                        "width": 140
+                      },
+                      {
+                        "alt": "logo-LOREAL",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 140,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-LOREAL.png",
+                        "width": 140
+                      },
+                      {
+                        "alt": "logo-ambev",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 140,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-ambev.png",
+                        "width": 140
+                      },
+                      {
+                        "alt": "logo-danone",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 140,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-danone.png",
+                        "width": 140
+                      },
+                      {
+                        "alt": "logo-flash",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 140,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-flash.png",
+                        "width": 140
+                      },
+                      {
+                        "alt": "Placeholder Logo",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 140,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Placeholder%20Logo.png",
+                        "width": 140
+                      },
+                      {
+                        "alt": "Placeholder Logo-1",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 141,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Placeholder%20Logo-1.png",
+                        "width": 141
+                      },
+                      {
+                        "alt": "engie",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 141,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/engie.webp",
+                        "width": 141
+                      },
+                      {
+                        "alt": "azul",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 141,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/azul.webp",
+                        "width": 141
+                      },
+                      {
+                        "alt": "logo-mcdonalds",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 140,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-mcdonalds.png",
+                        "width": 140
+                      },
+                      {
+                        "alt": "logo-LOREAL",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 140,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-LOREAL.png",
+                        "width": 140
+                      },
+                      {
+                        "alt": "logo-ambev",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 140,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-ambev.png",
+                        "width": 140
+                      },
+                      {
+                        "alt": "logo-danone",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 140,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-danone.png",
+                        "width": 140
+                      },
+                      {
+                        "alt": "logo-flash",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 140,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-flash.png",
+                        "width": 140
+                      },
+                      {
+                        "alt": "Placeholder Logo",
+                        "height": 56,
+                        "loading": "lazy",
+                        "max_height": 56,
+                        "max_width": 140,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Placeholder%20Logo.png",
+                        "width": 140
+                      }
+                    ],
+                    "module_id": 198661178788,
+                    "overrideable": true,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17616641584073",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Title",
+                  "name": "widget_1764674849434",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 199210534583,
+                    "schema_version": 2,
+                    "style": {
+                      "title_align": {
+                        "text_align": "CENTER"
+                      },
+                      "title_spacing": {},
+                      "title_style": {
+                        "font_weight": "bold",
+                        "title_color": {
+                          "color": "#FFFFFF",
+                          "opacity": 100
+                        },
+                        "title_font_size": 24,
+                        "title_font_size_mobile": 24,
+                        "title_tag": "h2"
+                      }
+                    },
+                    "title_config": {
+                      "title": "The first solution to uncover untapped market potential<br /> and connects intelligence to the field"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17616639262483",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Pré Título",
+                  "name": "widget_1761663976266",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 182692402041,
+                    "schema_version": 2,
+                    "style": {
+                      "responsive": {
+                        "font_size_mobile": "text-xs leading-compact",
+                        "textalignment_field": {}
+                      },
+                      "spacing": {
+                        "margin_bottom": "mb-0",
+                        "margin_top": "mt-0"
+                      },
+                      "typography": {
+                        "font_field": {
+                          "color": "#71bda3",
+                          "fallback": "sans-serif",
+                          "font": "REM",
+                          "font_set": "GOOGLE",
+                          "styles": {},
+                          "variant": "regular"
+                        },
+                        "font_size_desktop": "lg:text-base lg:leading-compact",
+                        "text_align": {}
+                      }
+                    },
+                    "value": "Module"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Título",
+                  "name": "widget_1761664000387",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html_tag": "h2",
+                    "module_id": 182687547398,
+                    "schema_version": 2,
+                    "style": {
+                      "responsive": {
+                        "text_align": {}
+                      },
+                      "spacing": {
+                        "margin_bottom": "mb-0",
+                        "margin_top": "mt-0"
+                      },
+                      "typography": {
+                        "font_color": {
+                          "color": "#71BDA3",
+                          "opacity": 100
+                        },
+                        "font_weight": "font-bold",
+                        "text_align": {}
+                      }
+                    },
+                    "value": "Strategy"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Conteúdo (Texto)",
+                  "name": "widget_1761664011213",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p><span>Cortex AI methodology that quantifies Untapped Market Potential (UMP). It uncovers the granular opportunities (POS/SKU level) that define the maximum growth potential for your regional and brand.</span></p>",
+                    "module_id": 182687749687,
+                    "schema_version": 2,
+                    "style": {
+                      "override_styles": true,
+                      "responsive": {
+                        "text_align": {}
+                      },
+                      "spacing": {
+                        "margin_bottom": "mb-0",
+                        "margin_top": "mt-0"
+                      },
+                      "typography": {
+                        "font_color": {
+                          "color": "#fff",
+                          "opacity": 100
+                        },
+                        "font_weight": "font-normal",
+                        "text_align": {}
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 4,
+            "x": 0
+          },
+          "4": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17616639262484",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "widget_1761663940084",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "cta_field": {
+                      "href": "",
+                      "type": "CALL_TO_ACTION"
+                    },
+                    "fetch_priority": false,
+                    "img": {
+                      "alt": "Group 3984",
+                      "height": 267,
+                      "loading": "disabled",
+                      "max_height": 267,
+                      "max_width": 496,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%203984-1.png",
+                      "width": 496
+                    },
+                    "link_to": "url",
+                    "module_id": 182687749681,
+                    "schema_version": 2,
+                    "style": {
+                      "alignment": {
+                        "horizontal_align": "CENTER"
+                      },
+                      "border_radius": "rounded-none",
+                      "spacing": {
+                        "margin_bottom": "mb-0",
+                        "margin_top": "mt-0"
+                      }
+                    },
+                    "target": false,
+                    "tel": "+5500000000000"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 4,
+            "x": 4
+          },
+          "8": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1761664068235",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Pré Título",
+                  "name": "module_17616640682355",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 182692402041,
+                    "schema_version": 2,
+                    "style": {
+                      "responsive": {
+                        "font_size_mobile": "text-xs leading-compact",
+                        "textalignment_field": {}
+                      },
+                      "spacing": {
+                        "margin_bottom": "mb-0",
+                        "margin_top": "mt-0"
+                      },
+                      "typography": {
+                        "font_field": {
+                          "color": "#fea931",
+                          "fallback": "sans-serif",
+                          "font": "REM",
+                          "font_set": "GOOGLE",
+                          "styles": {},
+                          "variant": "regular"
+                        },
+                        "font_size_desktop": "lg:text-base lg:leading-compact",
+                        "text_align": {}
+                      }
+                    },
+                    "value": "Module"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Título",
+                  "name": "module_17616640682356",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html_tag": "h2",
+                    "module_id": 182687547398,
+                    "schema_version": 2,
+                    "style": {
+                      "responsive": {
+                        "text_align": {}
+                      },
+                      "spacing": {
+                        "margin_bottom": "mb-0",
+                        "margin_top": "mt-0"
+                      },
+                      "typography": {
+                        "font_color": {
+                          "color": "#FEA931",
+                          "opacity": 100
+                        },
+                        "font_weight": "font-bold",
+                        "text_align": {}
+                      }
+                    },
+                    "value": "Execution"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Conteúdo (Texto)",
+                  "name": "module_17616640682357",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p><span>We turn planning into capture with augmented intelligence. Our AI agents call and validate the POS and deliver sales recommendations and arguments directly to the salesperson's WhatsApp.<br></span></p>",
+                    "module_id": 182687749687,
+                    "schema_version": 2,
+                    "style": {
+                      "override_styles": true,
+                      "responsive": {
+                        "text_align": {}
+                      },
+                      "spacing": {
+                        "margin_bottom": "mb-0",
+                        "margin_top": "mt-0"
+                      },
+                      "typography": {
+                        "font_color": {
+                          "color": "#fff",
+                          "opacity": 100
+                        },
+                        "font_weight": "font-normal",
+                        "text_align": {}
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 4,
+            "x": 8
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17616623162603",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Title",
+                  "name": "widget_1764673171671",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 199210534583,
+                    "schema_version": 2,
+                    "style": {
+                      "title_align": {},
+                      "title_spacing": {
+                        "padding": {
+                          "bottom": {
+                            "units": "px",
+                            "value": 20
+                          },
+                          "left": {
+                            "units": "px",
+                            "value": 20
+                          },
+                          "right": {
+                            "units": "px",
+                            "value": 20
+                          },
+                          "top": {
+                            "units": "px",
+                            "value": 20
+                          }
+                        }
+                      },
+                      "title_style": {
+                        "font_weight": "bold",
+                        "title_color": {
+                          "color": "#FFFFFF",
+                          "opacity": 100
+                        },
+                        "title_font_size": 32,
+                        "title_font_size_mobile": 32,
+                        "title_tag": "h2"
+                      }
+                    },
+                    "title_config": {
+                      "title": "Why choose Cortex Reach"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 4,
+            "x": 0
+          },
+          "4": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17616623162604",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Cards",
+                  "name": "module_17616623162608",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "items": [
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "alt": "Icon1",
+                            "height": 50,
+                            "loading": "disabled",
+                            "max_height": 50,
+                            "max_width": 50,
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Icon1.png",
+                            "width": 50
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image_type": "icon"
+                        },
+                        "text_config": {
+                          "text": "<span>Our Cortex AI methodology reveals the hidden potential for Consumer Goods, quantifying the opportunities in each region, channel and POS.</span>",
+                          "title": "Know the Untapped Market Potential"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "alt": "Icon3",
+                            "height": 50,
+                            "loading": "disabled",
+                            "max_height": 50,
+                            "max_width": 50,
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Icon3-1.png",
+                            "width": 50
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image_type": "icon"
+                        },
+                        "text_config": {
+                          "text": "<span>We turn intelligence into action, delivering opportunities at SKU and POS level directly to the salesperson's WhatsApp, helping them at the right moment to make a sale.</span>",
+                          "title": "From strategy to salesmanship"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "alt": "Icon4",
+                            "height": 50,
+                            "loading": "lazy",
+                            "max_height": 50,
+                            "max_width": 50,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Icon4.png",
+                            "width": 50
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image_type": "icon"
+                        },
+                        "text_config": {
+                          "text": "<span>With more than 20 years in the market, our expertise covers sociodemographic and business data. We guarantee that we know the population and the potential of every street in Brazil.</span>",
+                          "title": "Geographical intelligence"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "alt": "Icon2",
+                            "height": 50,
+                            "loading": "disabled",
+                            "max_height": 50,
+                            "max_width": 50,
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Icon2.png",
+                            "width": 50
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image_type": "icon"
+                        },
+                        "text_config": {
+                          "text": "<span>Our intelligence combines Generative and Predictive AI with georeferenced data. This generates intuitive dashboards and AI Agents that bring science to the salesperson and support your team.</span>",
+                          "title": "Technological sophistication"
+                        }
+                      }
+                    ],
+                    "module_id": 198059047966,
+                    "overrideable": true,
+                    "schema_version": 2,
+                    "style": {
+                      "bg_style": {
+                        "bg_color": {},
+                        "bg_color_enable": false
+                      },
+                      "button_style": {
+                        "button_color": "button-light",
+                        "button_type": "button-type-outline"
+                      },
+                      "columns_config": {
+                        "column_gap": 50,
+                        "number_of_columns": 2,
+                        "row_gap": 50
+                      },
+                      "image_style": {
+                        "image_position": ""
+                      },
+                      "padding_radius_and_shadow": {
+                        "shadow": false
+                      },
+                      "text_style": {
+                        "text_font_color": {
+                          "color": "#fff",
+                          "opacity": 100
+                        },
+                        "text_font_size": 16
+                      },
+                      "title_style": {
+                        "title_color": {
+                          "color": "#fff",
+                          "opacity": 100
+                        },
+                        "title_font_size": 28,
+                        "title_tag": "h2"
+                      },
+                      "wrapper_style": {
+                        "bg_color": {},
+                        "spacing_field": {}
+                      },
+                      "wrapper_style_mobile": {
+                        "bg_color": {},
+                        "spacing_field": {}
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 8,
+            "x": 4
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17616628945333",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Title",
+                  "name": "widget_1767792289462",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 199210534583,
+                    "schema_version": 2,
+                    "style": {
+                      "title_align": {
+                        "text_align": "CENTER"
+                      },
+                      "title_spacing": {
+                        "margin": {
+                          "bottom": {
+                            "units": "px",
+                            "value": 40
+                          },
+                          "top": {}
+                        }
+                      },
+                      "title_style": {
+                        "font_weight": "bold",
+                        "title_color": {
+                          "color": "#000",
+                          "opacity": 100
+                        },
+                        "title_font_size": 32,
+                        "title_font_size_mobile": 32,
+                        "title_tag": "h2"
+                      }
+                    },
+                    "title_config": {
+                      "title": "Solutions for different use cases"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Tabs",
+                  "name": "module_17616628945335",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "items": [
+                      {
+                        "button_config": {
+                          "button_enable": true,
+                          "button_link": {
+                            "href": "#peca-uma-demonstracao-form",
+                            "type": "EXTERNAL"
+                          },
+                          "button_text": "Request a demo"
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Placeholder Lightbox (1)-1",
+                            "height": 270,
+                            "loading": "lazy",
+                            "max_height": 270,
+                            "max_width": 684,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Placeholder%20Lightbox%20(1)-1.png",
+                            "width": 684
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "subtitle": "You already know your effective market and sell-out data. We complement this insight with the cross-sell, up-sell and coverage potential for your industry.",
+                          "text": "<ul>\n<li>Opportunities for new POS with high purchasing potential.</li>\n<li>Opportunities for categories and SKUs that have sales potential (Cross-Sell and Up-Sell).</li>\n<li>AI agent delivers the opportunities directly to the salesperson's WhatsApp for immediate execution.</li>\n</ul>",
+                          "title": "Turn Hidden Potential into Sales",
+                          "top_title": "Untapped Market Potential"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": true,
+                          "button_link": {
+                            "href": "#peca-uma-demonstracao-form",
+                            "type": "EXTERNAL"
+                          },
+                          "button_text": "Request a demo"
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Placeholder Lightbox (2)",
+                            "height": 270,
+                            "loading": "lazy",
+                            "max_height": 270,
+                            "max_width": 684,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Placeholder%20Lightbox%20(2).png",
+                            "width": 684
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "subtitle": "Historical sales data ignores the area's sales potential. Calibrate your targets to the actual sales potential of the POS.",
+                          "text": "<ul>\n<li>Fairer and more attainable targets, based on the potential of the territory and customer portfolio;</li>\n<li>Evaluate performance by separating the potential of the route from the professional's sales ability.</li>\n</ul>",
+                          "title": "Calibrate goals by route potential",
+                          "top_title": "Target calibration"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": true,
+                          "button_link": {
+                            "href": "#peca-uma-demonstracao-form",
+                            "type": "EXTERNAL"
+                          },
+                          "button_text": "Request a demo"
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Placeholder Lightbox (3)",
+                            "height": 270,
+                            "loading": "lazy",
+                            "max_height": 270,
+                            "max_width": 684,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Placeholder%20Lightbox%20(3).png",
+                            "width": 684
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "subtitle": "Our AI Agent brings strategy closer to execution, ensuring that the salesperson has all the information at the time of sale.",
+                          "text": "<ul>\n<li>Bring market intelligence directly to the salesperson's hand and increase effectiveness</li>\n<li>Our agent informs about sales history, SKUs and sales arguments</li>\n</ul>",
+                          "title": "With the salesperson, when they need it",
+                          "top_title": "Approaching the seller"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": true,
+                          "button_link": {
+                            "href": "#peca-uma-demonstracao-form",
+                            "type": "EXTERNAL"
+                          },
+                          "button_text": "Request a demo"
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Placeholder Lightbox (4)",
+                            "height": 270,
+                            "loading": "lazy",
+                            "max_height": 270,
+                            "max_width": 684,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Placeholder%20Lightbox%20(4).png",
+                            "width": 684
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "subtitle": "Put an end to goal misalignment. Get a unified view of untapped potential, allowing you to set clear goals and monitor performance together.",
+                          "text": "<ul>\n<li>Set targets for capturing market potential in a technical and transparent way.</li>\n<li>Monthly monitoring of engagement and conversion of opportunities, measuring the success of the distributor's sales force.</li>\n<li>Improve the partnership by focusing your efforts on the same goal: capturing Untapped Market Potential.</li>\n</ul>",
+                          "title": "Strategic alignment: from target to joint monitoring",
+                          "top_title": "Industry and Distributor Connection"
+                        }
+                      }
+                    ],
+                    "module_id": 198069360925,
+                    "overrideable": true,
+                    "schema_version": 2,
+                    "style": {
+                      "bg_style": {
+                        "bg_color": {},
+                        "bg_color_enable": false
+                      },
+                      "columns_config": {
+                        "number_of_columns": 1,
+                        "row_gap": 50
+                      },
+                      "content_orientation": "content_orientation_image_first",
+                      "content_position": "content_on_the_right",
+                      "content_visibility": {
+                        "show_button_in_accordion": true,
+                        "show_button_in_content": true,
+                        "show_image_in_content": true,
+                        "show_subtitle_in_content": true,
+                        "show_text_in_content": true,
+                        "show_title_in_content": true,
+                        "show_top_title_in_content": false
+                      },
+                      "image_style": {
+                        "image_position": "top"
+                      },
+                      "padding_radius_and_shadow": {
+                        "shadow": false
+                      },
+                      "subtitle_style": {
+                        "subtitle_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "subtitle_font_size": 18,
+                        "subtitle_tag": "div"
+                      },
+                      "tabs_content_field": "top_title",
+                      "tabs_position": "on_the_side",
+                      "tabs_type": "accordion",
+                      "text_style": {
+                        "text_font_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "text_font_size": 16
+                      },
+                      "title_style": {
+                        "title_color": {
+                          "color": "#79208E",
+                          "opacity": 100
+                        },
+                        "title_font_size": 32,
+                        "title_tag": "h3"
+                      },
+                      "top_title_style": {
+                        "top_title_color": {
+                          "color": "#6C1B81",
+                          "opacity": 100
+                        },
+                        "top_title_font_size": 18,
+                        "top_title_tag": "div"
+                      },
+                      "wrapper_style": {
+                        "bg_color": {},
+                        "spacing_field": {}
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17677943698933",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Title",
+                  "name": "widget_1767794378422",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 199210534583,
+                    "schema_version": 2,
+                    "style": {
+                      "title_align": {
+                        "text_align": "CENTER"
+                      },
+                      "title_spacing": {},
+                      "title_style": {
+                        "font_weight": "bold",
+                        "title_color": {
+                          "color": "#000",
+                          "opacity": 100
+                        },
+                        "title_font_size": 32,
+                        "title_font_size_mobile": 32,
+                        "title_tag": "h2"
+                      }
+                    },
+                    "title_config": {
+                      "title": "Platform features"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17616644985673",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Tabs",
+                  "name": "module_1761664498568",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "items": [
+                      {
+                        "button_config": {
+                          "button_enable": true,
+                          "button_link": 228742468741,
+                          "button_text": "Learn more"
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Frame 3989",
+                            "height": 640,
+                            "loading": "lazy",
+                            "max_height": 640,
+                            "max_width": 570,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Frame%203989.png",
+                            "width": 570
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "subtitle": "<br /><b>Intuitive dashboards:</b> Visualize Untapped Potential in real time<br /><br /><b>Geographic Intelligence:</b> Use maps to calibrate targets, plan routes and identify overlapping areas between distributors.",
+                          "text": "<span> </span>",
+                          "title": "Strategy Module"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": true,
+                          "button_link": 228742468743,
+                          "button_text": "Learn more"
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "alt": "Frame 20190",
+                            "height": 640,
+                            "loading": "lazy",
+                            "max_height": 640,
+                            "max_width": 570,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Frame%2020190.png",
+                            "width": 570
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "subtitle": "<br /><b>WhatsApp Agent:</b> Delivers the best recommendations for opportunities directly into the salesperson's routine.<br /><br /><b>Visiting Agent:</b> Optimizes prospecting by pre-qualifying new POS by phone, ensuring a focus on visits with high conversion potential.",
+                          "text": "",
+                          "title": "Execution Module"
+                        }
+                      }
+                    ],
+                    "module_id": 198069360925,
+                    "overrideable": true,
+                    "schema_version": 2,
+                    "style": {
+                      "bg_style": {
+                        "bg_color": {},
+                        "bg_color_enable": false
+                      },
+                      "columns_config": {
+                        "number_of_columns": 1,
+                        "row_gap": 50
+                      },
+                      "content_orientation": "content_orientation_image_first",
+                      "content_position": "content_on_the_left",
+                      "content_visibility": {
+                        "show_button_in_accordion": true,
+                        "show_button_in_content": true,
+                        "show_image_in_content": true,
+                        "show_subtitle_in_content": false,
+                        "show_text_in_content": false,
+                        "show_title_in_content": false,
+                        "show_top_title_in_content": true
+                      },
+                      "image_style": {
+                        "image_position": "top"
+                      },
+                      "padding_radius_and_shadow": {
+                        "shadow": false
+                      },
+                      "subtitle_style": {
+                        "subtitle_color": {
+                          "color": "#6D6D6D",
+                          "opacity": 100
+                        },
+                        "subtitle_font_size": 18,
+                        "subtitle_tag": "div"
+                      },
+                      "tabs_content_field": "title",
+                      "tabs_position": "on_the_side",
+                      "tabs_type": "tabs",
+                      "text_style": {
+                        "text_font_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "text_font_size": 16
+                      },
+                      "title_style": {
+                        "title_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "title_font_size": 18,
+                        "title_tag": "h2"
+                      },
+                      "top_title_style": {
+                        "top_title_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "top_title_font_size": 18,
+                        "top_title_tag": "div"
+                      },
+                      "wrapper_style": {
+                        "bg_color": {},
+                        "spacing_field": {}
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17616636437203",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "flex-button",
+                  "name": "widget_1764674596803",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 201046446453,
+                    "schema_version": 2,
+                    "style": {
+                      "alignment_field": {
+                        "horizontal_align": "CENTER"
+                      }
+                    },
+                    "target": "_self",
+                    "title": "Request a demo",
+                    "url": {
+                      "href": "#order-a-demonstration-form",
+                      "type": "EXTERNAL"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17648734404713",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Anchor",
+                  "name": "widget_1767789140360",
+                  "params": {
+                    "anchor_name": "order-a-demonstration-form",
+                    "css_class": "dnd-module",
+                    "module_id": 202461221670,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Title",
+                  "name": "module_17648734404717",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 199210534583,
+                    "overrideable": true,
+                    "schema_version": 2,
+                    "style": {
+                      "title_align": {},
+                      "title_spacing": {
+                        "margin": {
+                          "bottom": {
+                            "units": "px",
+                            "value": 20
+                          },
+                          "top": {}
+                        }
+                      },
+                      "title_style": {
+                        "font_weight": "bold",
+                        "title_color": {
+                          "color": "#741e91",
+                          "opacity": 100
+                        },
+                        "title_font_size": 28,
+                        "title_font_size_mobile": 28,
+                        "title_tag": "h2"
+                      }
+                    },
+                    "title_config": {
+                      "title": "Cortex Reach"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Conteúdo (Texto)",
+                  "name": "module_17648734404718",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div><span>Fill in the form and one of our experts will contact you to help you boost your journey.</span></div>",
+                    "module_id": 182687749687,
+                    "overrideable": true,
+                    "schema_version": 2,
+                    "style": {
+                      "override_styles": false,
+                      "responsive": {
+                        "text_align": {}
+                      },
+                      "spacing": {
+                        "margin_bottom": "mb-0",
+                        "margin_top": "mt-0"
+                      },
+                      "typography": {
+                        "font_color": {
+                          "color": "#27213D",
+                          "opacity": 100
+                        },
+                        "font_weight": "font-bold",
+                        "text_align": {}
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 4,
+            "x": 0
+          },
+          "4": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17648734404714",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Formulário",
+                  "name": "module_176487344047110",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "form_settings": {
+                      "follow_up_type_simple": false,
+                      "form": {
+                        "form_id": "dfd5c974-17ab-474b-8427-2d41f6a8aa92",
+                        "form_type": "HUBSPOT",
+                        "message": "Obrigado",
+                        "redirect_url": "http://www.google.com",
+                        "response_type": "inline"
+                      },
+                      "notifications_are_overridden": false,
+                      "title": ""
+                    },
+                    "module_id": 182687749670,
+                    "overrideable": true,
+                    "schema_version": 2,
+                    "style": {
+                      "form_style_custom": {
+                        "background": {
+                          "background_type": "none",
+                          "color": {},
+                          "gradient": {},
+                          "image": {
+                            "background_position": "MIDDLE_CENTER",
+                            "background_size": "cover",
+                            "src": ""
+                          }
+                        },
+                        "border": {
+                          "border": {}
+                        },
+                        "input_background": {
+                          "color_field": {}
+                        },
+                        "label_field": {
+                          "color_field": {}
+                        },
+                        "text_field": {
+                          "color_field": {}
+                        },
+                        "title": {
+                          "color_field": {}
+                        }
+                      },
+                      "form_theme_type": "light"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 8,
+            "x": 4
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1725999220364",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Slide de Casos de uso",
+                  "name": "widget_1725999220307",
+                  "params": {
+                    "caso_de_uso": [
+                      80768454479,
+                      80388726793,
+                      80388726391,
+                      80378213929,
+                      79089618976,
+                      79007685786,
+                      78984261479,
+                      78889756163,
+                      76748088858
+                    ],
+                    "css_class": "dnd-module",
+                    "module_id": 80550081537,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17259982122442",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Call to Action",
+                  "name": "widget_1725998211871",
+                  "params": {
+                    "button_cta": {
+                      "link_field": 228743873588,
+                      "link_text": "Talk to us "
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 55258324833,
+                    "schema_version": 2,
+                    "style": {
+                      "brand_light": {
+                        "color": "#DFF5EA",
+                        "opacity": 100
+                      },
+                      "brand_official": {
+                        "color": "#28B86F",
+                        "opacity": 100
+                      },
+                      "brand_spotlight": {
+                        "color": "#5ECA93",
+                        "opacity": 100
+                      },
+                      "button_style_primary": false,
+                      "custom_colors": true,
+                      "esconder_elementos": false
+                    },
+                    "title_field": "Do you want to make your brand the market leader?"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "name": "Cortex Reach",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2026-02-25T19:59:31Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "en/reach",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "site_page",
+  "templatePath": "cortex/templates/regular-page.html",
+  "translatedFromId": "228742504260",
+  "translations": {
+    "pt-br": {
+      "archivedInDashboard": false,
+      "createdAt": "2025-10-28T14:37:34.394Z",
+      "id": 228742504260,
+      "name": "Cortex Reach",
+      "publicAccessRules": [],
+      "publicAccessRulesEnabled": false,
+      "publishDate": "2025-12-15T12:58:56Z",
+      "slug": "reach",
+      "state": "PUBLISHED_OR_SCHEDULED",
+      "updatedAt": "2026-11-26T22:20:05.486Z"
+    }
+  },
+  "updatedAt": "2026-11-26T20:23:29.448Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/en/reach",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "16220712136603": {
+      "body": {
+        "button_text": "Fale com um especialista",
+        "choice_button": "secondary",
+        "link": {
+          "no_follow": false,
+          "open_in_new_tab": false,
+          "url": {
+            "href": "https://pages.cortex-intelligence.com/agendar-conversa-com-especialistas-cortex",
+            "type": "EXTERNAL"
+          }
+        },
+        "module_id": 49567828637,
+        "style_secondary": {
+          "button_color": {
+            "color": "#000000",
+            "opacity": 0
+          },
+          "button_font": {
+            "color": "#FFFFFF",
+            "fallback": "sans-serif",
+            "font": "Open Sans",
+            "font_set": "GOOGLE",
+            "size": 1,
+            "size_unit": "em",
+            "styles": {},
+            "variant": "regular"
+          },
+          "button_hover_color": {
+            "color": "#FFFFFF",
+            "opacity": 100
+          },
+          "override_default_style": true,
+          "text_hover_color": {
+            "color": "#37324b",
+            "opacity": 100
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1632788564577,
+      "id": "16220712136603",
+      "label": "Seção Main Solução - CTA",
+      "module_id": 49567828637,
+      "name": "16220712136603",
+      "order": 5,
+      "styles": {},
+      "type": "module"
+    },
+    "162207121366031": {
+      "body": {
+        "button_text": "Quero conhecer",
+        "choice_button": "secondary",
+        "link": {
+          "no_follow": false,
+          "open_in_new_tab": false,
+          "url": {
+            "href": "https://pages.cortex-intelligence.com/agendar-conversa-com-especialistas-cortex",
+            "type": "EXTERNAL"
+          }
+        },
+        "module_id": 49567828637,
+        "style_secondary": {
+          "button_color": {
+            "color": "#ffffff",
+            "opacity": 100
+          },
+          "button_hover_color": {
+            "color": "#37324b",
+            "opacity": 100
+          },
+          "override_default_style": true,
+          "text_hover_color": {
+            "color": "#FFFFFF",
+            "opacity": 100
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1632788564577,
+      "id": "162207121366031",
+      "label": "Seção CTA - Button",
+      "module_id": 49567828637,
+      "name": "162207121366031",
+      "order": 11,
+      "styles": {},
+      "type": "module"
+    },
+    "main_background_image": {
+      "body": {
+        "src": "https://pages.cortex-intelligence.com/hubfs/Rectangle%20326.png"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1632788564577,
+      "id": "main_background_image",
+      "label": "Seção Apresentação Solução - Background Image",
+      "name": "main_background_image",
+      "order": 2,
+      "styles": {},
+      "type": "image_src"
+    },
+    "module_16233414273656": {
+      "body": {
+        "module_id": 49567765033,
+        "number_of_posts": 3,
+        "select_blog": 38163672214
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1632788564577,
+      "id": "module_16233414273656",
+      "label": "slide-resources",
+      "module_id": 49567765033,
+      "name": "module_16233414273656",
+      "order": 12,
+      "styles": {},
+      "type": "module"
+    },
+    "module_162335586161529": {
+      "body": {
+        "card": [
+          {
+            "color_field": {
+              "color": "#642D96",
+              "opacity": 100
+            },
+            "link_field": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 49568857910,
+                "type": "CONTENT"
+              }
+            },
+            "text": "Gestão integrada de RP e Marketing. Monitore o retorno estratégico da Comunicação",
+            "title": "Comunicação e Marketing"
+          },
+          {
+            "color_field": {
+              "color": "#1E9B50",
+              "opacity": 100
+            },
+            "link_field": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 49568805459,
+                "type": "CONTENT"
+              }
+            },
+            "text": "Modelagem customizada para o seu desafio de inteligência de dados",
+            "title": "Inteligência de Mercado"
+          }
+        ],
+        "module_id": 49567764898
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1632788564577,
+      "id": "module_162335586161529",
+      "label": "Outras Soluções",
+      "module_id": 49567764898,
+      "name": "module_162335586161529",
+      "order": 13,
+      "styles": {},
+      "type": "module"
+    },
+    "module_162367810713715": {
+      "body": {
+        "clientes": {
+          "image_field": [
+            {
+              "alt": "clientes_adobe_112px",
+              "height": 112,
+              "max_height": 112,
+              "max_width": 112,
+              "src": "https://pages.cortex-intelligence.com/hubfs/clientes_adobe_112px.png",
+              "width": 112
+            },
+            {
+              "alt": "clientes_autodesk_112px",
+              "height": 112,
+              "max_height": 112,
+              "max_width": 112,
+              "src": "https://pages.cortex-intelligence.com/hubfs/clientes_autodesk_112px.png",
+              "width": 112
+            },
+            {
+              "alt": "clientes_bayer_112px",
+              "height": 112,
+              "max_height": 112,
+              "max_width": 112,
+              "src": "https://pages.cortex-intelligence.com/hubfs/clientes_bayer_112px.png",
+              "width": 112
+            },
+            {
+              "alt": "clientes_central-de-materiais_112px",
+              "height": 112,
+              "max_height": 112,
+              "max_width": 112,
+              "src": "https://pages.cortex-intelligence.com/hubfs/clientes_central-de-materiais_112px.png",
+              "width": 112
+            },
+            {
+              "alt": "clientes_microsoft_112px",
+              "height": 112,
+              "max_height": 112,
+              "max_width": 112,
+              "src": "https://pages.cortex-intelligence.com/hubfs/clientes_microsoft_112px.png",
+              "width": 112
+            }
+          ]
+        },
+        "cor_do_fundo_clientes": {
+          "color": "#285FC3",
+          "opacity": 100
+        },
+        "linha_de_background": {
+          "alt": "line-blue",
+          "height": 205,
+          "loading": "lazy",
+          "max_height": 205,
+          "max_width": 1920,
+          "size_type": "auto",
+          "src": "https://pages.cortex-intelligence.com/hubfs/website-images/placeholders/line-blue.png",
+          "width": 1920
+        },
+        "module_id": 49567718470,
+        "quotes": {
+          "quotes_text": [
+            "<p><span style=\"color: #7a7589;\">\"A partir do momento que começamos a usar os serviços da Cortex, notamos uma melhora muito grande na qualidade dos dados. Chegamos a 90% de acuracidade dos dados recebidos, o que impactou diretamente nos resultados das nossas campanhas\".</span><span></span></p>\n<p>Flavio Godinho<br>Head of Marketing Analytics<br><strong>Microsoft</strong></p>\n<p><span>&nbsp;</span></p>",
+            "<p><span style=\"color: #7a7589;\">\"Estamos conseguindo ganhar muita escala na nossa operação de dados. Já trabalhamos com dados há 10 anos, mas somente conseguimos este nível de escala depois de começar a trabalhar com a solução Cortex\".</span></p>\n<p>Irving Prochnow<br>Coordenador de Product Marketing<br><strong>Neogrid</strong></p>\n<p><span>&nbsp;</span></p>",
+            "<p><span style=\"color: #7a7589;\">\"Percebemos que as taxas de conversão de leads aumentaram significativamente após o uso de filtros específicos gerados para o nosso mercado\".</span></p>\n<p><span></span>José Carlos Yazbek<br>Head de Vendas<br><strong>Autodesk Brasil</strong></p>\n<p><span>&nbsp;</span></p>"
+          ]
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1632788564577,
+      "id": "module_162367810713715",
+      "label": "quotes",
+      "module_id": 49567718470,
+      "name": "module_162367810713715",
+      "order": 9,
+      "styles": {},
+      "type": "module"
+    },
+    "module_162392626326815": {
+      "body": {
+        "imagem_do_workflow": {
+          "alt": "workflow-Sales",
+          "height": 1193,
+          "max_height": 1193,
+          "max_width": 3000,
+          "size_type": "auto",
+          "src": "https://pages.cortex-intelligence.com/hubfs/workflow-Sales.webp",
+          "width": 3000
+        },
+        "images_responsives": {
+          "imagem_desktop": {
+            "alt": "drag-and-drop-si",
+            "height": 769,
+            "max_height": 769,
+            "max_width": 1440,
+            "size_type": "auto",
+            "src": "https://pages.cortex-intelligence.com/hubfs/drag-and-drop-si.gif",
+            "width": 1440
+          }
+        },
+        "module_id": 49567765117,
+        "section_part_1": "Customize sua plataforma Cortex de acordo com as demandas do negócio. Crie painéis e gere insights com o apoio de indicadores e fontes de dados integradas em tempo real. Tudo isso em um ambiente digital e inteligente, amigável a todos os tipos de usuários.",
+        "section_title": "Implantação rápida em uma plataforma interativa e fácil de usar",
+        "texto_part_ii": "Além disso, já está pré-configurada, o que garante uma rápida implantação para os nossos clientes, e possui design intuitivo com drag and drop para qualquer usuário poder usá-la."
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1632788564577,
+      "id": "module_162392626326815",
+      "label": "Seção de Workflow",
+      "module_id": 49567765117,
+      "name": "module_162392626326815",
+      "order": 8,
+      "styles": {},
+      "type": "module"
+    },
+    "module_162403400543611": {
+      "body": {
+        "color_field": {
+          "color": "#3574E3",
+          "opacity": 100
+        },
+        "funcionalidades": [
+          {
+            "grupo_de_funcionalidades": [
+              {
+                "func_text": "Leads search",
+                "func_title": "Captação de dados públicos em mais de 17 mil fontes de 179 milhões de empresas em 150 países, garantindo precisão e alcance únicos e muito mais variáveis exclusivas"
+              },
+              {
+                "func_text": "Leads enrichment",
+                "func_title": "Enriqueça seus leads inbound de forma sistemática, mantenha sua base de empresas sempre atualizada, e crie campanhas e respostas personalizadas e de alta eficácia"
+              }
+            ],
+            "image": {
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": ""
+            },
+            "image_desktop": {
+              "alt": "Base_B2B",
+              "height": 371,
+              "loading": "lazy",
+              "max_height": 371,
+              "max_width": 1114,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/Base_B2B.jpg",
+              "width": 1114
+            },
+            "subtitle": "Cobertura global, qualidade e precisão de contatos comprovadamente superior. O leque de variáveis B2B mais amplo do mercado e a maior variedade de listas setoriais e internacionais.",
+            "title": "A base B2B mais completa do mercado"
+          },
+          {
+            "grupo_de_funcionalidades": [
+              {
+                "func_text": "Scoring de leads",
+                "func_title": "Receba as recomendações dos melhores leads. Converta mais negócios, com maior agilidade e eficácia"
+              }
+            ],
+            "image": {
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": ""
+            },
+            "image_desktop": {
+              "alt": "IA para focar nos leads mais quentes",
+              "height": 371,
+              "loading": "lazy",
+              "max_height": 371,
+              "max_width": 1114,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/IA%20para%20focar%20nos%20leads%20mais%20quentes.webp",
+              "width": 1114
+            },
+            "subtitle": "Identifique leads de alta propensão com a ajuda do nosso motor de Inteligência Artificial  via API ou plataforma da Cortex.",
+            "title": "IA para focar nos leads mais quentes"
+          },
+          {
+            "grupo_de_funcionalidades": [
+              {
+                "func_text": "Market sizing",
+                "func_title": "Descubra o tamanho potencial do seu mercado, quais segmentos são mais atrativos e se o foco do seu time de vendas está distribuído da forma correta"
+              },
+              {
+                "func_text": "Customer analysis",
+                "func_title": "Descubra o perfil dos clientes (setor, porte, dentre outras variáveis Cortex) e Que características os melhores clientes têm em comum"
+              }
+            ],
+            "image": {
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": ""
+            },
+            "image_desktop": {
+              "alt": "Insights inteligência de mercado em tempo real",
+              "height": 371,
+              "loading": "lazy",
+              "max_height": 371,
+              "max_width": 1114,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/Insights%20intelig%C3%AAncia%20de%20mercado%20em%20tempo%20real.webp",
+              "width": 1114
+            },
+            "subtitle": "Entenda o potencial do seu mercado e identifique segmentos ou regiões ainda não explorados. Monitore concorrentes e market share por meio de uma plataforma flexível. Acesse os dados organizados para identificar oportunidades e lacunas de atuação.",
+            "title": "Insights de Inteligência de Mercado em tempo real"
+          },
+          {
+            "grupo_de_funcionalidades": [
+              {
+                "func_text": "Forecast",
+                "func_title": "Tenha previsões de venda mensal e trimestral mais assertivas e atualizadas em tempo real"
+              },
+              {
+                "func_text": "Performance de vendas",
+                "func_title": "Acompanhe o desempenho de vendas por vendedor, produto e segmento"
+              }
+            ],
+            "image": {
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": ""
+            },
+            "image_desktop": {
+              "alt": "Eficiência de vendas",
+              "height": 371,
+              "loading": "lazy",
+              "max_height": 371,
+              "max_width": 1114,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/Efici%C3%AAncia%20de%20vendas.webp",
+              "width": 1114
+            },
+            "subtitle": "Obtenha análises das oportunidades, tenha maior previsibilidade das vendas e acompanhe os resultados. Plataforma que é a principal referência em analytics e inteligência artificial da América Latina.",
+            "title": "Eficiência de vendas e forecast"
+          }
+        ],
+        "module_id": 49567718464
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1632788564577,
+      "id": "module_162403400543611",
+      "label": "Seção de Funcionalidades",
+      "module_id": 49567718464,
+      "name": "module_162403400543611",
+      "order": 7,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163171798122020": {
+      "body": {
+        "escolha_a_cor_da_marca": "brand_color_3",
+        "module_id": 55259586214
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1725988540185,
+      "id": "module_163171798122020",
+      "label": "Definir Cores da Marca",
+      "module_id": 55259586214,
+      "name": "module_163171798122020",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163171799481621": {
+      "body": {
+        "image_field": {
+          "alt": "Main-inteligencia-vendas-teste",
+          "height": 1006,
+          "max_height": 1006,
+          "max_width": 1300,
+          "src": "https://pages.cortex-intelligence.com/hubfs/Main-inteligencia-vendas-teste.png",
+          "width": 1300
+        },
+        "link_field": {
+          "no_follow": false,
+          "open_in_new_tab": true,
+          "url": {
+            "href": "https://www.cortex-intelligence.com/agendar-conversa-com-especialistas-cortex",
+            "type": "EXTERNAL"
+          }
+        },
+        "module_id": 55234796827,
+        "solution": "Sales Intelligence",
+        "texto": "<p>Tenha a Inteligência de Dados como aliada na sua gestão de Go-to-Market. Encontre leads B2B mais qualificados, mapeando seu cliente ideal (ICP), seu mercado endereçável e relevante. Melhore suas taxas de conversão, ganhe previsibilidade da receita e, principalmente, bata suas metas de vendas com mais eficiência e lucratividade.&nbsp;</p>",
+        "texto_do_link": "Peça uma demonstração",
+        "title": "A maneira mais eficiente  de encontrar oportunidades e aumentar as vendas "
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1725988540185,
+      "id": "module_163171799481621",
+      "label": "Main Soluções",
+      "module_id": 55234796827,
+      "name": "module_163171799481621",
+      "order": 5,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163171835946125": {
+      "body": {
+        "depoimentos": [
+          {
+            "cargo": "Head of Marketing Analytics",
+            "imagem": {
+              "alt": "testemunho-microsoft",
+              "height": 1252,
+              "loading": "lazy",
+              "max_height": 1252,
+              "max_width": 1310,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/website-cortex/paginas/vendas-e-mercado/testemunho-microsoft.png",
+              "width": 1310
+            },
+            "nome": "Flávio Godinho",
+            "texto": "<p><span>A partir do momento que começamos a usar os serviços da Cortex, notamos uma melhora muito grande na qualidade dos dados. Chegamos a 90% de acuracidade dos dados recebidos, o que impactou diretamente nos resultados das nossas campanhas</span></p>"
+          },
+          {
+            "cargo": "Coordenador de Product Marketing",
+            "imagem": {
+              "alt": "Irving Prochnow explica como a solução da Cortex ajudou a Neogrid a aumentar sua escala na operação de dados",
+              "height": 1252,
+              "loading": "lazy",
+              "max_height": 1252,
+              "max_width": 1310,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/website-cortex/paginas/vendas-e-mercado/testemunho-neogrid.png",
+              "width": 1310
+            },
+            "nome": "Irving Prochnow",
+            "texto": "<div>\n<div data-qa=\"message_content\" role=\"presentation\">\n<div>\n<div data-qa=\"message-text\">\n<div data-qa=\"block-kit-renderer\">\n<div>\n<div dir=\"auto\">\n<div>Estamos conseguindo ganhar muita escala na nossa operação de dados. Já trabalhamos com dados há 10 anos, mas somente conseguimos este nível de escala depois de começar a trabalhar com a solução Cortex.</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>"
+          },
+          {
+            "cargo": "Head de vendas",
+            "imagem": {
+              "alt": "José Carlos Yazbek conta como a Autodesk ampliou a conversão de leads graças à solução da Cortex",
+              "height": 1252,
+              "loading": "lazy",
+              "max_height": 1252,
+              "max_width": 1310,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/website-cortex/paginas/vendas-e-mercado/testemunho-autodesk.png",
+              "width": 1310
+            },
+            "nome": "José Carlos Yazbek",
+            "texto": "<div>\n<div data-qa=\"message_content\" role=\"presentation\">\n<div>\n<div data-qa=\"message-text\">\n<div data-qa=\"block-kit-renderer\">\n<div>\n<div dir=\"auto\">\n<div>Percebemos que as taxas de conversão de leads aumentaram significativamente após as recomendações específicas geradas para o nosso mercado.</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>"
+          }
+        ],
+        "lista_de_logos_dos_clientes": "inteligencia_de_vendas_b2b",
+        "module_id": 55312780327
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1725988540185,
+      "id": "module_163171835946125",
+      "label": "Depoimentos dos Clientes",
+      "module_id": 55312780327,
+      "name": "module_163171835946125",
+      "order": 8,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163171836850828": {
+      "body": {
+        "button_cta": {
+          "link_field": {
+            "no_follow": false,
+            "open_in_new_tab": true,
+            "url": {
+              "href": "https://www.cortex-intelligence.com/agendar-conversa-com-especialistas-cortex",
+              "type": "EXTERNAL"
+            }
+          },
+          "link_text": "Peça uma demonstração"
+        },
+        "link_field": {
+          "no_follow": false,
+          "open_in_new_tab": true,
+          "url": {
+            "href": "https://pages.cortex-intelligence.com/solicitar-apresentacao-vendas-e-mercado",
+            "type": "EXTERNAL"
+          }
+        },
+        "module_id": 55258324833,
+        "text_field": "Quer bater a sua meta com a metade do esforço?"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1725988540185,
+      "id": "module_163171836850828",
+      "label": "Call to Action",
+      "module_id": 55258324833,
+      "name": "module_163171836850828",
+      "order": 9,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16325089753409": {
+      "body": {
+        "card_de_conte_do": [
+          {
+            "image": {
+              "alt": "ilustracao-vendas-1-v2",
+              "height": 797,
+              "max_height": 797,
+              "max_width": 840,
+              "src": "https://pages.cortex-intelligence.com/hubfs/ilustracao-vendas-1-v2.webp",
+              "width": 840
+            },
+            "link_field": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 80390640128,
+                "type": "CONTENT"
+              }
+            },
+            "texto": "Entenda o tamanho do seu mercado e descubra como melhorar a assertividade da sua prospecção. Estabeleça o potencial dos seus segmentos de atuação a partir da base de dados B2B mais completa do mercado e alimente seu funil de vendas com leads mais bem qualificados.",
+            "title": "Identificação de tamanho de mercado"
+          },
+          {
+            "image": {
+              "alt": "ilustracao-vendas-2-v2",
+              "height": 401,
+              "max_height": 401,
+              "max_width": 421,
+              "src": "https://pages.cortex-intelligence.com/hubfs/ilustracao-vendas-2-v2.png",
+              "width": 421
+            },
+            "link_field": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 80388727678,
+                "type": "CONTENT"
+              }
+            },
+            "texto": "Identifique o perfil dos seus clientes mapeando as principais características em comum a todos eles e encontre seu mercado endereçável por meio de informações de mercado capturadas pela Cortex e cruzadas com sua carteira por meio de inteligência artificial",
+            "title": "análise de clientes"
+          },
+          {
+            "image": {
+              "alt": "Gráficos em formato de barra e pizza com dados de propensão de compra e previsibilidade de receita",
+              "height": 800,
+              "max_height": 800,
+              "max_width": 840,
+              "src": "https://pages.cortex-intelligence.com/hubfs/website-cortex/paginas/vendas-e-mercado/Vendas-3.png",
+              "width": 840
+            },
+            "link_field": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 80388727981,
+                "type": "CONTENT"
+              }
+            },
+            "texto": "<p><span>Conte com o apoio de Inteligência Artificial na prospecção para receber sugestões de clientes com potencial, definir clientes prioritários e prever a receita com mais assertividade a partir do cálculo sistemático de:</span></p>\n<p><span>&nbsp; &nbsp; &nbsp; - </span><i data-stringify-type=\"italic\">produto recomendado para cada lead</i><br><span>&nbsp; &nbsp; &nbsp; - probabilidade de conversão do lead</span><br><span>&nbsp; &nbsp; &nbsp; &nbsp;- valor ($) provável do lead</span></p>",
+            "title": "Propensão de negócios"
+          },
+          {
+            "image": {
+              "alt": "Dados estruturados em gráficos da mensuração e monitoramento de performance do funil de vendas, ganhos, perdas e total de oportunidades",
+              "height": 800,
+              "max_height": 800,
+              "max_width": 865,
+              "src": "https://pages.cortex-intelligence.com/hubfs/website-cortex/paginas/vendas-e-mercado/Vendas-4.png",
+              "width": 865
+            },
+            "link_field": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "content_id": 80390641779,
+                "type": "CONTENT"
+              }
+            },
+            "texto": "<p>Integre seus dados e acompanhe o resultado em tempo real, obtenha insights a partir de painéis flexíveis e dispare ações de melhoria. Tudo em um só lugar.</p>",
+            "title": "PREVISÃO DE VENDAS E ANÁLISE DE RESULTADOS"
+          }
+        ],
+        "module_id": 55999581707
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1725988540185,
+      "id": "module_16325089753409",
+      "label": "Conteúdo da Solução",
+      "module_id": 55999581707,
+      "name": "module_16325089753409",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_163284130774212": {
+      "body": {
+        "materiais": [
+          {
+            "material": 69761468836,
+            "tamanho_do_arquivo": "653"
+          },
+          {
+            "material": 53047806246,
+            "tamanho_do_arquivo": "653"
+          },
+          {
+            "material": 69762773003,
+            "tamanho_do_arquivo": "653"
+          }
+        ],
+        "material": [
+          69762773003,
+          53047806246,
+          69761468836,
+          80768454479,
+          80388726391
+        ],
+        "module_id": 56260690508,
+        "section_title": "Inspire-se com nossos conteúdos sobre Inteligência de Vendas"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1660669273944,
+      "id": "module_163284130774212",
+      "label": "Materiais Relacionados",
+      "module_id": 56260690508,
+      "name": "module_163284130774212",
+      "order": 10,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16591081595041": {
+      "body": {
+        "caso_de_uso": [
+          80768454479,
+          80388726793,
+          80388726391,
+          80378213929,
+          79089618976,
+          79007685786,
+          78984261479,
+          78889756163,
+          76748088858
+        ],
+        "module_id": 80550081537
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1725988540185,
+      "id": "module_16591081595041",
+      "label": "Slide Casos de uso",
+      "module_id": 80550081537,
+      "name": "module_16591081595041",
+      "order": 7,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16606689600352": {
+      "body": {
+        "material": [
+          69761468836,
+          53047806246,
+          69762773003
+        ],
+        "module_id": 56260690508
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1662740208077,
+      "id": "module_16606689600352",
+      "label": "relationship-resources",
+      "module_id": 56260690508,
+      "name": "module_16606689600352",
+      "order": 9,
+      "styles": {},
+      "type": "module"
+    },
+    "module_17302238521304": {
+      "body": {
+        "column_hidden": false
+      },
+      "module_id": 182687749665,
+      "type": "module"
+    },
+    "section_apresent_solutions": {
+      "body": {
+        "html": "<p><span><strong>Geração e enriquecimento de leads com cobertura global, precisão de contatos comprovadamente superior e muito mais variáveis próprias. </strong>Conheça o seu mercado em detalhes, descubra novos nichos e use Inteligência Artificial para acelerar vendas.</span></p>"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1632788564577,
+      "id": "section_apresent_solutions",
+      "label": "Seção Apresentação Solução - Texto",
+      "name": "section_apresent_solutions",
+      "order": 6,
+      "styles": {},
+      "type": "rich_text"
+    },
+    "section_cta": {
+      "body": {
+        "html": "<h2>Chegou a hora de<strong> bater suas metas</strong> com <strong>metade do esforço</strong> e muito mais <strong>previsibilidade</strong></h2>\n<p>Queremos ouvir seus planos e compartilhar nossas experiências. Vamos bater um papo para avaliar como podemos te ajudar a alavancar resultados?</p>"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1632788564577,
+      "id": "section_cta",
+      "label": "Seção CTA - Texto",
+      "name": "section_cta",
+      "order": 10,
+      "styles": {},
+      "type": "rich_text"
+    },
+    "section_main_solutions": {
+      "body": {
+        "html": "<h2><span style=\"color: #ffffff;\">Inteligência de Vendas B2B</span></h2>\n<p><span style=\"color: #ffffff;\">Da geração de demanda ao forecast de vendas</span></p>"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1632788564577,
+      "id": "section_main_solutions",
+      "label": "Seção Main Background - Texto",
+      "name": "section_main_solutions",
+      "order": 4,
+      "styles": {},
+      "type": "rich_text"
+    }
+  }
+}

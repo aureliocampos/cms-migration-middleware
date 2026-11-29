@@ -1,0 +1,503 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-03-15T18:08:09.587Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "https://f.hubspotusercontent30.net/hubfs/8917234/MI-destaque-meetup-da-atracao-a-expansao-inteligencia-de-dados-na-jornada-de-crescimento.png",
+  "featuredImageAltText": "meetup cortex unilever e sensedata: inteligência de dados na jornada de crescimento ",
+  "htmlTitle": "[Meetup Cortex + Sensedata + Unilever] Inteligência de dados na jornada de crescimento",
+  "id": "228743872888",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://pages.cortex-intelligence.com/hubfs/LP-1.png"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 70
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 70
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1614607582158",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Logotipo",
+                  "name": "widget_1614607656828",
+                  "params": {
+                    "css": {
+                      "padding-left": "40px"
+                    },
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "logo",
+                      "height": 37,
+                      "override_inherited_src": true,
+                      "src": "https://pages.cortex-intelligence.com/hubfs/logo.png",
+                      "width": 300
+                    },
+                    "module_id": 1155232,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1614607581941",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "21px",
+                      "padding-left": "40px",
+                      "padding-right": "200px",
+                      "padding-top": "21px"
+                    },
+                    "css_class": "dnd-module",
+                    "html": "<div style=\"text-align: center; font-size: 20px;\"><span>&nbsp;</span><span style=\"color: #ffffff;\"><span style=\"font-size: 36px;\"></span></span><span style=\"color: #ffffff;\"><span style=\"font-size: 36px;\"></span></span></div>\n<div id=\"rd-text-joq3m2ot\">\n<h6 style=\"font-size: 30px;\"><span style=\"color: #ffa028; font-weight: bold;\">Sales Intelligence: </span><span style=\"color: #ffffff;\">a nova era da geração de oportunidades B2B</span></h6>\n<p style=\"font-size: 30px;\">&nbsp;</p>\n<h4><span style=\"color: #fafafa;\"><strong>Data: </strong>31/03</span></h4>\n<h4><span style=\"color: #fafafa;\"><strong>Convidados: </strong>A definir&nbsp; (Natan e Leo)</span></h4>\n<h4><span style=\"color: #fafafa;\"><strong>Mediador: </strong>A definir</span></h4>\n</div>\n<div id=\"rd-text-kke6j5ne\">\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n</div>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16158415765162",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Escolha o Tema (ID Visual)",
+                  "name": "widget_1615841576224",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 41756615692,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-5",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Formulário",
+                  "name": "widget_1615836515341",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 1155238,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-6",
+                  "params": {
+                    "coluna_de_texto_1": "<h2><span style=\"color: #003383;\"><strong>Sobre o webinar:<br></strong></span></h2>\n<p><span>Não é de hoje que existe uma demanda do mundo corporativo por soluções que tragam a inteligência de dados para as estratégias de vendas. Embora tenham surgido ferramentas que atuam sobre dores específicas relacionadas a essa função,<strong> ainda não existia um software que conseguisse integrar, de ponta a ponta, todo o processo de Sales Intelligence - até agora! </strong></span></p>\n<p>Antes, os profissionais executavam suas estratégias comerciais comprando base de CNPJs, trabalhavam com bases desatualizadas, informações de contatos erradas, alto esforço de qualificação, muitas ferramentas sem integração, vendedores consumidos por leads ruins e baixa previsibilidade de vendas.</p>\n<p><strong>A</strong> <strong>Cortex e a ITB360 se uniram para mudar esse cenário</strong>, marcando a <strong>nova era da geração de oportunidades B2B. </strong>Juntas, desenvolvemos um produto inovador para trazer o trabalho das áreas de <strong>marketing, vendas e inteligência de mercado</strong> para outro patamar, que inclui:</p>",
+                    "coluna_de_texto_2": "<p>&nbsp;</p>\n<p><span>✅ Alcance global de empresas e comprovadamente a maior base de dados do Brasil;</span></p>\n<p><span>✅Cruzamento de mais de 17 mil fontes de dados, garantindo precisão única e muito mais variáveis proprietárias;</span></p>\n<p><span>✅Captação de informações de contato validadas dos decisores, como e-mail, telefone e LinkedIn;</span></p>\n<p><span>✅Captação de informações de contato validadas dos decisores, como e-mail, telefone e LinkedIn;</span></p>\n<p><span>✅Metodologia de Scoring de leads preditivo baseado em I.A. para indicação de probabilidades de conversão, valor e lead time de venda;</span></p>\n<p><span>✅Monitoramento e previsão de vendas, considerando em tempo real, a eficiência de cada canal.</span></p>",
+                    "css_class": "dnd-module",
+                    "path": "../modules/two-column-text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16158365264272",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Formulário",
+                  "name": "widget_1615836526130",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 1155238,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16158366104342",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Formulário",
+                  "name": "widget_1615837205224",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 1155238,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Formulário",
+                  "name": "widget_1615836929807",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 1155238,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "grupo_de_convidados": [
+                      {
+                        "border_color": {
+                          "color": "#6E3D9C",
+                          "opacity": 100
+                        },
+                        "border_radius": 71,
+                        "border_size": 5,
+                        "cargo": "CEO na Sensedata",
+                        "image_field": {
+                          "alt": "natan-1",
+                          "height": 210,
+                          "loading": "lazy",
+                          "max_height": 395,
+                          "max_width": 395,
+                          "size_type": "exact",
+                          "src": "https://pages.cortex-intelligence.com/hubfs/natan-1.png",
+                          "width": 210
+                        },
+                        "nome": "Natan"
+                      },
+                      {
+                        "border_radius": 100,
+                        "border_size": 5,
+                        "cargo": "Cargo aqui",
+                        "image_field": {
+                          "alt": "MI-palestrante-claudia-alves-cortex",
+                          "height": 200,
+                          "loading": "lazy",
+                          "max_height": 400,
+                          "max_width": 400,
+                          "size_type": "exact",
+                          "src": "https://f.hubspotusercontent30.net/hubfs/8917234/MI-palestrante-claudia-alves-cortex.jpg",
+                          "width": 200
+                        },
+                        "nome": "Leo"
+                      }
+                    ],
+                    "path": "../modules/components/cards-people",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Reunimos especialistas do mercado para ajudar você a transformar dados em inteligência, conectando insights de todas as pontas do negócio. Não perca!",
+  "name": "Webinar",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "1970-01-01T00:00:00Z",
+  "published": false,
+  "slug": "meetup-inteligencia-de-dados-na-jornada-de-crescimento-obrigado-0",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/landing-page--meetup.html",
+  "translations": {},
+  "updatedAt": "2022-06-21T21:33:34.026Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/meetup-inteligencia-de-dados-na-jornada-de-crescimento-obrigado-0",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_mi"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

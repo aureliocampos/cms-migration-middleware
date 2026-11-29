@@ -1,0 +1,753 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-12-27T19:51:02.580Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Top 3 meetups de 2021: os melhores webinars sobre Comunicação do ano",
+  "id": "228743873417",
+  "layoutSections": {
+    "dnd__banner": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Banner",
+      "name": "dnd__banner",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 150,
+              "g": 45,
+              "r": 100
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 80
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 80
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 940
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd__banner-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "dnd__banner-module-2",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "extra_classes": "widget-type-rich_text",
+                    "html": "<p id=\"register-now\" data-hs-anchor=\"true\"><span style=\"font-family: Arial, Helvetica, sans-serif;\">Kit&nbsp;</span></p>\n<h1>Top 3 meetups de RP e Comunicação mais assistidos em 2021</h1>\n<p style=\"font-size: 1.33rem; line-height: 1.36; margin-top: 1.2rem; font-weight: bold;\"><span style=\"font-family: Arial, Helvetica, sans-serif;\">Assista agora mesmo aos eventos que registraram as maiores audiências do ano!</span></p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "styles": {},
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd__banner-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 20
+                        },
+                        "left": {
+                          "units": "px",
+                          "value": 20
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 20
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 20
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Form",
+                  "name": "dnd__banner-module-4",
+                  "params": {
+                    "child_css": {
+                      "button": {
+                        "background-color": "#FFA028",
+                        "border-radius": "35px",
+                        "font-family": "Arial, sans-serif",
+                        "font-size": "17px",
+                        "font-weight": "bold",
+                        "line-height": "25.1px",
+                        "padding-bottom": "13px"
+                      },
+                      "richText": {
+                        "font-family": "Helvetica, Trebuchet MS, sans-serif"
+                      }
+                    },
+                    "css": {
+                      "background-color": "#37324B",
+                      "border-radius": "15px",
+                      "margin-top": "30px",
+                      "padding-left": "25px",
+                      "padding-right": "25px",
+                      "padding-top": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "extra_classes": "widget-type-form",
+                    "follow_up_type_automation": false,
+                    "follow_up_type_simple": false,
+                    "form": {
+                      "form_id": "79c7e7c3-c931-4382-8de2-b35664c8f1ed",
+                      "form_type": "HUBSPOT",
+                      "message": "Obrigado por enviar o formulário.",
+                      "redirect_id": 62717987760,
+                      "response_type": "redirect"
+                    },
+                    "form_follow_ups_workflow_id": "",
+                    "horizontal_alignment": "RIGHT",
+                    "notifications_are_overridden": false,
+                    "notifications_override_email_addresses": "",
+                    "path": "@hubspot/form",
+                    "schema_version": 2,
+                    "sfdc_campaign": "",
+                    "simple_email_for_live_id": "",
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "styles": {},
+                    "title": "Preencha para baixar gratuitamente o Kit",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "dnd__checklist": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Checklist",
+      "name": "dnd__checklist",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 40
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 940
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd__checklist-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "right": {
+                          "units": "px",
+                          "value": 50
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 10
+                        }
+                      }
+                    },
+                    "mobile": {
+                      "padding": {
+                        "right": {
+                          "units": "px",
+                          "value": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "top": {
+                          "units": "px",
+                          "value": 20
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "dnd__checklist-module-2",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "extra_classes": "widget-type-rich_text",
+                    "html": "<h2 style=\"margin-bottom: 1.3rem;\"><span style=\"font-family: Arial, Helvetica, sans-serif; color: #444444;\">O que voce vai encontrar</span></h2>\n<p><span style=\"font-family: Arial, Helvetica, sans-serif; color: #444444;\">Ao longo de 2021, promovemos uma série de meetups com a participação de especialistas internos e profissionais do mercado. </span></p>\n<p><span style=\"font-family: Arial, Helvetica, sans-serif; color: #444444;\">Essa troca de experiências nesses encontros foi fundamental em um ano marcado pela continuidade das medidas de distanciamento social.</span></p>\n<p><span style=\"font-family: Arial, Helvetica, sans-serif; color: #444444;\">E para ajudar você a acompanhar tendências e se preparar para dar os próximos passos em 2022, preparamos um kit com os meetups mais assistidos do ano, que refletem os principais temas em pauta! São eles:<br></span></p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "styles": {},
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "dnd__checklist-module-3",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "extra_classes": "widget-type-rich_text",
+                    "html": "<table style=\"border-collapse: collapse; border-spacing: 0px; table-layout: fixed; border: 1px none #99acc2; height: 228px;\">\n<tbody>\n<tr style=\"height: 86px;\">\n<td style=\"width: 23.4688px; border: none; padding: 0px; vertical-align: top; height: 86px;\">🏆</td>\n<td style=\"border: none; padding: 0px; height: 86px; width: 383.047px;\">\n<p style=\"margin-top: 0px; margin-left: 26px; margin-bottom: 30px; font-weight: bold;\"><span style=\"font-family: Arial, Helvetica, sans-serif; color: #444444;\">Comunicação Integrada: da gestão de conteúdo até a mensuração</span></p>\n</td>\n</tr>\n<tr style=\"height: 86px;\">\n<td style=\"width: 23.4688px; border: none; padding: 0px; vertical-align: top; height: 86px;\">🏆</td>\n<td style=\"border: none; padding: 0px; height: 86px; width: 383.047px;\">\n<p style=\"margin-top: 0px; margin-left: 26px; margin-bottom: 30px; font-weight: bold;\"><span style=\"font-family: Arial, Helvetica, sans-serif; color: #444444;\">Inbound PR: aprenda a alavancar seus resultados de Comunicação, Marketing e Vendas</span></p>\n</td>\n</tr>\n<tr style=\"height: 56px;\">\n<td style=\"width: 23.4688px; border: none; padding: 0px; vertical-align: top; height: 56px;\">🏆</td>\n<td style=\"border: none; padding: 0px; height: 56px; width: 383.047px;\">\n<p style=\"margin-top: 0px; margin-left: 26px; font-weight: bold;\"><span style=\"font-family: Arial, Helvetica, sans-serif; color: #444444;\">ESG: como trabalhar esse conceito na Comunicação Corporativa</span></p>\n</td>\n</tr>\n</tbody>\n</table>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "styles": {},
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_1640635431064",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "extra_classes": "widget-type-rich_text",
+                    "html": "<p><span><span style=\"font-family: Arial, Helvetica, sans-serif;\">Preencha o formulário para receber as gravações!</span>&nbsp;👉</span></p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2,
+                    "smart_objects": [],
+                    "smart_type": "NOT_SMART",
+                    "styles": {},
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {}
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "dnd__experts": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Experts",
+      "name": "dnd__experts",
+      "params": {},
+      "rowMetaData": [],
+      "rows": [],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "dnd__footer": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Footer",
+      "name": "dnd__footer",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 251,
+              "g": 246,
+              "r": 246
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 15
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 940
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd__footer-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1640284566777",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Copyright",
+                        "name": "dnd__footer-module-2",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "extra_classes": "widget-type-rich_text",
+                          "horizontal_alignment": "CENTER",
+                          "html": "<span style=\"font-family: Arial, Helvetica, sans-serif;\">Cortex @ Copyright 2021</span>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2,
+                          "smart_objects": [],
+                          "smart_type": "NOT_SMART",
+                          "styles": {},
+                          "wrap_field_tag": "div"
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16402845667782",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Follow Me",
+                        "name": "dnd__footer-module-3",
+                        "params": {
+                          "alignment": "right",
+                          "color_scheme": "custom",
+                          "css_class": "dnd-module",
+                          "custom_color": "#3E5CD2",
+                          "display": "icon",
+                          "font_style": {
+                            "color": "#2696be",
+                            "font": "helvetica",
+                            "size": {
+                              "units": "px",
+                              "value": 14
+                            },
+                            "styles": {
+                              "bold": false,
+                              "italic": false,
+                              "underline": false
+                            }
+                          },
+                          "icon_shape": "square",
+                          "path": "@hubspot/follow_me_lp",
+                          "scale": 34,
+                          "schema_version": 2,
+                          "smart_objects": [],
+                          "smart_type": "NOT_SMART",
+                          "social": [],
+                          "spacing": 1,
+                          "styles": {},
+                          "wrap_field_tag": "div"
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "dnd__header": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Header",
+      "name": "dnd__header",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 251,
+              "g": 246,
+              "r": 246
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 14
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 15
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 14
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 940
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Logo",
+            "name": "dnd__header-module-1",
+            "params": {
+              "css": {
+                "border-radius": "9px",
+                "margin-bottom": "20px",
+                "margin-top": "25px",
+                "padding-bottom": "0px",
+                "padding-top": "0px"
+              },
+              "css_class": "dnd-module",
+              "extra_classes": "widget-type-logo",
+              "heading_level": "h1",
+              "img": {
+                "alt": "Logo cortex principal",
+                "height": 23,
+                "loading": "disabled",
+                "override_inherited_src": true,
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+                "width": 134
+              },
+              "link": "",
+              "open_in_new_tab": false,
+              "path": "@hubspot/logo",
+              "schema_version": 2,
+              "smart_objects": [],
+              "smart_type": "NOT_SMART",
+              "styles": {},
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Da reputação à gestão de conteúdo e mensuração de resultados: confira os melhores meetups e webinars sobre Comunicação de 2021.",
+  "name": "[PR] kit - LP - Top 3 meetups de 2021: os melhores webinars sobre Comunicação do ano",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-12-27T20:06:27Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "top-3-meetups-de-comunicacao-mais-assistidos-em-2021",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "@hubspot/compass_theme/templates/compass_-_event.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T22:00:05.084Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/top-3-meetups-de-comunicacao-mais-assistidos-em-2021",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

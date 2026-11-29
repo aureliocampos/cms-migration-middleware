@@ -1,0 +1,641 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2022-02-09T14:37:06.397Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Gere melhores negócios com a plataforma de Inteligência de Vendas B2B",
+  "id": "228742036355",
+  "layoutSections": {},
+  "metaDescription": "Gere mais oportunidades de negócios com a plataforma de Inteligência de Vendas B2B",
+  "name": "[SI] ABM - Levantada de Mão - Gere mais oportunidades de negócios com a plataforma de Inteligência de Vendas B2B",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-02-09T15:44:28Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "gere-melhores-negocios-com-a-plataforma-de-inteligencia-de-vendas-b2b-abmsi",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/success-case.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:06:39.967Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/gere-melhores-negocios-com-a-plataforma-de-inteligencia-de-vendas-b2b-abmsi",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_163171835946125": {
+      "body": {
+        "depoimentos": [
+          {
+            "cargo": "Head of Marketing Analytics",
+            "imagem": {
+              "alt": "Mulher sorrindo sentada em sua mesa com o notebook em sua frente. E o logo da Microsoft sobreposto",
+              "height": 1252,
+              "loading": "lazy",
+              "max_height": 1252,
+              "max_width": 1310,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-microsoft.png",
+              "width": 1310
+            },
+            "nome": "Flavio Godinho",
+            "texto": "<p>“A solução ponta-a-ponta que vocês estão trazendo é uma grande evolução em relação a tudo que é oferecido no mercado. Realmente game-changing! Estou bem animado com essa nova fase e por fazer parte de algo tão diferenciado”.</p>"
+          },
+          {
+            "cargo": "Coordenador de Product Marketing",
+            "imagem": {
+              "alt": "mulher com tablet na mão conversando com homem segurando uma caixa. Logo da Neogrid sobreposto ",
+              "height": 1252,
+              "loading": "lazy",
+              "max_height": 1252,
+              "max_width": 1310,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-neogrid.png",
+              "width": 1310
+            },
+            "nome": "Irving Prochnow",
+            "texto": "<p>\"Estamos conseguindo ganhar muita escala na nossa operação de dados. Já trabalhamos com dados há 10 anos, mas somente conseguimos este nível de escala depois de começar a trabalhar com a solução Cortex\".</p>"
+          },
+          {
+            "cargo": "Head de Vendas",
+            "imagem": {
+              "alt": "Imagem de um prédio com o céu durante o dia.",
+              "height": 1252,
+              "loading": "lazy",
+              "max_height": 1252,
+              "max_width": 1310,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-autodesk.png",
+              "width": 1310
+            },
+            "nome": "José Carlos Yazbek",
+            "texto": "<p>\"Percebemos que as taxas de conversão de leads aumentaram significativamente após o uso de filtros específicos gerados para o nosso mercado\".</p>"
+          }
+        ],
+        "lista_de_logos_dos_clientes": "",
+        "module_id": 55312780327
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_163171835946125",
+      "label": "Depoimentos dos Clientes",
+      "module_id": 55312780327,
+      "name": "module_163171835946125",
+      "order": 8,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_color_3",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415189198955",
+      "label": "Configurar tema de cores",
+      "module_id": 63321694364,
+      "name": "module_16415189198955",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    },
+    "module_16431315482639": {
+      "body": {
+        "button": {
+          "link_field": {
+            "href": "#hs_cos_wrapper_module_16438297054173",
+            "type": "EXTERNAL"
+          },
+          "texto_do_link": "Quero conhecer a Cortex"
+        },
+        "image_field": {
+          "alt": "Homem de negócios em pé sorrindo com notebook em sua mão. E a sua volta estão gráficos e imagens da plataforma de Inteligência de Mercado da Cortex.",
+          "height": 783,
+          "loading": "disabled",
+          "max_height": 783,
+          "max_width": 1000,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Header_landing-page-1.png",
+          "width": 1000
+        },
+        "module_id": 64599988751,
+        "style": {
+          "backgroundimage_field": {
+            "background_position": "MIDDLE_CENTER",
+            "background_size": "cover",
+            "src": ""
+          },
+          "estilo_do_cta": "button--lp-cta",
+          "herdar_estilo_do_template": false
+        },
+        "subtitle_1": "",
+        "subtitle_2": "Temos inteligência artificial própria para te ajudar a encontrar leads B2B qualificados e acelerar as suas vendas.",
+        "title": "Gere mais e melhores oportunidades de negócios com plataforma de Inteligência de Vendas B2B",
+        "usar_imagem_como_plano_de_fundo": false
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16431315482639",
+      "label": "Main",
+      "module_id": 64599988751,
+      "name": "module_16431315482639",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_164315616002529": {
+      "body": {
+        "logos": [
+          {
+            "image_field": {
+              "alt": "Unilever",
+              "height": 71,
+              "loading": "lazy",
+              "max_height": 71,
+              "max_width": 60,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-unilever-svg.svg",
+              "width": 60
+            }
+          },
+          {
+            "image_field": {
+              "alt": "Amazon",
+              "height": 36,
+              "loading": "lazy",
+              "max_height": 36,
+              "max_width": 121,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-amazon-svg.svg",
+              "width": 121
+            }
+          },
+          {
+            "image_field": {
+              "alt": "Autodesk",
+              "height": 28,
+              "loading": "lazy",
+              "max_height": 28,
+              "max_width": 166,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-autodesk-svg.svg",
+              "width": 166
+            }
+          },
+          {
+            "image_field": {
+              "alt": "Stellantis",
+              "height": 44,
+              "loading": "lazy",
+              "max_height": 44,
+              "max_width": 229,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-stellantis-svg.svg",
+              "width": 229
+            }
+          },
+          {
+            "image_field": {
+              "alt": "CCR",
+              "height": 64,
+              "loading": "lazy",
+              "max_height": 64,
+              "max_width": 52,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-ccr-svg.svg",
+              "width": 52
+            }
+          }
+        ],
+        "module_id": 64729356082,
+        "style": {
+          "background_color": {
+            "color": "#28354C",
+            "opacity": 100
+          },
+          "cor_da_fonte": {
+            "color": "#f6f6fb",
+            "opacity": 100
+          },
+          "gradient_field": {
+            "colors": [
+              {
+                "color": {
+                  "a": 1,
+                  "b": 75,
+                  "g": 50,
+                  "r": 55
+                }
+              },
+              {
+                "color": {
+                  "a": 1,
+                  "b": 195,
+                  "g": 95,
+                  "r": 40
+                }
+              }
+            ],
+            "side_or_corner": {
+              "horizontalSide": "RIGHT"
+            }
+          },
+          "personalizar_cor_de_fundo": "gradient"
+        },
+        "text_field": "As melhores empresas trabalham com a Cortex"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_164315616002529",
+      "label": "Clientes",
+      "module_id": 64729356082,
+      "name": "module_164315616002529",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16433033195526": {
+      "body": {
+        "cards_pr": [
+          {
+            "image": {
+              "alt": "Resultados e insights de Comunicação apresentados em formato de gráfico bolha e percentuais",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/pr-card-1.png"
+            },
+            "texto": "<p>Monitore em tempo real a exposição da marca e seu protagonismo nos temas mais estratégicos para o seu negócio.</p>",
+            "title": "INDICADOR DE REPUTAÇÃO EM TEMPO REAL E POR PILAR ESTRATÉGICO"
+          },
+          {
+            "image": {
+              "alt": "Resultados de investimentos e ações apresentados em numerais e gráficos de coluna e em barra",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/pr-card-4.png"
+            },
+            "texto": "<p>Obtenha métricas concretas de retorno das ações e acompanhe os resultados da área em painéis executivos e operacionais.</p>",
+            "title": "RETORNO DAS AÇÕES E INDICADORES ALINHADOS À ESTRATÉGIA"
+          },
+          {
+            "image": {
+              "alt": "Gráfico e insights do monitoramento de concorrentes e tendências",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Monitoramento%20de%20concorrentes%20e%20tendencias.png"
+            },
+            "texto": "<p>Compare-se com concorrentes e monitore tendências do mercado para obter informações competitivas e estratégicas.</p>",
+            "title": "COMPARAÇÃO COM CONCORRENTES E MONITORAMENTO DE TENDÊNCIAS"
+          },
+          {
+            "image": {
+              "alt": "Gráficos e insights obtidos com a integração de mídias e canais",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Integracao%20de%20midias%20e%20canais.png"
+            },
+            "texto": "<p>Acompanhe indicadores de comunicação e marketing online e offline, integrando canais próprios, pagos e conquistados.</p>",
+            "title": "MENSURAÇÃO MULTIMÍDIA DE CANAIS CONQUISTADOS, PRÓPRIO E PAGOS"
+          }
+        ],
+        "cards_si": [
+          {
+            "image": {
+              "alt": "Visualização de nichos de mercado por segmento e através de gráficos em barra e de bolhas",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vendas-1.png"
+            },
+            "texto": "<p>Entenda o real tamanho de seu mercado e descubra novos nichos. Dimensione o potencial de diferentes segmentos e identifique tendências macroeconômicas.</p>",
+            "title": "IDENTIFICAÇÃO E DIMENSIONAMENTO DE NICHOS DE MERCADO"
+          },
+          {
+            "image": {
+              "alt": "Dados de contato de telefone, e-mail e website de acordo com empresa, faturamento, tendência e índice de adoção",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vendas-2.png"
+            },
+            "texto": "<p>Identifique o seu perfil de cliente ideal, obtenha dados de contato para prospecção e enriqueça seu CRM com informações exclusivas sobre as empresas-alvo.</p>",
+            "title": "BUSCA DE CONTATOS E ENRIQUECIMENTO DE CRM"
+          },
+          {
+            "image": {
+              "alt": "Gráficos em formato de barra e pizza com dados de propensão de compra e previsibilidade de receita",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vendas-3.png"
+            },
+            "texto": "<p>Tenha o apoio de Inteligência Artificial na prospecção para receber sugestões de clientes com potencial, definir prioridades e prever a receita com mais assertividade.</p>",
+            "title": "PROPENSÃO DE COMPRA E PREVISIBILIDADE DE RECEITA"
+          },
+          {
+            "image": {
+              "alt": "Dados estruturados em gráficos da mensuração e monitoramento de performance do funil de vendas, ganhos, perdas e total de oportunidades",
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Vendas-4.png"
+            },
+            "texto": "<p>Integre seus dados e acompanhe o resultado em tempo real, obtenha insights a partir de painéis flexíveis e dispare ações de melhoria. Tudo em um só lugar.</p>",
+            "title": "MENSURAÇÃO E MONITORAMENTO DE PERFORMANCE"
+          }
+        ],
+        "type_content_change": "cards_si"
+      },
+      "module_id": 64895421080,
+      "type": "module"
+    },
+    "module_164380672287330": {
+      "body": {
+        "cta": {
+          "link_field": {
+            "href": "#hs_cos_wrapper_module_16438297054173",
+            "type": "EXTERNAL"
+          },
+          "texto_do_link": "QUERO GERAR MAIS OPORTUNIDADES"
+        },
+        "item": [
+          {
+            "icon": {
+              "alt": "icone de mapa",
+              "height": 98,
+              "loading": "lazy",
+              "max_height": 98,
+              "max_width": 98,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icon-map.svg",
+              "width": 98
+            },
+            "texto": "<p>Tenha acesso a dados precisos de mercado de mais de 179 milhões de empresas no mundo todo</p>\n<p>Descubra nichos até então inexplorados</p>\n<p>Calcule o seu potencial de mercado</p>",
+            "title": "Identificação e dimensionamento de nichos de mercado"
+          },
+          {
+            "icon": {
+              "alt": "icone de lupa",
+              "height": 98,
+              "loading": "lazy",
+              "max_height": 98,
+              "max_width": 98,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icon-lupa.svg",
+              "width": 98
+            },
+            "texto": "<p>Descubra quem são seus potenciais clientes e defina o perfil ideal</p>\n<p>Enriqueça a sua base com contatos nos cargos desejados</p>\n<p>Mantenha o seu CRM sempre atualizado ao integrá-lo com a Plataforma de Inteligência de Vendas</p>",
+            "title": "Busca de contatos e enriquecimento de CRM"
+          },
+          {
+            "icon": {
+              "alt": "Icone de cifrão",
+              "height": 98,
+              "loading": "lazy",
+              "max_height": 98,
+              "max_width": 98,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icon-finance.svg",
+              "width": 98
+            },
+            "texto": "<p>Encontre os seus melhores leads com a nossa Inteligência Artificial própria</p>\n<p>Descubra quais deles priorizar na prospecção</p>\n<p>Calcule a possibilidade de fechamento de negócio e a receita que cada um deles pode gerar</p>",
+            "title": "Propensão de compra e previsibilidade de receita"
+          },
+          {
+            "icon": {
+              "alt": "Icone de graficos",
+              "height": 98,
+              "loading": "lazy",
+              "max_height": 98,
+              "max_width": 98,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icon-graphic.svg",
+              "width": 98
+            },
+            "texto": "<p>Mensure e monitore a performance do seu time</p>\n<p>Identifique gargalos nos processos de vendas</p>\n<p>Descubra a probabilidade de alcançar suas metas</p>",
+            "title": "Mensuração e monitoramento de performance"
+          }
+        ],
+        "module_id": 65320189456,
+        "title_section": " Isso significa que somos capazes de proporcionar à sua empresa:"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_164380672287330",
+      "label": "Conteúdo - 4 colunas",
+      "module_id": 65320189456,
+      "name": "module_164380672287330",
+      "order": 5,
+      "styles": {},
+      "type": "module"
+    },
+    "module_164381293109819": {
+      "body": {
+        "conteudo_a": {
+          "image_field": {
+            "alt": "Ilustração sobre inteligência artificial e ciência de dados",
+            "height": 269,
+            "loading": "lazy",
+            "max_height": 269,
+            "max_width": 438,
+            "size_type": "auto",
+            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/plataforma-dados-inteligencia.png",
+            "width": 438
+          },
+          "texto": "<p><span><strong>Aumente suas vendas e diminua o esforço na prospecção B2B</strong>, utilize um software de inteligência de vendas e escale o seu time comercial</span></p>"
+        },
+        "conteudo_b": {
+          "image_field": {
+            "alt": "Ilustração da dashboard interativa da plataforma Cortex.",
+            "height": 646,
+            "loading": "lazy",
+            "max_height": 646,
+            "max_width": 1078,
+            "size_type": "auto",
+            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/plataforma_dashboards-interativos_PT.png",
+            "width": 1078
+          },
+          "texto": "<p><span>Com a nossa solução em vendas e inteligência de mercado cumprimos essa missão. <strong>Somos a plataforma #1 em inteligência de vendas de ponta-a-ponta</strong></span></p>"
+        },
+        "conteudo_c": {
+          "image_field": {
+            "src": ""
+          },
+          "texto": ""
+        },
+        "conteudo_d": {
+          "image_field": {
+            "src": ""
+          },
+          "texto": ""
+        },
+        "cta": {
+          "link_field": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "module_id": 65324645281,
+        "style": {
+          "background_color": {},
+          "gradient_field": {
+            "colors": [
+              {
+                "color": {
+                  "a": 1,
+                  "b": 75,
+                  "g": 50,
+                  "r": 55
+                }
+              },
+              {
+                "color": {
+                  "a": 1,
+                  "b": 195,
+                  "g": 95,
+                  "r": 40
+                }
+              }
+            ],
+            "side_or_corner": {
+              "horizontalSide": "RIGHT"
+            }
+          },
+          "plano_de_fundo": "bg_gradient"
+        },
+        "title": "Entenda o que faz a Cortex a solução mais completa do mercado"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_164381293109819",
+      "label": "Sobre a Plataforma",
+      "module_id": 65324645281,
+      "name": "module_164381293109819",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16438297054173": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": false,
+          "form": {
+            "form_id": "1bde6606-cb42-4965-af12-26ab3753adb9",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_id": 43150766340,
+            "response_type": "redirect"
+          },
+          "notifications_are_overridden": false,
+          "notifications_override_email_addresses": "",
+          "sfdc_campaign": "",
+          "simple_email_for_live_id": "",
+          "title": ""
+        },
+        "module_id": 62838101512,
+        "richtext_field": "<p>Preencha o formulário para falar com um especialista!</p>",
+        "style": {
+          "change_section_custom_form": true,
+          "cor_da_fonte": "white",
+          "form_color": "white",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {
+              "colors": [
+                {
+                  "color": {
+                    "a": 1,
+                    "b": 75,
+                    "g": 50,
+                    "r": 55
+                  }
+                },
+                {
+                  "color": {
+                    "a": 1,
+                    "b": 195,
+                    "g": 95,
+                    "r": 40
+                  }
+                }
+              ],
+              "side_or_corner": {
+                "horizontalSide": "RIGHT"
+              }
+            },
+            "types": "bg_gradient"
+          }
+        },
+        "title": "Quer crescer a sua empresa com inteligência?"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16438297054173",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16438297054173",
+      "order": 10,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

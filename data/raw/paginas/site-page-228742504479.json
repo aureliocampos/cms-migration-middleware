@@ -1,0 +1,183 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 4,
+  "createdAt": "2026-02-12T13:08:02.407Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Cortex Growth Login (B2B Sales)",
+  "id": "228742504479",
+  "language": "en",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://8917234.fs1.hubspotusercontent-na1.net/hub/8917234/hubfs/2c37a04b3735b61123559a6b9e3df4102e44b8db.png?width=2000&height=1125"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 50
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1280
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17653954835213",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Login",
+                  "name": "widget_1765395487271",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "image": {
+                      "alt": "Frame 14229-1",
+                      "height": 613,
+                      "loading": "lazy",
+                      "max_height": 613,
+                      "max_width": 526,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Frame%2014229-1.png",
+                      "width": 526
+                    },
+                    "logo": {
+                      "alt": "Group 45-1",
+                      "height": 57,
+                      "loading": "lazy",
+                      "max_height": 57,
+                      "max_width": 182,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%2045-1.png",
+                      "width": 182
+                    },
+                    "module_id": 202230384310,
+                    "schema_version": 2,
+                    "text": "Enter your company's registered name below to access the platform",
+                    "title": "Welcome!"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "metaDescription": "Direct access to the B2B Sales Intelligence platform. Log in with your credentials to prospect, enrich data and manage the tool.",
+  "name": "Login Growth",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2026-02-25T19:59:41Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "en/login/growth",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "site_page",
+  "templatePath": "cortex/templates/regular-page.html",
+  "translatedFromId": "228742468673",
+  "translations": {
+    "pt-br": {
+      "archivedInDashboard": false,
+      "createdAt": "2025-12-10T20:10:06.812Z",
+      "id": 228742468673,
+      "name": "Login Growth",
+      "publicAccessRules": [],
+      "publicAccessRulesEnabled": false,
+      "publishDate": "2025-12-15T12:27:18Z",
+      "slug": "login/growth",
+      "state": "PUBLISHED_OR_SCHEDULED",
+      "updatedAt": "2026-11-26T20:09:21.599Z"
+    }
+  },
+  "updatedAt": "2026-11-26T20:25:17.084Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/en/login/growth",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_17302238521304": {
+      "body": {
+        "column_hidden": false
+      },
+      "module_id": 182687749665,
+      "type": "module"
+    }
+  }
+}

@@ -1,0 +1,1423 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "campaign": "f746f715-335d-4fd6-9155-cd9018ee4dc2",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2023-02-02T18:36:04.230Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/B2B%20WEEK%20-%20banner%20email%20-%20intern%20Cortex%20%281%29-2.png",
+  "featuredImageAltText": "Vendas B2B Week - 3ª edição",
+  "footerHtml": "<script>\n\n  setTimeout(() => {\n    const button = document.querySelector(\".hs_submit.hs-submit\");\n\n    const divTemplate = `\n    <div class=\"cortex__legal-consent\">\n      <p>Estou ciente dos Termos de Privacidade da <br> <em><a href=\"https://pages.cortex-intelligence.com/politica-de-privacidade-cortex\" target=\"_blank\">Cortex Intelligence</a></em> e da Política de Privacidade da <em><a href=\"https://legal.hubspot.com/br/privacy-policy\" target=\"_blank\">HubSpot</a></em></p>\n    </div>\n  \n  `;\n  if (button) {\n    button.insertAdjacentHTML(\"afterend\", divTemplate);\n  }\n\n  }, 2000);\n</script>",
+  "headHtml": "<style>\n  #open-schedule {\n    display: none;\n  }\n  .form-content-sticky .section__content .section__title {\n    font-weight: bold;\n  }\n  .button--primary-invert, .button--primary:hover {\n    background-color: #1E9B50;\n    border: 1px solid #1E9B50;\n  }\n  .button--lp-cta,\n  [data-button-style=primary--cta]{\n    background-color: #1E9B50;\n    border: 1px solid #1E9B50;\n  }\n  #hs_cos_wrapper_widget_1676559597026 > section > div > div.flex.flex-col.gap-8.lg\\:basis-1\\/2 > div.flex.flex-col.gap-1 > h2 {\n        background: linear-gradient(135.71deg, #28C8FF 8.77%, #0AA54B 53%);\n    -webkit-background-clip: text;\n    -webkit-text-fill-color: transparent;\n    background-clip: text;\n    text-fill-color: transparent;\n  }\n  .swiper-wrapper > div article div time {\n    color: #0AA54B;\n  }\n  .cortex__legal-consent {\n    font: 400 1rem var(--font-family);\n    color: white;\n    line-height: 148%;\n    margin-top: 32px;\n  }\n  .cortex__legal-consent a {\n    color:white;\n    font-style: italic;\n    text-decoration: underline;\n  }\n</style>",
+  "htmlTitle": "Vendas B2B Week 3ª edição",
+  "id": "228742467193",
+  "language": "pt-br",
+  "layoutSections": {
+    "main_portal": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "main",
+      "name": "main_portal",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section"
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Banner do Evento",
+            "name": "module_1685553370017",
+            "params": {
+              "config_module": {
+                "remover_cta": false
+              },
+              "css_class": "dnd-module",
+              "data_escrita": "De 19 a 23 de junho",
+              "elemento_1_": {
+                "alt": "Group 3120-1",
+                "height": 402,
+                "loading": "eager",
+                "max_height": 402,
+                "max_width": 306,
+                "size_type": "auto",
+                "src": "https://pages.cortex-intelligence.com/hubfs/Group%203120-1.svg",
+                "width": 306
+              },
+              "elemento_2_": {
+                "alt": "Group 3121-1",
+                "height": 401,
+                "loading": "eager",
+                "max_height": 401,
+                "max_width": 349,
+                "size_type": "auto",
+                "src": "https://pages.cortex-intelligence.com/hubfs/Group%203121-1.svg",
+                "width": 349
+              },
+              "event_description": "Especialistas mostram como a Inteligência de Vendas ajuda a otimizar processos e vender mais",
+              "path": "/cortex-intelligence/modules/main-b2b-week",
+              "pre_header": "3ª edição",
+              "schema_version": 2,
+              "smart_type": "NOT_SMART",
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16765595972982",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Sobre o evento B2B Week",
+                  "name": "widget_1676559597026",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "event_description": "<p>Sabia que está <strong>40% mais difícil conseguir resposta positiva de um cliente, </strong>se comparado a alguns anos?</p>\n<p>&nbsp;</p>\n<p><span>A área de Vendas B2B se depara com <strong>concorrência acirrada, compradores mais exigentes e ciclos longos:&nbsp; são, aproximadamente, de seis a dez decisores</strong>, segundo a Gartner.</span></p>\n<p>&nbsp;</p>\n<p><span>Mas como driblar esses obstáculos para <strong>otimizar processos, superar as metas e vender mais?&nbsp;</strong></span></p>\n<p>&nbsp;</p>\n<p><span>A resposta está na <strong>Inteligência de Vendas, </strong>que tem ajudado empresas a<strong> </strong></span>encontrar leads qualificados,&nbsp; melhorar taxas de conversão e ganhar previsibilidade de receita.</p>\n<p>&nbsp;</p>\n<p><span><strong>Quer saber como? Não perca nossa nova edição!</strong></span></p>\n<p><span>&nbsp;</span></p>",
+                    "event_name": "Inteligência de Vendas B2B",
+                    "module_id": 102766514557,
+                    "pre_title": "Tema da 3ª edição:",
+                    "schema_version": 2,
+                    "subtitle": "<p><span style=\"color: #28c8ff;\">Empresas que não usam<strong> dados para otimizar processos e prospectar negócios </strong>ficam para trás.<br></span></p>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1683137609660",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Slides por etapa",
+                  "name": "widget_1683137609646",
+                  "params": {
+                    "button_cta": {
+                      "link_field": {
+                        "no_follow": false,
+                        "open_in_new_tab": false,
+                        "url": {
+                          "href": "#section-form",
+                          "type": "EXTERNAL"
+                        }
+                      },
+                      "text_field": "Quero me inscrever"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 109473567348,
+                    "schema_version": 2,
+                    "section_title": "Descubra como a inteligência de vendas B2B pode impulsionar o crescimento da sua empresa",
+                    "slide_cards": [
+                      {
+                        "config_component": {
+                          "remove_data": false,
+                          "remove_title": false
+                        },
+                        "image_card": {
+                          "alt": "Dia - 1",
+                          "height": 210,
+                          "loading": "lazy",
+                          "max_height": 210,
+                          "max_width": 210,
+                          "size_type": "auto",
+                          "src": "https://pages.cortex-intelligence.com/hubfs/Dia%20-%201.png",
+                          "width": 210
+                        },
+                        "text_card": "<span style=\"color: #ffffff;\">Vamos apresentar tudo o que precisa saber sobre o uso de dados internos e externos para mapear as melhores oportunidades de negócios para a sua empresa</span>",
+                        "title_card": "Inteligência de Mercado"
+                      },
+                      {
+                        "config_component": {
+                          "remove_data": false,
+                          "remove_title": false
+                        },
+                        "image_card": {
+                          "alt": "Dia - 2",
+                          "height": 210,
+                          "loading": "lazy",
+                          "max_height": 210,
+                          "max_width": 210,
+                          "size_type": "auto",
+                          "src": "https://pages.cortex-intelligence.com/hubfs/Dia%20-%202.png",
+                          "width": 210
+                        },
+                        "text_card": "<span style=\"color: #ffffff;\">A era do crescimento a qualquer custo acabou! Entenda como otimizar o seu time de vendas para garantir melhores taxas de conversão: processos, tecnologia e técnicas é o caminho a seguir!</span>",
+                        "title_card": "Eficiência de Vendas"
+                      },
+                      {
+                        "config_component": {
+                          "remove_data": false,
+                          "remove_title": false
+                        },
+                        "image_card": {
+                          "alt": "Dia - 3",
+                          "height": 210,
+                          "loading": "lazy",
+                          "max_height": 210,
+                          "max_width": 210,
+                          "size_type": "auto",
+                          "src": "https://pages.cortex-intelligence.com/hubfs/Dia%20-%203.png",
+                          "width": 210
+                        },
+                        "text_card": "<span style=\"color: #ffffff;\">Como escolher o profissional de vendas ideal na era dos dados? O que é necessário para garantir a boa performance desse time e como montar o dream team de vendas? Vamos responder todas as perguntas!</span>",
+                        "title_card": "Formação de Equipes"
+                      },
+                      {
+                        "config_component": {
+                          "remove_data": false,
+                          "remove_title": false
+                        },
+                        "image_card": {
+                          "alt": "Dia - 4",
+                          "height": 210,
+                          "loading": "lazy",
+                          "max_height": 210,
+                          "max_width": 210,
+                          "size_type": "auto",
+                          "src": "https://pages.cortex-intelligence.com/hubfs/Dia%20-%204.png",
+                          "width": 210
+                        },
+                        "text_card": "<span style=\"color: #ffffff;\">O tema do momento é a Inteligência Artificial! A tecnologia, de fato, é uma forte aliada para melhorar os resultados. Nosso intuito é ensinar na prática como incorporar essas ferramentas no dia a dia do negócio.</span>",
+                        "title_card": "Ferramentas de Vendas"
+                      },
+                      {
+                        "config_component": {
+                          "remove_data": false,
+                          "remove_title": false
+                        },
+                        "image_card": {
+                          "alt": "Dia - 5",
+                          "height": 210,
+                          "loading": "lazy",
+                          "max_height": 210,
+                          "max_width": 210,
+                          "size_type": "auto",
+                          "src": "https://pages.cortex-intelligence.com/hubfs/Dia%20-%205.png",
+                          "width": 210
+                        },
+                        "text_card": "<span style=\"color: #ffffff;\">O painel é necessário, uma vez que não existe mais time de vendas de sucesso que não tenha consciência da sua história - e ela é contada por dados! Entenda de uma vez por todas como entrar na era data driven!</span>",
+                        "title_card": "Análise de Dados"
+                      }
+                    ],
+                    "style": {
+                      "button_style": {
+                        "predefined_styles": "cta"
+                      },
+                      "color_mode": "dark"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16845211641642",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Parceiros e Apoiadores",
+                  "name": "widget_1684521164158",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "grupo_de_especialistas": [
+                      {
+                        "card_day": {
+                          "cta": {
+                            "link_field": {
+                              "no_follow": false,
+                              "open_in_new_tab": false,
+                              "url": {
+                                "href": "",
+                                "type": "EXTERNAL"
+                              }
+                            }
+                          },
+                          "header": {
+                            "datetime_field": 1687176000000,
+                            "title": "Inteligência de mercado"
+                          },
+                          "logo": {
+                            "alt": "Group-May-25-2023-05-56-36-2137-PM",
+                            "height": 40,
+                            "max_height": 40,
+                            "max_width": 139,
+                            "size_type": "auto_custom_max",
+                            "src": "https://pages.cortex-intelligence.com/hubfs/Group-May-25-2023-05-56-36-2137-PM.png",
+                            "width": 139
+                          },
+                          "specialist_card": [
+                            {
+                              "cargo": "Latam Sales Strategy Lead na HubSpot",
+                              "image_field": {
+                                "alt": "maria luiza correa",
+                                "height": 634,
+                                "loading": "lazy",
+                                "max_height": 634,
+                                "max_width": 634,
+                                "size_type": "auto",
+                                "src": "https://pages.cortex-intelligence.com/hubfs/maria%20luiza%20correa.png",
+                                "width": 634
+                              },
+                              "name_field": "Maria Luiza C. Corrêa",
+                              "social_links": {
+                                "facebook_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "instagram_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "linkedin_url": {
+                                  "href": "https://www.linkedin.com/in/mlchavescorrea/",
+                                  "type": "EXTERNAL"
+                                }
+                              }
+                            },
+                            {
+                              "cargo": "Diretora de Vendas na Cortex",
+                              "image_field": {
+                                "alt": "Fran",
+                                "height": 568,
+                                "loading": "lazy",
+                                "max_height": 568,
+                                "max_width": 568,
+                                "size_type": "auto",
+                                "src": "https://pages.cortex-intelligence.com/hubfs/Fran.jpg",
+                                "width": 568
+                              },
+                              "name_field": "Francielly Feijó",
+                              "social_links": {
+                                "facebook_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "instagram_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "linkedin_url": {
+                                  "href": "https://www.linkedin.com/in/franciellyfeijo/",
+                                  "type": "EXTERNAL"
+                                }
+                              }
+                            },
+                            {
+                              "cargo": "Engenheira de Vendas na Cortex",
+                              "image_field": {
+                                "alt": "1674478294376",
+                                "height": 800,
+                                "loading": "lazy",
+                                "max_height": 800,
+                                "max_width": 800,
+                                "size_type": "auto",
+                                "src": "https://pages.cortex-intelligence.com/hubfs/1674478294376.jpg",
+                                "width": 800
+                              },
+                              "name_field": "Mariana Ribeiro (mediadora)",
+                              "social_links": {
+                                "facebook_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "instagram_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "linkedin_url": {
+                                  "href": "https://www.linkedin.com/in/mariana-rabelo-ribeiro-44b19b8a/",
+                                  "type": "EXTERNAL"
+                                }
+                              }
+                            }
+                          ],
+                          "texto": "<span>Análise Preditiva de Vendas: como realizar um forecast preciso com Inteligência de Vendas</span>"
+                        },
+                        "palestra_gravada": [
+                          {
+                            "cta": {
+                              "link_field": {
+                                "no_follow": false,
+                                "open_in_new_tab": false,
+                                "url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                }
+                              }
+                            },
+                            "logo": {
+                              "height": 32,
+                              "loading": "lazy",
+                              "max_height": 32,
+                              "max_width": 186,
+                              "size_type": "auto",
+                              "src": "https://pages.cortex-intelligence.com/hubfs/image%2097%20(Traced).png",
+                              "width": 186
+                            },
+                            "specialist_card": [
+                              {
+                                "cargo": "Founder e CEO da B2B Stack",
+                                "image_field": {
+                                  "alt": "eduardo muller",
+                                  "height": 634,
+                                  "loading": "lazy",
+                                  "max_height": 634,
+                                  "max_width": 634,
+                                  "size_type": "auto",
+                                  "src": "https://pages.cortex-intelligence.com/hubfs/eduardo%20muller.png",
+                                  "width": 634
+                                },
+                                "name_field": "Eduardo Muller",
+                                "social_links": {
+                                  "facebook_url": {
+                                    "href": "",
+                                    "type": "EXTERNAL"
+                                  },
+                                  "instagram_url": {
+                                    "href": "",
+                                    "type": "EXTERNAL"
+                                  },
+                                  "linkedin_url": {
+                                    "href": "https://www.linkedin.com/in/eduardosmuller/",
+                                    "type": "EXTERNAL"
+                                  }
+                                }
+                              }
+                            ],
+                            "texto": "<span>10:15 - Escalando Vendas com Dados de Intenção</span>"
+                          }
+                        ]
+                      },
+                      {
+                        "card_day": {
+                          "cta": {
+                            "link_field": {
+                              "no_follow": false,
+                              "open_in_new_tab": false,
+                              "url": {
+                                "href": "",
+                                "type": "EXTERNAL"
+                              }
+                            }
+                          },
+                          "header": {
+                            "datetime_field": 1687262400000,
+                            "title": "Eficiência de Vendas"
+                          },
+                          "logo": {
+                            "alt": "logo-cliente-ploomes",
+                            "height": 39,
+                            "loading": "lazy",
+                            "max_height": 39,
+                            "max_width": 220,
+                            "size_type": "auto",
+                            "src": "https://pages.cortex-intelligence.com/hubfs/logo-cliente-ploomes.png",
+                            "width": 220
+                          },
+                          "specialist_card": [
+                            {
+                              "cargo": "Líder de Pré-Vendas",
+                              "image_field": {
+                                "alt": "Vittor Amaral Ploomes",
+                                "height": 196,
+                                "loading": "lazy",
+                                "max_height": 196,
+                                "max_width": 196,
+                                "size_type": "auto_custom_max",
+                                "src": "https://pages.cortex-intelligence.com/hubfs/Vittor%20Amaral%20Ploomes.png",
+                                "width": 196
+                              },
+                              "name_field": "Vittor Amaral",
+                              "social_links": {
+                                "facebook_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "instagram_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "linkedin_url": {
+                                  "href": "https://www.linkedin.com/in/vittor-amaral/",
+                                  "type": "EXTERNAL"
+                                }
+                              }
+                            },
+                            {
+                              "cargo": "VP de Marketing e Vendas na Cortex",
+                              "image_field": {
+                                "alt": "Marcelo Ferreira",
+                                "height": 800,
+                                "loading": "lazy",
+                                "max_height": 800,
+                                "max_width": 800,
+                                "size_type": "auto",
+                                "src": "https://pages.cortex-intelligence.com/hubfs/Marcelo%20Ferreira.jpg",
+                                "width": 800
+                              },
+                              "name_field": "Marcelo Ferreira",
+                              "social_links": {
+                                "facebook_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "instagram_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "linkedin_url": {
+                                  "href": "https://www.linkedin.com/in/marcelo-ferreira-8837888/",
+                                  "type": "EXTERNAL"
+                                }
+                              }
+                            },
+                            {
+                              "cargo": "Coordenador de Demand Gen na Cortex",
+                              "image_field": {
+                                "alt": "Enrico Beltrame",
+                                "height": 196,
+                                "max_height": 196,
+                                "max_width": 196,
+                                "src": "https://pages.cortex-intelligence.com/hubfs/Enrico%20Beltrame.png",
+                                "width": 196
+                              },
+                              "name_field": "Enrico Beltrame (mediador)",
+                              "social_links": {
+                                "facebook_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "instagram_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "linkedin_url": {
+                                  "href": "https://www.linkedin.com/in/enrico-beltrame-771a77170/",
+                                  "type": "EXTERNAL"
+                                }
+                              }
+                            }
+                          ],
+                          "texto": "CRM e Inteligência de Vendas B2B: como e por que integrá-los para aumentar a eficiência de Vendas"
+                        },
+                        "palestra_gravada": [
+                          {
+                            "cta": {
+                              "link_field": {
+                                "no_follow": false,
+                                "open_in_new_tab": false,
+                                "url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                }
+                              }
+                            },
+                            "logo": {
+                              "alt": "logo agendor (2)",
+                              "height": 44,
+                              "loading": "lazy",
+                              "max_height": 44,
+                              "max_width": 169,
+                              "size_type": "auto",
+                              "src": "https://pages.cortex-intelligence.com/hubfs/logo%20agendor%20(2).png",
+                              "width": 169
+                            },
+                            "specialist_card": [
+                              {
+                                "cargo": "Closer na Agendor",
+                                "image_field": {
+                                  "alt": "Larissa Loren Agendor",
+                                  "height": 196,
+                                  "loading": "lazy",
+                                  "max_height": 196,
+                                  "max_width": 196,
+                                  "size_type": "auto",
+                                  "src": "https://pages.cortex-intelligence.com/hubfs/Larissa%20Loren%20Agendor.png",
+                                  "width": 196
+                                },
+                                "name_field": "Larissa Loren",
+                                "social_links": {
+                                  "facebook_url": {
+                                    "href": "",
+                                    "type": "EXTERNAL"
+                                  },
+                                  "instagram_url": {
+                                    "href": "",
+                                    "type": "EXTERNAL"
+                                  },
+                                  "linkedin_url": {
+                                    "href": "https://www.linkedin.com/in/larissa-loren-097b33183/",
+                                    "type": "EXTERNAL"
+                                  }
+                                }
+                              }
+                            ],
+                            "texto": "<span>10:15 - Como gerenciar e otimizar o funil de vendas para alcançar mais eficiência</span>"
+                          }
+                        ]
+                      },
+                      {
+                        "card_day": {
+                          "cta": {
+                            "link_field": {
+                              "no_follow": false,
+                              "open_in_new_tab": false,
+                              "url": {
+                                "href": "",
+                                "type": "EXTERNAL"
+                              }
+                            }
+                          },
+                          "header": {
+                            "datetime_field": 1687348800000,
+                            "title": "Formação de equipes"
+                          },
+                          "logo": {
+                            "alt": "logo mkt4sales colorido sem   tagline",
+                            "height": 128,
+                            "loading": "lazy",
+                            "max_height": 128,
+                            "max_width": 498,
+                            "size_type": "auto",
+                            "src": "https://pages.cortex-intelligence.com/hubfs/logo%20mkt4sales%20colorido%20sem%20%20%20tagline.png",
+                            "width": 498
+                          },
+                          "specialist_card": [
+                            {
+                              "cargo": "CEO da Mkt4Sales",
+                              "image_field": {
+                                "alt": "carlos campos",
+                                "height": 324,
+                                "loading": "lazy",
+                                "max_height": 324,
+                                "max_width": 324,
+                                "size_type": "auto",
+                                "src": "https://pages.cortex-intelligence.com/hubfs/carlos%20campos.png",
+                                "width": 324
+                              },
+                              "name_field": "Carlos Campos",
+                              "social_links": {
+                                "facebook_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "instagram_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "linkedin_url": {
+                                  "href": "https://www.linkedin.com/in/carloshacampos/",
+                                  "type": "EXTERNAL"
+                                }
+                              }
+                            },
+                            {
+                              "cargo": "Enablement & Learning Manager na Cortex",
+                              "image_field": {
+                                "alt": "1675791373080 (1)",
+                                "height": 800,
+                                "loading": "lazy",
+                                "max_height": 800,
+                                "max_width": 800,
+                                "size_type": "auto",
+                                "src": "https://pages.cortex-intelligence.com/hubfs/1675791373080%20(1).jpg",
+                                "width": 800
+                              },
+                              "name_field": "Laura Perez",
+                              "social_links": {
+                                "facebook_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "instagram_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "linkedin_url": {
+                                  "href": "https://www.linkedin.com/in/laura-w-perez/",
+                                  "type": "EXTERNAL"
+                                }
+                              }
+                            },
+                            {
+                              "cargo": "Product Marketing SI na Cortex",
+                              "image_field": {
+                                "alt": "Fernanda Veras",
+                                "height": 800,
+                                "loading": "lazy",
+                                "max_height": 800,
+                                "max_width": 800,
+                                "size_type": "auto",
+                                "src": "https://pages.cortex-intelligence.com/hubfs/Fernanda%20V%C3%A9ras.jpg",
+                                "width": 800
+                              },
+                              "name_field": "Fernanda Veras (mediadora)",
+                              "social_links": {
+                                "facebook_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "instagram_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "linkedin_url": {
+                                  "href": "https://www.linkedin.com/in/fernanda-f-veras/",
+                                  "type": "EXTERNAL"
+                                }
+                              }
+                            }
+                          ],
+                          "texto": "<span>Dimensionamento e desenvolvimento de time de vendas: como estruturar uma operação de alta performance</span>"
+                        },
+                        "palestra_gravada": [
+                          {
+                            "cta": {
+                              "link_field": {
+                                "no_follow": false,
+                                "open_in_new_tab": false,
+                                "url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                }
+                              }
+                            },
+                            "logo": {
+                              "alt": "DNA-DE-VENDAS",
+                              "height": 51,
+                              "loading": "lazy",
+                              "max_height": 51,
+                              "max_width": 112,
+                              "size_type": "auto",
+                              "src": "https://pages.cortex-intelligence.com/hubfs/DNA-DE-VENDAS.png",
+                              "width": 112
+                            },
+                            "specialist_card": [
+                              {
+                                "cargo": "Cofundador da Inside Sales Academy by DNA de Vendas",
+                                "image_field": {
+                                  "alt": "daniel_baunds_perfil",
+                                  "height": 509,
+                                  "loading": "lazy",
+                                  "max_height": 509,
+                                  "max_width": 487,
+                                  "size_type": "auto",
+                                  "src": "https://pages.cortex-intelligence.com/hubfs/daniel_baunds_perfil.png",
+                                  "width": 487
+                                },
+                                "name_field": "Daniel Baunds",
+                                "social_links": {
+                                  "facebook_url": {
+                                    "href": "",
+                                    "type": "EXTERNAL"
+                                  },
+                                  "instagram_url": {
+                                    "href": "",
+                                    "type": "EXTERNAL"
+                                  },
+                                  "linkedin_url": {
+                                    "href": "https://www.linkedin.com/in/danielbaunds/",
+                                    "type": "EXTERNAL"
+                                  }
+                                }
+                              }
+                            ],
+                            "texto": "<span>10:15 - Sales Enablement: A principal alavanca de produtividade do seu time de vendas</span>"
+                          }
+                        ]
+                      },
+                      {
+                        "card_day": {
+                          "cta": {
+                            "link_field": {
+                              "no_follow": false,
+                              "open_in_new_tab": false,
+                              "url": {
+                                "href": "",
+                                "type": "EXTERNAL"
+                              }
+                            }
+                          },
+                          "header": {
+                            "datetime_field": 1687435200000,
+                            "title": "Ferramentas de Vendas B2B"
+                          },
+                          "logo": {
+                            "alt": "exact sales",
+                            "height": 49,
+                            "loading": "lazy",
+                            "max_height": 49,
+                            "max_width": 132,
+                            "size_type": "auto",
+                            "src": "https://pages.cortex-intelligence.com/hubfs/exact%20sales.png",
+                            "width": 132
+                          },
+                          "specialist_card": [
+                            {
+                              "cargo": "Gerente de Pré-Vendas da Exact Sales",
+                              "image_field": {
+                                "alt": "samanta lopes",
+                                "height": 634,
+                                "loading": "lazy",
+                                "max_height": 634,
+                                "max_width": 634,
+                                "size_type": "auto",
+                                "src": "https://pages.cortex-intelligence.com/hubfs/samanta%20lopes.png",
+                                "width": 634
+                              },
+                              "name_field": "Samanta Lopes",
+                              "social_links": {
+                                "facebook_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "instagram_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "linkedin_url": {
+                                  "href": "https://www.linkedin.com/in/samantalopesvieira/",
+                                  "type": "EXTERNAL"
+                                }
+                              }
+                            },
+                            {
+                              "cargo": "Head da Oferta de SI & Sales Engineering da Cortex",
+                              "image_field": {
+                                "alt": "pedro escarabelin-1",
+                                "height": 146,
+                                "loading": "lazy",
+                                "max_height": 146,
+                                "max_width": 146,
+                                "size_type": "auto",
+                                "src": "https://pages.cortex-intelligence.com/hubfs/pedro%20escarabelin-1.png",
+                                "width": 146
+                              },
+                              "name_field": "Pedro Escarabelin",
+                              "social_links": {
+                                "facebook_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "instagram_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "linkedin_url": {
+                                  "href": "https://www.linkedin.com/in/pedro-escarabelin/",
+                                  "type": "EXTERNAL"
+                                }
+                              }
+                            },
+                            {
+                              "cargo": "Coordenadora de Demand Gen Outbound",
+                              "image_field": {
+                                "alt": "Gabriela Oliveira",
+                                "height": 800,
+                                "loading": "lazy",
+                                "max_height": 800,
+                                "max_width": 800,
+                                "size_type": "auto",
+                                "src": "https://pages.cortex-intelligence.com/hubfs/Gabriela%20Oliveira.jpg",
+                                "width": 800
+                              },
+                              "name_field": "Gabriela Oliveira",
+                              "social_links": {
+                                "facebook_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "instagram_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "linkedin_url": {
+                                  "href": "https://www.linkedin.com/in/gabriela-oliveira-35b234138/",
+                                  "type": "EXTERNAL"
+                                }
+                              }
+                            }
+                          ],
+                          "texto": "<p><strong data-stringify-type=\"bold\">Ferramentas B2B para alavancar resultados de Vendas</strong></p>"
+                        },
+                        "palestra_gravada": [
+                          {
+                            "cta": {
+                              "link_field": {
+                                "no_follow": false,
+                                "open_in_new_tab": false,
+                                "url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                }
+                              }
+                            },
+                            "logo": {
+                              "alt": "logo woman in sales",
+                              "height": 103,
+                              "loading": "lazy",
+                              "max_height": 103,
+                              "max_width": 177,
+                              "size_type": "auto",
+                              "src": "https://pages.cortex-intelligence.com/hubfs/logo%20woman%20in%20sales.png",
+                              "width": 177
+                            },
+                            "specialist_card": [
+                              {
+                                "cargo": "Founder da Woman in Sales",
+                                "image_field": {
+                                  "alt": "Angelita Oliveira (2)",
+                                  "height": 196,
+                                  "loading": "lazy",
+                                  "max_height": 196,
+                                  "max_width": 196,
+                                  "size_type": "auto",
+                                  "src": "https://pages.cortex-intelligence.com/hubfs/Angelita%20Oliveira%20(2).png",
+                                  "width": 196
+                                },
+                                "name_field": "Angelita Oliveira",
+                                "social_links": {
+                                  "facebook_url": {
+                                    "href": "",
+                                    "type": "EXTERNAL"
+                                  },
+                                  "instagram_url": {
+                                    "href": "",
+                                    "type": "EXTERNAL"
+                                  },
+                                  "linkedin_url": {
+                                    "href": "https://www.linkedin.com/in/angelita-oliveira/",
+                                    "type": "EXTERNAL"
+                                  }
+                                }
+                              },
+                              {
+                                "cargo": "Sócia e founder da weme",
+                                "image_field": {
+                                  "alt": "Carol Nucci",
+                                  "height": 196,
+                                  "loading": "lazy",
+                                  "max_height": 196,
+                                  "max_width": 196,
+                                  "size_type": "auto",
+                                  "src": "https://pages.cortex-intelligence.com/hubfs/Carol%20Nucci.png",
+                                  "width": 196
+                                },
+                                "name_field": "Carol Nucci",
+                                "social_links": {
+                                  "facebook_url": {
+                                    "href": "",
+                                    "type": "EXTERNAL"
+                                  },
+                                  "instagram_url": {
+                                    "href": "",
+                                    "type": "EXTERNAL"
+                                  },
+                                  "linkedin_url": {
+                                    "href": "https://www.linkedin.com/in/carolinanucci/",
+                                    "type": "EXTERNAL"
+                                  }
+                                }
+                              }
+                            ],
+                            "texto": "<span>10:15 - Turbinando as vendas B2B: ferramentas para otimização de processos e potencialização de resultados</span>"
+                          }
+                        ]
+                      },
+                      {
+                        "card_day": {
+                          "cta": {
+                            "link_field": {
+                              "no_follow": false,
+                              "open_in_new_tab": false,
+                              "url": {
+                                "href": "",
+                                "type": "EXTERNAL"
+                              }
+                            }
+                          },
+                          "header": {
+                            "datetime_field": 1687521600000,
+                            "title": "Análise de dados"
+                          },
+                          "logo": {
+                            "alt": "pipelovers",
+                            "height": 38,
+                            "loading": "lazy",
+                            "max_height": 38,
+                            "max_width": 162,
+                            "size_type": "auto",
+                            "src": "https://pages.cortex-intelligence.com/hubfs/pipelovers.png",
+                            "width": 162
+                          },
+                          "specialist_card": [
+                            {
+                              "cargo": "CEO da Pipelovers",
+                              "image_field": {
+                                "alt": "gustavo pagotto",
+                                "height": 634,
+                                "loading": "lazy",
+                                "max_height": 634,
+                                "max_width": 634,
+                                "size_type": "auto",
+                                "src": "https://pages.cortex-intelligence.com/hubfs/gustavo%20pagotto.png",
+                                "width": 634
+                              },
+                              "name_field": "Gustavo Pagotto",
+                              "social_links": {
+                                "facebook_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "instagram_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "linkedin_url": {
+                                  "href": "https://www.linkedin.com/in/gpagotto/",
+                                  "type": "EXTERNAL"
+                                }
+                              }
+                            },
+                            {
+                              "cargo": "Sales Strategy na Cortex",
+                              "image_field": {
+                                "alt": "1541589979150",
+                                "height": 370,
+                                "loading": "lazy",
+                                "max_height": 370,
+                                "max_width": 370,
+                                "size_type": "auto",
+                                "src": "https://pages.cortex-intelligence.com/hubfs/1541589979150.jpg",
+                                "width": 370
+                              },
+                              "name_field": "Carlos Facioli",
+                              "social_links": {
+                                "facebook_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "instagram_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "linkedin_url": {
+                                  "href": "https://www.linkedin.com/in/carlos-facioli-neto-37167b174/",
+                                  "type": "EXTERNAL"
+                                }
+                              }
+                            },
+                            {
+                              "cargo": "Coordenador de Product Marketing na Cortex",
+                              "image_field": {
+                                "alt": "Caio Terlera ",
+                                "height": 800,
+                                "loading": "lazy",
+                                "max_height": 800,
+                                "max_width": 800,
+                                "size_type": "auto",
+                                "src": "https://pages.cortex-intelligence.com/hubfs/Caio%20Terlera.jpg",
+                                "width": 800
+                              },
+                              "name_field": "Caio Terlera (mediador)",
+                              "social_links": {
+                                "facebook_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "instagram_url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                },
+                                "linkedin_url": {
+                                  "href": "https://www.linkedin.com/in/caioterlera/",
+                                  "type": "EXTERNAL"
+                                }
+                              }
+                            }
+                          ],
+                          "texto": "<strong data-stringify-type=\"bold\">Mapeamento de Territórios: como acompanhar a performance do time de vendas estrategicamente</strong>"
+                        },
+                        "palestra_gravada": [
+                          {
+                            "cta": {
+                              "link_field": {
+                                "no_follow": false,
+                                "open_in_new_tab": false,
+                                "url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                }
+                              }
+                            },
+                            "logo": {
+                              "alt": "BRSA-Branding-Logo_BRSA-ICON-HOR-2cores (1)",
+                              "height": 82,
+                              "loading": "lazy",
+                              "max_height": 82,
+                              "max_width": 161,
+                              "size_type": "auto",
+                              "src": "https://pages.cortex-intelligence.com/hubfs/BRSA-Branding-Logo_BRSA-ICON-HOR-2cores%20(1).png",
+                              "width": 161
+                            },
+                            "specialist_card": [
+                              {
+                                "cargo": "Sócio e Head of Growth da BRSA",
+                                "image_field": {
+                                  "alt": "Alex Compri",
+                                  "height": 800,
+                                  "loading": "lazy",
+                                  "max_height": 800,
+                                  "max_width": 800,
+                                  "size_type": "auto",
+                                  "src": "https://pages.cortex-intelligence.com/hubfs/Alex%20Compri.jpg",
+                                  "width": 800
+                                },
+                                "name_field": "Alex Compri",
+                                "social_links": {
+                                  "facebook_url": {
+                                    "href": "",
+                                    "type": "EXTERNAL"
+                                  },
+                                  "instagram_url": {
+                                    "href": "",
+                                    "type": "EXTERNAL"
+                                  },
+                                  "linkedin_url": {
+                                    "href": "https://www.linkedin.com/in/alexcompri/",
+                                    "type": "EXTERNAL"
+                                  }
+                                }
+                              }
+                            ],
+                            "texto": "10:15 - A importância da inteligência humana de vendas no mundo da IA"
+                          },
+                          {
+                            "cta": {
+                              "link_field": {
+                                "no_follow": false,
+                                "open_in_new_tab": false,
+                                "url": {
+                                  "href": "",
+                                  "type": "EXTERNAL"
+                                }
+                              }
+                            },
+                            "logo": {
+                              "alt": "WbD-blue copiar 1",
+                              "height": 86,
+                              "loading": "lazy",
+                              "max_height": 86,
+                              "max_width": 199,
+                              "size_type": "auto",
+                              "src": "https://pages.cortex-intelligence.com/hubfs/WbD-blue%20copiar%201.png",
+                              "width": 199
+                            },
+                            "specialist_card": [
+                              {
+                                "cargo": "Sócia e Diretora América Latina da Winning By Design",
+                                "image_field": {
+                                  "alt": "renata-centurion",
+                                  "height": 196,
+                                  "loading": "lazy",
+                                  "max_height": 196,
+                                  "max_width": 196,
+                                  "size_type": "auto",
+                                  "src": "https://pages.cortex-intelligence.com/hubfs/renata-centurion.png",
+                                  "width": 196
+                                },
+                                "name_field": "Renata Centurión",
+                                "social_links": {
+                                  "facebook_url": {
+                                    "href": "",
+                                    "type": "EXTERNAL"
+                                  },
+                                  "instagram_url": {
+                                    "href": "",
+                                    "type": "EXTERNAL"
+                                  },
+                                  "linkedin_url": {
+                                    "href": "https://www.linkedin.com/in/renatacenturion/",
+                                    "type": "EXTERNAL"
+                                  }
+                                }
+                              },
+                              {
+                                "cargo": "Founder e Co-CEO da Cortex",
+                                "image_field": {
+                                  "alt": "daniel-pires",
+                                  "height": 196,
+                                  "loading": "lazy",
+                                  "max_height": 196,
+                                  "max_width": 196,
+                                  "size_type": "auto",
+                                  "src": "https://pages.cortex-intelligence.com/hubfs/daniel-pires.png",
+                                  "width": 196
+                                },
+                                "name_field": "Daniel Pires",
+                                "social_links": {
+                                  "facebook_url": {
+                                    "href": "",
+                                    "type": "EXTERNAL"
+                                  },
+                                  "instagram_url": {
+                                    "href": "",
+                                    "type": "EXTERNAL"
+                                  },
+                                  "linkedin_url": {
+                                    "href": "https://www.linkedin.com/in/daniel-pires-luiz-da-costa-013342/",
+                                    "type": "EXTERNAL"
+                                  }
+                                }
+                              }
+                            ],
+                            "texto": "<div data-qa=\"slack_kit_scrollbar\" role=\"presentation\">\n<div role=\"presentation\">\n<div data-qa=\"slack_kit_list\" aria-label=\"Juliane Oliveira, Marcelo Egypto (mensagem direta em grupo)\" tabindex=\"-1\" role=\"list\">\n<div aria-setsize=\"-1\" id=\"1686834183.788769\" data-qa=\"virtual-list-item\" data-item-key=\"1686834183.788769\" tabindex=\"0\" role=\"listitem\">\n<div data-qa=\"message_container\" data-qa-unprocessed=\"false\" data-qa-placeholder=\"false\" role=\"presentation\">\n<div data-qa-hover=\"true\" role=\"document\" aria-roledescription=\"mensagem\">\n<div>\n<div>\n<div data-qa=\"message_content\" role=\"presentation\">\n<div>\n<div data-qa=\"message-text\">\n<div data-qa=\"block-kit-renderer\">\n<div>\n<div dir=\"auto\">\n<div>14h - Métricas de Crescimento: aprenda a definir e implementar na sua empresa</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div role=\"presentation\">&nbsp;</div>"
+                          }
+                        ]
+                      }
+                    ],
+                    "module_id": 91771795504,
+                    "schema_version": 2,
+                    "section_title": "PROGRAMAÇÃO COMPLETA"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16680273511302",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "form-content-sticky",
+                  "name": "widget_1668027431718",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "form": {
+                      "follow_up_type_simple": true,
+                      "form": {
+                        "form_id": "398fca0f-f45c-45cf-8917-7eafcc4fef46",
+                        "form_type": "HUBSPOT",
+                        "message": "Obrigado por enviar o formulário.",
+                        "redirect_id": 101701665965,
+                        "response_type": "redirect"
+                      },
+                      "simple_email_for_live_id": 122395259551,
+                      "title": "Cadastre-se para participar do evento"
+                    },
+                    "module_id": 62838101512,
+                    "richtext_field": "<p>Vamos discutir como a Inteligência de Vendas ajuda sua empresa a superar obstáculos e vender mais?&nbsp;</p>\n<p>Não perca a <strong>terceira edição do Vendas B2B Week, com o tema \"Inteligência de Vendas B2B\".</strong></p>\n<p>Nele, você vai ter:</p>\n<p>&nbsp;👉 5 dias de evento;</p>\n<p>&nbsp;👉 5 trilhas de conteúdo;</p>\n<p>&nbsp;👉 e dicas imperdíveis para colocar em prática e transformar seu time de Vendas.</p>\n<p>Você não pode ficar de fora da nossa imersão!</p>\n<p><strong>Inscreva-se gratuitamente preenchendo o formulário!</strong><span style=\"font-size: 12px; color: #ffffff;\"></span><span></span></p>",
+                    "schema_version": 2,
+                    "style": {
+                      "change_section_custom_form": false
+                    },
+                    "title": "O evento de Vendas B2B da Cortex"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Prepara-se para um mega evento sobre Inteligência de Vendas B2B e entenda como os dados podem te ajudar a otimizar processos e vender mais.",
+  "name": "[SI] LP - Vendas B2B Week 3ª Edição",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2023-02-08T17:43:58Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "vendas-b2b-week-2",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/b2b-week.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:07:02.876Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/vendas-b2b-week-2",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16415250535541": {
+      "body": {
+        "add_menu": true,
+        "button_cta": {
+          "link": {
+            "no_follow": false,
+            "open_in_new_tab": false,
+            "url": {
+              "href": "#section-form",
+              "type": "EXTERNAL"
+            }
+          },
+          "text_field": "Quero me inscrever"
+        },
+        "module_id": 101084289897,
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#hs_cos_wrapper_widget_1684521164158",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "BOTTOM"
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415250535541",
+      "label": "Header",
+      "module_id": 101084289897,
+      "name": "module_16415250535541",
+      "order": 2,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

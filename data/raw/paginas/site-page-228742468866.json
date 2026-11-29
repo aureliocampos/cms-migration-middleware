@@ -1,0 +1,1167 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 4,
+  "createdAt": "2026-02-11T18:57:20.441Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/Main-Solucao-CommMkt-portugues-10-11-21.png",
+  "featuredImageAltText": "Comunicação Estratégica e Reputação",
+  "headHtml": "",
+  "htmlTitle": "Request Demo: Cortex Geofusion",
+  "id": "228742468866",
+  "language": "en",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1280
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1280
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17649382493183",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Title",
+                  "name": "widget_1764938255863",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 199210534583,
+                    "schema_version": 2,
+                    "style": {
+                      "title_align": {
+                        "text_align": "CENTER"
+                      },
+                      "title_spacing": {
+                        "margin": {
+                          "bottom": {
+                            "units": "px",
+                            "value": 30
+                          },
+                          "top": {
+                            "units": "px",
+                            "value": 30
+                          }
+                        }
+                      },
+                      "title_style": {
+                        "font_weight": "bold",
+                        "title_color": {
+                          "color": "#000",
+                          "opacity": 100
+                        },
+                        "title_font_size": 32,
+                        "title_font_size_mobile": 32,
+                        "title_tag": "h1"
+                      }
+                    },
+                    "title_config": {
+                      "title": "Choose the Cortex solution"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1764938308424",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Cards",
+                  "name": "module_17649383084245",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "definition_id": "null",
+                    "field_types": {
+                      "items": "group",
+                      "style": "group"
+                    },
+                    "items": [
+                      {
+                        "button_config": {
+                          "button_enable": true,
+                          "button_link": {
+                            "href": "#order-a-demonstration-form",
+                            "type": "EXTERNAL"
+                          },
+                          "button_text": "Request a demo"
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "src": ""
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "text": "<p><span>A solution for retailers that combines data and AI to direct their expansion with maximum efficiency and assertiveness.<br></span></p>",
+                          "title": "Cortex Geofusion"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": true,
+                          "button_link": {
+                            "href": "https://www.cortex-intelligence.com/en/peca-demonstracao/growth#order-a-demonstration-form",
+                            "type": "EXTERNAL"
+                          },
+                          "button_text": "Request a demo"
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "src": ""
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "text": "<p><span>GTM solution for B2B that uses AI to transform data into practical, actionable insights for the operation.<br></span></p>",
+                          "title": "Cortex Growth"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": true,
+                          "button_link": {
+                            "href": "https://www.cortex-intelligence.com/en/peca-demonstracao/brand#order-a-demonstration-form",
+                            "type": "EXTERNAL"
+                          },
+                          "button_text": "Request a demo"
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "src": ""
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "text": "<p><span>Brand Operations solution with more than 70 indicators for managing and strengthening reputation.</span></p>",
+                          "title": "Cortex Brand"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": true,
+                          "button_link": {
+                            "href": "https://www.cortex-intelligence.com/en/peca-demonstracao/reach#order-a-demonstration-form",
+                            "type": "EXTERNAL"
+                          },
+                          "button_text": "Request a demo"
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "src": ""
+                          },
+                          "image_type": "image"
+                        },
+                        "text_config": {
+                          "text": "<p><span>Increase sales efficiency with precision in the choice of physical points and the product portfolio.<br></span></p>",
+                          "title": "Cortex Reach"
+                        }
+                      }
+                    ],
+                    "module_id": 198059047966,
+                    "overrideable": true,
+                    "path": "/cortex/modules/flex-cards",
+                    "schema_version": 2,
+                    "smart_type": "NOT_SMART",
+                    "style": {
+                      "bg_style": {
+                        "bg_color": {
+                          "color": "#521463",
+                          "opacity": 100
+                        },
+                        "bg_color_enable": true
+                      },
+                      "button_style": {
+                        "button_color": "button-light",
+                        "button_type": "button-type-outline"
+                      },
+                      "columns_config": {
+                        "column_gap": 20,
+                        "number_of_columns": 4,
+                        "row_gap": 20
+                      },
+                      "image_style": {
+                        "image_position": "bottom"
+                      },
+                      "padding_radius_and_shadow": {
+                        "border_radius": 15,
+                        "padding": 30,
+                        "shadow": false
+                      },
+                      "text_style": {
+                        "text_font_color": {
+                          "color": "#FFFFFF",
+                          "opacity": 100
+                        },
+                        "text_font_size": 14
+                      },
+                      "title_style": {
+                        "title_color": {
+                          "color": "#fff",
+                          "opacity": 100
+                        },
+                        "title_font_size": 24,
+                        "title_tag": "h2"
+                      },
+                      "wrapper_style": {
+                        "bg_color": {},
+                        "spacing_field": {
+                          "margin": {
+                            "bottom": {},
+                            "top": {
+                              "units": "px",
+                              "value": 10
+                            }
+                          }
+                        }
+                      },
+                      "wrapper_style_mobile": {
+                        "bg_color": {},
+                        "spacing_field": {}
+                      }
+                    },
+                    "tag": "module",
+                    "type": "module",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17649392382713",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Anchor",
+                  "name": "widget_1765565577568",
+                  "params": {
+                    "anchor_name": "order-a-demonstration-form",
+                    "css_class": "dnd-module",
+                    "module_id": 202461221670,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Title",
+                  "name": "module_17649392382717",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 199210534583,
+                    "overrideable": true,
+                    "schema_version": 2,
+                    "style": {
+                      "title_align": {},
+                      "title_spacing": {
+                        "margin": {
+                          "bottom": {
+                            "units": "px",
+                            "value": 20
+                          },
+                          "top": {}
+                        }
+                      },
+                      "title_style": {
+                        "font_weight": "bold",
+                        "title_color": {
+                          "color": "#741e91",
+                          "opacity": 100
+                        },
+                        "title_font_size": 28,
+                        "title_font_size_mobile": 28,
+                        "title_tag": "h2"
+                      }
+                    },
+                    "title_config": {
+                      "title": "Cortex Geofusion"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Conteúdo (Texto)",
+                  "name": "module_1764939238272",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div><span>Fill in the form and one of our experts will contact you to help you boost your journey.</span></div>",
+                    "module_id": 182687749687,
+                    "overrideable": true,
+                    "schema_version": 2,
+                    "style": {
+                      "override_styles": false,
+                      "responsive": {
+                        "text_align": {}
+                      },
+                      "spacing": {
+                        "margin_bottom": "mb-0",
+                        "margin_top": "mt-0"
+                      },
+                      "typography": {
+                        "font_color": {
+                          "color": "#27213D",
+                          "opacity": 100
+                        },
+                        "font_weight": "font-bold",
+                        "text_align": {}
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 4,
+            "x": 0
+          },
+          "4": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17649392382714",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Formulário",
+                  "name": "module_17649392382723",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "form_settings": {
+                      "follow_up_type_simple": false,
+                      "form": {
+                        "form_id": "63d312b3-78af-47ac-8e4d-fb8bb2fe7cd1",
+                        "form_type": "HUBSPOT",
+                        "message": "Obrigado",
+                        "redirect_url": "http://www.google.com",
+                        "response_type": "inline"
+                      },
+                      "notifications_are_overridden": false,
+                      "title": ""
+                    },
+                    "module_id": 182687749670,
+                    "overrideable": true,
+                    "schema_version": 2,
+                    "style": {
+                      "form_style_custom": {
+                        "background": {
+                          "background_type": "none",
+                          "color": {},
+                          "gradient": {},
+                          "image": {
+                            "background_position": "MIDDLE_CENTER",
+                            "background_size": "cover",
+                            "src": ""
+                          }
+                        },
+                        "border": {
+                          "border": {}
+                        },
+                        "input_background": {
+                          "color_field": {}
+                        },
+                        "label_field": {
+                          "color_field": {}
+                        },
+                        "text_field": {
+                          "color_field": {}
+                        },
+                        "title": {
+                          "color_field": {}
+                        }
+                      },
+                      "form_theme_type": "light"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 8,
+            "x": 4
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "metaDescription": "Request a demo of Cortex Geofusion and see how you can use maps and demographic data to expand your business and manage territories.",
+  "name": "[PR] Levantada de mão - Geofusion",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2026-02-25T19:58:57Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "en/peca-demonstracao/geofusion",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "site_page",
+  "templatePath": "cortex/templates/regular-page.html",
+  "translatedFromId": "228742504315",
+  "translations": {
+    "pt-br": {
+      "archivedInDashboard": false,
+      "createdAt": "2025-12-05T12:53:49.758Z",
+      "id": 228742504315,
+      "name": "[PR] Levantada de mão - Geofusion",
+      "publicAccessRules": [],
+      "publicAccessRulesEnabled": false,
+      "publishDate": "2025-12-15T12:31:33Z",
+      "slug": "peca-demonstracao/geofusion",
+      "state": "PUBLISHED_OR_SCHEDULED",
+      "updatedAt": "2026-11-26T22:40:45.574Z"
+    }
+  },
+  "updatedAt": "2026-11-26T20:25:21.162Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/en/peca-demonstracao/geofusion",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_color_2",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1764938211000,
+      "id": "module_16415189198955",
+      "label": "Configurar tema de cores",
+      "module_id": 63321694364,
+      "name": "module_16415189198955",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "logo_cortex": {
+          "alt": "Logo LP",
+          "height": 22,
+          "loading": "disabled",
+          "max_height": 22,
+          "max_width": 111,
+          "size_type": "auto_custom_max",
+          "src": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/Logo%20LP.png",
+          "width": 111
+        },
+        "module_id": 101084289897,
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "LEFT",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1764938211000,
+      "id": "module_16415250535541",
+      "label": "Header",
+      "module_id": 101084289897,
+      "name": "module_16415250535541",
+      "order": 1,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16494447410866": {
+      "body": {
+        "depoimentos": [
+          {
+            "autor": "Thais Arruda",
+            "cargo": "Superintendente de Marketing e Comunicação",
+            "image_field_1": {
+              "alt": "sulamerica-logo-1",
+              "height": 536,
+              "loading": "lazy",
+              "max_height": 536,
+              "max_width": 2100,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/sulamerica-logo-1.png",
+              "width": 2100
+            },
+            "logo_field": {
+              "override_inherited_src": false
+            },
+            "texto": "\"Construímos junto com a Cortex três indicadores de reputação para medir os nossos resultados: NPS da marca, pilares temáticos e presença em veículos estratégicos. Com a plataforma, a gente consegue consultar o impacto do nosso trabalho a qualquer momento. Assim, temos tempo de rever e atualizar as ações para atingir os resultados planejados.”"
+          },
+          {
+            "autor": "Fernão Silveira",
+            "cargo": "Diretor de Estratégia, Planejamento e Performance",
+            "image_field_1": {
+              "alt": "1280px-Stellantis.svg",
+              "height": 271,
+              "loading": "lazy",
+              "max_height": 271,
+              "max_width": 1280,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/1280px-Stellantis.svg.png",
+              "width": 1280
+            },
+            "texto": "\"Trabalhamos muito próximos da Cortex e fazemos um monitoramento bastante aprofundado. Efetivamente usamos os insights e as informações geradas para criar e guiar as estratégias de comunicação, tanto em temas corporativos quanto de produto.\""
+          },
+          {
+            "autor": "Manuela Cherobim",
+            "cargo": "Gerente de Relações Públicas e Gestão de Risco",
+            "image_field_1": {
+              "alt": "IFood_logo.svg",
+              "height": 1354,
+              "loading": "lazy",
+              "max_height": 1354,
+              "max_width": 2560,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/IFood_logo.svg.png",
+              "width": 2560
+            },
+            "texto": "\"Mapeamos o interesse do assunto pela mídia como um indicador de antecipação sobre o potencial de intensidade das conversas nas redes. A informação se torna mais confiável e permanente quando diversos líderes de opinião se engajam. Com o painel de bolhas, conseguimos ver as pautas que ficam mais intensas em função dos influenciadores e audiências.”"
+          }
+        ],
+        "form": {
+          "form": {
+            "form_id": "3d520c4d-9630-4e72-bedb-f96a5c2bb5ba",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_id": 42331450731,
+            "response_type": "redirect"
+          },
+          "title": "Quer tornar sua marca a líder do mercado? Preencha o formulário e fale com um especialista"
+        },
+        "main": {
+          "image_field": {
+            "alt": "Comunicação estratégica e reputação",
+            "height": 432,
+            "max_height": 432,
+            "max_width": 1038,
+            "src": "https://pages.cortex-intelligence.com/hubfs/Comunica%C3%A7%C3%A3o%20estrat%C3%A9gica%20e%20reputa%C3%A7%C3%A3o.png",
+            "width": 1038
+          },
+          "main_items": [
+            {
+              "icone": {
+                "alt": "PR-item-1",
+                "height": 106,
+                "loading": "lazy",
+                "max_height": 106,
+                "max_width": 138,
+                "size_type": "auto",
+                "src": "https://pages.cortex-intelligence.com/hubfs/PR-item-1.png",
+                "width": 138
+              },
+              "text_field": "Gestão de reputação, ESG e controle de crises"
+            },
+            {
+              "icone": {
+                "alt": "PR-item-2",
+                "height": 101,
+                "loading": "lazy",
+                "max_height": 101,
+                "max_width": 125,
+                "size_type": "auto",
+                "src": "https://pages.cortex-intelligence.com/hubfs/PR-item-2.png",
+                "width": 125
+              },
+              "text_field": "Monitoramento de concorrentes e tendências"
+            },
+            {
+              "icone": {
+                "alt": "Integração de mídias e canais",
+                "height": 101,
+                "loading": "lazy",
+                "max_height": 101,
+                "max_width": 125,
+                "size_type": "auto",
+                "src": "https://pages.cortex-intelligence.com/hubfs/pr_item-3.png",
+                "width": 125
+              },
+              "text_field": "Integração de mídias e canais"
+            },
+            {
+              "icone": {
+                "alt": "Retorno estratégico dos investimentos e ações",
+                "height": 102,
+                "loading": "lazy",
+                "max_height": 102,
+                "max_width": 131,
+                "size_type": "auto",
+                "src": "https://pages.cortex-intelligence.com/hubfs/PR-item-4.png",
+                "width": 131
+              },
+              "text_field": "Retorno estratégico dos investimentos e ações"
+            }
+          ],
+          "richtext_field": "<p><span>Gerencie as ações de comunicação num só lugar e meça o seu impacto na estratégia de negócio. Descubra a nossa plataforma inovadora, altamente customizável e conte com o apoio do nosso time de especialistas em comunicação e dados</span></p>",
+          "title": "Empresas fantásticas que crescem com a nossa solução"
+        },
+        "module_id": 70648309913
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1682613414690,
+      "id": "module_16494447410866",
+      "label": "Campos de conteúdo - Levantada de mão",
+      "module_id": 70648309913,
+      "name": "module_16494447410866",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16716283205984": {
+      "body": {
+        "card_video": [
+          {
+            "incorporar_video": {
+              "height": 113,
+              "max_height": 113,
+              "max_width": 200,
+              "oembed_response": {
+                "author_name": "Cortex",
+                "author_url": "https://www.youtube.com/@cortexintelligence",
+                "height": "113",
+                "html": "<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/cLuFFmElyHM?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen title=\"Banco Carrefour - Depoimento sobre Inteligência de Vendas B2B\"></iframe>",
+                "provider_name": "YouTube",
+                "provider_url": "https://www.youtube.com/",
+                "thumbnail_height": "360",
+                "thumbnail_url": "https://i.ytimg.com/vi/cLuFFmElyHM/hqdefault.jpg",
+                "thumbnail_width": "480",
+                "title": "Banco Carrefour - Depoimento sobre Inteligência de Vendas B2B",
+                "type": "video",
+                "version": "1.0",
+                "width": "200"
+              },
+              "oembed_url": "https://youtu.be/cLuFFmElyHM",
+              "size_type": "auto",
+              "source_type": "oembed",
+              "width": 200
+            },
+            "logo": {
+              "height": 24,
+              "loading": "lazy",
+              "max_height": 24,
+              "max_width": 103,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/2b580e76-3c81-4874-99fd-80ed7fdc62dc%201%20(Traced)%20(1).png",
+              "width": 103
+            },
+            "thumbnail_226x304_": {
+              "alt": "Rectangle 1471 (4)",
+              "height": 304,
+              "max_height": 304,
+              "max_width": 226,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Rectangle%201471%20(4).png",
+              "width": 226
+            }
+          },
+          {
+            "incorporar_video": {
+              "height": 113,
+              "max_height": 113,
+              "max_width": 200,
+              "oembed_response": {
+                "author_name": "Cortex",
+                "author_url": "https://www.youtube.com/@cortexintelligence",
+                "height": "113",
+                "html": "<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/nOnD97t5gsY?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen title=\"Bionexo - Depoimento sobre Inteligência de Vendas B2B\"></iframe>",
+                "provider_name": "YouTube",
+                "provider_url": "https://www.youtube.com/",
+                "thumbnail_height": "360",
+                "thumbnail_url": "https://i.ytimg.com/vi/nOnD97t5gsY/hqdefault.jpg",
+                "thumbnail_width": "480",
+                "title": "Bionexo - Depoimento sobre Inteligência de Vendas B2B",
+                "type": "video",
+                "version": "1.0",
+                "width": "200"
+              },
+              "oembed_url": "https://youtu.be/nOnD97t5gsY",
+              "size_type": "auto",
+              "source_type": "oembed",
+              "width": 200
+            },
+            "logo": {
+              "alt": "transferir (1) 1 (Traced)",
+              "height": 18,
+              "loading": "lazy",
+              "max_height": 18,
+              "max_width": 71,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/transferir%20(1)%201%20(Traced).png",
+              "width": 71
+            },
+            "thumbnail_226x304_": {
+              "alt": "Rectangle 1471 (5)",
+              "height": 304,
+              "max_height": 304,
+              "max_width": 226,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Rectangle%201471%20(5).png",
+              "width": 226
+            }
+          },
+          {
+            "incorporar_video": {
+              "height": 113,
+              "max_height": 113,
+              "max_width": 200,
+              "oembed_response": {
+                "author_name": "Cortex",
+                "author_url": "https://www.youtube.com/@cortexintelligence",
+                "height": "113",
+                "html": "<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/EuPOMzAzKag?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen title=\"Grupo Moura - Depoimento sobre Comunicação estratégica e Reputação\"></iframe>",
+                "provider_name": "YouTube",
+                "provider_url": "https://www.youtube.com/",
+                "thumbnail_height": "360",
+                "thumbnail_url": "https://i.ytimg.com/vi/EuPOMzAzKag/hqdefault.jpg",
+                "thumbnail_width": "480",
+                "title": "Grupo Moura - Depoimento sobre Comunicação estratégica e Reputação",
+                "type": "video",
+                "version": "1.0",
+                "width": "200"
+              },
+              "oembed_url": "https://youtu.be/EuPOMzAzKag",
+              "size_type": "auto",
+              "source_type": "oembed",
+              "width": 200
+            },
+            "logo": {
+              "alt": "moura",
+              "height": 21,
+              "loading": "lazy",
+              "max_height": 21,
+              "max_width": 74,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/moura.svg",
+              "width": 74
+            },
+            "thumbnail_226x304_": {
+              "alt": "Captura de Tela 2022-11-16 às 16.33 1",
+              "height": 304,
+              "max_height": 304,
+              "max_width": 226,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Captura%20de%20Tela%202022-11-16%20a%CC%80s%2016.33%201.png",
+              "width": 226
+            }
+          }
+        ],
+        "section_title": "O que o mercado está dizendo"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1682615763749,
+      "id": "module_16716283205984",
+      "label": "customer testimonials on video",
+      "module_id": 95222722127,
+      "name": "module_16716283205984",
+      "order": 5,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16825272088915": {
+      "body": {
+        "main": {
+          "main_items": [
+            {
+              "icone": {
+                "alt": "PR-item-1",
+                "height": 106,
+                "loading": "lazy",
+                "max_height": 106,
+                "max_width": 138,
+                "size_type": "auto",
+                "src": "https://pages.cortex-intelligence.com/hubfs/PR-item-1.png",
+                "width": 138
+              },
+              "text_field": "Gestão de reputação, ESG e controle de crises"
+            },
+            {
+              "icone": {
+                "alt": "PR-item-2",
+                "height": 101,
+                "loading": "lazy",
+                "max_height": 101,
+                "max_width": 125,
+                "size_type": "auto",
+                "src": "https://pages.cortex-intelligence.com/hubfs/PR-item-2.png",
+                "width": 125
+              },
+              "text_field": "Monitoramento de concorrentes e tendências"
+            },
+            {
+              "icone": {
+                "alt": "PR-item-3",
+                "height": 101,
+                "loading": "lazy",
+                "max_height": 101,
+                "max_width": 124,
+                "size_type": "auto",
+                "src": "https://pages.cortex-intelligence.com/hubfs/PR-item-3.png",
+                "width": 124
+              },
+              "text_field": "Integração de mídias e canais"
+            },
+            {
+              "icone": {
+                "alt": "PR-item-4",
+                "height": 102,
+                "loading": "lazy",
+                "max_height": 102,
+                "max_width": 131,
+                "size_type": "auto",
+                "src": "https://pages.cortex-intelligence.com/hubfs/PR-item-4.png",
+                "width": 131
+              },
+              "text_field": "Retorno estratégico dos investimentos e ações"
+            }
+          ],
+          "tag": "COMUNICAÇÃO ESTRATÉGICA E REPUTAÇÃO",
+          "text": "<p>Preencha o formulário que um de nossos especialistas entrará em contato para te ajudar a impulsionar sua jornada de marketing e comunicação.</p>",
+          "title": "Sua comunicação estratégica mais inteligente e integrada"
+        },
+        "module_id": 112883785295,
+        "sections_clients": {
+          "logo": [
+            {
+              "alt": "Logo Salesforce",
+              "height": 220,
+              "max_height": 220,
+              "max_width": 220,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Logo%20Salesforce.png",
+              "width": 220
+            },
+            {
+              "alt": "Logo XP",
+              "height": 220,
+              "max_height": 220,
+              "max_width": 220,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Logo%20XP.png",
+              "width": 220
+            },
+            {
+              "alt": "Logo Claro",
+              "height": 220,
+              "max_height": 220,
+              "max_width": 220,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Logo%20Claro.png",
+              "width": 220
+            },
+            {
+              "alt": "Logo Nubank",
+              "height": 220,
+              "max_height": 220,
+              "max_width": 221,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Logo%20Nubank.png",
+              "width": 221
+            },
+            {
+              "alt": "Logo Ifood",
+              "height": 221,
+              "max_height": 221,
+              "max_width": 220,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Logo%20Ifood.png",
+              "width": 220
+            },
+            {
+              "alt": "Logo Basf",
+              "height": 221,
+              "max_height": 221,
+              "max_width": 220,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Logo%20Basf.png",
+              "width": 220
+            },
+            {
+              "alt": "Logo Itaú-1",
+              "height": 221,
+              "max_height": 221,
+              "max_width": 220,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Logo%20Ita%C3%BA-1.png",
+              "width": 220
+            },
+            {
+              "alt": "Logo Microsoft",
+              "height": 221,
+              "max_height": 221,
+              "max_width": 221,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Logo%20Microsoft.png",
+              "width": 221
+            },
+            {
+              "alt": "Logo Visa",
+              "height": 220,
+              "max_height": 220,
+              "max_width": 220,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Logo%20Visa.png",
+              "width": 220
+            },
+            {
+              "alt": "Logo Burguer King",
+              "height": 220,
+              "max_height": 220,
+              "max_width": 220,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Logo%20Burguer%20King.png",
+              "width": 220
+            },
+            {
+              "alt": "Logo Embratel",
+              "height": 220,
+              "max_height": 220,
+              "max_width": 220,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Logo%20Embratel.png",
+              "width": 220
+            },
+            {
+              "alt": "Logo Vibra",
+              "height": 220,
+              "max_height": 220,
+              "max_width": 221,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Logo%20Vibra.png",
+              "width": 221
+            },
+            {
+              "alt": "Logo Vivo",
+              "height": 222,
+              "max_height": 222,
+              "max_width": 222,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Logo%20Vivo.png",
+              "width": 222
+            },
+            {
+              "alt": "Logo Carregour",
+              "height": 219,
+              "max_height": 219,
+              "max_width": 219,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Logo%20Carregour.png",
+              "width": 219
+            },
+            {
+              "alt": "Logo Moura",
+              "height": 219,
+              "max_height": 219,
+              "max_width": 220,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Logo%20Moura.png",
+              "width": 220
+            },
+            {
+              "alt": "Logo Azul",
+              "height": 219,
+              "max_height": 219,
+              "max_width": 219,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Logo%20Azul.png",
+              "width": 219
+            }
+          ],
+          "title": "Empresas fantásticas que crescem com a nossa solução"
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1682615763749,
+      "id": "module_16825272088915",
+      "label": "main-levantada-de-mao",
+      "module_id": 112883785295,
+      "name": "module_16825272088915",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_17302238521304": {
+      "body": {
+        "column_hidden": false
+      },
+      "module_id": 182687749665,
+      "type": "module"
+    }
+  }
+}

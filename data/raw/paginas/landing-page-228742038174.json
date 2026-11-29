@@ -1,0 +1,210 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "campaign": "02b01b91-b0f7-4a60-982d-5bc3c1620791",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2024-07-12T15:29:49.366Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/B2B%20WEEK%20-%20banner%20email%20-%20intern%20Cortex%20%283%29.png",
+  "featuredImageAltText": "Vendas B2B Week - 6ª edição",
+  "headHtml": "<!-- Facebook Pixel Code -->\n<script>\n!function(f,b,e,v,n,t,s)\n{if(f.fbq)return;n=f.fbq=function(){n.callMethod?\nn.callMethod.apply(n,arguments):n.queue.push(arguments)};\nif(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';\nn.queue=[];t=b.createElement(e);t.async=!0;\nt.src=v;s=b.getElementsByTagName(e)[0];\ns.parentNode.insertBefore(t,s)}(window,document,'script',\n'https://connect.facebook.net/en_US/fbevents.js');\n fbq('init', '212406600065834'); \nfbq('track', 'PageView');\n</script>\n<noscript>\n <img height=\"1\" width=\"1\" \nsrc=\"https://www.facebook.com/tr?id=212406600065834&ev=PageView\n&noscript=1\"/>\n</noscript>\n<!-- End Facebook Pixel Code -->\n<style>\n  .event__info>.text {\n    max-width:575px;\n  }\n  .section__specialists {\n    background-color: var(--darkest);\n  }\n  .section__specialists .section__title {\n    color: var(--white);\n  }\n</style>\n",
+  "htmlTitle": "Obrigado por se inscrever no Vendas B2B Week - 6ª edição!",
+  "id": "228742038174",
+  "layoutSections": {
+    "main_portal": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "main",
+      "name": "main_portal",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1691698984427",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "main-b2b-week-v2",
+                  "name": "widget_1691698984208",
+                  "params": {
+                    "config_module": {
+                      "remover_cta": true
+                    },
+                    "css_class": "dnd-module",
+                    "cta": {
+                      "link_field": {
+                        "href": "https://www.cortex-intelligence.com/?utm_campaign=%5Bsi%5D%20vendas%20b2b%20week%205%20edicao&utm_source=email-mkt&utm_medium=email",
+                        "type": "EXTERNAL"
+                      },
+                      "text_field": "ACESSE O NOSSO SITE"
+                    },
+                    "data_escrita": "De 19 a 23 de agosto",
+                    "elemento_1_": {
+                      "alt": "logo-6-vendas-b2b-week (1)",
+                      "height": 691,
+                      "loading": "eager",
+                      "max_height": 691,
+                      "max_width": 956,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-6-vendas-b2b-week%20(1).svg",
+                      "width": 956
+                    },
+                    "elemento_2_": {
+                      "alt": "Group 3121",
+                      "height": 401,
+                      "loading": "eager",
+                      "max_height": 401,
+                      "max_width": 349,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%203121.svg",
+                      "width": 349
+                    },
+                    "event_description": "Obrigado por se inscrever na 6ª edição do nosso evento. Fique atento ao e-mail cadastrado para mais informações!&nbsp;",
+                    "logo_do_evento": {
+                      "alt": "logo-6-vendas-b2b-week (1)",
+                      "height": 691,
+                      "loading": "lazy",
+                      "max_height": 691,
+                      "max_width": 956,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-6-vendas-b2b-week%20(1).svg",
+                      "width": 956
+                    },
+                    "module_id": 129474581772,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "metaDescription": "Um encontro para lideranças em vendas que precisam garantir eficiência para superar a saturação do mercado e fechar mais negócios!",
+  "name": "[SI] TY - Vendas B2B Week 6ª Edição",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2024-07-12T15:49:30Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "obrigado-vendas-b2b-week-6-edicao",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/b2b-week-ty.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:26:39.661Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/obrigado-vendas-b2b-week-6-edicao",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_neutral"
+      },
+      "module_id": 63321694364,
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    }
+  }
+}

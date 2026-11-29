@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, writeFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { loadConfig, ConfigError } from '../../src/core/config.js';
+import { loadConfig, loadMigracao, ConfigError } from '../../src/core/config.js';
 
 const MENSAGEM_CFG02 = 'HUBSPOT_TOKEN_SANDBOX não definido. Copie .env.example para .env e preencha o token.';
 const TOKEN = 'pat-na1-token-de-teste-0001';
@@ -46,4 +46,48 @@ test('CFG-02: variável vazia lança ConfigError com a mensagem exata', () => {
 test('CFG-02: variável ausente lança ConfigError com a mensagem exata', () => {
   writeFileSync(join(dir, '.env'), 'OUTRA_VARIAVEL=x\n');
   assert.throws(carregar, (e) => e instanceof ConfigError && e.message === MENSAGEM_CFG02);
+});
+
+// Fase 1 (CLI-02): transform e report rodam sem token.
+const carregarSemToken = () => loadConfig({ envPath: join(dir, '.env'), configDir: join(dir, 'config'), requireToken: false });
+
+test('CLI-02: sem .env, requireToken false devolve a config do HubSpot sem o token', () => {
+  const config = carregarSemToken();
+  assert.equal(config.token, undefined);
+  assert.equal(config.hubspot.baseUrl, 'https://api.hubapi.com');
+});
+
+test('CLI-02: com requireToken false e token no .env, o token continua sendo lido', () => {
+  writeFileSync(join(dir, '.env'), `HUBSPOT_TOKEN_SANDBOX=${TOKEN}\n`);
+  assert.equal(carregarSemToken().token, TOKEN);
+});
+
+// A1 e E2: config/migracao.json.
+const escreverMigracao = (conteudo) => writeFileSync(join(dir, 'config', 'migracao.json'), JSON.stringify(conteudo));
+const MIGRACAO_VALIDA = { temaNovo: 'cortex', temasNativos: ['@hubspot', '@marketplace'], ambienteSourceCode: 'published' };
+
+test('A1: loadMigracao devolve temaNovo, temasNativos e ambienteSourceCode', () => {
+  escreverMigracao(MIGRACAO_VALIDA);
+  assert.deepEqual(loadMigracao({ configDir: join(dir, 'config') }), MIGRACAO_VALIDA);
+});
+
+test('A1: migracao.json sem temaNovo lança ConfigError com a mensagem clara', () => {
+  escreverMigracao({ temasNativos: ['@hubspot'], ambienteSourceCode: 'published' });
+  assert.throws(
+    () => loadMigracao({ configDir: join(dir, 'config') }),
+    (e) => e instanceof ConfigError && e.message === 'config/migracao.json: "temaNovo" deve ser um texto não vazio.',
+  );
+});
+
+test('E2: migracao.json com temasNativos que não é lista de textos lança ConfigError', () => {
+  escreverMigracao({ ...MIGRACAO_VALIDA, temasNativos: '@hubspot' });
+  assert.throws(
+    () => loadMigracao({ configDir: join(dir, 'config') }),
+    (e) => e instanceof ConfigError && e.message === 'config/migracao.json: "temasNativos" deve ser uma lista de textos.',
+  );
+});
+
+test('A1: o config/migracao.json do repositório tem temaNovo cortex e temasNativos @hubspot e @marketplace', () => {
+  const real = loadMigracao({ configDir: join(import.meta.dirname, '..', '..', 'config') });
+  assert.deepEqual(real, MIGRACAO_VALIDA);
 });

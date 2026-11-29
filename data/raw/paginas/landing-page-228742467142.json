@@ -1,0 +1,867 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "campaign": "efe38bb3-686c-4f49-b9c2-1be29d110abd",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2022-10-28T12:31:46.869Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "headHtml": "<style>\n  @media(min-width: 1200px) {\n    .section__clients--lp .section__title {\n      font-size: 32px;\n      color: var(--darkest) !important;\n    }\n  }\n</style>",
+  "htmlTitle": "Seja mais eficiente no seu Planejamento Estratégico para 2023",
+  "id": "228742467142",
+  "layoutSections": {
+    "casos_de_sucesso": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "",
+      "name": "casos_de_sucesso",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Main Page",
+            "name": "casos_de_sucesso-module-1",
+            "params": {
+              "button": {
+                "link_field": {
+                  "href": "#section-form",
+                  "type": "EXTERNAL"
+                },
+                "texto_do_link": "Quero conhecer a Cortex"
+              },
+              "css_class": "dnd-module",
+              "image_field": {
+                "alt": "banner-LP-Mapeamento-e-commerce",
+                "height": 726,
+                "loading": "disabled",
+                "max_height": 726,
+                "max_width": 1000,
+                "size_type": "auto",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/banner-LP-Mapeamento-e-commerce.png",
+                "width": 1000
+              },
+              "path": "/cortex-intelligence/sections/landing-pages/main-case-primary",
+              "schema_version": 2,
+              "smart_type": "NOT_SMART",
+              "style": {
+                "backgroundimage_field": {
+                  "background_position": "MIDDLE_CENTER",
+                  "background_size": "cover",
+                  "src": "https://pages.cortex-intelligence.com/hubfs/Background%20blur-2.png"
+                },
+                "estilo_do_cta": "button--lp-cta",
+                "herdar_estilo_do_template": false
+              },
+              "subtitle_1": "",
+              "subtitle_2": "Conte com a plataforma Cortex para ter mais visibilidade do seu mercado endereçável e construir um growth plan baseado em dados, mitigando os riscos da operação.",
+              "title": "Supere suas metas de vendas com um Planejamento Estratégico muito mais assertivo em 2023",
+              "usar_imagem_como_plano_de_fundo": false,
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Sobre a Plataforma",
+            "name": "casos_de_sucesso-module-3",
+            "params": {
+              "conteudo_a": {
+                "image_field": {
+                  "alt": "dashboard de previsão de vendas",
+                  "height": 371,
+                  "loading": "lazy",
+                  "max_height": 371,
+                  "max_width": 540,
+                  "size_type": "auto",
+                  "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%203211.png",
+                  "width": 540
+                },
+                "texto": "<h3>Faça um planejamento preciso baseado em dados</h3>\n<p>Utilize inteligência artificial e machine learning na recomendação dos melhores negócios e descubra quais são as empresas que estão realmente preparadas para comprar seu produto ou serviço.</p>"
+              },
+              "conteudo_b": {
+                "image_field": {
+                  "alt": "Dashboard de dimensionamento de mercado",
+                  "height": 371,
+                  "loading": "lazy",
+                  "max_height": 371,
+                  "max_width": 540,
+                  "size_type": "auto",
+                  "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%203210-1.png",
+                  "width": 540
+                },
+                "texto": "<h3>Saiba para onde expandir seus negócios</h3>\n<p>Visualize com seu mercado endereçável e descubra quais regiões mais demandam o seu produto. Expanda seus negócios B2B no Brasil e no mundo com inteligência.</p>"
+              },
+              "conteudo_c": {
+                "image_field": {
+                  "alt": "Dashboard customizada de recomendação de nosos negócios",
+                  "height": 371,
+                  "max_height": 371,
+                  "max_width": 540,
+                  "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%203212.png",
+                  "width": 540
+                },
+                "texto": "<h3>Preveja a receita da sua empresa em 2023</h3>\n<p>Entenda a inclinação dos seus prospects em adquirir seus produtos e obtenha previsibilidade da sua receita.</p>"
+              },
+              "conteudo_d": {
+                "image_field": {
+                  "src": ""
+                },
+                "texto": ""
+              },
+              "css_class": "dnd-module",
+              "cta": {
+                "link_field": {
+                  "href": "#section-form",
+                  "type": "EXTERNAL"
+                },
+                "text_field": "Quero vender mais"
+              },
+              "path": "/cortex-intelligence/sections/landing-pages/plataform-cortex-with-client",
+              "schema_version": 2,
+              "smart_type": "NOT_SMART",
+              "style": {
+                "background_color": {},
+                "gradient_field": {
+                  "colors": [
+                    {
+                      "color": {
+                        "a": 1,
+                        "b": 75,
+                        "g": 50,
+                        "r": 55
+                      }
+                    },
+                    {
+                      "color": {
+                        "a": 1,
+                        "b": 195,
+                        "g": 95,
+                        "r": 40
+                      }
+                    }
+                  ],
+                  "side_or_corner": {
+                    "horizontalSide": "RIGHT"
+                  }
+                },
+                "plano_de_fundo": "bg_gradient"
+              },
+              "title": "Entenda porque a plataforma Cortex é essencial para um planejamento estratégico de sucesso",
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Clientes",
+            "name": "casos_de_sucesso-module-5",
+            "params": {
+              "css_class": "dnd-module",
+              "logos": [
+                {
+                  "image_field": {
+                    "alt": "benner round",
+                    "height": 104,
+                    "loading": "lazy",
+                    "max_height": 104,
+                    "max_width": 104,
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/benner%20round.png",
+                    "width": 104
+                  }
+                },
+                {
+                  "image_field": {
+                    "alt": "flash round",
+                    "height": 104,
+                    "loading": "lazy",
+                    "max_height": 104,
+                    "max_width": 104,
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/flash%20round.png",
+                    "width": 104
+                  }
+                },
+                {
+                  "image_field": {
+                    "alt": "raizen round",
+                    "height": 104,
+                    "loading": "lazy",
+                    "max_height": 104,
+                    "max_width": 104,
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/raizen%20round.png",
+                    "width": 104
+                  }
+                },
+                {
+                  "image_field": {
+                    "alt": "geek hunter round",
+                    "height": 104,
+                    "loading": "lazy",
+                    "max_height": 104,
+                    "max_width": 104,
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/geek%20hunter%20round.png",
+                    "width": 104
+                  }
+                },
+                {
+                  "image_field": {
+                    "alt": "berry round",
+                    "height": 104,
+                    "loading": "lazy",
+                    "max_height": 104,
+                    "max_width": 104,
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/berry%20round.png",
+                    "width": 104
+                  }
+                },
+                {
+                  "image_field": {
+                    "alt": "Sua empresa aqui",
+                    "height": 112,
+                    "loading": "lazy",
+                    "max_height": 112,
+                    "max_width": 112,
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Sua%20empresa%20aqui.png",
+                    "width": 112
+                  }
+                }
+              ],
+              "path": "/cortex-intelligence/sections/landing-pages/clients",
+              "schema_version": 2,
+              "smart_type": "NOT_SMART",
+              "style": {
+                "background_color": {
+                  "color": "#FFFFFF",
+                  "opacity": 100
+                },
+                "cor_da_fonte": {
+                  "color": "#425b76",
+                  "opacity": 100
+                },
+                "gradient_field": {},
+                "personalizar_cor_de_fundo": "color"
+              },
+              "text_field": "As melhores empresas trabalham com a Cortex",
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16673215577792",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Pra quem é indicada",
+                  "name": "widget_1667321557561",
+                  "params": {
+                    "card": [
+                      {
+                        "icon": {
+                          "alt": "empresas",
+                          "height": 110,
+                          "loading": "lazy",
+                          "max_height": 110,
+                          "max_width": 110,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/empresas.png",
+                          "width": 110
+                        },
+                        "item": [
+                          {
+                            "icon": {
+                              "alt": "portfolio",
+                              "height": 40,
+                              "loading": "lazy",
+                              "max_height": 40,
+                              "max_width": 40,
+                              "size_type": "auto",
+                              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/portfolio.png",
+                              "width": 40
+                            },
+                            "text_field_2": "Têm um grande portfólio de produtos"
+                          },
+                          {
+                            "icon": {
+                              "alt": "venda complexa",
+                              "height": 40,
+                              "loading": "lazy",
+                              "max_height": 40,
+                              "max_width": 40,
+                              "size_type": "auto",
+                              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/venda%20complexa.png",
+                              "width": 40
+                            },
+                            "text_field_2": "Trabalham com equipes que realizam venda complexa"
+                          },
+                          {
+                            "icon": {
+                              "alt": "demanda",
+                              "height": 40,
+                              "loading": "lazy",
+                              "max_height": 40,
+                              "max_width": 40,
+                              "size_type": "auto",
+                              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/demanda.png",
+                              "width": 40
+                            },
+                            "text_field_2": "Necessitam de um alto volume de geração de demanda"
+                          },
+                          {
+                            "icon": {
+                              "alt": "demanda estruturada",
+                              "height": 40,
+                              "loading": "lazy",
+                              "max_height": 40,
+                              "max_width": 40,
+                              "size_type": "auto",
+                              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/demanda%20estruturada.png",
+                              "width": 40
+                            },
+                            "text_field_2": "Possuem times de geração de demanda estruturados"
+                          }
+                        ],
+                        "text_field_1": "Ideal para empresas que:"
+                      },
+                      {
+                        "icon": {
+                          "alt": "equipes",
+                          "height": 110,
+                          "loading": "lazy",
+                          "max_height": 110,
+                          "max_width": 110,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%202969-1.png",
+                          "width": 110
+                        },
+                        "item": [
+                          {
+                            "icon": {
+                              "alt": "inteligencia mercado",
+                              "height": 40,
+                              "loading": "lazy",
+                              "max_height": 40,
+                              "max_width": 40,
+                              "size_type": "auto",
+                              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/inteligencia%20mercado.png",
+                              "width": 40
+                            },
+                            "text_field_2": "Inteligência de Mercado"
+                          },
+                          {
+                            "icon": {
+                              "alt": "geracao de demanda",
+                              "height": 40,
+                              "loading": "lazy",
+                              "max_height": 40,
+                              "max_width": 40,
+                              "size_type": "auto",
+                              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/geracao%20de%20demanda.png",
+                              "width": 40
+                            },
+                            "text_field_2": "Geração de Demanda"
+                          },
+                          {
+                            "icon": {
+                              "alt": "vendas-1",
+                              "height": 40,
+                              "loading": "lazy",
+                              "max_height": 40,
+                              "max_width": 40,
+                              "size_type": "auto",
+                              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/vendas-1.png",
+                              "width": 40
+                            },
+                            "text_field_2": "Vendas"
+                          },
+                          {
+                            "icon": {
+                              "alt": "desenvolvimento negocio",
+                              "height": 40,
+                              "loading": "lazy",
+                              "max_height": 40,
+                              "max_width": 40,
+                              "size_type": "auto",
+                              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/desenvolvimento%20negocio.png",
+                              "width": 40
+                            },
+                            "text_field_2": "Desenvolvimento de novos negócios"
+                          },
+                          {
+                            "icon": {
+                              "alt": "operacoes",
+                              "height": 40,
+                              "loading": "lazy",
+                              "max_height": 40,
+                              "max_width": 40,
+                              "size_type": "auto",
+                              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/operacoes.png",
+                              "width": 40
+                            },
+                            "text_field_2": "Operações"
+                          }
+                        ],
+                        "text_field_1": "Ideal para equipes de:"
+                      }
+                    ],
+                    "css_class": "dnd-module",
+                    "cta": {
+                      "link_field": {
+                        "href": "#section-form",
+                        "type": "EXTERNAL"
+                      },
+                      "text_field": "Quero conhecer a Cortex"
+                    },
+                    "module_id": 90151146765,
+                    "schema_version": 2,
+                    "title": "Para quem a Cortex é indicada?"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16669612173722",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "content-4-columns",
+                  "name": "widget_1666961217044",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "cta": {
+                      "link_field": {
+                        "href": "",
+                        "type": "EXTERNAL"
+                      },
+                      "texto_do_link": "QUERO GERAR MAIS OPORTUNIDADES"
+                    },
+                    "item": [
+                      {
+                        "icon": {
+                          "alt": "map",
+                          "height": 118,
+                          "loading": "lazy",
+                          "max_height": 118,
+                          "max_width": 118,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/map.png",
+                          "width": 118
+                        },
+                        "texto": "<p>Tenha acesso a dados precisos de mercado de mais de 179 milhões de empresas no mundo todo</p>\n<p>Descubra nichos até então inexplorados</p>\n<p>Calcule o seu potencial de mercado</p>",
+                        "title": "Identificação e dimensionamento de nichos de mercado"
+                      },
+                      {
+                        "icon": {
+                          "alt": "lup",
+                          "height": 118,
+                          "loading": "lazy",
+                          "max_height": 118,
+                          "max_width": 118,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/lup.png",
+                          "width": 118
+                        },
+                        "texto": "<p>Descubra quem são seus potenciais clientes e defina o perfil ideal</p>\n<p>Enriqueça a sua base com contatos nos cargos desejados</p>\n<p>Mantenha o seu CRM sempre atualizado ao integrá-lo com a Plataforma de Inteligência de Vendas</p>",
+                        "title": "Busca de contatos e enriquecimento de CRM"
+                      },
+                      {
+                        "icon": {
+                          "alt": "dash",
+                          "height": 118,
+                          "loading": "lazy",
+                          "max_height": 118,
+                          "max_width": 118,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/dash.png",
+                          "width": 118
+                        },
+                        "texto": "<p>Mensure e monitore a performance do seu time</p>\n<p>Identifique gargalos nos processos de vendas</p>\n<p>Descubra a probabilidade de alcançar suas metas</p>",
+                        "title": "Mensuração e monitoramento de performance"
+                      },
+                      {
+                        "icon": {
+                          "alt": "cifrao",
+                          "height": 118,
+                          "loading": "lazy",
+                          "max_height": 118,
+                          "max_width": 118,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/cifrao.png",
+                          "width": 118
+                        },
+                        "texto": "<p>Encontre os seus melhores leads com a nossa Inteligência Artificial própria</p>\n<p>Descubra quais deles priorizar na prospecção</p>\n<p>Calcule a possibilidade de fechamento de negócio e a receita que cada um deles pode gerar</p>",
+                        "title": "Propensão de compra e previsibilidade de receita"
+                      }
+                    ],
+                    "module_id": 65320189456,
+                    "schema_version": 2,
+                    "title_section": "Conheça mais sobre a nossa solução"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Depoimentos dos Clientes",
+            "name": "casos_de_sucesso-module-7",
+            "params": {
+              "css_class": "dnd-module",
+              "depoimentos": [
+                {
+                  "imagem": {
+                    "alt": "Mulher sorrindo sentada em sua mesa com o notebook em sua frente. E o logo da Microsoft sobreposto",
+                    "height": 1252,
+                    "loading": "lazy",
+                    "max_height": 1252,
+                    "max_width": 1310,
+                    "size_type": "auto",
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-microsoft.png",
+                    "width": 1310
+                  },
+                  "nome": "Flavio Godinho",
+                  "texto": "<p>“A solução ponta-a-ponta que vocês estão trazendo é uma grande evolução em relação a tudo que é oferecido no mercado. Realmente game-changing! Estou bem animado com essa nova fase e por fazer parte de algo tão diferenciado”.</p>"
+                },
+                {
+                  "imagem": {
+                    "alt": "mulher com tablet na mão conversando com homem segurando uma caixa. Logo da Neogrid sobreposto ",
+                    "height": 1252,
+                    "loading": "lazy",
+                    "max_height": 1252,
+                    "max_width": 1310,
+                    "size_type": "auto",
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-neogrid.png",
+                    "width": 1310
+                  },
+                  "nome": "Irving Prochnow",
+                  "texto": "<p>\"Estamos conseguindo ganhar muita escala na nossa operação de dados. Já trabalhamos com dados há 10 anos, mas somente conseguimos este nível de escala depois de começar a trabalhar com a solução Cortex\".</p>"
+                },
+                {
+                  "imagem": {
+                    "alt": "Imagem de um prédio com o céu durante o dia.",
+                    "height": 1252,
+                    "loading": "lazy",
+                    "max_height": 1252,
+                    "max_width": 1310,
+                    "size_type": "auto",
+                    "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-autodesk.png",
+                    "width": 1310
+                  },
+                  "nome": "José Carlos Yazbek",
+                  "texto": "<p>\"Percebemos que as taxas de conversão de leads aumentaram significativamente após o uso de filtros específicos gerados para o nosso mercado\".</p>"
+                }
+              ],
+              "lista_de_logos_dos_clientes": "",
+              "path": "/cortex-intelligence/sections/pages/solutions/customer-testimonial",
+              "schema_version": 2,
+              "smart_objects": [],
+              "smart_type": "NOT_SMART",
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Formulário",
+            "name": "casos_de_sucesso-module-8",
+            "params": {
+              "css_class": "dnd-module",
+              "extra_classes": "widget-type-form",
+              "form": {
+                "follow_up_type_automation": false,
+                "follow_up_type_simple": false,
+                "form": {
+                  "form_id": "1bde6606-cb42-4965-af12-26ab3753adb9",
+                  "form_type": "HUBSPOT",
+                  "message": "Obrigado por enviar o formulário.",
+                  "redirect_id": 43150766340,
+                  "response_type": "redirect"
+                },
+                "notifications_are_overridden": false,
+                "notifications_override_email_addresses": "",
+                "sfdc_campaign": "",
+                "simple_email_for_live_id": "",
+                "title": ""
+              },
+              "path": "/cortex-intelligence/modules/form-content-sticky",
+              "richtext_field": "<p>Preencha o formulário para falar com um especialista!</p>",
+              "schema_version": 2,
+              "smart_objects": [],
+              "smart_type": "NOT_SMART",
+              "style": {
+                "change_section_custom_form": true,
+                "cor_da_fonte": "white",
+                "form_color": "white",
+                "plano_de_fundo": {
+                  "background_color": {},
+                  "gradient": {
+                    "colors": [
+                      {
+                        "color": {
+                          "a": 1,
+                          "b": 75,
+                          "g": 50,
+                          "r": 55
+                        }
+                      },
+                      {
+                        "color": {
+                          "a": 1,
+                          "b": 195,
+                          "g": 95,
+                          "r": 40
+                        }
+                      }
+                    ],
+                    "side_or_corner": {
+                      "horizontalSide": "RIGHT"
+                    }
+                  },
+                  "types": "bg_gradient"
+                }
+              },
+              "title": "Quer crescer a sua empresa com inteligência?",
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Conte com a plataforma Cortex e tenha mais visibilidade do seu mercado endereçável e construa um growth plan baseado em dados.",
+  "name": "[SI] Levantada de mão - Campanha Planejamento Estratégico 2023",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-11-01T17:43:07Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "planejamento-estrategico-2023",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/success-case-dd.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T20:24:17.997Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/planejamento-estrategico-2023",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_color_3",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415189198955",
+      "label": "Configurar tema de cores",
+      "module_id": 63321694364,
+      "name": "module_16415189198955",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    }
+  }
+}

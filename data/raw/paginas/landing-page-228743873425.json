@@ -1,0 +1,407 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2022-01-06T17:50:00.915Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Meetup - Posicionamento da Marca com dados: use o Big Data para ações de Marketing e Comunicação",
+  "id": "228743873425",
+  "layoutSections": {},
+  "metaDescription": "Posicionamento da Marca com dados: aprenda com o nosso meetup como usar dados  para traçar um planejamento de posicionamento de marca para os diferentes tipos de empresa.",
+  "name": "[PR] Meetup - LP - Posicionamento da Marca com dados: use o Big Data para ações de Marketing e Comunicação",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-01-06T18:57:11Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "meetup-posicionamento-de-marca-com-dados",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/meetup.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:59:32.140Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/meetup-posicionamento-de-marca-com-dados",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16407967948607": {
+      "body": {
+        "logo_cliente": {
+          "alt": "pngwing.com",
+          "height": 328,
+          "max_height": 328,
+          "max_width": 1024,
+          "src": "https://pages.cortex-intelligence.com/hubfs/pngwing.com.png",
+          "width": 1024
+        },
+        "module_id": 62819469935
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1641525265831,
+      "id": "module_16407967948607",
+      "label": "Header",
+      "module_id": 62819469935,
+      "name": "module_16407967948607",
+      "order": 1,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16407979092019": {
+      "body": {
+        "button_cta": {
+          "text_field": "Fazer inscrição"
+        },
+        "escolha_o_tipo_de_imagem": "meetup",
+        "image_field": {
+          "alt": "PR - meetup - LP-INVERT (2)",
+          "height": 790,
+          "loading": "lazy",
+          "max_height": 790,
+          "max_width": 1443,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/PR%20-%20meetup%20-%20LP-INVERT%20(2).png",
+          "width": 1443
+        },
+        "module_id": 62820439703,
+        "style": {
+          "escolha_a_cor_da_marca": "brand_color_2"
+        },
+        "tag": "Meetup",
+        "title_h1": "Posicionamento da Marca com dados: use o Big Data para ações de Marketing e Comunicação"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16407979092019",
+      "label": "Main Landing Page",
+      "module_id": 62820439703,
+      "name": "module_16407979092019",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408033469389": {
+      "body": {
+        "item": [
+          {
+            "image_field": {
+              "alt": "Group 2793",
+              "height": 345,
+              "max_height": 524,
+              "max_width": 605,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/Group%202793.png",
+              "width": 398
+            },
+            "text_field": "Head of Media Analysis and Evangelist da Cortex.",
+            "title": "Claudio Bruno "
+          },
+          {
+            "image_field": {
+              "alt": "suzana",
+              "height": 538,
+              "max_height": 538,
+              "max_width": 587,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/suzana.png",
+              "width": 587
+            },
+            "text_field": "Communications Expert ",
+            "title": "Suzana Wester"
+          },
+          {
+            "image_field": {
+              "alt": "Group 2792",
+              "height": 524,
+              "max_height": 524,
+              "max_width": 588,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/Group%202792.png",
+              "width": 588
+            },
+            "text_field": "Senior Product Manager na Cortex.",
+            "title": "Otávio Ventura (mediador)"
+          }
+        ],
+        "module_id": 62827009652,
+        "title_h2": "Conheça os convidados"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1641536314404,
+      "id": "module_16408033469389",
+      "label": "Slide de conteúdo do material",
+      "module_id": 62827009652,
+      "name": "module_16408033469389",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408200462891": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": false,
+          "form": {
+            "form_id": "dcb0a050-f2a6-4a99-a559-7f9769ae7600",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_id": 64179307394,
+            "response_type": "redirect"
+          },
+          "notifications_are_overridden": false,
+          "notifications_override_email_addresses": "",
+          "sfdc_campaign": "",
+          "simple_email_for_live_id": "",
+          "title": "Preencha para participar do evento!"
+        },
+        "module_id": 62838101512,
+        "richtext_field": "<p>Para a sorte dos profissionais de Marketing e Comunicação, <strong>hoje temos disponíveis uma infinidade de dados</strong> que podem ser trabalhados para definirmos com precisão como a empresa deve se posicionar.</p>\n<p>Acontece que <strong>ainda são muitas as companhias que não sabem como dar o primeiro passo para viabilizar esse tipo de ação</strong>. Não conhecem as ferramentas e ainda não possuem uma cultura data driven.</p>\n<p>Como mudar essa realidade? É o que você vai descobrir no dia <strong>18/01</strong>, às <strong>9h</strong>, com o meetup \"<strong>Posicionamento da Marca com dados: use o Big Data para ações de Marketing e Comunicação</strong>\".</p>\n<p>A <strong>Cortex</strong> e a <strong>FleishmanHillard</strong> mostrarão como usar as inúmeras fontes de dados que temos disponíveis hoje para traçar um planejamento de posicionamento de marca para os diferentes tipos de empresa. Anote as suas dúvidas e junte-se a nós!</p>\n<p><strong>Para se inscrever no evento, basta preencher o formulário ao lado!</strong> <span>👉</span></p>",
+        "style": {
+          "change_section_custom_form": false,
+          "cor_da_fonte": "black",
+          "form_color": "black",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {},
+            "types": ""
+          }
+        },
+        "title": "Mídias sociais, imprensa, tendências de busca..."
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408200462891",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16408200462891",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_color_2",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415189198955",
+      "label": "Configurar tema de cores",
+      "module_id": 63321694364,
+      "name": "module_16415189198955",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "Logo Fleishman Hillard",
+          "height": 328,
+          "max_height": 328,
+          "max_width": 1024,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/pngwing.com",
+          "width": 1024
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "module_id": 63326322746,
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415250535541",
+      "label": "Header",
+      "module_id": 63326322746,
+      "name": "module_16415250535541",
+      "order": 1,
+      "styles": {},
+      "type": "module"
+    },
+    "module_164152852417933": {
+      "body": {
+        "module_id": 63326703285,
+        "perfil": [
+          {
+            "cargo": {
+              "cargo_descritivo": "Innovation & Offering Evangelist Director ",
+              "empresa": "da Cortex"
+            },
+            "foto": {
+              "alt": "Foto de Claudio Bruno ",
+              "height": 524,
+              "loading": "lazy",
+              "max_height": 524,
+              "max_width": 605,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%202793.png",
+              "width": 605
+            },
+            "nome": "Claudio Bruno ",
+            "redes_sociais": {
+              "facebook": {
+                "deseja_adicionar": false,
+                "url_field": {
+                  "href": "",
+                  "type": "EXTERNAL"
+                }
+              },
+              "instagram": {
+                "deseja_adicionar": false,
+                "url_field": {
+                  "href": "",
+                  "type": "EXTERNAL"
+                }
+              },
+              "linkedin": {
+                "deseja_adicionar": true,
+                "url_field": {
+                  "href": "https://www.linkedin.com/in/claudio-luiz-bruno-7538a982/",
+                  "type": "EXTERNAL"
+                }
+              }
+            }
+          },
+          {
+            "cargo": {
+              "cargo_descritivo": "Diretora de Insights e Inovação",
+              "empresa": "da FleishmanHillard"
+            },
+            "foto": {
+              "alt": "Foto de Suzana Wester",
+              "height": 538,
+              "loading": "lazy",
+              "max_height": 538,
+              "max_width": 587,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/suzana.png",
+              "width": 587
+            },
+            "nome": "Suzana Wester",
+            "redes_sociais": {
+              "facebook": {
+                "deseja_adicionar": false,
+                "url_field": {
+                  "href": "",
+                  "type": "EXTERNAL"
+                }
+              },
+              "instagram": {
+                "deseja_adicionar": false,
+                "url_field": {
+                  "href": "",
+                  "type": "EXTERNAL"
+                }
+              },
+              "linkedin": {
+                "deseja_adicionar": true,
+                "url_field": {
+                  "href": "https://www.linkedin.com/in/suzanawester/?originalSubdomain=br",
+                  "type": "EXTERNAL"
+                }
+              }
+            }
+          },
+          {
+            "cargo": {
+              "cargo_descritivo": "Senior Product Manager",
+              "empresa": "na Cortex"
+            },
+            "foto": {
+              "alt": "Foto de Otávio Ventura (mediador)",
+              "height": 524,
+              "loading": "lazy",
+              "max_height": 524,
+              "max_width": 588,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%202792.png",
+              "width": 588
+            },
+            "nome": "Otávio Ventura (mediador)",
+            "redes_sociais": {
+              "facebook": {
+                "deseja_adicionar": false,
+                "url_field": {
+                  "href": "",
+                  "type": "EXTERNAL"
+                }
+              },
+              "instagram": {
+                "deseja_adicionar": false,
+                "url_field": {
+                  "href": "",
+                  "type": "EXTERNAL"
+                }
+              },
+              "linkedin": {
+                "deseja_adicionar": true,
+                "url_field": {
+                  "href": "https://www.linkedin.com/in/otavio-ventura-4a323114/",
+                  "type": "EXTERNAL"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_164152852417933",
+      "label": "Perfil de pessoas",
+      "module_id": 63326703285,
+      "name": "module_164152852417933",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

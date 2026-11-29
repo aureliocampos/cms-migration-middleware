@@ -1,0 +1,2353 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 4,
+  "createdAt": "2022-09-15T20:13:55.134Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Página de testes",
+  "id": "228742036743",
+  "language": "pt-br",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section"
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1777574069528",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Whatsapp",
+                  "name": "widget_1777574069325",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 182718048428,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "name": "Página de testes",
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2023-03-09T22:31:17Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "página-de-testes",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "site_page",
+  "templatePath": "cortex/templates/regular-page.html",
+  "translations": {
+    "en": {
+      "archivedInDashboard": true,
+      "createdAt": "2022-12-21T13:29:53.240Z",
+      "id": 228742467157,
+      "name": "Página de testes",
+      "publicAccessRules": [],
+      "publicAccessRulesEnabled": false,
+      "publishDate": "1970-01-01T00:00:00Z",
+      "slug": "en/pagina-de-testes",
+      "state": "DRAFT",
+      "updatedAt": "2026-11-26T22:43:53.610Z"
+    }
+  },
+  "updatedAt": "2026-11-26T20:11:39.191Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/página-de-testes",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16415250535541": {
+      "body": {
+        "module_id": 101084289897,
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "LEFT",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1699992546244,
+      "id": "module_16415250535541",
+      "label": "Header",
+      "module_id": 101084289897,
+      "name": "module_16415250535541",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_166805131839171": {
+      "body": {
+        "button_content": [
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "editorial",
+              "size": "lg",
+              "variants": "tertiary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "transactional",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          }
+        ],
+        "module_id": 91126110569,
+        "style": {
+          "button_style_settings": {
+            "size": "md",
+            "variants": "primary"
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1668111603943,
+      "id": "module_166805131839171",
+      "label": "button",
+      "module_id": 91126110569,
+      "name": "module_166805131839171",
+      "order": 2,
+      "styles": {},
+      "type": "module"
+    },
+    "module_166810506422381": {
+      "body": {
+        "funcionalidades_tabela": [
+          {
+            "texto": "Dados do Brasil"
+          },
+          {
+            "texto": "Dados LATAM"
+          },
+          {
+            "texto": "Lista de contatos"
+          },
+          {
+            "texto": "Datapacks segmentados por caso de uso"
+          },
+          {
+            "texto": "Dashboard personalizável"
+          },
+          {
+            "texto": "Solução de ponta-a-ponta"
+          }
+        ],
+        "module_content": {
+          "cta": {
+            "link_field": {
+              "no_follow": false,
+              "open_in_new_tab": false,
+              "url": {
+                "href": "",
+                "type": "EXTERNAL"
+              }
+            }
+          },
+          "funcionalidades_tabela": [
+            {
+              "texto": "Dados do Brasil"
+            },
+            {
+              "texto": "Dados LATAM"
+            },
+            {
+              "texto": "Lista de contatos"
+            },
+            {
+              "texto": "Datapacks segmentados por caso de uso"
+            },
+            {
+              "texto": "Dashboard personalizável"
+            },
+            {
+              "texto": "Solução de ponta-a-ponta"
+            }
+          ],
+          "solucoes_do_mercado": [
+            {
+              "empresa": {
+                "logo": {
+                  "alt": "image 75 (Traced)-3",
+                  "height": 60,
+                  "loading": "lazy",
+                  "max_height": 60,
+                  "max_width": 158,
+                  "size_type": "auto",
+                  "src": "https://pages.cortex-intelligence.com/hubfs/image%2075%20(Traced)-3.png",
+                  "width": 158
+                },
+                "state": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "with_logo": true
+              }
+            },
+            {
+              "empresa": {
+                "logo": {
+                  "alt": "logo-cortex-intelligence",
+                  "height": 71,
+                  "loading": "lazy",
+                  "max_height": 71,
+                  "max_width": 238,
+                  "size_type": "auto",
+                  "src": "https://pages.cortex-intelligence.com/hubfs/logo-cortex-intelligence-2.png",
+                  "width": 238
+                },
+                "state": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "with_logo": true
+              },
+              "logo": {
+                "loading": "lazy",
+                "size_type": "auto",
+                "src": ""
+              },
+              "state": false,
+              "with_logo": true
+            }
+          ],
+          "title": "Compare nossa solução com as principais plataformas dispóníveis no mercado"
+        },
+        "module_id": 91228861844,
+        "solucoes_do_mercado": [
+          {
+            "empresa": {
+              "logo": {
+                "loading": "lazy",
+                "size_type": "auto",
+                "src": ""
+              },
+              "with_logo": true
+            },
+            "funcionalidade": [
+              {
+                "state": false
+              }
+            ]
+          }
+        ]
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1668569034556,
+      "id": "module_166810506422381",
+      "label": "quadro-comparativo-v2",
+      "module_id": 91228861844,
+      "name": "module_166810506422381",
+      "order": 2,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16681453903752": {
+      "body": {
+        "button_content": [
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          }
+        ]
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1668569034556,
+      "id": "module_16681453903752",
+      "label": "button",
+      "module_id": 91126110569,
+      "name": "module_16681453903752",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_166856892985821": {
+      "body": {
+        "button_content": [
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "secondary"
+            },
+            "text_field": "Texto Padrão"
+          },
+          {
+            "button_style_settings": {
+              "color_button": "destructive",
+              "size": "lg",
+              "variants": "primary"
+            },
+            "text_field": "Texto Padrão"
+          }
+        ]
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1670951051829,
+      "id": "module_166856892985821",
+      "label": "module",
+      "module_id": 91126110569,
+      "name": "module_166856892985821",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16709497959247": {
+      "body": {
+        "card_video": [
+          {
+            "incorporar_video": {
+              "source_type": "oembed"
+            },
+            "logo": {
+              "height": 24,
+              "loading": "lazy",
+              "max_height": 24,
+              "max_width": 103,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/2b580e76-3c81-4874-99fd-80ed7fdc62dc%201%20(Traced)%20(1).png",
+              "width": 103
+            },
+            "thumbnail_226x304_": {
+              "height": 608,
+              "max_height": 608,
+              "max_width": 452,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Rectangle%201471%20(1).png",
+              "width": 452
+            }
+          },
+          {
+            "incorporar_video": {
+              "source_type": "oembed"
+            },
+            "logo": {
+              "alt": "2b580e76-3c81-4874-99fd-80ed7fdc62dc 1 (Traced) (1)",
+              "height": 24,
+              "loading": "lazy",
+              "max_height": 24,
+              "max_width": 103,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/2b580e76-3c81-4874-99fd-80ed7fdc62dc%201%20(Traced)%20(1).png",
+              "width": 103
+            },
+            "thumbnail_226x304_": {
+              "alt": "Rectangle 1471 (1)",
+              "height": 608,
+              "max_height": 608,
+              "max_width": 452,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Rectangle%201471%20(1).png",
+              "width": 452
+            }
+          },
+          {
+            "incorporar_video": {
+              "source_type": "oembed"
+            },
+            "logo": {
+              "alt": "2b580e76-3c81-4874-99fd-80ed7fdc62dc 1 (Traced) (1)",
+              "height": 24,
+              "loading": "lazy",
+              "max_height": 24,
+              "max_width": 103,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/2b580e76-3c81-4874-99fd-80ed7fdc62dc%201%20(Traced)%20(1).png",
+              "width": 103
+            },
+            "thumbnail_226x304_": {
+              "alt": "Rectangle 1471 (1)",
+              "height": 608,
+              "max_height": 608,
+              "max_width": 452,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Rectangle%201471%20(1).png",
+              "width": 452
+            }
+          },
+          {
+            "incorporar_video": {
+              "source_type": "oembed"
+            },
+            "logo": {
+              "alt": "2b580e76-3c81-4874-99fd-80ed7fdc62dc 1 (Traced) (1)",
+              "height": 24,
+              "loading": "lazy",
+              "max_height": 24,
+              "max_width": 103,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/2b580e76-3c81-4874-99fd-80ed7fdc62dc%201%20(Traced)%20(1).png",
+              "width": 103
+            },
+            "thumbnail_226x304_": {
+              "alt": "Rectangle 1471 (1)",
+              "height": 608,
+              "max_height": 608,
+              "max_width": 452,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Rectangle%201471%20(1).png",
+              "width": 452
+            }
+          },
+          {
+            "incorporar_video": {
+              "source_type": "oembed"
+            },
+            "logo": {
+              "alt": "2b580e76-3c81-4874-99fd-80ed7fdc62dc 1 (Traced) (1)",
+              "height": 24,
+              "loading": "lazy",
+              "max_height": 24,
+              "max_width": 103,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/2b580e76-3c81-4874-99fd-80ed7fdc62dc%201%20(Traced)%20(1).png",
+              "width": 103
+            },
+            "thumbnail_226x304_": {
+              "alt": "Rectangle 1471 (1)",
+              "height": 608,
+              "max_height": 608,
+              "max_width": 452,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Rectangle%201471%20(1).png",
+              "width": 452
+            }
+          }
+        ]
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1671032355342,
+      "id": "module_16709497959247",
+      "label": "customer testimonials on video",
+      "module_id": 95222722127,
+      "name": "module_16709497959247",
+      "order": 2,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16716283205984": {
+      "body": {
+        "card_video": [
+          {
+            "incorporar_video": {
+              "source_type": "oembed"
+            },
+            "logo": {
+              "height": 24,
+              "loading": "lazy",
+              "max_height": 24,
+              "max_width": 103,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/2b580e76-3c81-4874-99fd-80ed7fdc62dc%201%20(Traced)%20(1).png",
+              "width": 103
+            },
+            "thumbnail_226x304_": {
+              "height": 608,
+              "max_height": 608,
+              "max_width": 452,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Rectangle%201471%20(1).png",
+              "width": 452
+            }
+          },
+          {
+            "incorporar_video": {
+              "source_type": "oembed"
+            },
+            "logo": {
+              "alt": "2b580e76-3c81-4874-99fd-80ed7fdc62dc 1 (Traced) (1)",
+              "height": 24,
+              "loading": "lazy",
+              "max_height": 24,
+              "max_width": 103,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/2b580e76-3c81-4874-99fd-80ed7fdc62dc%201%20(Traced)%20(1).png",
+              "width": 103
+            },
+            "thumbnail_226x304_": {
+              "alt": "Rectangle 1471 (1)",
+              "height": 608,
+              "max_height": 608,
+              "max_width": 452,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Rectangle%201471%20(1).png",
+              "width": 452
+            }
+          },
+          {
+            "incorporar_video": {
+              "source_type": "oembed"
+            },
+            "logo": {
+              "alt": "2b580e76-3c81-4874-99fd-80ed7fdc62dc 1 (Traced) (1)",
+              "height": 24,
+              "loading": "lazy",
+              "max_height": 24,
+              "max_width": 103,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/2b580e76-3c81-4874-99fd-80ed7fdc62dc%201%20(Traced)%20(1).png",
+              "width": 103
+            },
+            "thumbnail_226x304_": {
+              "alt": "Rectangle 1471 (1)",
+              "height": 608,
+              "max_height": 608,
+              "max_width": 452,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Rectangle%201471%20(1).png",
+              "width": 452
+            }
+          },
+          {
+            "incorporar_video": {
+              "source_type": "oembed"
+            },
+            "logo": {
+              "alt": "2b580e76-3c81-4874-99fd-80ed7fdc62dc 1 (Traced) (1)",
+              "height": 24,
+              "loading": "lazy",
+              "max_height": 24,
+              "max_width": 103,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/2b580e76-3c81-4874-99fd-80ed7fdc62dc%201%20(Traced)%20(1).png",
+              "width": 103
+            },
+            "thumbnail_226x304_": {
+              "alt": "Rectangle 1471 (1)",
+              "height": 608,
+              "max_height": 608,
+              "max_width": 452,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Rectangle%201471%20(1).png",
+              "width": 452
+            }
+          },
+          {
+            "incorporar_video": {
+              "source_type": "oembed"
+            },
+            "logo": {
+              "alt": "2b580e76-3c81-4874-99fd-80ed7fdc62dc 1 (Traced) (1)",
+              "height": 24,
+              "loading": "lazy",
+              "max_height": 24,
+              "max_width": 103,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/2b580e76-3c81-4874-99fd-80ed7fdc62dc%201%20(Traced)%20(1).png",
+              "width": 103
+            },
+            "thumbnail_226x304_": {
+              "alt": "Rectangle 1471 (1)",
+              "height": 608,
+              "max_height": 608,
+              "max_width": 452,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Rectangle%201471%20(1).png",
+              "width": 452
+            }
+          },
+          {
+            "incorporar_video": {
+              "source_type": "oembed"
+            },
+            "logo": {
+              "alt": "2b580e76-3c81-4874-99fd-80ed7fdc62dc 1 (Traced) (1)",
+              "height": 24,
+              "loading": "lazy",
+              "max_height": 24,
+              "max_width": 103,
+              "size_type": "auto",
+              "src": "https://pages.cortex-intelligence.com/hubfs/2b580e76-3c81-4874-99fd-80ed7fdc62dc%201%20(Traced)%20(1).png",
+              "width": 103
+            },
+            "thumbnail_226x304_": {
+              "alt": "Rectangle 1471 (1)",
+              "height": 608,
+              "max_height": 608,
+              "max_width": 452,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Rectangle%201471%20(1).png",
+              "width": 452
+            }
+          }
+        ]
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1690297039610,
+      "id": "module_16716283205984",
+      "label": "customer testimonials on video",
+      "module_id": 95222722127,
+      "name": "module_16716283205984",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16923004591552": {
+      "body": {
+        "cards": [
+          {
+            "card_default": {
+              "text_field": "de crescimento",
+              "title": "Principais resultados",
+              "valor": "3x"
+            },
+            "card_text": {
+              "title": "Principais resultados"
+            },
+            "escolha_o_tipo_de_card": "card_default"
+          },
+          {
+            "card_default": {
+              "text_field": "de ARR",
+              "title": "Principais resultados",
+              "valor": "+150M"
+            },
+            "card_text": {
+              "title": "Principais resultados"
+            },
+            "escolha_o_tipo_de_card": "card_default"
+          },
+          {
+            "card_default": {
+              "text_field": "de crescimento",
+              "title": "Principais resultados",
+              "valor": "+R$123.000"
+            },
+            "card_text": {
+              "title": "Principais resultados"
+            },
+            "escolha_o_tipo_de_card": "card_default"
+          },
+          {
+            "card_default": {
+              "text_field": "de novos leads",
+              "title": "Principais resultados",
+              "valor": "+50"
+            },
+            "card_text": {
+              "title": "Principais resultados"
+            },
+            "escolha_o_tipo_de_card": "card_default"
+          },
+          {
+            "card_default": {
+              "text_field": "de crescimento",
+              "title": "Principais resultados",
+              "valor": "3x"
+            },
+            "card_text": {
+              "texto": "Após concluir uma fusão, a Automóveis S.A., uma das maiores fabricantes do mundo, não poderia dar margem para questionamentos sobre sua imagem. <strong>Com 18 marcas em seu portfólio global</strong>, as mensagens estratégicas deveriam ser transmitidas da forma desejada e contribuir para a reputação da marca ficar cada vez mais <em>fortalecida na mídia..</em>",
+              "title": "Principais resultados"
+            },
+            "escolha_o_tipo_de_card": "card_text"
+          }
+        ]
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1699992546244,
+      "id": "module_16923004591552",
+      "label": "Resultados",
+      "module_id": 130667646356,
+      "name": "module_16923004591552",
+      "order": 2,
+      "styles": {},
+      "type": "module"
+    },
+    "module_169999975223118": {
+      "body": {
+        "module_id": 145527854675,
+        "style": {
+          "responsive_mobile": {
+            "color_field": {
+              "color": "#F1C233",
+              "opacity": 100
+            }
+          },
+          "responsivo_tablet": {
+            "edit": true
+          }
+        },
+        "text_field": "asdas"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1700000179590,
+      "id": "module_169999975223118",
+      "label": "lib",
+      "module_id": 145527854675,
+      "name": "module_169999975223118",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_170000012787820": {
+      "body": {
+        "module_id": 145527854675,
+        "style": {
+          "responsivo_tablet": {
+            "edit": true
+          }
+        },
+        "text_field": "Teste responsivo"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1777574034993,
+      "id": "module_170000012787820",
+      "label": "lib",
+      "module_id": 145527854675,
+      "name": "module_170000012787820",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_17302238521304": {
+      "body": {
+        "column_hidden": false
+      },
+      "module_id": 182687749665,
+      "type": "module"
+    }
+  }
+}

@@ -1,0 +1,546 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "campaign": "a6a2b978-0e90-4221-ab20-84da9b28299f",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2023-07-14T19:42:15.404Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/ebook_post%20%2817%29.png",
+  "featuredImageAltText": "Reputação em tempos de crise econômica: quais são os desafios e as estratégias necessárias",
+  "htmlTitle": "[eBook] Reputação em tempos de crise econômica: quais são os desafios e as estratégias necessárias",
+  "id": "228742467445",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 100
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 100
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1140
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-2",
+                  "params": {
+                    "banner_background": {
+                      "imagem_de_fundo": {
+                        "alt": "pr-lp-ebook-gestacao-da-reputacao-e-crise",
+                        "height": 720,
+                        "loading": "lazy",
+                        "max_height": 720,
+                        "max_width": 2158,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent30.net/hubfs/8917234/pr-lp-ebook-gestacao-da-reputacao-e-crise.png",
+                        "width": 2158
+                      },
+                      "tipo_de_fundo": "background-image"
+                    },
+                    "css_class": "dnd-module",
+                    "logotipo_field": [
+                      {
+                        "alt": "Logo Cortex Branca",
+                        "height": 118,
+                        "loading": "lazy",
+                        "max_height": 118,
+                        "max_width": 581,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent40.net/hub/9391197/hubfs/Marca_Branca.png?width=580&quality=high",
+                        "width": 581
+                      }
+                    ],
+                    "path": "../modules/banners/banner-primary",
+                    "schema_version": 2,
+                    "texto_do_banner": "<h1 class=\"banner__title\" style=\"text-align: center;\">eBook:</h1>\n<h2><strong>Gestão de reputação e crise</strong></h2>\n<h3 style=\"text-align: center;\"><span style=\"color: #ffffff;\">Saiba como usar dados para fortalecer a imagem da sua empresa</span></h3>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p><span>Quem trabalha com comunicação sabe do valor </span><span>da reputação para uma companhia.</span></p>\n<p><span>Não é por acaso que, para 56% dos CCOs (Chief Communications Officer) </span><strong>a imagem corporativa tem impacto nos resultados financeiros da empresa</strong><span>, como revelou uma pesquisa da Reputation Institute.&nbsp;</span></p>\n<p><span>Ao mesmo tempo, esse ativo nunca foi tão frágil como nos dias de hoje. Entre outros fatores,</span><span> </span><strong>o surgimento das redes sociais tornou a imagem das organizações muito mais suscetível ao rápido alastramento de crises</strong><span>.</span></p>\n<p><span>Baixe grátis o eBook “</span><strong>Gestão de Reputação e Crise</strong><span>” e saiba:</span></p>\n<p><span>- </span><span>Como a reputação pode impactar os resultados das organizações;</span></p>\n<p><span>- </span><span>As métricas de mensuração de reputação mais modernas e eficazes;</span></p>\n<p><span>- </span><span>Quais ações tomar diante de crises de imagem;</span></p>\n<p><span>- </span><span>Erros a serem evitados ao gerenciar crises.</span></p>\n<p style=\"font-weight: bold;\">Basta preencher o formulário ao lado!</p>\n<p>&nbsp;</p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-5",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "follow_up_type_automation": true,
+                    "follow_up_type_simple": false,
+                    "form": {
+                      "form_id": "2f634c8a-098c-421f-8b4b-cf8f84504389",
+                      "form_type": "HUBSPOT",
+                      "message": "Thanks for submitting the form.",
+                      "redirect_id": 42347307584,
+                      "response_type": "redirect"
+                    },
+                    "form_follow_ups_workflow_id": 22767131,
+                    "path": "@hubspot/form",
+                    "schema_version": 2,
+                    "title": "Preencha para baixar gratuitamente o eBook"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-6",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-7",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "path": "../modules/components-section/section-video-testimony",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-8",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "section-brand-cta",
+                  "name": "dnd_area-main-module-9",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "path": "/hs-cortex-theme/modules/components-section/section-brand-cta",
+                    "schema_version": 2,
+                    "texto": "<p style=\"font-size: 24px; text-align: center;\"><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Transforme seu impacto de mídia em inteligência</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Monitore o retorno estratégico da comunicação</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Lidere o crescimento</em></span></p>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Entenda como fazer gestão de reputação e prevenir ranhuras de imagem são iniciativas estratégicas em tempos de crise. ",
+  "name": "[PR] eBook - LP - [eBook] Reputação em tempos de crise econômica: quais são os desafios e as estratégias necessárias ([Inbound] Q3'23 - PR - Maturidade)",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "1970-01-01T00:00:00Z",
+  "published": false,
+  "slug": "reputacao-em-tempos-de-crise-economica-0",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/ebook.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T22:34:35.527Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/reputacao-em-tempos-de-crise-economica-0",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_pr"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1648663192019,
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16407979092019": {
+      "body": {
+        "button_cta": {
+          "text_field": "Baixar eBook"
+        },
+        "escolha_o_tipo_de_imagem": "ebook",
+        "image_field": {
+          "alt": "Mockup LP Ebook (11)",
+          "height": 1566,
+          "loading": "lazy",
+          "max_height": 1566,
+          "max_width": 1388,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Mockup%20LP%20Ebook%20(11).png",
+          "width": 1388
+        },
+        "module_id": 62820439703,
+        "tag": "eBook",
+        "title_h1": "<h1><span style=\"font-family: Verdana, Geneva, sans-serif;\"><strong>Reputação em tempos de crise econômica:</strong> quais são os desafios e as estratégias necessárias</span></h1>"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16407979092019",
+      "label": "Main Landing Page",
+      "module_id": 62820439703,
+      "name": "module_16407979092019",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408033469389": {
+      "body": {
+        "item": [
+          {
+            "image_field": {
+              "alt": "Tudo que uma ferramenta de gestão de crise de imagem precista ter (1)",
+              "height": 548,
+              "max_height": 548,
+              "max_width": 1000,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Tudo%20que%20uma%20ferramenta%20de%20gest%C3%A3o%20de%20crise%20de%20imagem%20precista%20ter%20(1).png",
+              "width": 1000
+            },
+            "text_field": "",
+            "title": "Como a crise e seus riscos afetam a reputação corporativa?"
+          },
+          {
+            "image_field": {
+              "alt": "Entenda-a-importancia-de-uma-gestao-de-comunicacao-data-driven-1",
+              "height": 350,
+              "max_height": 350,
+              "max_width": 630,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Entenda-a-importancia-de-uma-gestao-de-comunicacao-data-driven-1.jpg",
+              "width": 630
+            },
+            "text_field": "",
+            "title": "Como usar Inteligência de Comunicação para contornar os efeitos da crise? "
+          },
+          {
+            "image_field": {
+              "alt": "Como-fazer-monitoramento-de-noticias-em-uma-estrategia-de-comunicacao-inteligente_-1",
+              "height": 350,
+              "max_height": 350,
+              "max_width": 630,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Como-fazer-monitoramento-de-noticias-em-uma-estrategia-de-comunicacao-inteligente_-1.jpg",
+              "width": 630
+            },
+            "text_field": "",
+            "title": "Como a solução da Cortex potencializa a Inteligência de Comunicação?"
+          }
+        ],
+        "module_id": 62827009652,
+        "title_h2": "O que você vai encontrar nesse material:"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408033469389",
+      "label": "Slide de conteúdo do material",
+      "module_id": 62827009652,
+      "name": "module_16408033469389",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408200462891": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": true,
+          "form": {
+            "form_id": "2f634c8a-098c-421f-8b4b-cf8f84504389",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_id": 113937193318,
+            "response_type": "redirect"
+          },
+          "notifications_are_overridden": false,
+          "notifications_override_email_addresses": "",
+          "sfdc_campaign": "",
+          "simple_email_for_live_id": 113951928339,
+          "title": "Cadastre-se para receber nosso eBook"
+        },
+        "module_id": 62838101512,
+        "richtext_field": "<p>Essa é uma pergunta que, de tempos em tempos, ronda as mentes de executivos, acionistas, investidores e também de profissionais de Comunicação e Relações Públicas. Afinal, o sobe e desce da economia é cíclico e, cada vez, mais frequente.</p>\n<p>A proteção da reputação organizacional se torna uma tarefa ainda mais difícil em momentos de crise financeira como a que vivemos em âmbito global. Isso porque as empresas são importantes atores da macroeconomia e, portanto, estão sob constante vigilância de uma opinião pública que, por um lado é mais bem-informada e, por outro, age sob os efeitos de fortes emoções.</p>\n<p>Aos profissionais de Comunicação e Relações Públicas, encarregado de proteger o legado reputacional das companhias, cabe agir com eficiência. O que requer entendimento do cenário e abordagens inovadoras para prevenir e tratar potenciais ranhuras na imagem das marcas que defendem.</p>\n<p>Pensando nisso, preparamos este eBook no qual propomos uma reflexão aprofundada e trazemos dicas. Aqui, você vai ver:</p>\n<p>📢 a quantas anda a crise econômica, global e nacionalmente;</p>\n<p>📢 como os períodos de incerteza afetam a imagem das organizações;</p>\n<p>📢 por que e como Comunicação e RP devem lidar com o tema;</p>\n<p>📢 como usar Inteligência de Comunicação para contornar os efeitos da crise;&nbsp;</p>\n<p>📢 e muito mais.</p>\n<p><br><strong>Preencha o formulário e faça download agora mesmo!</strong></p>",
+        "style": {
+          "change_section_custom_form": false,
+          "cor_da_fonte": "black",
+          "form_color": "black",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {},
+            "types": ""
+          }
+        },
+        "title": "Será que a boa reputação é à prova de recessão?"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408200462891",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16408200462891",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_color_2",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415189198955",
+      "label": "Configurar tema de cores",
+      "module_id": 63321694364,
+      "name": "module_16415189198955",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    }
+  }
+}

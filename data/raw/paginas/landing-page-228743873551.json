@@ -1,0 +1,185 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2022-03-07T20:20:28.632Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/LP-header.png",
+  "featuredImageAltText": "",
+  "htmlTitle": "Kit - Análise de dados nos negócios: um passo a passo para a cultura data driven em 2022",
+  "id": "228743873551",
+  "layoutSections": {},
+  "metaDescription": "Neste kit, feito numa parceria entre Cortex e iFood, você entenderá o que é a cultura data driven, principais tipos de análises e como conquistar bons resultados para o seu time.",
+  "name": "[SI] Kit - TR - Análise de dados nos negócios: um passo a passo para a cultura data driven em 2022",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-03-08T18:22:15Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "tr-kit-analise-de-dados-nos-negocios",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/meetup-transmission.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:59:51.989Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/tr-kit-analise-de-dados-nos-negocios",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16407979092019": {
+      "body": {
+        "button_cta": {
+          "text_field": "Assistir à gravação"
+        },
+        "escolha_o_tipo_de_imagem": "meetup",
+        "image_field": {
+          "alt": "LP-header",
+          "height": 877,
+          "loading": "lazy",
+          "max_height": 877,
+          "max_width": 1443,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/LP-header.png",
+          "width": 1443
+        },
+        "module_id": 62820439703,
+        "tag": "Kit",
+        "title_h1": "<h1>Análise de dados nos negócios: um passo a passo para a cultura data driven em 2022</h1>\n<p style=\"font-size: 20px; line-height: 1.15;\">O eBook <strong>foi enviado para o e-mail que você cadastrou</strong> em nosso formulário. Para assistir ao bate-papo, basta clicar no botão abaixo&nbsp;👇</p>"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16407979092019",
+      "label": "Main Landing Page",
+      "module_id": 62820439703,
+      "name": "module_16407979092019",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_neutral",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415189198955",
+      "label": "Configurar tema de cores",
+      "module_id": 63321694364,
+      "name": "module_16415189198955",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": true,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "IFood_logo.svg",
+          "height": 1354,
+          "max_height": 1354,
+          "max_width": 2560,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/IFood_logo.svg",
+          "width": 2560
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "module_id": 63326322746,
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415250535541",
+      "label": "Header",
+      "module_id": 63326322746,
+      "name": "module_16415250535541",
+      "order": 1,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16425300801322": {
+      "body": {
+        "embed_field": {
+          "embed_html": "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/ZAyGELXuksI\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>",
+          "height": 452,
+          "max_height": 113,
+          "max_width": 200,
+          "oembed_response": {
+            "author_name": "Cortex",
+            "author_url": "https://www.youtube.com/c/CORTEXINTELLIGENCE",
+            "height": "113",
+            "html": "<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/9FfdwvhtSJU?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>",
+            "provider_name": "YouTube",
+            "provider_url": "https://www.youtube.com/",
+            "thumbnail_height": "360",
+            "thumbnail_url": "https://i.ytimg.com/vi/9FfdwvhtSJU/hqdefault.jpg",
+            "thumbnail_width": "480",
+            "title": "Meetup Posicionamento da Marca com dados: use o Big Data para ações de Marketing e Comunicação",
+            "type": "video",
+            "version": "1.0",
+            "width": "200"
+          },
+          "oembed_url": "https://youtu.be/9FfdwvhtSJU",
+          "size_type": "exact",
+          "source_type": "html",
+          "width": 800
+        },
+        "module_id": 64178372718
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16425300801322",
+      "label": "embed-video",
+      "module_id": 64178372718,
+      "name": "module_16425300801322",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

@@ -1,0 +1,357 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 4,
+  "createdAt": "2022-07-28T00:56:48.373Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/destaque-caso-de-uso-frotas.png",
+  "featuredImageAltText": "",
+  "htmlTitle": "Acesse informações de contatos de empresas de veículos leves e pesados",
+  "id": "228743873694",
+  "language": "pt-br",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Main",
+            "name": "dnd_area-module-1",
+            "params": {
+              "button": {
+                "link_field": {
+                  "href": "#section-form",
+                  "type": "EXTERNAL"
+                },
+                "texto_do_link": "Quero falar com um consultor"
+              },
+              "css_class": "dnd-module",
+              "image_field": {
+                "alt": "caso de uso - logistico",
+                "height": 837,
+                "loading": "disabled",
+                "max_height": 837,
+                "max_width": 1081,
+                "size_type": "auto",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Mask%20Group.png",
+                "width": 1081
+              },
+              "path": "/cortex-intelligence/sections/pages/use-case/main-case",
+              "schema_version": 2,
+              "smart_type": "NOT_SMART",
+              "style": {
+                "backgroundimage_field": {
+                  "background_position": "MIDDLE_CENTER",
+                  "background_size": "cover",
+                  "src": ""
+                }
+              },
+              "subtitle_2": "Saiba como cumprir a necessidade de qualificação das empresas do setor ao encontrar informações sobre a sua frota e o contato de decisores para negociações.",
+              "tag": "Cargas leves e pesadas",
+              "title": "Acesse informações de contatos de empresas proprietárias de veículos leves e pesados para reduzir o ciclo de vendas e melhorar o ROI",
+              "usar_imagem_como_plano_de_fundo": false,
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Acesse informações de contatos de empresas proprietárias de veículos leves e pesados para reduzir o ciclo de vendas e melhorar o ROI\n",
+  "name": "[SI] Por Caso de uso - Cargas leves e pesadas",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-08-01T20:03:01Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "inteligencia-de-vendas-b2b/cargas-leves-e-pesadas",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "site_page",
+  "templatePath": "cortex-intelligence/templates/use-case.html",
+  "translations": {
+    "en": {
+      "archivedInDashboard": false,
+      "createdAt": "2022-12-21T17:41:51.790Z",
+      "id": 228742037029,
+      "name": "[SI] Por Caso de uso - Cargas leves e pesadas",
+      "publicAccessRules": [],
+      "publicAccessRulesEnabled": false,
+      "publishDate": "2022-12-21T17:54:31Z",
+      "slug": "en/b2b-sales-intelligence/light-and-heavy-duty-companies",
+      "state": "PUBLISHED_OR_SCHEDULED",
+      "updatedAt": "2026-11-26T22:44:13.512Z"
+    }
+  },
+  "updatedAt": "2026-11-26T20:36:56.027Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/inteligencia-de-vendas-b2b/cargas-leves-e-pesadas",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_163171835946125": {
+      "body": {
+        "depoimentos": [
+          {
+            "cargo": "Head of Marketing Analytics",
+            "imagem": {
+              "alt": "testemunho-microsoft",
+              "height": 1252,
+              "loading": "lazy",
+              "max_height": 1252,
+              "max_width": 1310,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/testemunho-microsoft.png",
+              "width": 1310
+            },
+            "nome": "Flavio Godinho ",
+            "texto": "<p>\"A partir do momento que começamos a usar os serviços da Cortex, notamos uma melhora muito grande na qualidade dos dados. Chegamos a 90% de acuracidade dos dados recebidos, o que impactou diretamente nos resultados das nossas campanhas.\"</p>"
+          },
+          {
+            "cargo": "Coordenador de Product Marketing",
+            "imagem": {
+              "loading": "lazy",
+              "size_type": "auto",
+              "src": ""
+            },
+            "nome": "Irving Prochnow ",
+            "texto": "<p>\"Estamos conseguindo ganhar muita escala na nossa operação de dados. Já trabalhamos com dados há 10 anos, mas somente conseguimos este nível de escala depois de começar a trabalhar com a solução Cortex.\"</p>"
+          }
+        ],
+        "lista_de_logos_dos_clientes": "inteligencia_de_vendas_b2b",
+        "module_id": 55312780327
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_163171835946125",
+      "label": "Depoimentos dos Clientes",
+      "module_id": 55312780327,
+      "name": "module_163171835946125",
+      "order": 11,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408200462891": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": false,
+          "form": {
+            "form_id": "1bde6606-cb42-4965-af12-26ab3753adb9",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_url": "https://pages.cortex-intelligence.com/obrigado-solucao-sales-intelligence-b2b",
+            "response_type": "redirect"
+          },
+          "notifications_are_overridden": false,
+          "title": "Preencha o formulário e fale com um especialista!"
+        },
+        "module_id": 62838101512,
+        "richtext_field": "",
+        "style": {
+          "change_section_custom_form": false,
+          "cor_da_fonte": "black",
+          "form_color": "black",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {}
+          }
+        },
+        "title": "Quer bater suas metas com metade do esforço e muito mais previsibilidade?"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408200462891",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16408200462891",
+      "order": 13,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16557416269253": {
+      "body": {
+        "color_theming": "brand_color_3",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16557416269253",
+      "label": "color-theme-config",
+      "module_id": 63321694364,
+      "name": "module_16557416269253",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_165575221356411": {
+      "body": {
+        "intro": "Para empresas de diversos segmentos, o transporte de produtos e insumos é uma questão crucial para a operação. Por isso, as companhias de logística se preocupam com o mapeamento dos serviços de frota para garantir o fechamento de novos negócios, mas encontram dificuldades na qualificação de dados nesse processo.",
+        "item": [
+          {
+            "icon": {
+              "alt": "icone-recrut-sec1-1",
+              "height": 46,
+              "loading": "lazy",
+              "max_height": 46,
+              "max_width": 46,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone-recrut-sec1-1.png",
+              "width": 46
+            },
+            "texto_do_item": "<p><span>Dificuldade em obter informações referentes ao tamanho da frota e a classificação dos veículos entre leves e pesados, aumentando os custos da operação.</span></p>"
+          },
+          {
+            "icon": {
+              "alt": "icone-recrut-sec1-3",
+              "height": 48,
+              "loading": "lazy",
+              "max_height": 48,
+              "max_width": 48,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone-recrut-sec1-3.png",
+              "width": 48
+            },
+            "texto_do_item": "<p>Erros e imprecisões nos dados de contato de decisores para fechamento dos negócios fazem com que a prospecção precise ser feita de forma manual.</p>"
+          },
+          {
+            "icon": {
+              "height": 65,
+              "loading": "lazy",
+              "max_height": 65,
+              "max_width": 54,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%202771.png",
+              "width": 54
+            },
+            "texto_do_item": "<p>Falta de flexibilidade na seleção de parâmetros de busca.</p>"
+          }
+        ],
+        "module_id": 76935915816,
+        "texto": "Essa é a realidade da sua empresa? Então você precisa saber como uma solução de inteligência de vendas B2B vai trazer muito mais qualidade e precisão para a sua análise.",
+        "title": "Estes são alguns desafios para realizar o mapeamento de serviços de frotas:"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_165575221356411",
+      "label": "Desafios",
+      "module_id": 76935915816,
+      "name": "module_165575221356411",
+      "order": 8,
+      "styles": {},
+      "type": "module"
+    },
+    "module_165575257626612": {
+      "body": {
+        "file_field": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Frotas.mp4",
+        "item": [
+          {
+            "icon": {
+              "alt": "icones-canisindiretos-sec2-1",
+              "height": 80,
+              "loading": "lazy",
+              "max_height": 80,
+              "max_width": 80,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icones-canisindiretos-sec2-1.png",
+              "width": 80
+            },
+            "texto": "<p>Confira a representação gráfica de todos os dados coletados pela plataforma e personalize a sua análise. Selecione filtros como modelo, fabricante, cor e veículos registrados em locadoras ou financeiras. Analise também a distribuição geográfica das frotas, e muito mais.</p>",
+            "title": "Painel analítico de mercado com informações sobre frotas e empresas"
+          },
+          {
+            "icon": {
+              "alt": "icone-marketplace-sec2-3",
+              "height": 80,
+              "loading": "lazy",
+              "max_height": 80,
+              "max_width": 80,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone-marketplace-sec2-3.png",
+              "width": 80
+            },
+            "texto": "<p>Descubra o contato dos tomadores de decisão em empresas de logística em todo o país.</p>",
+            "title": "Exportação de contatos profissionais B2B"
+          },
+          {
+            "icon": {
+              "alt": "icone-pagonline-sec2-2",
+              "height": 80,
+              "loading": "lazy",
+              "max_height": 80,
+              "max_width": 80,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone-pagonline-sec2-2.png",
+              "width": 80
+            },
+            "texto": "<p>Integre seus dados e acompanhe o resultado em tempo real, obtenha insights a partir de painéis flexíveis e dispare ações de melhoria. Tudo em um só lugar.</p>",
+            "title": "Integração com CRM e fontes de dados internos com API"
+          },
+          {
+            "icon": {
+              "alt": "icone-marketplace-sec2-4",
+              "height": 80,
+              "loading": "lazy",
+              "max_height": 80,
+              "max_width": 80,
+              "size_type": "auto",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/icone-marketplace-sec2-4.png",
+              "width": 80
+            },
+            "texto": "<p>Tenha acesso às informações detalhadas das empresas que utilizam frota de veículos leves e pesados.</p>",
+            "title": "Exportação de dados sobre as empresas"
+          }
+        ],
+        "module_id": 76939244401,
+        "resultados": {
+          "texto": [
+            "<h3 style=\"font-size: 16px;\">Crescimento da base de parceiros</h3>\n<p style=\"font-size: 16px;\">Com <strong>parâmetros de busca flexíveis</strong> que fornecem dados sobre tamanho de frotas, veículos leves ou pesados, distribuição geográfica, entre outras informações estratégicas.</p>\n<h3><span style=\"font-size: 16px;\">Redução do ciclo de vendas </span></h3>\n<p><span style=\"font-size: 16px;\">Por meio da <strong>identificação de empresas que têm fit com seu negócio</strong> e assertividade dos contatos dos tomadores de decisão.</span><span style=\"font-size: 16px;\"></span></p>\n<h3 style=\"font-size: 16px;\">Melhoria do ROI de Marketing e Vendas</h3>\n<p style=\"font-size: 16px;\">Com o uso da inteligência de dados para automatizar processos e criar estratégias que minimizam os custos e aumentam a receita.</p>"
+          ],
+          "title": "Resultados que a nossa solução pode te ajudar a conquistar:"
+        },
+        "title": "Entenda como a Cortex ajuda a solucionar estes desafios:"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_165575257626612",
+      "label": "Como a Cortex",
+      "module_id": 76939244401,
+      "name": "module_165575257626612",
+      "order": 10,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

@@ -1,0 +1,970 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-04-14T16:54:40.234Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "id": "228742035834",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 156,
+              "g": 61,
+              "r": 110
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 50
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1030
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 245,
+              "g": 235,
+              "r": 255
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1030
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1030
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 150,
+              "g": 45,
+              "r": 100
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1000
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-3",
+                  "params": {
+                    "css": {
+                      "margin-bottom": "20px"
+                    },
+                    "css_class": "dnd-module",
+                    "horizontal_alignment": "LEFT",
+                    "img": {
+                      "alt": "Logotipo Cortex",
+                      "max_height": 21,
+                      "max_width": 120,
+                      "size_type": "auto_custom_max",
+                      "src": "https://pages.cortex-intelligence.com/hubfs/Cortex/Logos%20Cortex/logo%20negativo.png"
+                    },
+                    "path": "@hubspot/linked_image",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-6",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-7",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"text-align: center; font-size: 24px;\"><span style=\"color: #ffffff;\">Meetup - 25/02 - gravado</span></p>\n<h1 style=\"text-align: center;\"><span style=\"color: #ffffff;\">A comunicação 360º e os desafios do </span><br><span style=\"color: #ffffff;\">planejamento estratégico omnichannel</span></h1>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-module-9",
+            "params": {
+              "css_class": "dnd-module",
+              "is_full_width": "true",
+              "path": "@hubspot/video_embed_lp",
+              "schema_version": 2,
+              "url": "https://www.youtube.com/watch?v=X1Rr5BFO5rg"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-10",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 30
+                        },
+                        "left": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "right": {
+                          "units": "px",
+                          "value": 0
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 50
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-11",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "horizontal_alignment": "CENTER",
+                    "html": "<h2 style=\"font-size:40px;\">Conheça os convidados</h2>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-12",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-13",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "horizontal_alignment": "CENTER",
+                          "img": "{\n                  \"src\": \"https://f.hubspotusercontent40.net/hubfs/9391197/placeholders/Ellipse%204.png\"\n                }",
+                          "path": "../modules/components/image_border_radius.module",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-14",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "horizontal_alignment": "CENTER",
+                          "html": "<p style=\"text-align:center;color:purple;font-size: 24px;font-weight: bold;\">Nome Sobrenome</p>\n<p style=\"text-align:center;\">Cargo descritivo e cargo que essa pessoa trabalha no momento</p>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "social-follow",
+                        "name": "dnd_area-main-module-15",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "horizontal_alignment": "CENTER",
+                          "path": "/hs-cortex-theme/modules/components/social-follow",
+                          "schema_version": 2,
+                          "social_link": [
+                            {
+                              "social_account": "facebook-f"
+                            },
+                            {
+                              "social_account": "linkedin-in"
+                            },
+                            {
+                              "social_account": "twitter"
+                            },
+                            {
+                              "social_account": "instagram"
+                            }
+                          ]
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 4,
+                  "x": 0
+                },
+                "4": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-16",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-17",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "horizontal_alignment": "CENTER",
+                          "img": "{\n                  \"src\": \"https://f.hubspotusercontent40.net/hubfs/9391197/placeholders/Ellipse%204.png\"\n                }",
+                          "path": "../modules/components/image_border_radius.module",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-18",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "horizontal_alignment": "CENTER",
+                          "html": "<p style=\"text-align:center;color:purple;font-size: 24px;font-weight: bold;\">Nome Sobrenome</p>\n<p style=\"text-align:center;\">Cargo descritivo e cargo que essa pessoa trabalha no momento</p>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "social-follow",
+                        "name": "dnd_area-main-module-19",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "horizontal_alignment": "CENTER",
+                          "path": "/hs-cortex-theme/modules/components/social-follow",
+                          "schema_version": 2,
+                          "social_link": [
+                            {
+                              "social_account": "facebook-f"
+                            },
+                            {
+                              "social_account": "linkedin-in"
+                            },
+                            {
+                              "social_account": "twitter"
+                            },
+                            {
+                              "social_account": "instagram"
+                            }
+                          ]
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 4,
+                  "x": 4
+                },
+                "8": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-20",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-21",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "horizontal_alignment": "CENTER",
+                          "img": "{\n                  \"src\": \"https://f.hubspotusercontent40.net/hubfs/9391197/placeholders/Ellipse%204.png\"\n                }",
+                          "path": "../modules/components/image_border_radius.module",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-22",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "horizontal_alignment": "CENTER",
+                          "html": "<p style=\"text-align:center;color:purple;font-size: 24px;font-weight: bold;\">Nome Sobrenome</p>\n<p style=\"text-align:center;\">Cargo descritivo e cargo que essa pessoa trabalha no momento</p>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "social-follow",
+                        "name": "dnd_area-main-module-23",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "horizontal_alignment": "CENTER",
+                          "path": "/hs-cortex-theme/modules/components/social-follow",
+                          "schema_version": 2,
+                          "social_link": [
+                            {
+                              "social_account": "facebook-f"
+                            },
+                            {
+                              "social_account": "linkedin-in"
+                            },
+                            {
+                              "social_account": "twitter"
+                            },
+                            {
+                              "social_account": "instagram"
+                            }
+                          ]
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 4,
+                  "x": 8
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-24",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-25",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-26",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "header_tag": "h2",
+                          "path": "@hubspot/header",
+                          "schema_version": 2,
+                          "value": "Sobre o meetup"
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 6,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-27",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-28",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p>É latente como cada dia mais as subdivisões das diferentes áreas da comunicação têm derrubado as paredes que, no passado, as compartimentavam em pequenos segmentos.</p>\n<p>Hoje todas essas áreas se juntam em um único ecossistema de comunicação: Marketing, PR, comunicação interna, SAC 2.0 etc. Enfim, todos os times precisam trabalhar juntos e de forma integrada.</p>\n<p>Por isso, a Cortex preparou um meetup para debater a comunicação 360º e os desafios do planejamento estratégico omnichannel. </p>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-29",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-30",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p>Serão abordados assuntos como:</p>\n<p>✅ O que é comunicação 360º omnichannel e como os dados são fundamentais para que ela aconteça; </p>\n<p>✅ Desafios dos profissionais do mercado de comunicação e mudanças no contexto acadêmico para esse novo cenário;</p>\n<p>✅ Como mudar o mindset para trabalhar de forma integrada e usando os dados a favor da empresa.</p>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-31",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-32",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<h2 style=\"text-align: center;\"><span style=\"color: #ff3c82;\"><em><img src=\"https://pages.cortex-intelligence.com/hubfs/Cortex/Logos%20Cortex/logotipo-pr-branco-128px-8.png\" alt=\"logotipo-pr-branco-128px-8\" width=\"129\" loading=\"lazy\" style=\"width: 129px;\"></em></span></h2>\n<h2 style=\"text-align: center;\"><span style=\"color: #ff3c82;\"><em>Transforme seu impacto de mídia em inteligência<br>Monitore o retorno estratégico da comunicação <br>Lidere o crescimento</em></span><span style=\"color: #ff3c82;\"></span></h2>\n<p>&nbsp;</p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Botão",
+                  "name": "widget_1618418468370",
+                  "params": {
+                    "button_text": "QUERO CONHECER",
+                    "css": {
+                      "border-color": "#FFFFFF",
+                      "border-style": "solid",
+                      "border-width": "1px",
+                      "padding-bottom": "14px",
+                      "padding-top": "14px"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 8243667,
+                    "schema_version": 2,
+                    "style": {
+                      "button_color": {
+                        "color": "#000000",
+                        "opacity": 0
+                      },
+                      "button_hover_color": {
+                        "color": "#CCCCCC",
+                        "opacity": 0
+                      },
+                      "override_default_style": true,
+                      "text_hover_color": {
+                        "color": "#FFFFFF",
+                        "opacity": 100
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "name": "[SI] Meetup - TR - Nome do Material",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "1970-01-01T00:00:00Z",
+  "published": false,
+  "slug": "-temporary-slug-9f05a2e1-e7c8-4e7b-9eb7-f51ec9ed6306",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/landing-page--meetup-transmission_v2.html",
+  "translations": {},
+  "updatedAt": "2022-06-21T21:33:37.620Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/-temporary-slug-9f05a2e1-e7c8-4e7b-9eb7-f51ec9ed6306",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

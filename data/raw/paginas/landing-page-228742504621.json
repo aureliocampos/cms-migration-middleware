@@ -1,0 +1,3200 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [
+    {
+      "id": 52683125052,
+      "path": "cortex-intelligence/css/main.css",
+      "type": "cos_extension_resource"
+    }
+  ],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2026-05-26T19:04:38.899Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "Módulo Pulso Urbano Varejo | Cortex Geofusion",
+  "id": "228742504621",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/banner%20hero-1.png"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 80
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 80
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 80
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 80
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1200
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 18
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 18
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 18
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 18
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/BG%20fundo.png"
+            },
+            "breakpointStyles": {
+              "default": {}
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/bg-lp.png"
+            },
+            "breakpointStyles": {
+              "default": {}
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/bg%20lp-1.jpg"
+            },
+            "breakpointStyles": {
+              "default": {}
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/banner%20hero-3.png"
+            },
+            "breakpointStyles": {
+              "default": {}
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/bg%20lp-1.jpg"
+            },
+            "breakpointStyles": {
+              "default": {}
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/Bg-Webinar-081025.png"
+            },
+            "breakpointStyles": {
+              "default": {}
+            }
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1776691764308",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<h1 style=\"color: revert; background-color: revert; height: revert; line-height: revert; text-decoration-line: revert; vertical-align: revert; width: revert; font-weight: bold;\"><span style=\"color: #ffffff;\">Pulso Urbano: o lançamento da que revela quem passa em frente à fachada da sua loja&nbsp;</span></h1>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_1776693388187",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p>&nbsp;</p>\n<p><span style=\"color: #e8e2e9;\"><span>Decidir o ponto é a escolha mais cara da expansão. 37% das lojas que encerram suas atividades no Brasil fecham por má localização (SEBRAE).</span></span></p>\n<p>&nbsp;</p>\n<p><span style=\"color: #e8e2e9;\">O <span style=\"font-weight: bold;\">Módulo de Inteligência de Mobilidade para o Varejo</span> da Cortex Geofusion qualifica o público passante (gênero, idade e renda)&nbsp;e revela a dinâmica de deslocamento por mês, semana e período do dia.</span></p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Botão",
+                  "name": "widget_1776693106026",
+                  "params": {
+                    "button_text": "Quero acessar a inteligência de mobilidade",
+                    "css": {
+                      "background-color": "#71bda3",
+                      "border-radius": "8px",
+                      "border-style": "solid",
+                      "border-width": "0px",
+                      "padding-bottom": "16px",
+                      "padding-left": "16px",
+                      "padding-right": "16px",
+                      "padding-top": "16px"
+                    },
+                    "css_class": "dnd-module",
+                    "link": {
+                      "href": "#form",
+                      "type": "EXTERNAL"
+                    },
+                    "module_id": 8243667,
+                    "schema_version": 2,
+                    "style": {
+                      "button_color": {
+                        "color": "#87e4c4",
+                        "opacity": 0
+                      },
+                      "button_font": {
+                        "color": "#48085e",
+                        "fallback": "sans-serif",
+                        "font": "REM",
+                        "font_set": "GOOGLE",
+                        "size": 18,
+                        "size_unit": "px",
+                        "styles": {},
+                        "variant": "600"
+                      },
+                      "button_hover_color": {
+                        "color": "#71bda3",
+                        "opacity": 100
+                      },
+                      "horizontal_padding": "",
+                      "override_default_style": true,
+                      "text_hover_color": {
+                        "color": "#741e91",
+                        "opacity": 100
+                      },
+                      "vertical_padding": ""
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1776691801633",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "widget_1776691801415",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "Group 12-1",
+                      "height": 983,
+                      "loading": "disabled",
+                      "max_height": 499,
+                      "max_width": 500,
+                      "size_type": "auto_custom_max",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%2012-1.png",
+                      "width": 985
+                    },
+                    "link": "",
+                    "module_id": 1155231,
+                    "schema_version": 2,
+                    "target": false
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1776694223766",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1776694223547",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<h2 style=\"font-weight: normal;\">&nbsp;</h2>\n<div style=\"width: 40.4226%; color: #53535b; background-color: #ffffff;\">\n<div style=\"width: 467.062px;\">\n<div style=\"width: 467.062px;\">\n<h2 style=\"color: #0e1133;\">Mais de 800 empresas líderes operam sua estratégia</h2>\n<h2 style=\"color: #0e1133;\">de expansão&nbsp;com a Cortex. São&nbsp;28 anos de referência</h2>\n<h2 style=\"color: #0e1133;\">em inteligência geográfica no Brasil.</h2>\n</div>\n</div>\n</div>\n<div style=\"width: 57.4435%; color: #53535b; background-color: #ffffff;\">\n<div style=\"width: 677.156px;\">\n<div style=\"width: 677.156px;\">\n<div style=\"height: auto; width: 102.016px;\">&nbsp;</div>\n</div>\n</div>\n</div>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 5,
+            "x": 0
+          },
+          "5": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17766936457674",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Grid do logotipo",
+                  "name": "widget_1776694200077",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "group_logos": [
+                      {
+                        "logo": {
+                          "alt": "logo-Eletromídia-1",
+                          "height": 196,
+                          "loading": "lazy",
+                          "max_height": 196,
+                          "max_width": 260,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-Eletrom%C3%ADdia-1.png",
+                          "width": 260
+                        }
+                      },
+                      {
+                        "logo": {
+                          "alt": "logo-JCDecaux",
+                          "height": 196,
+                          "loading": "lazy",
+                          "max_height": 196,
+                          "max_width": 260,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-JCDecaux.png",
+                          "width": 260
+                        }
+                      },
+                      {
+                        "logo": {
+                          "alt": "logo-Hering",
+                          "height": 196,
+                          "loading": "lazy",
+                          "max_height": 196,
+                          "max_width": 260,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-Hering.png",
+                          "width": 260
+                        }
+                      },
+                      {
+                        "logo": {
+                          "alt": "logo-Ultragaz",
+                          "height": 196,
+                          "loading": "lazy",
+                          "max_height": 196,
+                          "max_width": 260,
+                          "size_type": "auto_custom_max",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-Ultragaz.png",
+                          "width": 260
+                        }
+                      },
+                      {
+                        "logo": {
+                          "alt": "logo-PagueMenos",
+                          "height": 196,
+                          "loading": "lazy",
+                          "max_height": 196,
+                          "max_width": 260,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-PagueMenos.png",
+                          "width": 260
+                        }
+                      },
+                      {
+                        "logo": {
+                          "alt": "logo-Kumon",
+                          "height": 196,
+                          "loading": "lazy",
+                          "max_height": 196,
+                          "max_width": 260,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-kumon.png",
+                          "width": 260
+                        }
+                      },
+                      {
+                        "logo": {
+                          "alt": "logo-Mackenzie",
+                          "height": 196,
+                          "loading": "lazy",
+                          "max_height": 196,
+                          "max_width": 260,
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-mackenzie.png",
+                          "width": 260
+                        }
+                      }
+                    ],
+                    "module_id": 130792639785,
+                    "schema_version": 2,
+                    "styles": {
+                      "group_logo": {
+                        "group_background": {
+                          "aspect_ratio": "",
+                          "background_color": {}
+                        },
+                        "group_spacing": {
+                          "padding": {
+                            "padding": {
+                              "bottom": {
+                                "value": 0
+                              },
+                              "left": {
+                                "value": 0
+                              },
+                              "right": {
+                                "value": 0
+                              },
+                              "top": {
+                                "value": 0
+                              }
+                            }
+                          }
+                        },
+                        "max_logo_height": 75
+                      },
+                      "group_logo_grid": {
+                        "column_count": 4,
+                        "grid_gap": 0
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 7,
+            "x": 5
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17781602372002",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_17781602372013",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "cell_17781593351502",
+                        "params": {
+                          "css_class": "dnd-column"
+                        },
+                        "rowMetaData": [
+                          {
+                            "cssClass": "dnd-row"
+                          }
+                        ],
+                        "rows": [
+                          {
+                            "0": {
+                              "cells": [],
+                              "cssClass": "",
+                              "cssId": "",
+                              "cssStyle": "",
+                              "name": "cell_1778160590342",
+                              "params": {
+                                "css_class": "dnd-column"
+                              },
+                              "rowMetaData": [
+                                {
+                                  "cssClass": "dnd-row"
+                                },
+                                {
+                                  "cssClass": "dnd-row"
+                                },
+                                {
+                                  "cssClass": "dnd-row"
+                                },
+                                {
+                                  "cssClass": "dnd-row"
+                                },
+                                {
+                                  "cssClass": "dnd-row"
+                                }
+                              ],
+                              "rows": [
+                                {
+                                  "0": {
+                                    "cells": [],
+                                    "cssClass": "",
+                                    "cssId": "",
+                                    "cssStyle": "",
+                                    "label": "Rich text",
+                                    "name": "module_17781602372018",
+                                    "params": {
+                                      "css": {
+                                        "padding-bottom": "0px",
+                                        "padding-left": "0px",
+                                        "padding-right": "0px",
+                                        "padding-top": "0px"
+                                      },
+                                      "css_class": "dnd-module",
+                                      "html": "<h2 style=\"font-size: 30px; font-weight: bold; text-align: left;\"><span style=\"color: #71bda3;\">O Pulso Urbano diz </span></h2>\n<h2 style=\"font-size: 30px; font-weight: bold; text-align: left;\"><span style=\"color: #71bda3;\">o perfil da loja.</span></h2>",
+                                      "module_id": 1155639,
+                                      "schema_version": 2
+                                    },
+                                    "rowMetaData": [],
+                                    "rows": [],
+                                    "type": "custom_widget",
+                                    "w": 12,
+                                    "x": 0
+                                  }
+                                },
+                                {
+                                  "0": {
+                                    "cells": [],
+                                    "cssClass": "",
+                                    "cssId": "",
+                                    "cssStyle": "",
+                                    "label": "Espaçador horizontal",
+                                    "name": "module_17781602372019",
+                                    "params": {
+                                      "css": {
+                                        "padding-bottom": "15px",
+                                        "padding-top": "15px"
+                                      },
+                                      "css_class": "dnd-module",
+                                      "module_id": 1847337,
+                                      "schema_version": 2
+                                    },
+                                    "rowMetaData": [],
+                                    "rows": [],
+                                    "type": "custom_widget",
+                                    "w": 12,
+                                    "x": 0
+                                  }
+                                },
+                                {
+                                  "0": {
+                                    "cells": [],
+                                    "cssClass": "",
+                                    "cssId": "",
+                                    "cssStyle": "",
+                                    "label": "Rich text",
+                                    "name": "module_177815933515011",
+                                    "params": {
+                                      "css_class": "dnd-module",
+                                      "html": "<p style=\"text-align: left;\"><span style=\"color: #ffffff;\">Mil pessoas passando de uma vez ou cem pessoas indo e voltando dez vezes? </span></p>\n<p style=\"text-align: left;\">&nbsp;</p>\n<p style=\"text-align: left;\"><span style=\"color: #ffffff;\">Para um&nbsp;leigo, os dois cenários parecem iguais. Mas são oportunidades comerciais completamente diferentes e que definem o perfil do ponto comercial: o formato ideal da loja, o tipo de cliente, o tamanho que a equipe precisa ter e o horário de pico real. Isso vale tanto para planejar uma nova unidade quanto para gerir as que já estão abertas.</span></p>\n<p style=\"text-align: left;\"><br><span style=\"color: #ffffff;\">O perfil do ponto muda junto ao entorno: novos empreendimentos, alterações de trânsito e sazonalidade provocam variação nas pessoas circulam na localização.&nbsp;</span></p>\n<p style=\"text-align: left;\">&nbsp;</p>\n<h3 style=\"font-size: 20px; text-align: left; font-weight: bold;\"><span style=\"color: #71bda3;\">O Pulso Urbano acompanha esse movimento&nbsp;com dados de mobilidade já integrados à plataforma que você usa.</span></h3>",
+                                      "module_id": 1155639,
+                                      "overrideable": true,
+                                      "schema_version": 2
+                                    },
+                                    "rowMetaData": [],
+                                    "rows": [],
+                                    "type": "custom_widget",
+                                    "w": 12,
+                                    "x": 0
+                                  }
+                                },
+                                {
+                                  "0": {
+                                    "cells": [],
+                                    "cssClass": "",
+                                    "cssId": "",
+                                    "cssStyle": "",
+                                    "label": "Espaçador horizontal",
+                                    "name": "module_1781037496255",
+                                    "params": {
+                                      "css": {
+                                        "padding-bottom": "15px",
+                                        "padding-top": "15px"
+                                      },
+                                      "css_class": "dnd-module",
+                                      "module_id": 1847337,
+                                      "schema_version": 2
+                                    },
+                                    "rowMetaData": [],
+                                    "rows": [],
+                                    "type": "custom_widget",
+                                    "w": 12,
+                                    "x": 0
+                                  }
+                                },
+                                {
+                                  "0": {
+                                    "cells": [],
+                                    "cssClass": "",
+                                    "cssId": "",
+                                    "cssStyle": "",
+                                    "label": "Botão",
+                                    "name": "module_177816023720179",
+                                    "params": {
+                                      "button_text": "Quero acessar a inteligência de mobilidade",
+                                      "css": {
+                                        "background-color": "#71bda3",
+                                        "border-radius": "8px",
+                                        "border-style": "solid",
+                                        "border-width": "0px",
+                                        "padding-bottom": "16px",
+                                        "padding-left": "16px",
+                                        "padding-right": "16px",
+                                        "padding-top": "16px"
+                                      },
+                                      "css_class": "dnd-module",
+                                      "link": {
+                                        "href": "#form",
+                                        "type": "EXTERNAL"
+                                      },
+                                      "module_id": 8243667,
+                                      "schema_version": 2,
+                                      "style": {
+                                        "button_color": {
+                                          "color": "#87e4c4",
+                                          "opacity": 0
+                                        },
+                                        "button_font": {
+                                          "color": "#48085e",
+                                          "fallback": "sans-serif",
+                                          "font": "REM",
+                                          "font_set": "GOOGLE",
+                                          "size": 18,
+                                          "size_unit": "px",
+                                          "styles": {},
+                                          "variant": "600"
+                                        },
+                                        "button_hover_color": {
+                                          "color": "#71bda3",
+                                          "opacity": 100
+                                        },
+                                        "horizontal_padding": "",
+                                        "override_default_style": true,
+                                        "text_hover_color": {
+                                          "color": "#741e91",
+                                          "opacity": 100
+                                        },
+                                        "vertical_padding": ""
+                                      }
+                                    },
+                                    "rowMetaData": [],
+                                    "rows": [],
+                                    "type": "custom_widget",
+                                    "w": 12,
+                                    "x": 0
+                                  }
+                                }
+                              ],
+                              "type": "cell",
+                              "w": 6,
+                              "x": 0
+                            },
+                            "6": {
+                              "cells": [],
+                              "cssClass": "",
+                              "cssId": "",
+                              "cssStyle": "",
+                              "name": "cell_1778160590347",
+                              "params": {
+                                "css_class": "dnd-column"
+                              },
+                              "rowMetaData": [
+                                {
+                                  "cssClass": "dnd-row"
+                                }
+                              ],
+                              "rows": [
+                                {
+                                  "0": {
+                                    "cells": [],
+                                    "cssClass": "",
+                                    "cssId": "",
+                                    "cssStyle": "",
+                                    "label": "Custome Image",
+                                    "name": "widget_1781037522117",
+                                    "params": {
+                                      "css_class": "dnd-module",
+                                      "image": {
+                                        "alt": "Design sem nome-1",
+                                        "height": 960,
+                                        "loading": "lazy",
+                                        "max_height": 960,
+                                        "max_width": 1120,
+                                        "size_type": "auto",
+                                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Design%20sem%20nome-1.gif",
+                                        "width": 1120
+                                      },
+                                      "module_id": 158462458801,
+                                      "schema_version": 2,
+                                      "style": {
+                                        "image_alignment": {
+                                          "desktop": "left",
+                                          "mobile": "center"
+                                        },
+                                        "image_border_radius": {
+                                          "overwrite": false,
+                                          "value": 8
+                                        }
+                                      }
+                                    },
+                                    "rowMetaData": [],
+                                    "rows": [],
+                                    "type": "custom_widget",
+                                    "w": 12,
+                                    "x": 0
+                                  }
+                                }
+                              ],
+                              "type": "cell",
+                              "w": 6,
+                              "x": 6
+                            }
+                          }
+                        ],
+                        "type": "cell",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Espaçador horizontal",
+                  "name": "module_177816023720178",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "16px",
+                      "padding-top": "16px"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 1847337,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17798228152443",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_177982281524410",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_1779822874830",
+                        "params": {
+                          "css": {
+                            "padding-left": "40px",
+                            "padding-right": "40px"
+                          },
+                          "css_class": "dnd-module",
+                          "html": "<h2 style=\"font-size: 30px; font-weight: bold; text-align: center;\"><span style=\"color: #48085e;\">Da contagem de passantes </span></h2>\n<h2 style=\"font-size: 30px; font-weight: bold; text-align: center;\"><span style=\"color: #48085e;\">à inteligência de mobilidade em 5 passos</span><span style=\"color: #ffffff;\"></span></h2>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Espaçador horizontal",
+                        "name": "module_1779822868508",
+                        "params": {
+                          "css": {
+                            "padding-bottom": "15px",
+                            "padding-top": "15px"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 1847337,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_1779822847473",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p style=\"font-size: 16px; font-weight: normal; text-align: center;\">Veja como o Pulso Urbano transforma dados de dispositivos móveis</p>\n<p style=\"font-size: 16px; font-weight: normal; text-align: center;\">em decisões de expansão e gestão de rede, tudo direto na plataforma que você já usa.</p>",
+                    "module_id": 1155639,
+                    "overrideable": true,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Spacer",
+                  "name": "module_177982281524413",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 158736876608,
+                    "overrideable": true,
+                    "schema_version": 2,
+                    "style": {
+                      "background_color": {
+                        "color": "#ffffff",
+                        "opacity": 0
+                      },
+                      "height_desktop_": 32,
+                      "height_mobile_": 24,
+                      "height_tablet_": 32
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_177982281524414",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Custome Image",
+                        "name": "module_177982281524419",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "image": {
+                            "alt": "etapa 1",
+                            "height": 400,
+                            "loading": "lazy",
+                            "max_height": 400,
+                            "max_width": 800,
+                            "size_type": "auto_custom_max",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/etapa%201.png",
+                            "width": 800
+                          },
+                          "module_id": 158462458801,
+                          "overrideable": true,
+                          "schema_version": 2,
+                          "style": {
+                            "image_alignment": {
+                              "desktop": "left",
+                              "mobile": "center"
+                            },
+                            "image_border_radius": {
+                              "overwrite": false,
+                              "value": 8
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_177982281524420",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"text-align: center; font-size: 24px; font-weight: normal;\">&nbsp;</p>\n<p style=\"font-size: 24px; text-align: left; font-weight: bold;\"><span style=\"color: #741e91;\">1. Análise Macro do Pulso<br></span></p>",
+                          "module_id": 1155639,
+                          "overrideable": true,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_177982281524421",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"text-align: center; font-size: 24px; font-weight: normal;\">&nbsp;</p>\n<p>Geramos um Mapa de Calor com a média de passantes da região por mês, semana e período do dia. Você identifica onde a circulação se concentra, quando a rua vive e quando ela esvazia.</p>",
+                          "module_id": 1155639,
+                          "overrideable": true,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_177982281524415",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Custome Image",
+                        "name": "module_177982281524425",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "image": {
+                            "alt": "etapa 2 (1)",
+                            "height": 400,
+                            "loading": "lazy",
+                            "max_height": 400,
+                            "max_width": 800,
+                            "size_type": "auto_custom_max",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/etapa%202%20(1).png",
+                            "width": 800
+                          },
+                          "module_id": 158462458801,
+                          "overrideable": true,
+                          "schema_version": 2,
+                          "style": {
+                            "image_alignment": {
+                              "desktop": "left",
+                              "mobile": "center"
+                            },
+                            "image_border_radius": {
+                              "overwrite": false,
+                              "value": 8
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_1779822815245",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"text-align: center; font-size: 24px; font-weight: normal;\">&nbsp;</p>\n<p style=\"font-size: 24px; font-weight: bold; text-align: left;\"><span style=\"color: #741e91;\">2. Enriquecimento das Unidades<br></span></p>",
+                          "module_id": 1155639,
+                          "overrideable": true,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_17798228152452",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"text-align: center; font-size: 24px; font-weight: normal;\">&nbsp;</p>\n<p style=\"font-size: 16px; text-align: left; font-weight: normal;\">Você poderá fazer o upload da sua base de endereços e ativamos automaticamente as métricas de impacto (total de passagens), alcance (pessoas únicas) e frequência (média de passagens por pessoa) para cada unidade da sua rede.</p>",
+                          "module_id": 1155639,
+                          "overrideable": true,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Spacer",
+                  "name": "module_1779823099157",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 158736876608,
+                    "overrideable": true,
+                    "schema_version": 2,
+                    "style": {
+                      "background_color": {
+                        "color": "#ffffff",
+                        "opacity": 0
+                      },
+                      "height_desktop_": 32,
+                      "height_mobile_": 24,
+                      "height_tablet_": 32
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_17798230142042",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Custome Image",
+                        "name": "module_17798230142047",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "image": {
+                            "alt": "etapa 3 (3)",
+                            "height": 400,
+                            "loading": "lazy",
+                            "max_height": 400,
+                            "max_width": 800,
+                            "size_type": "auto_custom_max",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/etapa%203%20(3).png",
+                            "width": 800
+                          },
+                          "module_id": 158462458801,
+                          "overrideable": true,
+                          "schema_version": 2,
+                          "style": {
+                            "image_alignment": {
+                              "desktop": "left",
+                              "mobile": "center"
+                            },
+                            "image_border_radius": {
+                              "overwrite": false,
+                              "value": 8
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_17798230142048",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"text-align: center; font-size: 24px; font-weight: normal;\">&nbsp;</p>\n<p style=\"font-size: 24px; text-align: left; font-weight: bold;\"><span style=\"color: #741e91;\">3. Definição da Dinâmica do Ponto<br></span></p>",
+                          "module_id": 1155639,
+                          "overrideable": true,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_17798230142049",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"text-align: center; font-size: 24px; font-weight: normal;\">&nbsp;</p>\n<p style=\"font-weight: normal;\">Com alcance e frequência em mãos, você identifica a vocação de cada ponto, por exemplo, se ele serve melhor operações de Rotina, Destino, Compra por Impulso, Conveniência ou Drive-Thru. Cada vocação pede um formato de loja diferente; o ponto certo para uma é o ponto errado para outra.<span style=\"font-weight: bold;\"><br></span></p>",
+                          "module_id": 1155639,
+                          "overrideable": true,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_17798230142043",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Custome Image",
+                        "name": "module_177982301420413",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "image": {
+                            "alt": "etapa 4",
+                            "height": 400,
+                            "loading": "lazy",
+                            "max_height": 400,
+                            "max_width": 800,
+                            "size_type": "auto_custom_max",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/etapa%204.png",
+                            "width": 800
+                          },
+                          "module_id": 158462458801,
+                          "overrideable": true,
+                          "schema_version": 2,
+                          "style": {
+                            "image_alignment": {
+                              "desktop": "left",
+                              "mobile": "center"
+                            },
+                            "image_border_radius": {
+                              "overwrite": false,
+                              "value": 8
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_177982301420414",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"text-align: center; font-size: 24px; font-weight: normal;\">&nbsp;</p>\n<p style=\"font-size: 24px; font-weight: bold; text-align: left;\"><span style=\"color: #741e91;\">4. Análise das Variáveis<br></span></p>",
+                          "module_id": 1155639,
+                          "overrideable": true,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_177982301420415",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 16px; text-align: left; font-weight: normal;\">&nbsp;</p>\n<p style=\"font-size: 16px; text-align: left; font-weight: normal;\">É possível usar as métricas de impacto, alcance e frequência para agrupar unidades com o mesmo perfil de mobilidade.</p>",
+                          "module_id": 1155639,
+                          "overrideable": true,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Spacer",
+                  "name": "module_1779823154980",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 158736876608,
+                    "overrideable": true,
+                    "schema_version": 2,
+                    "style": {
+                      "background_color": {
+                        "color": "#ffffff",
+                        "opacity": 0
+                      },
+                      "height_desktop_": 32,
+                      "height_mobile_": 24,
+                      "height_tablet_": 32
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_17798231422532",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Custome Image",
+                        "name": "module_17798231422537",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "image": {
+                            "alt": "etapa 5",
+                            "height": 400,
+                            "loading": "lazy",
+                            "max_height": 400,
+                            "max_width": 800,
+                            "size_type": "auto_custom_max",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/etapa%205.png",
+                            "width": 800
+                          },
+                          "module_id": 158462458801,
+                          "overrideable": true,
+                          "schema_version": 2,
+                          "style": {
+                            "image_alignment": {
+                              "desktop": "left",
+                              "mobile": "center"
+                            },
+                            "image_border_radius": {
+                              "overwrite": false,
+                              "value": 8
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_17798231422538",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"text-align: center; font-size: 24px; font-weight: normal;\">&nbsp;</p>\n<p style=\"font-size: 24px; text-align: left; font-weight: bold;\"><span style=\"color: #741e91;\">5. &nbsp;Performance das Unidades<br></span></p>",
+                          "module_id": 1155639,
+                          "overrideable": true,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_17798231422539",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"text-align: center; font-size: 24px; font-weight: normal;\">&nbsp;</p>\n<p>Curva horária, sazonalidade e classificação do entorno, para cada unidade. Para ajustar horário de funcionamento, dimensionamento de equipe e ações de marketing local com base no comportamento real do passante.</p>",
+                          "module_id": 1155639,
+                          "overrideable": true,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_17798231422533",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_177982314225315",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"text-align: center; font-size: 24px; font-weight: normal;\">&nbsp;</p>\n<p style=\"font-size: 16px; text-align: left; font-weight: normal;\">&nbsp;</p>",
+                          "module_id": 1155639,
+                          "overrideable": true,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Spacer",
+                  "name": "module_17798228152453",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 158736876608,
+                    "overrideable": true,
+                    "schema_version": 2,
+                    "style": {
+                      "background_color": {
+                        "color": "#ffffff",
+                        "opacity": 0
+                      },
+                      "height_desktop_": 32,
+                      "height_mobile_": 24,
+                      "height_tablet_": 32
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_177982281524511",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Spacer",
+                        "name": "module_177982281524513",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "module_id": 158736876608,
+                          "overrideable": true,
+                          "schema_version": 2,
+                          "style": {
+                            "background_color": {
+                              "color": "#ffffff",
+                              "opacity": 0
+                            },
+                            "height_desktop_": 32,
+                            "height_mobile_": 24,
+                            "height_tablet_": 32
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17781602147292",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_177816021472912",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<h2 style=\"font-size: 30px; font-weight: bold;\"><span style=\"color: #ffffff;\">Por que ativar agora?&nbsp;</span></h2>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Espaçador horizontal",
+                  "name": "module_1779891506273",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "15px",
+                      "padding-top": "15px"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 1847337,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_177816021472913",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p><span style=\"color: #f3f1f4;\">Os mesmos dados de sociodemografia que guiam sua expansão agora qualificam também o público que passa em frente a cada unidade, para escolher novos pontos e para entender o que faz suas melhores lojas performarem.</span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Divisor",
+                  "name": "module_1779891408279",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 8247500,
+                    "schema_version": 2,
+                    "styles": {
+                      "alignment": {
+                        "alignment": {
+                          "horizontal_align": "CENTER"
+                        }
+                      },
+                      "line": {
+                        "color": {
+                          "color": "#71bda3",
+                          "opacity": 100
+                        },
+                        "style": "solid",
+                        "thickness": 1
+                      },
+                      "size": {
+                        "width": 100
+                      },
+                      "spacing": {
+                        "spacing": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": "10"
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": "10"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_177816021472914",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p style=\"font-weight: normal;\"><span style=\"color: #e8e2e9;\"><span style=\"line-height: 1.15;\"><strong>Inteligência de mobilidade: </strong><span style=\"font-weight: normal;\">precisão na qualificação da população flutuante (Gênero, Idade e Renda) baseada em dados robustos sobre a população, trabalhadores e o local noturno de descanso.</span><br></span></span><span style=\"color: #e8e2e9;\"></span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Divisor",
+                  "name": "module_177816021472915",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 8247500,
+                    "schema_version": 2,
+                    "styles": {
+                      "alignment": {
+                        "alignment": {
+                          "horizontal_align": "CENTER"
+                        }
+                      },
+                      "line": {
+                        "color": {
+                          "color": "#71bda3",
+                          "opacity": 100
+                        },
+                        "style": "solid",
+                        "thickness": 1
+                      },
+                      "size": {
+                        "width": 100
+                      },
+                      "spacing": {
+                        "spacing": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": "10"
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": "10"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_177816021472916",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p style=\"font-weight: bold;\"><span style=\"color: #e8e2e9;\"><span>Expansão baseada no perfil do ponto: <span style=\"font-weight: normal;\">selecione&nbsp;endereços pela compatibilidade com seu formato de loja.</span></span></span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Divisor",
+                  "name": "module_177816021472917",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 8247500,
+                    "schema_version": 2,
+                    "styles": {
+                      "alignment": {
+                        "alignment": {
+                          "horizontal_align": "CENTER"
+                        }
+                      },
+                      "line": {
+                        "color": {
+                          "color": "#71bda3",
+                          "opacity": 100
+                        },
+                        "style": "solid",
+                        "thickness": 1
+                      },
+                      "size": {
+                        "width": 100
+                      },
+                      "spacing": {
+                        "spacing": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": "10"
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": "10"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_177816021472918",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<ol>\n<li><span style=\"color: #e8e2e9;\"><strong>Sazonalidade e variações do fluxo: </strong>utilize dados de fluxo mensal, semanal, diário e por período do dia para otimizar o funcionamento da loja e ações promocionais.<br></span></li>\n</ol>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Divisor",
+                  "name": "module_1778163267560",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 8247500,
+                    "schema_version": 2,
+                    "styles": {
+                      "alignment": {
+                        "alignment": {
+                          "horizontal_align": "CENTER"
+                        }
+                      },
+                      "line": {
+                        "color": {
+                          "color": "#71bda3",
+                          "opacity": 100
+                        },
+                        "style": "solid",
+                        "thickness": 1
+                      },
+                      "size": {
+                        "width": 100
+                      },
+                      "spacing": {
+                        "spacing": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": "10"
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": "10"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Espaçador horizontal",
+                  "name": "module_1779891529851",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "15px",
+                      "padding-top": "15px"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 1847337,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Botão",
+                  "name": "module_177816021472920",
+                  "params": {
+                    "button_text": "Quero acessar a inteligência de mobilidade",
+                    "css": {
+                      "background-color": "#71bda3",
+                      "border-radius": "8px",
+                      "border-style": "solid",
+                      "border-width": "0px",
+                      "padding-bottom": "16px",
+                      "padding-left": "16px",
+                      "padding-right": "16px",
+                      "padding-top": "16px"
+                    },
+                    "css_class": "dnd-module",
+                    "link": {
+                      "href": "#form",
+                      "type": "EXTERNAL"
+                    },
+                    "module_id": 8243667,
+                    "schema_version": 2,
+                    "style": {
+                      "button_color": {
+                        "color": "#87e4c4",
+                        "opacity": 0
+                      },
+                      "button_font": {
+                        "color": "#48085e",
+                        "fallback": "sans-serif",
+                        "font": "REM",
+                        "font_set": "GOOGLE",
+                        "size": 18,
+                        "size_unit": "px",
+                        "styles": {},
+                        "variant": "600"
+                      },
+                      "button_hover_color": {
+                        "color": "#71bda3",
+                        "opacity": 100
+                      },
+                      "horizontal_padding": "",
+                      "override_default_style": true,
+                      "text_hover_color": {
+                        "color": "#741e91",
+                        "opacity": 100
+                      },
+                      "vertical_padding": ""
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1778163305805",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Custome Image",
+                  "name": "widget_1781037549129",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "image": {
+                      "alt": "Cópia de Sem nome",
+                      "height": 960,
+                      "loading": "lazy",
+                      "max_height": 960,
+                      "max_width": 1120,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/C%C3%B3pia%20de%20Sem%20nome.gif",
+                      "width": 1120
+                    },
+                    "module_id": 158462458801,
+                    "schema_version": 2,
+                    "style": {
+                      "image_alignment": {
+                        "desktop": "left",
+                        "mobile": "center"
+                      },
+                      "image_border_radius": {
+                        "overwrite": false,
+                        "value": 8
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1781114867667",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_17767154622983",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p style=\"text-align: center; font-size: 24px; font-weight: normal;\">&nbsp;</p>\n<p style=\"font-size: 24px; text-align: left; font-weight: bold;\"><span style=\"color: #ffffff; font-size: 30px;\">Veja o que especialistas como você dizem sobre a Cortex Geofusion</span></p>\n<p style=\"font-size: 24px; font-weight: bold; text-align: left;\">&nbsp;</p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 4,
+            "x": 0
+          },
+          "4": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17767151948953",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1776715599990",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Vídeo",
+                        "name": "widget_1776715744149",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "embed_field": {
+                            "source_type": "oembed"
+                          },
+                          "hubspot_video": {
+                            "height": 1920,
+                            "max_height": 600,
+                            "max_width": 338,
+                            "player_id": 228746993511,
+                            "player_type": "hsvideo2",
+                            "size_type": "auto_custom_max",
+                            "width": 1080
+                          },
+                          "module_id": 159099838802,
+                          "oembed_thumbnail": {
+                            "loading": "disabled",
+                            "src": ""
+                          },
+                          "schema_version": 2,
+                          "style_options": {
+                            "oembed_thumbnail_play_button_color": {
+                              "color": "#741e91",
+                              "opacity": 100
+                            }
+                          },
+                          "video_type": "hubspot_video"
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_1776715593196",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 24px; font-weight: normal; text-align: left;\">&nbsp;</p>\n<p style=\"font-size: 18px; font-weight: bold; text-align: center;\"><span style=\"color: #ffffff;\">Diretor de Expansão - Petz</span></p>\n<p style=\"font-size: 18px; font-weight: bold; text-align: center;\"><span style=\"color: #ffffff;\"></span><br><span style=\"color: #e8e2e9; font-weight: normal; font-size: 16px;\">Bruno Romanzini&nbsp; &nbsp;&nbsp; &nbsp;</span></p>\n<p style=\"font-size: 24px; font-weight: bold; text-align: left;\">&nbsp;</p>\n<p style=\"font-size: 24px; font-weight: bold; text-align: left;\">&nbsp;</p>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1781114924366",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Vídeo",
+                        "name": "module_17811149243664",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "embed_field": {
+                            "source_type": "oembed"
+                          },
+                          "hubspot_video": {
+                            "height": 1920,
+                            "max_height": 600,
+                            "max_width": 338,
+                            "player_id": 228746993517,
+                            "player_type": "hsvideo2",
+                            "size_type": "auto_custom_max",
+                            "width": 1080
+                          },
+                          "module_id": 159099838802,
+                          "oembed_thumbnail": {
+                            "loading": "disabled",
+                            "src": ""
+                          },
+                          "schema_version": 2,
+                          "style_options": {
+                            "oembed_thumbnail_play_button_color": {
+                              "color": "#741e91",
+                              "opacity": 100
+                            }
+                          },
+                          "video_type": "hubspot_video"
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "module_17811149243665",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 24px; font-weight: normal; text-align: left;\">&nbsp;</p>\n<p style=\"font-size: 18px; font-weight: bold; text-align: center;\"><span style=\"color: #ffffff;\">Consultora de Expansão SR. - </span></p>\n<p style=\"font-size: 18px; font-weight: bold; text-align: center;\"><span style=\"color: #ffffff;\">Casa do Construtor</span></p>\n<p style=\"font-size: 18px; font-weight: bold; text-align: center;\"><span style=\"color: #ffffff;\"></span><br><span style=\"font-size: 16px; font-weight: normal; color: #e8e2e9;\">Denise Vallongo Barella</span></p>\n<p style=\"font-size: 18px; font-weight: bold; text-align: center;\"><span style=\"color: #e8e2e9; font-size: 16px; font-weight: normal; letter-spacing: 0.1px; background-color: transparent;\">&nbsp;&nbsp;</span></p>\n<p style=\"font-size: 24px; font-weight: bold; text-align: left;\">&nbsp;</p>\n<p style=\"font-size: 24px; font-weight: bold; text-align: left;\">&nbsp;</p>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 8,
+            "x": 4
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17798255962913",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_17798255962919",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<h2 style=\"font-size: 30px; font-weight: bold;\"><span style=\"color: #ffffff;\">Perguntas frequentes</span></h2>\n<ul>\n<li>&nbsp;</li>\n</ul>",
+                    "module_id": 1155639,
+                    "overrideable": true,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_177982559629110",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p>&nbsp;</p>\n<p>&nbsp;</p>",
+                    "module_id": 1155639,
+                    "overrideable": true,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Espaçador horizontal",
+                  "name": "module_177982559629111",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "24px",
+                      "padding-left": "24px",
+                      "padding-right": "24px",
+                      "padding-top": "24px"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 1847337,
+                    "overrideable": true,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Espaçador horizontal",
+                  "name": "module_177982559629112",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "24px",
+                      "padding-left": "24px",
+                      "padding-right": "24px",
+                      "padding-top": "24px"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 1847337,
+                    "overrideable": true,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 5,
+            "x": 0
+          },
+          "5": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17798255962914",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Accordion",
+                  "name": "module_177982559629116",
+                  "params": {
+                    "accordion": [
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p><span style=\"color: #e8e2e9;\"><strong>Sim</strong>. Você pode fazer o upload de qualquer endereço para comparação, inclusive de concorrentes.</span></p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "Consigo saber se o fluxo na frente do meu concorrente é maior que o meu?"
+                      },
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p><span style=\"color: #e8e2e9;\">São as métricas de volume do Pulso Urbano.</span></p>\n<ul>\n<li style=\"color: #1f1f1f;\"><span style=\"color: #e8e2e9;\"><strong>Alcance: </strong>Número de pessoas únicas que passaram pelo ponto no período analisado.</span></li>\n<li style=\"color: #1f1f1f;\"><span style=\"color: #e8e2e9;\"><strong>Impacto:</strong> Volume total de passantes <span style=\"color: #b9a8bd;\">→ se uma mesma pessoa passar 10 vezes na frente da loja, ela conta como 1 no alcance e 10 no impacto.</span></span></li>\n<li style=\"color: #1f1f1f;\"><span style=\"color: #e8e2e9;\"><strong>Frequência:</strong> Média de vezes que cada pessoa única passou pelo local dentro do período analisado.</span></li>\n</ul>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "O que significam as métricas de alcance, impacto e frequência?"
+                      },
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p><span style=\"color: #e8e2e9;\">Nossas fontes coletam sinais de<strong> aplicativos de telefones celulares </strong>que, quando consentido pelo usuário do aplicativo, periodicamente enviam informações, incluindo localização. A Cortex então processa esses sinais cruzando-os com nossa base proprietária de sociodemografia para inferir o perfil (gênero, renda e idade) de quem circula pelas ruas.</span></p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "Como estes dados do Pulso Urbano são gerados?"
+                      },
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p><span>Trabalhamos com uma média mensal de, no mínimo, 150 milhões de dispositivos únicos, com cerca de 16 bilhões de pin points, cobrindo todos os municípios do Brasil. É uma base robusta e representativa da circulação real no país.</span></p>\n<p><br><br></p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "Qual é a consistência estatística dos dados de mobilidade? Qual é a representatividade da amostra?"
+                      },
+                      {
+                        "closing_icon": {
+                          "name": "angle-up",
+                          "type": "SOLID",
+                          "unicode": "f106"
+                        },
+                        "content": "<p><span>O Fluxo de Passantes estima a circulação semanal de uma região e segue disponível na plataforma — é um dado sólido para leitura territorial. O Pulso Urbano é a camada dinâmica de mobilidade: mostra a variação por mês, semana e período do dia, qualifica quem passa por gênero, idade e renda, e revela a vocação do ponto. Um complementa o outro.</span></p>\n<p><br><br></p>",
+                        "icon": {
+                          "name": "angle-down",
+                          "type": "SOLID",
+                          "unicode": "f107"
+                        },
+                        "title": "Qual a diferença entre o Fluxo de Passantes que já uso e o Pulso Urbano?"
+                      }
+                    ],
+                    "css_class": "dnd-module",
+                    "enable_box_shadow": false,
+                    "group_module_id": {
+                      "enable_module_id": false,
+                      "enter_module_id": "ac-accordion"
+                    },
+                    "module_id": 158462458800,
+                    "overrideable": true,
+                    "schema_version": 2,
+                    "style": {
+                      "accordions": {
+                        "background_color": {
+                          "color_field": {
+                            "color": "#741e91",
+                            "opacity": 100
+                          },
+                          "overwrite": true
+                        },
+                        "border": {
+                          "border": {
+                            "bottom": {
+                              "color": "#FF0201",
+                              "opacity": 100,
+                              "style": "none",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            },
+                            "left": {
+                              "color": "#FF0201",
+                              "opacity": 100,
+                              "style": "none",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            },
+                            "right": {
+                              "color": "#FF0201",
+                              "opacity": 100,
+                              "style": "none",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            },
+                            "top": {
+                              "color": "#FF0201",
+                              "opacity": 100,
+                              "style": "none",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            }
+                          }
+                        },
+                        "corners": {
+                          "corner_radius": 8,
+                          "overwrite": false
+                        },
+                        "max_width": {
+                          "enable": true,
+                          "value": 980
+                        },
+                        "spacing": {
+                          "spacing": {
+                            "margin": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "top": {}
+                            },
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 40
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 40
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 20
+                              }
+                            }
+                          },
+                          "spacing_mobile": {
+                            "margin": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 30
+                              },
+                              "top": {}
+                            },
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 20
+                              },
+                              "left": {
+                                "units": "px",
+                                "value": 15
+                              },
+                              "right": {
+                                "units": "px",
+                                "value": 15
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 20
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "content": {
+                        "font": {
+                          "font_field": {
+                            "color": "#e8e2e9",
+                            "fallback": "sans-serif",
+                            "font": "REM",
+                            "font_set": "GOOGLE",
+                            "size": 16,
+                            "styles": {},
+                            "variant": "regular"
+                          },
+                          "overwrite": true
+                        }
+                      },
+                      "icon": {
+                        "color": {
+                          "color": "#71bda3",
+                          "opacity": 100
+                        },
+                        "override_icon_color": true
+                      },
+                      "title": {
+                        "text": {
+                          "font": {
+                            "color": "#FFFFFF",
+                            "fallback": "sans-serif",
+                            "font": "REM",
+                            "font_set": "GOOGLE",
+                            "size": 16,
+                            "styles": {},
+                            "variant": "regular"
+                          },
+                          "override_font": true,
+                          "transform": "none"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 7,
+            "x": 5
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17768149871052",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_1776815678870",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p style=\"text-align: center; font-size: 24px; font-weight: normal;\">&nbsp;</p>\n<a id=\"form\" data-hs-anchor=\"true\"></a>\n<p style=\"font-size: 30px; text-align: left; font-weight: normal;\"><span style=\"color: #ffffff;\">Sua rede já tem os pontos. O Pulso Urbano mostra quem os move.&nbsp;</span></p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_17768193004133",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p><span style=\"color: #ffffff;\">Preencha agora o formulário </span><span style=\"color: #ffffff;\">e fale </span><span style=\"color: #ffffff;\"></span><span style=\"color: #ffffff;\">com um de nossos especialistas!</span></p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17768149871053",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Formulário",
+                  "name": "widget_1776815007071",
+                  "params": {
+                    "child_css": {
+                      "button": {
+                        "background-color": "#71bda3",
+                        "border-radius": "21px",
+                        "border-width": "0px",
+                        "color": "#48085e",
+                        "font-size": "18px",
+                        "font-weight": "bold",
+                        "padding-bottom": "11px",
+                        "padding-left": "11px",
+                        "padding-right": "11px",
+                        "padding-top": "11px"
+                      },
+                      "fieldAlignment": {
+                        "text-align": "LEFT"
+                      },
+                      "input": {
+                        "background-color": "#d0c5d3",
+                        "border-color": "#b9a8bd",
+                        "color": "#534257"
+                      },
+                      "label": {
+                        "color": "#534257"
+                      },
+                      "richText": {
+                        "color": "#48085e",
+                        "text-align": "left"
+                      }
+                    },
+                    "css": {
+                      "background-color": "#ffffff",
+                      "border-color": "#71bda3",
+                      "border-radius": "20px",
+                      "border-style": "none",
+                      "border-width": "3px",
+                      "padding-bottom": "24px",
+                      "padding-left": "24px",
+                      "padding-right": "24px",
+                      "padding-top": "24px"
+                    },
+                    "css_class": "dnd-module",
+                    "follow_up_type_automation": false,
+                    "follow_up_type_simple": false,
+                    "form": {
+                      "form_id": "337a05b6-f80e-461a-be6e-97e2d788cd23",
+                      "form_type": "HUBSPOT",
+                      "message": "Obrigado por enviar o formulário.",
+                      "redirect_id": 215683643504,
+                      "response_type": "redirect"
+                    },
+                    "form_follow_ups_workflow_id": "",
+                    "module_id": 1155238,
+                    "notifications_are_overridden": false,
+                    "notifications_override_email_addresses": "",
+                    "schema_version": 2,
+                    "sfdc_campaign": "",
+                    "simple_email_for_live_id": "",
+                    "title": ""
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "metaDescription": "Descubra como o Pulso Urbano transforma dados de mobilidade em decisões estratégicas para o varejo, otimizando a performance das suas unidades com inteligência geográfica.",
+  "name": "[GEO] Landing page - Pulso Urbano - Varejo - Clientes",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2026-05-27T20:15:01Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "pulso-urbano-varejo-clientes",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "Academy-copy/templates/event-listing.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:33:47.392Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/pulso-urbano-varejo-clientes",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

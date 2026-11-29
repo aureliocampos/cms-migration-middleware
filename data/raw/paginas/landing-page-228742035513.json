@@ -1,0 +1,408 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Rafael Felix",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-03-02T13:24:41.704Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "https://f.hubspotusercontent30.net/hubfs/8917234/pr-banner-social-meetup-indice-inbound-pr.png",
+  "featuredImageAltText": "[webinar]  Inbound PR: comunicação e marketing integrados ",
+  "htmlTitle": "[webinar] Inbound PR: comunicação e marketing integrados ",
+  "id": "228742035513",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 156,
+              "g": 61,
+              "r": 110
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 70
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 70
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1614607582158",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Logotipo",
+                  "name": "widget_1614607656828",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "logo negativo-2",
+                      "height": 20,
+                      "override_inherited_src": true,
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/logo%20negativo-2.png",
+                      "width": 120
+                    },
+                    "module_id": 1155232,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "widget_1614607581941",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div style=\"text-align: center; font-size: 20px;\"><span>&nbsp;</span></div>\n<div style=\"text-align: center; font-size: 20px;\"><span style=\"color: #ffffff;\">Meetup gravado</span></div>\n<div style=\"text-align: center;\">&nbsp;</div>\n<div style=\"text-align: center; font-size: 40px;\"><span style=\"color: #ffffff;\"><strong>Inbound PR:</strong></span><br><span style=\"color: #ffffff;\"><strong>comunicação e marketing integrados</strong></span></div>\n<div style=\"text-align: center;\">&nbsp;</div>\n<div style=\"text-align: center; font-size: 20px;\">&nbsp;</div>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16146078992232",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Video",
+                  "name": "widget_1614607899222",
+                  "params": {
+                    "css": {
+                      "padding-left": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "embed_field": {
+                      "height": 113,
+                      "max_height": 113,
+                      "max_width": 200,
+                      "oembed_response": {
+                        "author_name": "CORTEX INTELLIGENCE",
+                        "author_url": "https://www.youtube.com/channel/UCjdeJIfiL06ytSWxvGTiL5A",
+                        "height": "113",
+                        "html": "<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/6nozuXrkT0Q?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>",
+                        "provider_name": "YouTube",
+                        "provider_url": "https://www.youtube.com/",
+                        "thumbnail_height": "360",
+                        "thumbnail_url": "https://i.ytimg.com/vi/6nozuXrkT0Q/hqdefault.jpg",
+                        "thumbnail_width": "480",
+                        "title": "Meetup Inbound PR: comunicação e marketing integrados - 12/11/2020",
+                        "type": "video",
+                        "version": "1.0",
+                        "width": "200"
+                      },
+                      "oembed_url": "https://youtu.be/6nozuXrkT0Q",
+                      "size_type": "auto_full_width",
+                      "source_type": "oembed",
+                      "width": 200
+                    },
+                    "module_id": 35056501883,
+                    "schema_version": 2,
+                    "video_type": "embed"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-5",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-6",
+                  "params": {
+                    "coluna_de_texto_1": "<h2>Sobre o meetup</h2>\n<p><span>Não é novidade que o Big Data e a ciência de dados vêm ganhando cada vez mais espaço nos times de marketing e comunicação de empresas que valorizam uma estrutura organizacional data driven. </span><strong>Afinal, companhias que destinam recursos à inteligência de dados tendem a gerar 53% mais receita do que as outras</strong><span>, segundo dados da TNS Research.</span></p>\n<p><span>Tal mindset impulsiona transformações nos departamentos de comunicação e marketing. Uma delas é a maior aproximação das duas áreas. É daí que nascem conceitos como o </span><strong>Inbound PR</strong><span>.</span></p>\n<p><span>Mas o que ele significa? Denomina exatamente a</span><span> </span><strong>estratégia de conectar objetivos de negócio com RP, marketing, tecnologia e vendas</strong><span>. Tudo, claro, com dados para apoiar as tomadas de decisão.</span></p>\n<p><span>Para debater o tema, convidamos </span><strong>os especialistas Bruno Pimentel</strong><span>, profissional com mais de 20 anos de experiência em Marketing Digital, Tecnologia e Inovação, Compra de Mídia Digital (Search, Display, Social Ads) e Data Analytics; e </span><strong>Cláudio Bruno</strong><span>, jornalista especializado em ciência de dados, que trabalha com mensuração e análise de mídia para estratégia de comunicação desde 2006.</span></p>\n<p>&nbsp;</p>",
+                    "coluna_de_texto_2": "<p><span>O meetup abordou tópicos como:</span></p>\n<p><span>✅ </span><span>O que é Inbound PR;</span></p>\n<p><span>✅Como o trabalho de SEO está alinhado às estratégias de comunicação com a imprensa;</span></p>\n<p><span>✅ Como dados, performance e PR devem estar interligados;</span></p>\n<p><span>✅ Como a comunicação corporativa pode impactar diretamente nos resultados dos negócios;</span></p>\n<p><span>✅ Dúvidas dos participantes e muito mais!</span></p>\n<p><span>✅ Explicou insights gerais sobre o que funciona na estratégia de Inbound PR;</span></p>\n<p><span>✅ Informou que métricas devem ser utilizadas para avaliar a efetividade dessas ações;<br><br></span><span>✅ Trouxe cases de empresas que se destacaram em Inbound PR no Natal e na Black Friday.</span></p>\n<p>&nbsp;</p>",
+                    "css_class": "dnd-module",
+                    "path": "../modules/two-column-text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "grupo_de_convidados": [
+                      {
+                        "border_radius": 100,
+                        "border_size": 5,
+                        "cargo": "Evangelista de dados na Cortex",
+                        "image_field": {
+                          "alt": "palestrante-webinar-caco",
+                          "height": 180,
+                          "loading": "lazy",
+                          "max_height": 200,
+                          "max_width": 200,
+                          "size_type": "exact",
+                          "src": "https://f.hubspotusercontent30.net/hubfs/8917234/palestrante-webinar-caco.jpg",
+                          "width": 180
+                        },
+                        "nome": "Cláudio Bruno"
+                      },
+                      {
+                        "border_color": {
+                          "color": "#6E3D9C",
+                          "opacity": 100
+                        },
+                        "border_radius": 100,
+                        "border_size": 5,
+                        "cargo": "Especialista em Marketing Digital﻿",
+                        "image_field": {
+                          "alt": "meetup-inbound-pr-bruno-pimentel",
+                          "height": 180,
+                          "loading": "lazy",
+                          "max_height": 389,
+                          "max_width": 389,
+                          "size_type": "exact",
+                          "src": "https://f.hubspotusercontent30.net/hubfs/8917234/meetup-inbound-pr-bruno-pimentel.jpg",
+                          "width": 180
+                        },
+                        "nome": "Bruno Pimentel"
+                      },
+                      {
+                        "border_color": {
+                          "color": "#6E3D9C",
+                          "opacity": 100
+                        },
+                        "border_radius": 100,
+                        "border_size": 5,
+                        "cargo": "Product Marketing Manager PR na Cortex (mediador)",
+                        "image_field": {
+                          "alt": "meetup-inbound-pr-lucas-rangel",
+                          "height": 378,
+                          "loading": "lazy",
+                          "max_height": 180,
+                          "max_width": 180,
+                          "size_type": "auto_custom_max",
+                          "src": "https://f.hubspotusercontent30.net/hubfs/8917234/meetup-inbound-pr-lucas-rangel.jpg",
+                          "width": 378
+                        },
+                        "nome": "Lucas Rangel"
+                      }
+                    ],
+                    "path": "../modules/components/cards-people",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Saiba como a Comunicação e marketing se integram pelo uso de dados ",
+  "name": "[PR] Meetup - TR - 12/11/2020 - Inbound PR: comunicação e marketing integrados (transmissao-meetup-inbound-pr-12-11)",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-03-02T13:41:41Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "transmissao-meetup-inbound-pr-12-11",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "hs-cortex-theme/templates/landing-page--meetup.html",
+  "translations": {},
+  "updatedAt": "2023-12-08T13:09:16.644Z",
+  "updatedById": "26184664",
+  "url": "https://52375546.hs-sites.com/transmissao-meetup-inbound-pr-12-11",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_pr"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

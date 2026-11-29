@@ -1,0 +1,228 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2026-09-24T14:49:35.052Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "enableDomainStylesheets": false,
+  "featuredImage": "",
+  "featuredImageAltText": "Avaliação de Pontos Comerciais",
+  "htmlTitle": "Conector MCP do Cortex Growth - Documentação",
+  "id": "228742504786",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Seções da página",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section"
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-module-1",
+            "params": {
+              "css_class": "dnd-module",
+              "html": "<div style='max-width:1120px;margin:0 auto;padding:40px 0 72px;font-family:REM,Arial,sans-serif;color:#132238;line-height:1.6;background:#f6f8fb;'><section style='background:#741E91;color:#fff;border-radius:24px;padding:48px;margin-bottom:28px;'><div style='display:inline-block;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.18);border-radius:999px;padding:6px 12px;font-size:14px;margin-bottom:18px;'>Documentação técnica · versão 0.6 · setembro/2026</div><h1 style='margin:0 0 12px;font-size:42px;line-height:1.12;font-weight:700;color:#fff;'>Conector MCP do Cortex Growth</h1><p style='margin:0;max-width:760px;font-size:18px;color:rgba(255,255,255,0.92);'>O conector expõe a base e as operações da plataforma como ferramentas que um assistente de IA chama em nome do usuário, usando o mesmo login e as mesmas permissões já existentes no ambiente Cortex.</p></section><div style='display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;'><article style='grid-column:span 6;background:#fff;border:1px solid #d9e2ec;border-radius:20px;padding:32px;box-shadow:0 10px 30px rgba(18,34,56,0.05);'><h2 style='margin:0 0 16px;font-size:28px;line-height:1.2;color:#132238;'>Visão geral</h2><p>Quem decide qual ferramenta usar é o assistente, a partir do que a pessoa pediu em linguagem natural.</p><p>O conector não cria usuário, senha nem acesso extra. O acesso segue o perfil já configurado na plataforma.</p></article><article style='grid-column:span 6;background:#fff;border:1px solid #d9e2ec;border-radius:20px;padding:32px;box-shadow:0 10px 30px rgba(18,34,56,0.05);'><h2 style='margin:0 0 16px;font-size:28px;line-height:1.2;color:#132238;'>Pré-requisitos</h2><ul style='margin:0 0 14px 22px;padding:0;'><li>Plataforma Cortex Growth ativa e um usuário próprio para cada pessoa</li><li>Um administrador do ambiente de IA para habilitar o conector</li><li>Créditos disponíveis no ambiente para as ações que consomem</li></ul></article><article style='grid-column:span 12;background:#fff;border:1px solid #d9e2ec;border-radius:20px;padding:32px;box-shadow:0 10px 30px rgba(18,34,56,0.05);'><h2 style='margin:0 0 16px;font-size:28px;line-height:1.2;color:#132238;'>Conexão</h2><p>Há dois caminhos de conexão: pelo conector disponível no diretório do Claude, ou pela criação de um conector personalizado com a URL do servidor.</p><h3 style='margin:26px 0 10px;font-size:20px;line-height:1.3;color:#132238;'>Pelo diretório do Claude</h3><p>Recomendado para quem usa apenas um ambiente Cortex.</p><ol style='margin:0 0 14px 22px;padding:0;'><li>Acesse <strong>Configurações → Conectores</strong> com perfil de administrador do ambiente de IA.</li><li>Procure por <strong>Cortex Growth</strong> no diretório.</li><li>Clique em conectar. O Claude redireciona para a tela de seleção de ambiente e login da Cortex.</li><li>Informe a URL do ambiente Cortex da sua empresa.</li><li>Entre com o seu usuário e senha da plataforma.</li><li>Confirme que as ferramentas do Cortex aparecem no menu de ferramentas.</li></ol><p>Cada conexão fica associada a um ambiente por vez. Para trocar de ambiente, é preciso remover e adicionar o conector novamente.</p><h3 style='margin:26px 0 10px;font-size:20px;line-height:1.3;color:#132238;'>Por conector personalizado</h3><p>Recomendado para quem usa mais de um ambiente Cortex e quer manter todos disponíveis no Claude. Cada ambiente vira uma conexão própria, com nome à escolha, e todas podem ficar ativas ao mesmo tempo.</p><ul style='margin:0 0 14px 22px;padding:0;'><li><strong>Pelo Claude:</strong> Configurações → Conectores → Adicionar conector personalizado, informando um nome e a URL do ambiente.</li><li><strong>Pela plataforma:</strong> No menu → Configurações gerais → Conectar ao Claude. Finalize a configuração do conector personalizado no Claude.</li></ul><table style='width:100%;border-collapse:collapse;margin:16px 0 18px;font-size:15px;'><thead><tr><th style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#edf3f9;font-weight:700;'>Configuração</th><th style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#edf3f9;font-weight:700;'>Valor</th></tr></thead><tbody><tr><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'>Endpoint</td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'><code style='font-family:SFMono-Regular,Consolas,monospace;font-size:.95em;background:#f3f6fa;border-radius:6px;padding:2px 6px;word-break:break-word;'>https://growth-mcp.cortex-intelligence.com/platform-si/&lt;cliente&gt;/mcp</code></td></tr><tr><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'>Autenticação</td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'>Login do usuário na plataforma Cortex</td></tr></tbody></table><p style='margin-top:8px;color:#5c6b7c;font-size:14px;'>O mesmo endpoint serve para o Claude Code e para outros clientes compatíveis com MCP.</p></article><article style='grid-column:span 6;background:#fff;border:1px solid #d9e2ec;border-radius:20px;padding:32px;box-shadow:0 10px 30px rgba(18,34,56,0.05);'><h2 style='margin:0 0 16px;font-size:28px;line-height:1.2;color:#132238;'>Segurança</h2><ul style='margin:0 0 14px 22px;padding:0;'><li>A conexão usa OAuth 2.1 com login delegado à própria Cortex. As credenciais não passam pelo Claude nem por servidores da Anthropic.</li><li>Todo o tráfego é criptografado por HTTPS.</li><li>O acesso pode ser revogado a qualquer momento, removendo o conector nas configurações do Claude ou desconectando pela plataforma Cortex.</li><li>O tratamento de dados pessoais segue a LGPD, nos termos da Política de Privacidade do Software.</li></ul></article><article style='grid-column:span 6;background:#fff;border:1px solid #d9e2ec;border-radius:20px;padding:32px;box-shadow:0 10px 30px rgba(18,34,56,0.05);'><h2 style='margin:0 0 16px;font-size:28px;line-height:1.2;color:#132238;'>Permissões</h2><p>O conector não cria modelo de permissão próprio. Valem duas camadas que o cliente já administra.</p><ul style='margin:0 0 14px 22px;padding:0;'><li><strong>Plataforma Cortex:</strong> o acesso é o do usuário autenticado, inclusive as regras de crédito. Sem permissão de exportação na plataforma, não há consumo de crédito pelo conector.</li><li><strong>Ambiente de IA:</strong> quem habilita o conector define o acesso e pode restringir ferramentas. Cada usuário escolhe o que roda automaticamente e o que exige aprovação.</li></ul><div style='background:#edf8f4;border-left:4px solid #71bda3;border-radius:16px;padding:18px 20px;margin-top:18px;'>As ferramentas que consomem crédito pedem confirmação antes de executar e nunca rodam silenciosamente. Ferramentas condicionadas ao contrato, como o dossiê, respondem informando quando o módulo não está no plano.</div></article><article style='grid-column:span 12;background:#fff;border:1px solid #d9e2ec;border-radius:20px;padding:32px;box-shadow:0 10px 30px rgba(18,34,56,0.05);'><h2 style='margin:0 0 16px;font-size:28px;line-height:1.2;color:#132238;'>Créditos</h2><p>O conector usa a mesma carteira da plataforma. Não há cobrança pelo conector em si nem saldo separado.</p><table style='width:100%;border-collapse:collapse;margin:16px 0 18px;font-size:15px;'><thead><tr><th style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#edf3f9;font-weight:700;'>Tipo</th><th style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#edf3f9;font-weight:700;'>Quando é consumido</th><th style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#edf3f9;font-weight:700;'>Unidade</th><th style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#edf3f9;font-weight:700;'>Validade</th></tr></thead><tbody><tr><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'>Crédito de empresa</td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'>Liberação dos contatos de uma empresa, equivalente a Visualizar informações</td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'>1 por empresa ainda não liberada</td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'>30 dias; empresa já liberada nunca é cobrada de novo</td></tr><tr><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'>Crédito de celular</td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'>Compra do celular de um contato, equivalente a Obter celular</td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'>1 por contato enriquecido</td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'>30 dias; busca sem resultado devolve o crédito</td></tr></tbody></table><p>Ler o celular de um contato exige as duas ações, cobradas separadamente. O assistente é orientado a informar os dois custos juntos antes de executar qualquer uma delas.</p><p>O saldo é conferido antes de qualquer débito. Saldo insuficiente derruba a chamada inteira sem gastar nada, e empresas não processadas voltam com status próprio, sem cobrança.</p><p>Enquanto a empresa não é liberada, e-mail e LinkedIn dos contatos aparecem mascarados, como na plataforma web.</p></article><article style='grid-column:span 12;background:#fff;border:1px solid #d9e2ec;border-radius:20px;padding:32px;box-shadow:0 10px 30px rgba(18,34,56,0.05);'><h2 style='margin:0 0 16px;font-size:28px;line-height:1.2;color:#132238;'>Ferramentas</h2><h3 style='margin:26px 0 10px;font-size:20px;line-height:1.3;color:#132238;'>Consulta — sem custo</h3><table style='width:100%;border-collapse:collapse;margin:16px 0 18px;font-size:15px;'><thead><tr><th style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#edf3f9;font-weight:700;'>Ferramenta</th><th style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#edf3f9;font-weight:700;'>O que faz</th><th style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#edf3f9;font-weight:700;'>Limite</th></tr></thead><tbody><tr><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'><code style='font-family:SFMono-Regular,Consolas,monospace;font-size:.95em;background:#f3f6fa;border-radius:6px;padding:2px 6px;'>get_current_user</code></td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'>Perfil do usuário da sessão: id, e-mail, papel, grupos, status e ambiente</td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'>—</td></tr><tr><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'><code style='font-family:SFMono-Regular,Consolas,monospace;font-size:.95em;background:#f3f6fa;border-radius:6px;padding:2px 6px;'>get_credit_balance</code></td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'>Saldo de créditos, última operação automática e próxima recarga</td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'>—</td></tr><tr><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'><code style='font-family:SFMono-Regular,Consolas,monospace;font-size:.95em;background:#f3f6fa;border-radius:6px;padding:2px 6px;'>get_filters</code></td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'>Lista os filtros disponíveis no ambiente, com tipo e comparações válidas</td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'>—</td></tr><tr><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'><code style='font-family:SFMono-Regular,Consolas,monospace;font-size:.95em;background:#f3f6fa;border-radius:6px;padding:2px 6px;'>get_filter_options</code></td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'>Valores possíveis de um filtro de seleção, com busca por texto</td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'>25 por página</td></tr><tr><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'><code style='font-family:SFMono-Regular,Consolas,monospace;font-size:.95em;background:#f3f6fa;border-radius:6px;padding:2px 6px;'>get_company_fields</code></td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'>Lista os campos de empresa que o enriquecimento pode retornar neste ambiente</td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'>—</td></tr><tr><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'><code style='font-family:SFMono-Regular,Consolas,monospace;font-size:.95em;background:#f3f6fa;border-radius:6px;padding:2px 6px;'>search_companies</code></td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'>Busca empresas por filtros de empresa e de contato, com ordenação e paginação</td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'>50 por busca</td></tr><tr><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'><code style='font-family:SFMono-Regular,Consolas,monospace;font-size:.95em;background:#f3f6fa;border-radius:6px;padding:2px 6px;'>search_contacts</code></td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'>Busca contatos por cargo, departamento, senioridade, fonte, confiança do e-mail e papel no comitê</td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'>50 por busca</td></tr><tr><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'><code style='font-family:SFMono-Regular,Consolas,monospace;font-size:.95em;background:#f3f6fa;border-radius:6px;padding:2px 6px;'>get_best_company_contacts</code></td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'>Buying Committee das empresas informadas — Decisor, Influenciador e Patrocinador —, ordenado por senioridade, score e nome</td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'>50 por busca</td></tr><tr><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'><code style='font-family:SFMono-Regular,Consolas,monospace;font-size:.95em;background:#f3f6fa;border-radius:6px;padding:2px 6px;'>get_contact_phones</code></td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'>Estado do telefone dos contatos e os números disponíveis, com indicação de WhatsApp</td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'>10 contatos por chamada</td></tr><tr><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'><code style='font-family:SFMono-Regular,Consolas,monospace;font-size:.95em;background:#f3f6fa;border-radius:6px;padding:2px 6px;'>get_dossie</code></td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'>Lê o dossiê em Markdown, inclusive para acompanhar geração pendente. Exige o módulo de dossiê contratado</td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'>—</td></tr><tr><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'><code style='font-family:SFMono-Regular,Consolas,monospace;font-size:.95em;background:#f3f6fa;border-radius:6px;padding:2px 6px;'>generate_dossie</code></td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'>Solicita o dossiê de IA da empresa. Exige empresa já liberada e módulo contratado</td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'>—</td></tr></tbody></table><h3 style='margin:26px 0 10px;font-size:20px;line-height:1.3;color:#132238;'>Liberação de dados — consome crédito</h3><table style='width:100%;border-collapse:collapse;margin:16px 0 18px;font-size:15px;'><thead><tr><th style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#edf3f9;font-weight:700;'>Ferramenta</th><th style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#edf3f9;font-weight:700;'>O que faz</th><th style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#edf3f9;font-weight:700;'>Limite</th><th style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#edf3f9;font-weight:700;'>Crédito</th></tr></thead><tbody><tr><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'><code style='font-family:SFMono-Regular,Consolas,monospace;font-size:.95em;background:#f3f6fa;border-radius:6px;padding:2px 6px;'>enrich_companies</code></td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'>Identifica empresas por CNPJ, domínio, LinkedIn ou nome e devolve os dados completos; libera a empresa quando solicitado</td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'>50 por busca</td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'>1 crédito de empresa, quando há liberação</td></tr><tr><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'><code style='font-family:SFMono-Regular,Consolas,monospace;font-size:.95em;background:#f3f6fa;border-radius:6px;padding:2px 6px;'>enrich_contacts</code></td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'>Libera e-mail e LinkedIn dos contatos, com status por empresa e saldo restante</td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'>10 empresas por chamada</td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;background:#fbfdff;'>1 crédito de empresa por empresa ainda não liberada</td></tr><tr><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'><code style='font-family:SFMono-Regular,Consolas,monospace;font-size:.95em;background:#f3f6fa;border-radius:6px;padding:2px 6px;'>buy_contact_phone</code></td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'>Compra o celular de um contato. Assíncrona: o número é lido depois com <code style='font-family:SFMono-Regular,Consolas,monospace;font-size:.95em;background:#f3f6fa;border-radius:6px;padding:2px 6px;'>get_contact_phones</code></td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'>1 contato por chamada</td><td style='text-align:left;vertical-align:top;padding:14px;border:1px solid #d9e2ec;'>1 crédito de celular</td></tr></tbody></table><p>Os filtros aceitos pela busca acompanham o menu da plataforma e variam por ambiente, incluindo filtros e colunas personalizados. Descubra-os com <code style='font-family:SFMono-Regular,Consolas,monospace;font-size:.95em;background:#f3f6fa;border-radius:6px;padding:2px 6px;'>get_filters</code> em vez de assumir uma lista fixa.</p></article><article style='grid-column:span 6;background:#fff;border:1px solid #d9e2ec;border-radius:20px;padding:32px;box-shadow:0 10px 30px rgba(18,34,56,0.05);'><h2 style='margin:0 0 16px;font-size:28px;line-height:1.2;color:#132238;'>Exemplos de uso</h2><ul style='margin:0 0 14px 22px;padding:0;'><li><strong>Dentro do conector:</strong> dimensionar mercado por filtros, cruzar uma lista com TRM e scores, mapear o Buying Committee de contas selecionadas, liberar contatos e celulares dos que interessam, gerar dossiê antes de uma reunião.</li><li><strong>Compondo com outros conectores do ambiente de IA:</strong> enriquecer a carteira do CRM, comparar o comitê mapeado com os contatos registrados nas oportunidades abertas, montar briefing das reuniões do dia a partir da agenda, qualificar e rotear leads inbound.</li></ul></article><article style='grid-column:span 6;background:#fff;border:1px solid #d9e2ec;border-radius:20px;padding:32px;box-shadow:0 10px 30px rgba(18,34,56,0.05);'><h2 style='margin:0 0 16px;font-size:28px;line-height:1.2;color:#132238;'>Limites</h2><ul style='margin:0 0 14px 22px;padding:0;'><li>50 resultados por busca. Para volume, refine os filtros ou exporte pelo Leads Explorer. O conector não é via de extração de base.</li><li>Lotes de até 10 para liberação de contatos e leitura de telefones. A compra de celular é individual.</li><li>A compra de celular é assíncrona e o resultado pode demorar dependendo do volume solicitado.</li><li>Uma conexão corresponde a um ambiente por vez.</li><li>Não suportado: listas salvas, carteira e listas de favoritos da plataforma.</li></ul></article><article style='grid-column:span 12;background:#fff;border:1px solid #d9e2ec;border-radius:20px;padding:32px;box-shadow:0 10px 30px rgba(18,34,56,0.05);'><h2 style='margin:0 0 16px;font-size:28px;line-height:1.2;color:#132238;'>Suporte</h2><p>Canal oficial: <a href='mailto:suporte@cortex-intelligence.com'>suporte@cortex-intelligence.com</a></p><p style='color:#5c6b7c;font-size:14px;'>A gravação em cada sistema é feita pelo conector daquele sistema. O conector do Cortex fornece a inteligência e não escreve fora da plataforma.</p></article></div></div>",
+              "path": "@hubspot/rich_text",
+              "schema_version": 2
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "header": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Header",
+      "name": "header",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": true
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "header-module-1",
+            "params": {
+              "add_menu": false,
+              "adicionar_logo_do_cliente": false,
+              "button_cta": {
+                "link": {
+                  "href": "https://otimifica.com.br/",
+                  "type": "EXTERNAL"
+                }
+              },
+              "child_css": {},
+              "css": {},
+              "css_class": "dnd-module",
+              "link_field": {
+                "href": "https://www.cortex-intelligence.com/",
+                "type": "EXTERNAL"
+              },
+              "link_logo_do_cliente": {
+                "href": "https://otimifica.com.br/",
+                "type": "EXTERNAL"
+              },
+              "logo_cliente": [
+                {
+                  "0": {
+                    "alt": "logo-cliente-ploomes",
+                    "height": 39,
+                    "max_height": 39,
+                    "max_width": 220,
+                    "size_type": "auto",
+                    "src": "https://pages.cortex-intelligence.com/hubfs/logo-cliente-ploomes.png",
+                    "width": 220
+                  },
+                  "alt": "aberje-logo",
+                  "height": 81,
+                  "max_height": 81,
+                  "max_width": 108,
+                  "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/aberje-logo.svg",
+                  "width": 108
+                }
+              ],
+              "logo_cortex": {
+                "alt": "logo-cortex",
+                "height": 60,
+                "loading": "disabled",
+                "max_height": 60,
+                "max_width": 300,
+                "size_type": "auto",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cortex.svg",
+                "width": 300
+              },
+              "path": "/cortex-intelligence/modules/landing-pages-header",
+              "schema_version": 2,
+              "simplemenu_field": [
+                {
+                  "children": [],
+                  "isPublished": false,
+                  "linkLabel": "Sobre o evento",
+                  "linkUrl": "#sobre-o-evento",
+                  "type": "URL_LINK"
+                },
+                {
+                  "children": [],
+                  "isPublished": false,
+                  "linkLabel": "Programação",
+                  "linkUrl": "#programacao",
+                  "type": "URL_LINK"
+                }
+              ],
+              "smart_objects": [],
+              "smart_type": "NOT_SMART",
+              "style": {
+                "alignment_field": {
+                  "horizontal_align": "CENTER",
+                  "vertical_align": "MIDDLE"
+                }
+              },
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "metaDescription": "Conecte-se ao Cortex Growth e utilize ferramentas de IA com segurança, mantendo suas permissões e créditos. Acesse informações de empresas e contatos de forma eficiente.",
+  "name": "[Growth] Conector MCP do Cortex Growth",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2026-09-24T14:55:51Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "conector-cortex-mcp",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/ebook-v2.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T22:22:20.697Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/conector-cortex-mcp",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16415250535541": {
+      "body": {
+        "adicionar_logo_do_cliente": true,
+        "logo_cliente": {
+          "alt": "HubSpot-Logo",
+          "height": 2160,
+          "max_height": 1125,
+          "max_width": 2000,
+          "size_type": "auto_custom_max",
+          "src": "https://pages.cortex-intelligence.com/hubfs/HubSpot-Logo.png",
+          "width": 3840
+        },
+        "logo_cortex": {
+          "alt": "logotipo cortex",
+          "height": 59,
+          "loading": "disabled",
+          "max_height": 59,
+          "max_width": 339,
+          "size_type": "auto",
+          "src": "https://pages.cortex-intelligence.com/hubfs/group.webp",
+          "width": 339
+        },
+        "module_id": 101084289897
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1703009185154,
+      "id": "module_16415250535541",
+      "label": "Header",
+      "module_id": 101084289897,
+      "name": "module_16415250535541",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

@@ -1,0 +1,555 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-02-26T18:57:08.649Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "https://f.hubspotusercontent30.net/hubfs/8917234/PR-Bannerblog-eBook-Intelig%C3%AAncia_de_Comunica%C3%A7%C3%A3o_e_RP.png",
+  "featuredImageAltText": " Inteligência de comunicação e RP",
+  "htmlTitle": "eBook - Inteligência de comunicação e RP",
+  "id": "228740739945",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 100
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 100
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1140
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-2",
+                  "params": {
+                    "banner_background": {
+                      "imagem_de_fundo": {
+                        "alt": "PR-HeaderLP-eBook-Inteligência_de_Comunicação_e_RP",
+                        "height": 720,
+                        "max_height": 720,
+                        "max_width": 2158,
+                        "src": "https://f.hubspotusercontent30.net/hubfs/8917234/PR-HeaderLP-eBook-Intelig%C3%AAncia_de_Comunica%C3%A7%C3%A3o_e_RP.png",
+                        "width": 2158
+                      },
+                      "tipo_de_fundo": "background-image"
+                    },
+                    "css_class": "dnd-module",
+                    "logotipo_field": [
+                      {
+                        "alt": "Logo Cortex Branca",
+                        "height": 118,
+                        "loading": "lazy",
+                        "max_height": 118,
+                        "max_width": 581,
+                        "size_type": "auto",
+                        "src": "https://f.hubspotusercontent40.net/hub/9391197/hubfs/Marca_Branca.png?width=580&quality=high",
+                        "width": 581
+                      }
+                    ],
+                    "path": "../modules/banners/banner-primary",
+                    "schema_version": 2,
+                    "texto_do_banner": "<h1 class=\"banner__title\" style=\"text-align: center;\"><strong>Inteligência de comunicação e RP</strong></h1>\n<p style=\"text-align: center;\"><span>Os 7 pilares para uma comunicação moderna e eficiente</span></p>\n<p style=\"text-align: center;\"><strong>2ª edição</strong></p>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-3",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-4",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p style=\"font-size: 30px;\"><strong>Sabia que...</strong></p>\n<p><strong>mais de 50% dos profissionais de RP esperam grandes mudanças na área nos próximos cinco anos</strong><strong>,</strong><span> de acordo com o Global Communications Report 2019, da USC Annenberg?</span></p>\n<p><span>Por isso, para ajudar as empresas a lidarem com esse cenário, a Cortex criou um framework de inteligência de comunicação, constituído por sete pilares. Afinal, o mundo VUCA demanda alta resiliência no trabalho de comunicação.</span></p>\n<p><strong>Os pilares são:</strong></p>\n<ol>\n<li><span>Frequência de exposição</span></li>\n<li><span>Agendamento temático</span></li>\n<li><span>Influenciadores</span></li>\n<li><span>Gestão da reputação</span></li>\n<li><span>Inbound PR</span></li>\n<li><span>Comportamento digital</span></li>\n<li><span>Growth PR</span></li>\n</ol>\n<p><strong>Baixe o ebook Inteligência de comunicação e RP</strong><span> e conheça em detalhes os sete pilares que fundamentam a nova comunicação empresarial. </span></p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 0
+                },
+                "6": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-5",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "follow_up_type_automation": true,
+                    "follow_up_type_simple": false,
+                    "form": {
+                      "form_id": "2f634c8a-098c-421f-8b4b-cf8f84504389",
+                      "form_type": "HUBSPOT",
+                      "message": "Thanks for submitting the form.",
+                      "redirect_id": 42041900305,
+                      "response_type": "redirect"
+                    },
+                    "form_follow_ups_workflow_id": 22621364,
+                    "path": "@hubspot/form",
+                    "schema_version": 2,
+                    "title": "Preencha para baixar gratuitamente o eBook"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 6,
+                  "x": 6
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {},
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16141065839932",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Video PR",
+                  "name": "widget_1614106583546",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 41734544187,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-8",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "section-brand-cta",
+                  "name": "dnd_area-main-module-9",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "logo": {
+                      "alt": "logotipo-pr-branco-128px-8",
+                      "height": 68,
+                      "loading": "lazy",
+                      "max_height": 68,
+                      "max_width": 129,
+                      "size_type": "auto",
+                      "src": "https://f.hubspotusercontent30.net/hubfs/8917234/logotipo-pr-branco-128px-8.png",
+                      "width": 129
+                    },
+                    "path": "/hs-cortex-theme/modules/components-section/section-brand-cta",
+                    "schema_version": 2,
+                    "texto": "<p style=\"font-size: 24px; text-align: center;\"><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Transforme dados em inteligência de vendas</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Obtenha respostas preditivas</em></span><br><span style=\"font-family: arial, helvetica, sans-serif; color: #ffffff;\"><em>Lidere o</em> crescimento</span></p>"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Os 7 pilares para uma comunicação moderna e eficiente",
+  "name": "[PR] Ebook - LP - Inteligência de comunicação e RP (inteligencia-de-comunicacao-e-rp)",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-02-26T19:02:58Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "inteligencia-de-comunicacao-e-rp",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/ebook.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:05:42.191Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/inteligencia-de-comunicacao-e-rp",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_pr"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1648038153564,
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16407979092019": {
+      "body": {
+        "button_cta": {
+          "text_field": "Baixar eBook"
+        },
+        "escolha_o_tipo_de_imagem": "ebook",
+        "image_field": {
+          "alt": "PR-Bannerblog-eBook-Inteligência_de_Comunicação_e_RP",
+          "height": 350,
+          "loading": "lazy",
+          "max_height": 350,
+          "max_width": 630,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/PR-Bannerblog-eBook-Intelig%C3%AAncia_de_Comunica%C3%A7%C3%A3o_e_RP.png",
+          "width": 630
+        },
+        "tag": "eBook",
+        "title_h1": "Inteligência de comunicação e RP - 2ª edição"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16407979092019",
+      "label": "Main Landing Page",
+      "module_id": 62820439703,
+      "name": "module_16407979092019",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408033469389": {
+      "body": {
+        "item": [
+          {
+            "image_field": {
+              "alt": "[8] Convergência midiática_ como e por que esse fenômeno impacta a Comunicação Corporativa-3",
+              "height": 548,
+              "max_height": 548,
+              "max_width": 1000,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/%5B8%5D%20Converg%C3%AAncia%20midi%C3%A1tica_%20como%20e%20por%20que%20esse%20fen%C3%B4meno%20impacta%20a%20Comunica%C3%A7%C3%A3o%20Corporativa-3.jpg",
+              "width": 1000
+            },
+            "text_field": "",
+            "title": "Frequência de exposição e sua importância para a comunicação nas empresas"
+          },
+          {
+            "image_field": {
+              "alt": "Conheca-as-vantagens-de-integrar-as-estrategias-de-marketing-digital-a-tecnologia-1",
+              "height": 350,
+              "max_height": 350,
+              "max_width": 630,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Conheca-as-vantagens-de-integrar-as-estrategias-de-marketing-digital-a-tecnologia-1.jpg",
+              "width": 630
+            },
+            "text_field": "",
+            "title": "Como criar uma estratégia de comunicação baseada no agendamento temático"
+          },
+          {
+            "image_field": {
+              "alt": "Entenda-a-importancia-dos-dados-e-do-agendamento-tematico-nas-estrategias-de-comunicacao-institucional-1",
+              "height": 350,
+              "max_height": 350,
+              "max_width": 630,
+              "src": "https://pages.cortex-intelligence.com/hubfs/Imported_Blog_Media/Entenda-a-importancia-dos-dados-e-do-agendamento-tematico-nas-estrategias-de-comunicacao-institucional-1.jpg",
+              "width": 630
+            },
+            "text_field": "",
+            "title": "Avaliação de riscos e oportunidades a partir da análise de dados"
+          }
+        ],
+        "title_h2": "O que você vai encontrar nesse material:"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408033469389",
+      "label": "Slide de conteúdo do material",
+      "module_id": 62827009652,
+      "name": "module_16408033469389",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408200462891": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": false,
+          "form": {
+            "form_id": "2f634c8a-098c-421f-8b4b-cf8f84504389",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_id": 42041900305,
+            "response_type": "redirect"
+          },
+          "notifications_are_overridden": false,
+          "notifications_override_email_addresses": "",
+          "sfdc_campaign": "",
+          "simple_email_for_live_id": "",
+          "title": "Cadastre-se para receber nosso eBook!"
+        },
+        "richtext_field": "<p><span>Por isso, para ajudar as empresas a lidarem com esse cenário, a Cortex criou um framework de inteligência de comunicação, constituído por sete pilares. Afinal, o mundo VUCA demanda alta resiliência no trabalho de comunicação.</span></p>\n<p><strong>Os pilares são:</strong></p>\n<ol>\n<li><span>Frequência de exposição</span></li>\n<li><span>Agendamento temático</span></li>\n<li><span>Influenciadores</span></li>\n<li><span>Gestão da reputação</span></li>\n<li><span>Inbound PR</span></li>\n<li><span>Comportamento digital</span></li>\n<li><span>Growth PR</span></li>\n</ol>\n<p><strong>Baixe o ebook Inteligência de comunicação e RP</strong><span>&nbsp;e conheça em detalhes os sete pilares que fundamentam a nova comunicação empresarial.</span></p>",
+        "style": {
+          "change_section_custom_form": false,
+          "cor_da_fonte": "black",
+          "form_color": "black",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {},
+            "types": ""
+          }
+        },
+        "title": "Sabia que mais de 50% dos profissionais de RP esperam grandes mudanças na área nos próximos cinco anos, de acordo com o Global Communications Report 2019, da USC Annenberg?"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408200462891",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16408200462891",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_color_2"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415189198955",
+      "label": "Configurar tema de cores",
+      "module_id": 63321694364,
+      "name": "module_16415189198955",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    }
+  }
+}

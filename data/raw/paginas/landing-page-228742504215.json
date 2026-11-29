@@ -1,0 +1,970 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2025-10-23T19:09:08.907Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "enableDomainStylesheets": false,
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "footerHtml": "",
+  "headHtml": "<!-- Meta Pixel Code -->\n<script>\n!function(f,b,e,v,n,t,s)\n{if(f.fbq)return;n=f.fbq=function(){n.callMethod?\nn.callMethod.apply(n,arguments):n.queue.push(arguments)};\nif(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';\nn.queue=[];t=b.createElement(e);t.async=!0;\nt.src=v;s=b.getElementsByTagName(e)[0];\ns.parentNode.insertBefore(t,s)}(window, document,'script',\n'https://connect.facebook.net/en_US/fbevents.js');\nfbq('init', '395466634901700');\nfbq('track', 'PageView');\n</script>\n<noscript><img height=\"1\" width=\"1\" style=\"display:none\"\nsrc=\"https://www.facebook.com/tr?id=395466634901700&ev=PageView&noscript=1\"\n/></noscript>\n<!-- End Meta Pixel Code -->",
+  "htmlTitle": "Software Indústrias | Cortex Reach",
+  "id": "228742504215",
+  "layoutSections": {
+    "cx_lpp": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Conteúdo da LP",
+      "name": "cx_lpp",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": true
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": true
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": true
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17920049509022",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "CX — LP Produto · Hero com produto",
+                  "name": "widget_1792004950565",
+                  "params": {
+                    "chips": [
+                      {
+                        "icone": "upsell",
+                        "texto": "Up-sell"
+                      },
+                      {
+                        "icone": "crosssell",
+                        "texto": "Cross-sell"
+                      },
+                      {
+                        "icone": "cobertura",
+                        "texto": "Aumento de Cobertura"
+                      }
+                    ],
+                    "css_class": "dnd-module",
+                    "cta_destino": "#lancamentos",
+                    "cta_texto": "Conhecer a ferramenta",
+                    "midia": {
+                      "capa": {
+                        "alt": "",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/hero-whatsapp-capa.jpg"
+                      },
+                      "descricao": "Agente de IA no WhatsApp enviando recomendações ao vendedor",
+                      "tela": {
+                        "alt": "Mapa interativo do Cortex Reach com PDVs por distribuidor",
+                        "height": 527,
+                        "loading": "lazy",
+                        "size_type": "exact",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/mapa-pdvs.webp",
+                        "width": 952
+                      },
+                      "video": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/hero-whatsapp.mp4"
+                    },
+                    "module_id": 223728814657,
+                    "schema_version": 2,
+                    "texto": "<p>Com nosso Software para Indústria, você encontra PDVs qualificados, gerencia territórios, automatiza agendamento de visitas e distribui sua equipe para vender mais, melhor e mais rápido.</p>",
+                    "titulo": "Descubra novos PDVs que ainda não foram explorados na rota de vendas da sua distribuição"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17920050957472",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "CX — LP Produto · Cards que abrem",
+                  "name": "widget_1792005095070",
+                  "params": {
+                    "botao_rotulo": "O impacto:",
+                    "cards": [
+                      {
+                        "itens": [
+                          "Você não tem dados para alegar que um PDV \"não vale a pena\"",
+                          "Rotas ineficientes que ignoram clientes de alto potencial",
+                          "Perda de tempo e recursos visitando pontos de venda que realmente não têm capacidade de compra"
+                        ],
+                        "titulo": "Decisões de rota e cobertura de PDVs baseadas em relatórios incompletos ou em \"achismos\""
+                      },
+                      {
+                        "itens": [
+                          "Metas injustas que desmotivam vendedores em áreas difíceis e superestimam em áreas melhores",
+                          "Dificuldade em replicar o sucesso, pois não sabe o que está funcionando",
+                          "Alocação de recursos falha, sem base técnica para distribuir os territórios"
+                        ],
+                        "titulo": "Não conseguir diferenciar se o sucesso de vendas é devido ao vendedor ou ao alto potencial de território"
+                      },
+                      {
+                        "itens": [
+                          "Perda do investimento em treinamentos",
+                          "O vendedor \"joga o seu próprio jogo\", desviando das estratégias da empresa quando está em campo.",
+                          "Perda de performance por não garantir que as melhores práticas sejam aplicadas consistentemente"
+                        ],
+                        "titulo": "O gap entre a capacitação da sua equipe e o que realmente acontece no momento crucial da venda"
+                      }
+                    ],
+                    "css_class": "dnd-module",
+                    "cta_destino": "#lancamentos",
+                    "cta_texto": "Conhecer a ferramenta",
+                    "fundo": "neutro",
+                    "id_secao": "desafios",
+                    "module_id": 223724893620,
+                    "schema_version": 2,
+                    "titulo": "Desafios da Indústria"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "CX — LP Produto · Texto e tela de produto",
+                  "name": "widget_1792005300987",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "fundo": "branco",
+                    "id_secao": "lancamentos",
+                    "lista": "",
+                    "lista_titulo": "",
+                    "module_id": 223728943520,
+                    "posicao": "direita",
+                    "schema_version": 2,
+                    "tela": {
+                      "alt": "Dashboard do Cortex Reach: potencial inexplorado e captura acumulada",
+                      "height": 788,
+                      "loading": "lazy",
+                      "size_type": "exact",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/dashboard-captura.webp",
+                      "width": 720
+                    },
+                    "tela2": {
+                      "alt": "",
+                      "src": ""
+                    },
+                    "texto": "<p>O <strong>Cortex Reach</strong> é a nova solução de Inteligência de GTM da Cortex para a Indústria de Bens de Consumo. Usando IA preditiva e generativa, nossa plataforma quantifica o Potencial de Mercado Inexplorado (PMI) e entrega as melhores oportunidades de vendas diretamente ao seu time em campo.</p><p>Deixamos de olhar apenas para o sell-out para revelar o potencial oculto do seu mercado em cada PDV, respondendo a perguntas críticas:</p>",
+                    "titulo": "Conheça o software Cortex Reach"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "CX — LP Produto · Cards com ícone",
+                  "name": "widget_1792005195267",
+                  "params": {
+                    "cards": [
+                      {
+                        "icone": "pin",
+                        "texto": "",
+                        "titulo": "Quais são os melhores pontos de venda para captar?"
+                      },
+                      {
+                        "icone": "mix",
+                        "texto": "",
+                        "titulo": "Qual o mix ideal de produtos para cada cliente?"
+                      },
+                      {
+                        "icone": "alvo",
+                        "texto": "",
+                        "titulo": "Como criar metas com o potencial real de cada rota?"
+                      },
+                      {
+                        "icone": "conversa",
+                        "texto": "",
+                        "titulo": "Como ajudar meu vendedor a vender + onde ele já visita?"
+                      }
+                    ],
+                    "css_class": "dnd-module",
+                    "cta_destino": "#page_form",
+                    "cta_texto": "",
+                    "espaco": "colado",
+                    "estilo": "pergunta",
+                    "fundo": "branco",
+                    "id_secao": "",
+                    "module_id": 223728814264,
+                    "schema_version": 2,
+                    "titulo": ""
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17920053270232",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "CX — LP Produto · Estratégia e execução",
+                  "name": "widget_1792005326741",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "estrategia": {
+                      "definicao": "É o somatório de oportunidades granulares (nível do PDV/SKU/$)",
+                      "equacao": "Mercado Efetivo + Potencial Inexplorado = Mercado Potencial Total",
+                      "legenda": [
+                        "PDVs Base com Performance OK",
+                        "PDVs Base Oportunidade Up Sell + Cross Sell",
+                        "PDVs Base Oportunidade Up Sell",
+                        "PDVs Base Oportunidade Cross Sell",
+                        "PDVs Novos"
+                      ],
+                      "mapa": {
+                        "alt": "Mapa com PDVs classificados por tipo de oportunidade",
+                        "height": 253,
+                        "loading": "lazy",
+                        "size_type": "exact",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/mapa-pmi-pdvs.webp",
+                        "width": 282
+                      },
+                      "rotulos": [
+                        "Mercado Efetivo",
+                        "Potencial de Upsell",
+                        "Potencial de Cross Sell",
+                        "Potencial de Aumento de Cobertura",
+                        "Potencial de Mercado Total",
+                        "Potencial de Mercado Inexplorado (PMI)"
+                      ],
+                      "sigla": "PMI",
+                      "subtitulo": "Metodologia exclusiva que revela o Potencial de Mercado Inexplorado (PMI)",
+                      "titulo": "Módulo de Estratégia"
+                    },
+                    "execucao": {
+                      "fim": "Vendedor",
+                      "fim_icone": "pessoa",
+                      "passos": [
+                        {
+                          "icone": "ia",
+                          "nota": "(Cross-Sell, Up- Sell e Novos PDVs)*",
+                          "texto": "Todo mês, AI Cortex seleciona as <strong>melhores recomendações</strong> a serem feitas a cada vendedor em cada PDV"
+                        },
+                        {
+                          "icone": "ligacao",
+                          "nota": "",
+                          "texto": "Agente de AI Cortex liga para os <strong>novos PDVs</strong> selecionados e verifica <strong>interesse para visita</strong>"
+                        },
+                        {
+                          "icone": "whatsapp",
+                          "nota": "<p>- Oportunidades</p><p>- Portfólio de SKUs</p><p>- Campanhas</p><p>- Políticas</p>",
+                          "texto": "Agente de AI no WhatsApp para os vendedores que recomenda:"
+                        }
+                      ],
+                      "subtitulo": "Como transformar planejamento em captura",
+                      "titulo": "Módulo de Execução"
+                    },
+                    "fundo": "neutro",
+                    "id_secao": "",
+                    "module_id": 223728061782,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17920053692502",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "CX — LP Produto · Banda escura com vídeo",
+                  "name": "widget_1792005368820",
+                  "params": {
+                    "capa": {
+                      "alt": "",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/mapa-pmi-capa.jpg"
+                    },
+                    "css_class": "dnd-module",
+                    "descricao": "Mapa do Cortex Reach com o potencial dos PDVs",
+                    "id_secao": "",
+                    "module_id": 223729105190,
+                    "schema_version": 2,
+                    "sobretitulo": "A métrica que vai mudar seu GTM:",
+                    "texto": "<p>Apresentamos mais do que um dashboard: uma nova metodologia para enxergar seu mercado. O PMI (Potencial de Mercado Inexplorado) é a soma de todas as suas oportunidades de crescimento, revelada pela nossa IA.</p><p>Nossa tecnologia analisa o perfil de cada um dos <strong>7 milhões</strong> de PDVs do Brasil, cruzando dados de entorno, sociodemografia, potencial de consumo e o perfil operacional de cada loja para gerar recomendações personalizadas.</p>",
+                    "titulo": "Potencial de Mercado Inexplorado (PMI)",
+                    "video": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/mapa-pmi.mp4"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Composição do PMI",
+            "name": "module_1792006176038",
+            "params": {
+              "cards": [
+                {
+                  "icone": "upsell",
+                  "texto": "Identifica quais clientes podem comprar mais dos produtos que já fazem parte do mix deles.",
+                  "titulo": "Up-sell"
+                },
+                {
+                  "icone": "crosssell",
+                  "texto": "Recomenda categorias e SKUs que o PDV ainda não compra, mas que possuem alta propensão de venda.",
+                  "titulo": "Cross-sell"
+                },
+                {
+                  "icone": "cobertura",
+                  "texto": "Aponta quais PDVs fora da base têm a maior chance de se tornarem seus parceiros.",
+                  "titulo": "Aumento de Cobertura"
+                }
+              ],
+              "css_class": "dnd-module",
+              "cta_destino": "#page_form",
+              "cta_texto": "Solicitar demonstração",
+              "espaco": "normal",
+              "estilo": "detalhe",
+              "fundo": "branco",
+              "id_secao": "",
+              "module_id": 223728814264,
+              "overrideable": true,
+              "path": "/cortex/modules/cx-lpp-cards-icone",
+              "schema_version": 2,
+              "titulo": "O PMI é composto por oportunidades de:"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17920062019512",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "CX — LP Produto · Ligação com áudio",
+                  "name": "widget_1792006201616",
+                  "params": {
+                    "agente": "Agente Outreach",
+                    "audio": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/agente-outreach-ligacao.mpga",
+                    "audio_descricao": "Apresentação da nova oferta Cortex Reach",
+                    "audio_titulo": "Clique abaixo e ouça nosso Agente Outreach em ação:",
+                    "css_class": "dnd-module",
+                    "cta_destino": "#page_form",
+                    "cta_texto": "Solicitar demonstração",
+                    "fundo": "neutro",
+                    "id_secao": "outreach",
+                    "lista": "<ul><li>Coletar informações sobre o PDV;</li><li>Verificar melhor dia e horário para visita;</li><li>Identificar os responsáveis pela compra.</li></ul>",
+                    "lista_titulo": "O papel do Agente Outreach",
+                    "module_id": 223728814592,
+                    "schema_version": 2,
+                    "texto": "<p>Nosso agente de IA conversa diretamente com os PDVs para gerar inteligência acionável, preparando o terreno para a venda.</p><p>Assim, dados estratégicos chegam direto na mão do seu vendedor, garantindo que ele vá a campo com todas as informações necessárias para fechar a venda.</p>",
+                    "titulo": "Agente Outreach"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17920062407262",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "CX — LP Produto · Texto e celular com vídeo",
+                  "name": "widget_1792006240437",
+                  "params": {
+                    "capa": {
+                      "alt": "",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/agente-whatsapp-capa.jpg"
+                    },
+                    "css_class": "dnd-module",
+                    "cta_destino": "#page_form",
+                    "cta_texto": "Solicitar demonstração",
+                    "descricao": "Gravação do Agente de IA do Cortex Reach no WhatsApp: o vendedor pede um cliente e recebe recomendações de produto para o PDV",
+                    "id_secao": "whatsapp",
+                    "itens": [
+                      "<strong>Recomendações Diárias:</strong> as melhores oportunidades de cross-sell, up-sell e prospecção de novos PDVs, otimizadas para cada rota de venda, todos os dias;",
+                      "<strong>Dicas de Negociação:</strong> argumentos de venda e táticas de negociação para cada oportunidade;",
+                      "<strong>Tecnologia Validada em Campo:</strong> conte com recomendações e geolocalização de PDVs com acuracidade testada e comprovada em operação real."
+                    ],
+                    "lista_titulo": "Com o Agente de IA, você terá:",
+                    "module_id": 223728814697,
+                    "moldura": "gravacao",
+                    "schema_version": 2,
+                    "texto": "<p>De que adianta a inteligência se ela não chega na ponta? O nosso agente de IA no WhatsApp transforma todo o planejamento e potencial identificado em uma conversa simples e direta no WhatsApp do vendedor.</p>",
+                    "titulo": "Agente de IA no WhatsApp: a estratégia na palma da mão do vendedor",
+                    "video": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/agente-whatsapp.mp4"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Do cálculo ao insight",
+            "name": "module_17920065415513",
+            "params": {
+              "css_class": "dnd-module",
+              "fundo": "branco",
+              "id_secao": "",
+              "lista": "<ul><li>Mapas interativos;</li><li>Dashboards para monitoramento da captura de potencial;</li><li>Visão granular em mapas interativos</li></ul>",
+              "lista_titulo": "Nosso software entrega:",
+              "module_id": 223728943520,
+              "overrideable": true,
+              "path": "/cortex/modules/cx-lpp-texto-tela",
+              "posicao": "esquerda",
+              "schema_version": 2,
+              "tela": {
+                "alt": "Dashboards para monitoramento da captura de potencial",
+                "height": 788,
+                "loading": "lazy",
+                "size_type": "exact",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/dashboard-captura.webp",
+                "width": 720
+              },
+              "tela2": {
+                "alt": "Mapa interativo com visão granular dos PDVs",
+                "height": 527,
+                "loading": "lazy",
+                "size_type": "exact",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/mapa-pdvs.webp",
+                "width": 952
+              },
+              "texto": "<p>Nosso agente de IA conversa diretamente com os PDVs para gerar inteligência acionável, preparando o terreno para a venda.</p>",
+              "titulo": "Do cálculo ao insight acionável"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17920065689462",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "CX — LP Produto · Marcas e depoimento",
+                  "name": "widget_1792006568665",
+                  "params": {
+                    "capa": {
+                      "alt": "",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/depoimento-danone-capa.jpg"
+                    },
+                    "css_class": "dnd-module",
+                    "descricao": "Depoimento - Danone",
+                    "fundo": "neutro",
+                    "id_secao": "",
+                    "logos": [
+                      {
+                        "logo": {
+                          "alt": "Henkel",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-henkel.webp"
+                        }
+                      },
+                      {
+                        "logo": {
+                          "alt": "BRF",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-brf.webp"
+                        }
+                      },
+                      {
+                        "logo": {
+                          "alt": "Eucatex",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-eucatex.webp"
+                        }
+                      },
+                      {
+                        "logo": {
+                          "alt": "Clarios",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-clarios.webp"
+                        }
+                      }
+                    ],
+                    "module_id": 223728061772,
+                    "schema_version": 2,
+                    "titulo": "Grandes marcas que confiam na gente",
+                    "video": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/depoimento-danone.mp4"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17920056679242",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "CX — LP Produto · Formulário",
+                  "name": "widget_1792005667623",
+                  "params": {
+                    "card_titulo": "Fale com um especialista",
+                    "css_class": "dnd-module",
+                    "formulario": {
+                      "form_id": "41597342-e3a8-42fd-ba52-53f6f2422e07",
+                      "form_type": "HUBSPOT",
+                      "message": "",
+                      "redirect_url": "https://reach.cortex-intelligence.com/agradecimento-cortex-reach",
+                      "response_type": "redirect"
+                    },
+                    "id_secao": "page_form",
+                    "module_id": 223724893847,
+                    "schema_version": 2,
+                    "texto": "<p>Preencha o formulário para pedir uma demonstração do nosso software</p>",
+                    "titulo": "Dê o primeiro passo para transformar o potencial de cada PDV em vendas"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Footer",
+            "name": "footer-module-1",
+            "params": {
+              "css_class": "dnd-module",
+              "link_field": {
+                "href": "https://pages.cortex-intelligence.com/politica-de-privacidade-cortex",
+                "type": "EXTERNAL"
+              },
+              "path": "/cortex-intelligence/modules/landing-pages-footer",
+              "schema_version": 2,
+              "text_field": "Política de privacidade"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "metaDescription": "Conheça o Cortex Reach, a solução de IA para bens de consumo. Encontre os melhores PDVs, defina o mix ideal de produtos e aumente suas vendas em campo.",
+  "name": "[REACH] [LP] [Levantada] Geral [Inbound] [Mercado]",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2025-10-27T20:44:17Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "cortex-reach",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex/templates/cx-lp-cortex-reach.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T22:29:56.793Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/cortex-reach",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "cx_lpp_footer": {
+      "body": {
+        "logo": {
+          "alt": "Cortex Reach",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cortex-reach-branco.svg"
+        },
+        "politica_texto": "Política de privacidade",
+        "politica_url": "https://pages.cortex-intelligence.com/politica-de-privacidade-cortex",
+        "redes": [
+          {
+            "rede": "linkedin",
+            "rotulo": "Link externo para o Linkedin Cortex Intelligence.",
+            "url": "https://www.linkedin.com/company/cortex-intelligence/mycompany/"
+          },
+          {
+            "rede": "facebook",
+            "rotulo": "Link externo para o Facebook da Cortex Intelligence.",
+            "url": "https://www.facebook.com/beCortex/"
+          },
+          {
+            "rede": "instagram",
+            "rotulo": "Link externo para o Instagram da Cortex Intelligence.",
+            "url": "https://www.instagram.com/becortex/"
+          },
+          {
+            "rede": "youtube",
+            "rotulo": "Link externo para o Youtube da Cortex Intelligence.",
+            "url": "https://www.youtube.com/c/CORTEXINTELLIGENCE"
+          }
+        ]
+      },
+      "module_id": 223724893834,
+      "type": "module"
+    },
+    "cx_lpp_header": {
+      "body": {
+        "barra": true,
+        "cta_destino": "#page_form",
+        "cta_texto": "Solicitar demonstração",
+        "logo": {
+          "alt": "Cortex Reach",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cortex-reach-roxo.svg"
+        },
+        "logo_destino": "#topo"
+      },
+      "module_id": 223728814638,
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "logo_cortex": {
+          "alt": "GEOFUSION LOGO",
+          "height": 186,
+          "loading": "disabled",
+          "max_height": 186,
+          "max_width": 828,
+          "size_type": "auto",
+          "src": "https://pages.cortex-intelligence.com/hubfs/GEOFUSION%20LOGO.svg",
+          "width": 828
+        }
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1702398295539,
+      "id": "module_16415250535541",
+      "label": "Header",
+      "module_id": 101084289897,
+      "name": "module_16415250535541",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

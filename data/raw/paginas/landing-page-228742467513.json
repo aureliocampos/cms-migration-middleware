@@ -1,0 +1,989 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2023-11-07T17:37:17.771Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "id": "228742467513",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://21650114.fs1.hubspotusercontent-na1.net/hubfs/21650114/CDN/mockups/main-material-blue-gradient.png"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 32
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 64
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1147
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 255,
+              "g": 255,
+              "r": 255
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 40
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1156
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_169937868760510",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_169937868760512",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row",
+                      "styles": {
+                        "breakpointStyles": {
+                          "default": {
+                            "padding": {
+                              "bottom": {
+                                "units": "px",
+                                "value": 16
+                              },
+                              "top": {
+                                "units": "px",
+                                "value": 8
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Tag",
+                        "name": "module_169937868760519",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "module_id": 143181371244,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/Tag",
+                          "schema_version": 2,
+                          "styles": {
+                            "alignment_and_spacing": {
+                              "alignment_field": {}
+                            },
+                            "tag": {
+                              "background": {
+                                "background_type": "none",
+                                "color": {},
+                                "gradient": {},
+                                "image": {
+                                  "background_position": "MIDDLE_CENTER",
+                                  "background_size": "cover",
+                                  "src": ""
+                                }
+                              },
+                              "border": {
+                                "border": {}
+                              }
+                            },
+                            "text": {
+                              "font": {}
+                            },
+                            "theme_type_idv": "border border-solid"
+                          },
+                          "tag_group": {
+                            "tag_text": "EBOOK"
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Título",
+                        "name": "module_169937868760521",
+                        "params": {
+                          "atomic__title_group": {
+                            "choice_format": "simple",
+                            "header_tag": "h1",
+                            "title_rich_text": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                            "title_simple": "Obrigado pelo interesse \nem nossos conteúdos!\n\n\n\n"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 143161589426,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicTitle",
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__title_group": {
+                              "atomic_style__overwrite": true,
+                              "font": {
+                                "color": "#F6F7FC",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "spacing": {},
+                              "text_alignment": {
+                                "text_align": "LEFT"
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Subtítulo",
+                        "name": "module_169937868760522",
+                        "params": {
+                          "atomic__text_group": {
+                            "choice_format": "default",
+                            "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                            "editor_default": "<p><span style=\"color: #ffffff;\">O eBook [ detalhar nome ] foi enviado para o e-mail cadastrado. Boa leitura!</span></p>",
+                            "editor_full": "<p style=\"font-size: 24px;\"><span style=\"color: #433e59;\">Use nossa solução para ter detalhes sobre os leads mais propensos a comprar</span></p>"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 143175829004,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicRichText",
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__text_group": {
+                              "atomic_style__overwrite": true,
+                              "font": {
+                                "color": "#27213d",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "font_size": 24,
+                              "spacing": {},
+                              "text_alignment": {
+                                "text_align": "LEFT"
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 7,
+                  "x": 0
+                },
+                "7": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_169937868760513",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem de destaque",
+                        "name": "module_169937868760525",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "imagem-de-destaque-ebook",
+                            "height": 540,
+                            "loading": "disabled",
+                            "max_height": 540,
+                            "max_width": 494,
+                            "src": "https://21650114.fs1.hubspotusercontent-na1.net/hubfs/21650114/CDN/mockups/imagem-de-destaque-ebook.png",
+                            "width": 494
+                          },
+                          "link": "",
+                          "module_id": 143175828917,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicFeaturedImage",
+                          "schema_version": 2,
+                          "style": {
+                            "alinhamento": "flex-start",
+                            "override_styles": false
+                          },
+                          "target": false
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 5,
+                  "x": 7
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16993804841227",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "margin": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 40
+                        },
+                        "top": {
+                          "units": "px",
+                          "value": 40
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "margin": {
+                        "top": {
+                          "units": "px",
+                          "value": 40
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Título",
+                  "name": "widget_1699381403260",
+                  "params": {
+                    "atomic__title_group": {
+                      "choice_format": "simple",
+                      "header_tag": "h2",
+                      "title_rich_text": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "title_simple": "Crescer pode ser mais simples com inteligência"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143161589426,
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__title_group": {
+                        "atomic_style__overwrite": true,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "spacing": {},
+                        "text_alignment": {
+                          "text_align": "CENTER"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_169938048412212",
+                  "params": {
+                    "card_resource": {
+                      "dynamic_registration": {
+                        "content": 143727084149
+                      },
+                      "registration_type": "dynamic"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 137675730583,
+                    "overrideable": true,
+                    "path": "/cortex-intelligence/components/resource-card/resource-card-module",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 4,
+                  "x": 0
+                },
+                "4": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_169938048412213",
+                  "params": {
+                    "card_resource": {
+                      "registration_type": "dynamic"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 137675730583,
+                    "overrideable": true,
+                    "path": "/cortex-intelligence/components/resource-card/resource-card-module",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 4,
+                  "x": 4
+                },
+                "8": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_169938048412214",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 137675730583,
+                    "overrideable": true,
+                    "path": "/cortex-intelligence/components/resource-card/resource-card-module",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 4,
+                  "x": 8
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1699452612883",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "[CARD] Material (Conteúdo)",
+                        "name": "module_1699452297853",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "dynamic_registration": {
+                            "content": 141651708979
+                          },
+                          "manual_registration": {
+                            "featured_image": {
+                              "image_field": {
+                                "alt": "icon-card-feature-v2",
+                                "height": 104,
+                                "loading": "lazy",
+                                "max_height": 104,
+                                "max_width": 104,
+                                "size_type": "exact",
+                                "src": "https://21650114.fs1.hubspotusercontent-na1.net/hub/21650114/hubfs/CDN/web-components-lib/dist/assets/images/card-frame-feature-image.png",
+                                "width": 104
+                              }
+                            },
+                            "link_group": {
+                              "link": {
+                                "href": "",
+                                "type": "EXTERNAL"
+                              }
+                            },
+                            "settings": {
+                              "show_image": true,
+                              "show_tag": false,
+                              "show_text": true,
+                              "show_title": true
+                            },
+                            "text_group": {
+                              "editor_default": "<p>Como a Flash usou a solução de Inteligência de Vendas B2B para qualificar leads, melhorar a prospecção e, consequentemente, aumentar seu market share.</p>"
+                            },
+                            "title_group": {
+                              "title_simple": "Como a Flash melhorou a prospecção com qualificação de leads e aumentou seu market share"
+                            }
+                          },
+                          "module_id": 144521636435,
+                          "registration_type": "dynamic",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 4,
+                  "x": 0
+                },
+                "4": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16994526128842",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "[CARD] Material (Conteúdo)",
+                        "name": "widget_1699452283997",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "dynamic_registration": {
+                            "content": 143727084149
+                          },
+                          "manual_registration": {
+                            "featured_image": {
+                              "image_field": {
+                                "alt": "icon-card-feature-v2",
+                                "height": 104,
+                                "loading": "lazy",
+                                "max_height": 104,
+                                "max_width": 104,
+                                "size_type": "exact",
+                                "src": "https://21650114.fs1.hubspotusercontent-na1.net/hub/21650114/hubfs/CDN/web-components-lib/dist/assets/images/card-frame-feature-image.png",
+                                "width": 104
+                              }
+                            },
+                            "link_group": {
+                              "link": {
+                                "href": "",
+                                "type": "EXTERNAL"
+                              }
+                            },
+                            "settings": {
+                              "show_image": true,
+                              "show_tag": false,
+                              "show_text": true,
+                              "show_title": true
+                            },
+                            "text_group": {
+                              "editor_default": "<p>Como a Flash usou a solução de Inteligência de Vendas B2B para qualificar leads, melhorar a prospecção e, consequentemente, aumentar seu market share.</p>"
+                            },
+                            "title_group": {
+                              "title_simple": "Como a Flash melhorou a prospecção com qualificação de leads e aumentou seu market share"
+                            }
+                          },
+                          "module_id": 144521636435,
+                          "registration_type": "dynamic",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 4,
+                  "x": 4
+                },
+                "8": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16994526128852",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "[CARD] Material (Conteúdo)",
+                        "name": "module_1699452294914",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "dynamic_registration": {
+                            "content": 92033391249
+                          },
+                          "manual_registration": {
+                            "featured_image": {
+                              "image_field": {
+                                "alt": "icon-card-feature-v2",
+                                "height": 104,
+                                "loading": "lazy",
+                                "max_height": 104,
+                                "max_width": 104,
+                                "size_type": "exact",
+                                "src": "https://21650114.fs1.hubspotusercontent-na1.net/hub/21650114/hubfs/CDN/web-components-lib/dist/assets/images/card-frame-feature-image.png",
+                                "width": 104
+                              }
+                            },
+                            "link_group": {
+                              "link": {
+                                "href": "",
+                                "type": "EXTERNAL"
+                              }
+                            },
+                            "settings": {
+                              "show_image": true,
+                              "show_tag": false,
+                              "show_text": true,
+                              "show_title": true
+                            },
+                            "text_group": {
+                              "editor_default": "<p>Como a Flash usou a solução de Inteligência de Vendas B2B para qualificar leads, melhorar a prospecção e, consequentemente, aumentar seu market share.</p>"
+                            },
+                            "title_group": {
+                              "title_simple": "Como a Flash melhorou a prospecção com qualificação de leads e aumentou seu market share"
+                            }
+                          },
+                          "module_id": 144521636435,
+                          "registration_type": "dynamic",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 4,
+                  "x": 8
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1699380486465",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Botão Link",
+                        "name": "widget_1699381480816",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "label_field": "Quero aprender mais",
+                          "link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          },
+                          "module_id": 143175829011,
+                          "schema_version": 2,
+                          "settings": {
+                            "show_icon": false
+                          },
+                          "style": {
+                            "alignment_and_spacing": {
+                              "alignment": {},
+                              "spacing": {}
+                            },
+                            "colors": {
+                              "choice_type": "secondary",
+                              "preset_colors": "neutral",
+                              "secondary_choice_type": "orange"
+                            },
+                            "width_full_mobile": false
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_16993891233152",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Call to Action",
+                  "name": "widget_1699389123019",
+                  "params": {
+                    "button_cta": {
+                      "link_field": {
+                        "href": "",
+                        "type": "EXTERNAL"
+                      },
+                      "link_text": "Fale com a gente "
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 55258324833,
+                    "schema_version": 2,
+                    "style": {
+                      "brand_light": {
+                        "color": "#f6f6fb",
+                        "opacity": 100
+                      },
+                      "brand_official": {
+                        "color": "#27213D",
+                        "opacity": 100
+                      },
+                      "brand_spotlight": {
+                        "color": "#7a7589",
+                        "opacity": 100
+                      },
+                      "button_style_primary": false,
+                      "custom_colors": true,
+                      "esconder_elementos": false
+                    },
+                    "title_field": "Quer tornar a sua marca a líder do mercado?"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "name": "TY EBOOK-SI",
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "1970-01-01T00:00:00Z",
+  "published": false,
+  "slug": "-temporary-slug-2f11f664-ea03-4269-ad5e-c6d7836152b0",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/abm.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T20:36:44.821Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/-temporary-slug-2f11f664-ea03-4269-ad5e-c6d7836152b0",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_neutral"
+      },
+      "module_id": 63321694364,
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    }
+  }
+}

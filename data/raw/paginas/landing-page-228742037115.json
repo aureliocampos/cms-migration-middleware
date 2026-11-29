@@ -1,0 +1,334 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2023-02-15T21:58:29.527Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "id": "228742037115",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Body",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://21650114.fs1.hubspotusercontent-na1.net/hubfs/21650114/Hero.png"
+            },
+            "breakpointStyles": {
+              "default": {}
+            },
+            "forceFullWidthSection": true
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": true
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": true
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": true
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": false
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "dnd-module",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-module-1",
+            "params": {
+              "button_cta": {
+                "config": {
+                  "with_icon": false
+                },
+                "icon": {
+                  "alt": "Ícone de seta para a direita",
+                  "height": 20,
+                  "src": "https://21650114.fs1.hubspotusercontent-na1.net/hubfs/21650114/icon-arrow-right.svg",
+                  "width": 15
+                },
+                "link_field": {
+                  "href": "",
+                  "type": "EXTERNAL"
+                },
+                "text_field": "Fale com a gente"
+              },
+              "css_class": "dnd-module",
+              "img_featured": {
+                "alt": "Homem sorrindo mexendo no tablet, analisando os dados da sua empresa com a plataforma da cortex.",
+                "height": 698,
+                "loading": "lazy",
+                "max_height": 698,
+                "max_width": 962,
+                "size_type": "auto",
+                "src": "https://21650114.fs1.hubspotusercontent-na1.net/hubfs/21650114/image%20119.png",
+                "width": 962
+              },
+              "module_config": {
+                "remove_cta": false
+              },
+              "page_title": "A era do crescimento a qualquer custo acabou",
+              "parent_widget_container": "dnd_area",
+              "path": "/theme-cortex-intelligence/modules/landing-pages-main",
+              "schema_version": 2,
+              "style": {
+                "button_style": {
+                  "button_type": "primary",
+                  "custom_colors": {
+                    "background_color": {},
+                    "text_color": {}
+                  },
+                  "predefined_styles": "brand_default",
+                  "switch_colors": "inherit"
+                },
+                "choice_img_position": "left"
+              },
+              "text": "<p>Sua equipe de vendas B2B está perdendo oportunidades por falta de eficiência. Descubra como mudar esse cenário com a Cortex</p>"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "styles": {},
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "dnd-module",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-module-2",
+            "params": {
+              "css_class": "dnd-module",
+              "logo": [],
+              "parent_widget_container": "dnd_area",
+              "path": "/theme-cortex-intelligence/modules/landing-pages-clients",
+              "schema_version": 2,
+              "title": "Grandes empresas confiam na Cortex"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "styles": {},
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "dnd-module",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-module-3",
+            "params": {
+              "button_cta": {
+                "config": {
+                  "with_icon": false
+                },
+                "icon": {
+                  "alt": "Ícone de seta para a direita",
+                  "height": 20,
+                  "src": "https://21650114.fs1.hubspotusercontent-na1.net/hubfs/21650114/icon-arrow-right.svg",
+                  "width": 15
+                },
+                "link_field": {
+                  "href": "",
+                  "type": "EXTERNAL"
+                },
+                "text_field": "Fale com a gente"
+              },
+              "config_module": {
+                "remove_cta": false,
+                "remove_section_title": false
+              },
+              "css_class": "dnd-module",
+              "parent_widget_container": "dnd_area",
+              "path": "/theme-cortex-intelligence/modules/landing-pages--slide-step-by-step-type-1",
+              "schema_version": 2,
+              "section_title": "Entenda os desafios em Vendas",
+              "style": {
+                "button_style": {
+                  "button_type": "primary",
+                  "custom_colors": {
+                    "background_color": {},
+                    "text_color": {}
+                  },
+                  "predefined_styles": "brand_default",
+                  "switch_colors": "inherit"
+                },
+                "color_mode": "light",
+                "style_card": {
+                  "title": {
+                    "active_custom_color": false,
+                    "custom_color": {
+                      "color": "#37324B",
+                      "opacity": 100
+                    },
+                    "font_weight": "bold"
+                  }
+                },
+                "style_title": {
+                  "active_custom_color": false,
+                  "custom_color": {
+                    "color": "#37324B",
+                    "opacity": 100
+                  },
+                  "font_weight": "bold"
+                }
+              }
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "styles": {},
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "dnd-module",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-module-4",
+            "params": {
+              "button_cta": {
+                "config": {
+                  "with_icon": false
+                },
+                "icon": {
+                  "alt": "Ícone de seta para a direita",
+                  "height": 20,
+                  "src": "https://21650114.fs1.hubspotusercontent-na1.net/hubfs/21650114/icon-arrow-right.svg",
+                  "width": 15
+                },
+                "link_field": {
+                  "href": "",
+                  "type": "EXTERNAL"
+                },
+                "text_field": "Fale com a gente"
+              },
+              "config_module": {
+                "remove_cta": false,
+                "remove_section_title": false
+              },
+              "css_class": "dnd-module",
+              "parent_widget_container": "dnd_area",
+              "path": "/theme-cortex-intelligence/modules/cards-simple-grid",
+              "schema_version": 2,
+              "section_title": "Entenda os desafios em Vendas",
+              "style": {
+                "button_style": {
+                  "button_type": "primary",
+                  "custom_colors": {
+                    "background_color": {},
+                    "text_color": {}
+                  },
+                  "predefined_styles": "brand_default",
+                  "switch_colors": "inherit"
+                },
+                "style_title": {
+                  "active_custom_color": false,
+                  "custom_color": {
+                    "color": "#37324B",
+                    "opacity": 100
+                  },
+                  "font_weight": "bold"
+                }
+              }
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "styles": {},
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "dnd-module",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-module-5",
+            "params": {
+              "css_class": "dnd-module",
+              "event_description": "<p><span>Para se adaptar às atuais condições macroeconômicas, <strong>93% das empresas estão focando em eficiência</strong> nas suas estratégias de crescimento em 2023.</span></p>\n<p><span><br>A complexidade aumentou a tal ponto que<strong> 83% dos gestores planejam simplificar suas tecnologias de marketing e vendas</strong> nos próximos 12 meses.&nbsp;</span></p>\n<p><span><br>Dados básicos viraram commodities. <strong>50% dos profissionais de marketing já dizem que a qualidade dos dados de clientes é o ingrediente mais importante para o seu crescimento.</strong></span></p>",
+              "event_name": "Eficiência de Vendas",
+              "parent_widget_container": "dnd_area",
+              "path": "/theme-cortex-intelligence/modules/about-b2b-week",
+              "pre_title": "Tema da 2ª edição:",
+              "schema_version": 2,
+              "section_title": "Sobre o evento",
+              "subtitle": "<p><span style=\"color: #28c8ff;\">A era do <strong>crescimento </strong>a <em>qualquer custo</em> <strong>acabou</strong>.</span></p>"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "styles": {},
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "name": "Criador de seções",
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "1970-01-01T00:00:00Z",
+  "published": false,
+  "slug": "-temporary-slug-a73ddf4c-93fe-4ed3-8953-bfdc769d228b",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "theme-cortex-intelligence/templates/landing-pages/vendas-n1.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:36:36.925Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/-temporary-slug-a73ddf4c-93fe-4ed3-8953-bfdc769d228b",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {}
+}

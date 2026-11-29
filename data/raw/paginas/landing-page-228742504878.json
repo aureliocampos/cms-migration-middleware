@@ -1,0 +1,992 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2026-11-26T12:57:41.454Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "headHtml": "<style id=\"cx-ty-logo\">img[src*=\"logo-cortex-aberje-lp\"]{content:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1208 235' role='img' aria-label='Cortex e Aberje'%3E%3Cg transform='translate(0 23)'%3E%3Cg transform='translate(-113.4 -74.29)'%3E%3Cdefs%3E%3Cstyle%3E .cls-1 { fill: %23741e91; } .cls-2 { fill: %2371bda3; } %3C/style%3E%3C/defs%3E%3Cpath class='cls-1' d='M699.43,82.8v29.13c0,1.95,1.58,3.53,3.53,3.53h24.67v25.44h-24.56c-1.97,0-3.58,1.62-3.53,3.59.35,14.88-.96,29.34-.14,44.22.3,5.45,1.23,14.09,5.33,18.04,5.6,5.4,17.22,4.59,23.96,1.84l1.07,23.34c-11.55,3.76-24.84,4.53-36.6,1.21-15.86-4.47-21.06-18.12-22.5-33.29l.02-55.42c0-1.95-1.58-3.53-3.53-3.53h-20.53v-25.44h20.53c1.95,0,3.53-1.58,3.53-3.53v-19.57l28.21-9.55h.53Z'/%3E%3Cpath class='cls-1' d='M480.45,114.27c43.89-3.07,71.63,28.82,66.03,71.7-3.83,29.36-26.95,48.44-56.08,50.22-83.56,5.1-90.67-116.27-9.95-121.92M482.04,137.1c-39.58,4.01-32.48,90.43,13.17,74.7,29.08-10.02,28.48-78.93-13.17-74.7'/%3E%3Cpath class='cls-1' d='M813.05,183.65h-45.51c2.14,35.17,47.28,35.31,70.24,20.17l.45,24.86c-38.13,15.91-90.84,8.67-100.25-38.11-9.23-45.91,23.1-85.06,71.08-75.14,16.91,3.5,26.63,13.81,31.9,26.92,7.94,19.77-6.61,41.3-27.92,41.3M767.01,162.95h39.27c7.7,0,12.71-8.06,9.36-15-3.44-7.1-9.95-11.64-20.13-12.1-16.49-.74-27.22,11.43-28.5,27.09'/%3E%3Cpath class='cls-1' d='M416.64,117.44l-2.13,23.28c-23.84-8.69-49.8-.76-54.28,26.46-4.51,27.45,12.34,48.27,40.88,45.11l15.32-3.2,1.11,23.38c-23.15,7.4-53.64,4.51-72.14-12.24-22.56-20.42-24.04-59.57-5.42-83.03,17.74-22.35,50.24-27.53,76.66-19.77'/%3E%3Cpath class='cls-1' d='M933.21,233.54l-22.15-33.36c-1.42-2.13-4.56-2.1-5.93.07l-20.98,33.29h-35.34l39.82-58.29c.83-1.21.82-2.8-.01-4l-37.68-54.48h34.92l20.21,30.72c1.42,2.16,4.6,2.11,5.96-.09l18.86-30.64h35.34l-37.7,55.32c-.82,1.2-.82,2.79.01,3.99l39.6,57.45h-34.92Z'/%3E%3Cpath class='cls-1' d='M593.07,233.54v-50.51c0-33.64,7.23-42.13,41.91-42.13v-25.58c-2.89-.84-13.36-2.54-23.68.51-11.92,3.53-17.34,11.71-19.77,17.63-.4.97-1.83.68-1.82-.37l.17-16.32h-28.74l1.06,116.77h30.87Z'/%3E%3Cg%3E%3Cg%3E%3Cpath class='cls-1' d='M192.93,149.82c-9.7,0-11.34-3.5-11.34-11.34v-30.49c0-7.84,1.64-11.34,11.34-11.34s11.34,3.5,11.34,11.34v30.49c0,7.84-1.64,11.34-11.34,11.34Z'/%3E%3Cpath class='cls-1' d='M192.93,254.89c-9.7,0-11.34-3.5-11.34-11.34v-30.49c0-7.84,1.64-11.34,11.34-11.34s11.34,3.5,11.34,11.34v30.49c0,7.84-1.64,11.34-11.34,11.34Z'/%3E%3C/g%3E%3Cg%3E%3Cpath class='cls-1' d='M217.36,175.77c0-9.7,3.5-11.34,11.34-11.34h32.37c7.84,0,11.34,1.64,11.34,11.34s-3.5,11.34-11.34,11.34h-32.37c-7.84,0-11.34-1.64-11.34-11.34Z'/%3E%3Cpath class='cls-1' d='M113.44,175.77c0-9.7,3.5-11.34,11.34-11.34h32.37c7.84,0,11.34,1.64,11.34,11.34s-3.5,11.34-11.34,11.34h-32.37c-7.84,0-11.34-1.64-11.34-11.34Z'/%3E%3C/g%3E%3C/g%3E%3Cg%3E%3Cpath class='cls-1' d='M146.57,236.91c-13.78,0-16.55-6.33-16.55-16.55s2.77-16.55,16.55-16.55,16.55,6.33,16.55,16.55-2.77,16.55-16.55,16.55Z'/%3E%3Cpath class='cls-1' d='M239.28,236.91c-13.78,0-16.55-6.33-16.55-16.55s2.77-16.55,16.55-16.55,16.55,6.33,16.55,16.55-2.77,16.55-16.55,16.55Z'/%3E%3Cpath class='cls-1' d='M146.57,147.73c-13.78,0-16.55-6.33-16.55-16.55s2.77-16.55,16.55-16.55,16.55,6.33,16.55,16.55-2.77,16.55-16.55,16.55Z'/%3E%3C/g%3E%3Cpath class='cls-2' d='M205.82,175.49s-1.83-25.63,35.35-25.63c17.08,0,20.37-9.12,20.37-20.36s-3.28-20.37-20.37-20.37c-14.93,0-19.32,6.96-20.19,16.22h0s-2.91,37.28-27.29,37.28h-.6c-.99,0-12.79.24-25.57-17.15-.06-.09-.95-1.62-2.91-1.42-.68.07-1.37.44-1.89.97h0c-.53.53-.9,1.21-.97,1.9-.19,1.95,1.34,2.85,1.42,2.91,17.16,12.61,16.79,25.94,16.79,25.94,0,0,.36,13.33-16.79,25.94-.09.06-1.62.95-1.42,2.91.07.68.44,1.37.97,1.89h0c.53.53,1.21.9,1.89.97,1.95.19,2.85-1.34,2.91-1.42,12.78-17.39,24.58-17.15,25.57-17.15s12.81-.14,25.51,17.15c.06.09.95,1.62,2.91,1.42.68-.07,1.37-.44,1.89-.97h0c.53-.53.9-1.21.97-1.9.19-1.95-1.34-2.85-1.42-2.91-17.16-12.61-17.15-25.94-17.15-25.94v-.28Z'/%3E%3C/g%3E%3Crect x='924.7' y='34.0' width='3' height='121.0' fill='%23DDD5DF'/%3E%3C/g%3E%3Cg fill='%23241330' transform='translate(994.5 3.2) scale(2.929) translate(-55.73 -56.14)'%3E%3Cpath fill-rule='evenodd' d='M 94.351562 86.835938 L 90.050781 79.902344 L 76.121094 104.039062 L 86.132812 104.039062 C 86.132812 104.039062 94.082031 77.019531 124.070312 76.375 L 124.070312 79.710938 C 124.070312 79.710938 90.878906 78.757812 87.851562 115.953125 L 56.226562 115.953125 L 90.148438 56.640625 L 103.507812 79.785156 Z M 94.351562 86.835938'/%3E%3Cpath fill-rule='evenodd' d='M 93.453125 115.953125 L 90.148438 115.953125 C 90.148438 115.953125 88.242188 84.859375 124.070312 81.402344 L 124.070312 84.796875 C 124.070312 84.796875 94.0625 85.136719 93.453125 115.953125'/%3E%3Cpath fill-rule='evenodd' d='M 98.460938 115.953125 L 95.15625 115.953125 C 95.15625 115.953125 94.820312 88.195312 124.070312 86.582031 L 124.070312 89.976562 C 124.070312 89.976562 99.835938 89.554688 98.460938 115.953125'/%3E%3Cpath fill-rule='evenodd' d='M 103.851562 103.402344 C 103.851562 103.402344 105.296875 99.140625 112.417969 95.332031 L 124.65625 115.953125 L 110.675781 115.953125 Z M 103.851562 103.402344'/%3E%3Cpath fill-rule='evenodd' d='M 60.949219 130.878906 L 64.898438 130.878906 L 66 132.925781 L 69.101562 132.925781 L 64.957031 121.082031 L 61.28125 121.082031 L 56.695312 132.949219 L 60.203125 132.949219 Z M 61.566406 128.371094 L 64.230469 128.371094 L 63.117188 124.214844 Z M 61.566406 128.371094'/%3E%3Cpath fill-rule='evenodd' d='M 95.25 128.230469 L 96.882812 128.230469 L 99.578125 132.902344 L 102.671875 132.902344 L 100.195312 128.132812 C 100.949219 127.910156 102.347656 127.207031 102.351562 125.035156 C 102.351562 122.066406 101.695312 121.082031 99.480469 121.082031 L 92.164062 121.082031 L 92.164062 132.957031 L 95.25 132.957031 Z M 95.457031 126.078125 L 98.039062 126.078125 C 98.039062 126.078125 98.992188 125.996094 98.992188 124.914062 C 98.992188 123.835938 98.753906 123.480469 97.949219 123.480469 L 95.457031 123.480469 Z M 95.457031 126.078125'/%3E%3Cpath fill-rule='evenodd' d='M 70.410156 121.082031 L 70.410156 132.949219 L 76.996094 132.949219 C 80.632812 133.203125 81.710938 127.976562 78.824219 126.742188 C 81.261719 126.621094 81.136719 121.082031 77.710938 121.082031 C 76.996094 121.082031 70.410156 121.082031 70.410156 121.082031 Z M 73.460938 125.609375 L 75.859375 125.609375 C 75.859375 125.609375 76.746094 125.53125 76.746094 124.53125 C 76.746094 123.527344 76.523438 123.195312 75.777344 123.195312 L 73.460938 123.195312 Z M 73.460938 130.699219 L 76.042969 130.699219 C 76.042969 130.699219 76.996094 130.617188 76.996094 129.535156 C 76.996094 128.457031 76.757812 128.101562 75.953125 128.101562 L 73.460938 128.101562 Z M 73.460938 130.699219'/%3E%3Cpath fill-rule='evenodd' d='M 81.800781 121.082031 L 90.855469 121.082031 L 90.855469 123.496094 L 84.761719 123.496094 L 84.761719 125.890625 L 90.082031 125.890625 L 90.082031 128.304688 L 84.761719 128.304688 L 84.761719 130.542969 L 90.855469 130.542969 L 90.855469 132.957031 L 81.800781 132.957031 Z M 81.800781 121.082031'/%3E%3Cpath fill-rule='evenodd' d='M 114.566406 121.082031 L 123.621094 121.082031 L 123.621094 123.496094 L 117.53125 123.496094 L 117.53125 125.890625 L 122.851562 125.890625 L 122.851562 128.304688 L 117.53125 128.304688 L 117.53125 130.542969 L 123.621094 130.542969 L 123.621094 132.957031 L 114.566406 132.957031 Z M 114.566406 121.082031'/%3E%3Cpath fill-rule='evenodd' d='M 109.6875 123.929688 L 103.851562 123.929688 L 103.851562 121.082031 L 113.019531 121.082031 L 113.019531 129.578125 L 112.964844 129.578125 C 112.695312 131.71875 110.457031 133.386719 107.738281 133.386719 C 104.835938 133.386719 102.484375 131.484375 102.484375 129.140625 C 102.484375 128.84375 102.523438 128.554688 102.59375 128.273438 L 106.183594 128.273438 C 106.113281 128.476562 106.078125 128.695312 106.078125 128.921875 C 106.078125 129.976562 106.886719 130.828125 107.882812 130.828125 C 108.878906 130.828125 109.6875 129.976562 109.6875 128.921875 C 109.6875 127.257812 109.6875 125.59375 109.6875 123.929688'/%3E%3C/g%3E%3C/svg%3E\");width:315px!important;height:auto!important;max-width:80vw!important}.lp-header .header__figure{width:315px!important;max-width:80vw!important;flex:none!important}.lp-header .header__figure a{display:block}.lp-header .header__container{padding-block:12px!important}</style>",
+  "htmlTitle": "Obrigado! Report Cultura de Dados, Mensuração e IA na Comunicação",
+  "id": "228742504878",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 100
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 100
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1702391266495",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": " Título",
+                  "name": "widget_1757698223366",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 149768458122,
+                    "schema_version": 2,
+                    "style": {
+                      "backgrounds": {
+                        "background_type": "none",
+                        "backgroundimage_field": {
+                          "background_position": "MIDDLE_CENTER",
+                          "background_size": "cover",
+                          "src": ""
+                        },
+                        "color_field": {},
+                        "gradient_field": {}
+                      },
+                      "border": {
+                        "border": {
+                          "bottom": {
+                            "style": "none"
+                          },
+                          "left": {
+                            "style": "none"
+                          },
+                          "right": {
+                            "style": "none"
+                          },
+                          "top": {
+                            "style": "none"
+                          }
+                        },
+                        "edit_radius": false
+                      },
+                      "mobile": {
+                        "spacing": {
+                          "spacing_mobile": {}
+                        },
+                        "typography": {
+                          "font_field": {
+                            "color": "#27213D",
+                            "fallback": "sans-serif",
+                            "font": "REM",
+                            "font_set": "GOOGLE",
+                            "styles": {},
+                            "variant": "600"
+                          }
+                        }
+                      },
+                      "spacing": {
+                        "spacing_desktop": {}
+                      },
+                      "typography": {
+                        "advanced": {
+                          "text_shadow": {
+                            "color": {
+                              "opacity": 100
+                            }
+                          },
+                          "text_stroke": {
+                            "color": {
+                              "opacity": 100
+                            }
+                          },
+                          "text_transform": "none",
+                          "wrap": "initial"
+                        },
+                        "decoration": "",
+                        "font": {
+                          "color": "#741e91",
+                          "fallback": "sans-serif",
+                          "font": "REM",
+                          "font_set": "GOOGLE",
+                          "size": 40,
+                          "styles": {},
+                          "variant": "600"
+                        },
+                        "text_align": {
+                          "text_align": "CENTER"
+                        }
+                      }
+                    },
+                    "tag_html": "h1",
+                    "title": "Obrigado! Seu acesso ao report está liberado."
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1703179167168",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "🆕 Título",
+                        "name": "widget_1703179178570",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "module_id": 149768458122,
+                          "schema_version": 2,
+                          "style": {
+                            "backgrounds": {
+                              "background_type": "none",
+                              "backgroundimage_field": {
+                                "background_position": "MIDDLE_CENTER",
+                                "background_size": "cover",
+                                "src": ""
+                              },
+                              "color_field": {},
+                              "gradient_field": {}
+                            },
+                            "border": {
+                              "border": {
+                                "bottom": {
+                                  "style": "none"
+                                },
+                                "left": {
+                                  "style": "none"
+                                },
+                                "right": {
+                                  "style": "none"
+                                },
+                                "top": {
+                                  "style": "none"
+                                }
+                              },
+                              "edit_radius": false
+                            },
+                            "mobile": {
+                              "spacing": {
+                                "spacing_mobile": {}
+                              },
+                              "typography": {
+                                "font_field": {
+                                  "color": "#27213D",
+                                  "fallback": "sans-serif",
+                                  "font": "REM",
+                                  "font_set": "GOOGLE",
+                                  "styles": {},
+                                  "variant": "600"
+                                }
+                              }
+                            },
+                            "spacing": {
+                              "spacing_desktop": {}
+                            },
+                            "typography": {
+                              "advanced": {
+                                "text_shadow": {
+                                  "color": {
+                                    "opacity": 100
+                                  }
+                                },
+                                "text_stroke": {
+                                  "color": {
+                                    "opacity": 100
+                                  }
+                                },
+                                "text_transform": "none",
+                                "wrap": "balance"
+                              },
+                              "decoration": "",
+                              "font": {
+                                "color": "#241330",
+                                "fallback": "sans-serif",
+                                "font": "REM",
+                                "font_set": "GOOGLE",
+                                "size": 32,
+                                "styles": {},
+                                "variant": "regular"
+                              },
+                              "text_align": {
+                                "text_align": "CENTER"
+                              }
+                            }
+                          },
+                          "tag_html": "h2",
+                          "title": "Acesse agora a Pesquisa Aberje 2026, com patrocínio da Cortex."
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "HTML - Botão do report",
+                  "name": "widget_1763557261708",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p style=\"text-align: center; margin-top: 24px;\"><a href=\"https://brand.cortex-intelligence.com/pesquisa-aberje-2026-resultados\" style=\"display: inline-block; margin: 6px; padding: 14px 28px; border-radius: 8px; background-color: #741e91; color: #ffffff; font-weight: 600; text-decoration: none;\">Acessar o report</a></p>\n<p style=\"text-align: center; margin-top: 16px; font-size: 18px; color: #241330;\">Enviamos também o link do report para o seu e-mail, para você acessar quando quiser.</p>",
+                    "module_id": 162979925019,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "🆕 Título",
+                  "name": "module_17576986775373",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 149768458122,
+                    "schema_version": 2,
+                    "style": {
+                      "backgrounds": {
+                        "background_type": "none",
+                        "backgroundimage_field": {
+                          "background_position": "MIDDLE_CENTER",
+                          "background_size": "cover",
+                          "src": ""
+                        },
+                        "color_field": {},
+                        "gradient_field": {}
+                      },
+                      "border": {
+                        "border": {
+                          "bottom": {
+                            "style": "none"
+                          },
+                          "left": {
+                            "style": "none"
+                          },
+                          "right": {
+                            "style": "none"
+                          },
+                          "top": {
+                            "style": "none"
+                          }
+                        },
+                        "edit_radius": false
+                      },
+                      "mobile": {
+                        "spacing": {
+                          "spacing_mobile": {}
+                        },
+                        "typography": {
+                          "font_field": {
+                            "color": "#27213D",
+                            "fallback": "sans-serif",
+                            "font": "REM",
+                            "font_set": "GOOGLE",
+                            "styles": {},
+                            "variant": "600"
+                          }
+                        }
+                      },
+                      "spacing": {
+                        "spacing_desktop": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 16
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 16
+                            }
+                          }
+                        }
+                      },
+                      "typography": {
+                        "advanced": {
+                          "text_shadow": {
+                            "color": {
+                              "opacity": 100
+                            }
+                          },
+                          "text_stroke": {
+                            "color": {
+                              "opacity": 100
+                            }
+                          },
+                          "text_transform": "none",
+                          "wrap": "balance"
+                        },
+                        "decoration": "",
+                        "font": {
+                          "color": "#241330",
+                          "fallback": "sans-serif",
+                          "font": "REM",
+                          "font_set": "GOOGLE",
+                          "size": 28,
+                          "styles": {},
+                          "variant": "300"
+                        },
+                        "text_align": {
+                          "text_align": "CENTER"
+                        }
+                      }
+                    },
+                    "tag_html": "h4",
+                    "title": "Os dados mostram onde a comunicação ainda trava. Cortex Brand ajuda a agir sobre isso, com ciclos contínuos de monitoramento, análise e prova de impacto, sustentados por agentes de IA."
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "HTML",
+                  "name": "widget_1763557261707",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p style=\"text-align: center; margin-top: 24px;\"><a href=\"https://www.cortex-intelligence.com/peca-demonstracao\" style=\"display: inline-block; margin: 6px; padding: 12px 26px; border-radius: 8px; border: 2px solid #741e91; color: #741e91; font-weight: 600; text-decoration: none;\">Ver Cortex Brand na prática</a></p>",
+                    "module_id": 162979925019,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "footer": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Footer",
+      "name": "footer",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 0.99,
+              "b": 145,
+              "g": 30,
+              "r": 116
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 16
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 16
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 24
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1114
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17031762000638",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_170317620006310",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Redes Sociais",
+                        "name": "module_170317620006314",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "module_id": 150605876224,
+                          "overrideable": true,
+                          "schema_version": 2,
+                          "social_media": [
+                            {
+                              "icon_field": {
+                                "name": "LinkedIn In",
+                                "type": "REGULAR",
+                                "unicode": "f0e1"
+                              },
+                              "url_field": {
+                                "href": "https://www.linkedin.com/company/geofusion/",
+                                "type": "EXTERNAL"
+                              }
+                            },
+                            {
+                              "icon_field": {
+                                "name": "Facebook F",
+                                "type": "REGULAR",
+                                "unicode": "f39e"
+                              },
+                              "url_field": {
+                                "href": "https://www.facebook.com/geofusiongeomarketing",
+                                "type": "EXTERNAL"
+                              }
+                            },
+                            {
+                              "icon_field": {
+                                "name": "Instagram",
+                                "type": "REGULAR",
+                                "unicode": "f16d"
+                              },
+                              "url_field": {
+                                "href": "https://www.instagram.com/geofusion_/",
+                                "type": "EXTERNAL"
+                              }
+                            },
+                            {
+                              "icon_field": {
+                                "name": "YouTube",
+                                "type": "REGULAR",
+                                "unicode": "f167"
+                              },
+                              "url_field": {
+                                "href": "https://www.youtube.com/user/geofusionvideos",
+                                "type": "EXTERNAL"
+                              }
+                            }
+                          ],
+                          "style": {
+                            "backgrounds": {
+                              "background_type": "color",
+                              "color_field": {
+                                "color": "#F6F7FC",
+                                "opacity": 100
+                              },
+                              "gradient_field": {
+                                "colors": [
+                                  {
+                                    "color": {
+                                      "a": 1,
+                                      "b": 252,
+                                      "g": 247,
+                                      "r": 246
+                                    }
+                                  },
+                                  {
+                                    "color": {
+                                      "a": 1,
+                                      "b": 236,
+                                      "g": 221,
+                                      "r": 219
+                                    }
+                                  }
+                                ]
+                              }
+                            },
+                            "border": {
+                              "border": {
+                                "bottom": {
+                                  "style": "none"
+                                },
+                                "left": {
+                                  "style": "none"
+                                },
+                                "right": {
+                                  "style": "none"
+                                },
+                                "top": {
+                                  "style": "none"
+                                }
+                              },
+                              "edit_radius": false,
+                              "radius": 100
+                            },
+                            "icon": {
+                              "color": {
+                                "color": "#27213D",
+                                "opacity": 100
+                              },
+                              "size": 22
+                            },
+                            "layout": {
+                              "alignment": {
+                                "horizontal_align": "CENTER"
+                              },
+                              "direction": "row",
+                              "gap": 16
+                            },
+                            "mobile": {
+                              "icon": {
+                                "color": {
+                                  "color": "#27213D",
+                                  "opacity": 100
+                                },
+                                "size": 22
+                              },
+                              "layout": {
+                                "alignment": {
+                                  "horizontal_align": "CENTER"
+                                },
+                                "direction": "row",
+                                "gap": 16
+                              },
+                              "spacing": {
+                                "spacing_mobile": {}
+                              }
+                            },
+                            "spacing": {
+                              "spacing_desktop": {}
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 3,
+                  "x": 0
+                },
+                "3": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_170317620006311",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto comum",
+                        "name": "module_17031762000642",
+                        "params": {
+                          "atomic__text_group": {
+                            "choice_format": "default",
+                            "editor_basic": "<p>Política de privacidade</p>",
+                            "editor_default": "<p><span style=\"color: #ffffff;\"><a href=\"https://pages.cortex-intelligence.com/politica-de-privacidade-cortex?hsLang=pt-br\" style=\"color: #ffffff;\">Política de privacidade</a></span></p>",
+                            "editor_full": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 143175829004,
+                          "overrideable": true,
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__text_group": {
+                              "atomic_style__overwrite": true,
+                              "font": {
+                                "color": "#27213d",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "spacing": {},
+                              "text_alignment": {
+                                "text_align": "CENTER"
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 7,
+                  "x": 3
+                },
+                "10": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_170317620006312",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem de destaque",
+                        "name": "module_17031762000644",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "Enxoval Nova Marca Cortex + Produtos (4)",
+                            "height": 1080,
+                            "loading": "disabled",
+                            "max_height": 1080,
+                            "max_width": 1920,
+                            "size_type": "auto_custom_max",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Enxoval%20Nova%20Marca%20Cortex%20%2B%20Produtos%20(4).svg",
+                            "width": 1920
+                          },
+                          "link": "",
+                          "module_id": 143175828917,
+                          "overrideable": true,
+                          "schema_version": 2,
+                          "style": {
+                            "alinhamento": "flex-start",
+                            "override_styles": false
+                          },
+                          "target": false
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 2,
+                  "x": 10
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "header": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Header",
+      "name": "header",
+      "params": {
+        "child_css": {},
+        "css": {},
+        "css_class": "",
+        "logo_cortex": {
+          "alt": "Cortex e Aberje",
+          "height": 189,
+          "loading": "disabled",
+          "max_height": 94,
+          "max_width": 300,
+          "size_type": "auto_custom_max",
+          "src": "https://8917234.fs1.hubspotusercontent-na1.net/hubfs/8917234/cx-lp-pesquisa-aberje-2026/logo-cortex-aberje-lp.svg",
+          "width": 1150
+        },
+        "path": "/cortex-intelligence/modules/landing-pages-header",
+        "schema_version": 2
+      },
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": true
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "header-module-1",
+            "params": {
+              "add_menu": false,
+              "adicionar_logo_do_cliente": false,
+              "button_cta": {
+                "link": {
+                  "href": "",
+                  "type": "EXTERNAL"
+                }
+              },
+              "child_css": {},
+              "css": {},
+              "css_class": "dnd-module",
+              "link_field": {
+                "href": "https://www.cortex-intelligence.com/",
+                "type": "EXTERNAL"
+              },
+              "link_logo_do_cliente": {
+                "href": "",
+                "type": "EXTERNAL"
+              },
+              "logo_cliente": [
+                {
+                  "alt": "logo-cliente-ploomes",
+                  "height": 39,
+                  "max_height": 39,
+                  "max_width": 220,
+                  "size_type": "auto",
+                  "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+                  "width": 220
+                }
+              ],
+              "logo_cortex": {
+                "alt": "Cortex e Aberje",
+                "height": 189,
+                "loading": "disabled",
+                "max_height": 94,
+                "max_width": 300,
+                "size_type": "auto_custom_max",
+                "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cortex-aberje-lp.svg",
+                "width": 1150
+              },
+              "path": "/cortex-intelligence/modules/landing-pages-header",
+              "schema_version": 2,
+              "simplemenu_field": [
+                {
+                  "children": [],
+                  "isPublished": false,
+                  "linkLabel": "Sobre o evento",
+                  "linkUrl": "#sobre-o-evento",
+                  "type": "URL_LINK"
+                },
+                {
+                  "children": [],
+                  "isPublished": false,
+                  "linkLabel": "Programação",
+                  "linkUrl": "#programacao",
+                  "type": "URL_LINK"
+                }
+              ],
+              "smart_objects": [],
+              "smart_type": "NOT_SMART",
+              "style": {
+                "alignment_field": {
+                  "horizontal_align": "CENTER",
+                  "vertical_align": "MIDDLE"
+                }
+              },
+              "wrap_field_tag": "div"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "metaDescription": "Seu acesso ao report da Pesquisa Aberje 2026 sobre cultura de dados, mensuração e IA na Comunicação está a caminho. Acesse agora.",
+  "name": "[BRAND] TY - Report - Pesquisa Aberje 2026: Cultura de Dados, Mensuração e IA na Comunicação",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2026-11-26T14:02:34Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "obrigado-pesquisa-aberje-2026",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/landing-page.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T20:09:23.924Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/obrigado-pesquisa-aberje-2026",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "logo_cortex": {
+          "alt": "logo-certo",
+          "height": 242,
+          "loading": "disabled",
+          "max_height": 242,
+          "max_width": 827,
+          "size_type": "auto",
+          "src": "https://pages.cortex-intelligence.com/hubfs/logo-certo.webp",
+          "width": 827
+        },
+        "module_id": 101084289897
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1702471105250,
+      "id": "module_16415250535541",
+      "label": "Header",
+      "module_id": 101084289897,
+      "name": "module_16415250535541",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

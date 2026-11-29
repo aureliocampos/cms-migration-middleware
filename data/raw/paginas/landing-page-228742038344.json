@@ -1,0 +1,2206 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "campaign": "02b01b91-b0f7-4a60-982d-5bc3c1620791",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2024-11-21T18:36:02.479Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "Vendas B2B Week - 6ª edição",
+  "footerHtml": "<script>\n</script>",
+  "headHtml": "<style>\n  .guest-card {\n    background: white !important;\n    pointer-events: none;\n  }\n  .guest-card .name,\n  .guest-card .job-title {\n    color: var(--cortex) !important;\n  }\n  .guest-card .company>img {\n    width: 96px;\n    height: auto;\n  }\n  .full-schedule {\n    background: var(--lightest);\n  }\n  .schedule__card,\n  .schedule__card .hour,\n  .schedule__card .guest-list,\n  .schedule__header .day {\n   background: var(--bc3-cortex);\n    color: var(--white);\n  }\n  .schedule__card {\n    width: 100%;\n  }\n</style>",
+  "htmlTitle": "Cortex Immersion - Como a AI Generativa está transformando o engajamento e a prospecção estratégica de clientes",
+  "id": "228742038344",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Body",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 61,
+              "g": 33,
+              "r": 39
+            },
+            "breakpointStyles": {
+              "default": {
+                "hidden": true,
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 160
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1708449337020",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto comum",
+                  "name": "widget_1708449336670",
+                  "params": {
+                    "atomic__text_group": {
+                      "choice_format": "full",
+                      "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_default": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_full": "<h2 style=\"text-align: center; font-size: 32px;\"><span style=\"color: #ffffff;\">Perguntas frequentes</span></h2>"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143175829004,
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__text_group": {
+                        "atomic_style__overwrite": false,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "spacing": {},
+                        "text_alignment": {
+                          "text_align": "LEFT"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17084492604412",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "FAQ",
+                  "name": "widget_1708449259985",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "faq_item": [
+                      {
+                        "answer": "<p>O Vendas B2B Week é um evento obrigatório para toda liderança executiva; profissionais pioneiros de qualquer setor; early adopters e todos que trabalham direta ou indiretamente com inovação e tecnologia.</p>",
+                        "question": "O evento é pra mim?"
+                      }
+                    ],
+                    "module_id": 157688099448,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "footer": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Footer",
+      "name": "footer",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "forceFullWidthSection": true
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Footer",
+            "name": "footer-module-1",
+            "params": {
+              "css_class": "dnd-module",
+              "link_field": {
+                "href": "https://pages.cortex-intelligence.com/politica-de-privacidade-cortex",
+                "type": "EXTERNAL"
+              },
+              "path": "/cortex-intelligence/modules/landing-pages-footer",
+              "schema_version": 2,
+              "text_field": "Política de privacidade"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    },
+    "header": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Header",
+      "name": "header",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 252,
+              "g": 247,
+              "r": 246
+            },
+            "breakpointStyles": {
+              "default": {}
+            },
+            "forceFullWidthSection": true
+          }
+        },
+        {
+          "cssClass": "dnd-section main-material__topform",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://pages.cortex-intelligence.com/hubfs/Group%203648.png"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 64
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 64
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 40
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1150
+          }
+        },
+        {
+          "cssClass": "dnd-section form__content-sticky",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 252,
+              "g": 247,
+              "r": 246
+            },
+            "breakpointStyles": {
+              "default": {
+                "hidden": false,
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 64
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 64
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 40
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1150
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section form__content-sticky",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 252,
+              "g": 247,
+              "r": 246
+            },
+            "breakpointStyles": {
+              "default": {
+                "hidden": false,
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 16
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 24
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 16
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 40
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1150
+          }
+        },
+        {
+          "cssClass": "dnd-section content-slides__stage-card--dark",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 252,
+              "g": 247,
+              "r": 246
+            },
+            "breakpointStyles": {
+              "default": {
+                "hidden": false,
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 40
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 40
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1114
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 236,
+              "g": 133,
+              "r": 33
+            },
+            "breakpointStyles": {
+              "default": {
+                "hidden": false,
+                "padding": {
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 61,
+              "g": 33,
+              "r": 39
+            },
+            "breakpointStyles": {
+              "default": {}
+            }
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 236,
+              "g": 133,
+              "r": 33
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 10
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 10
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1000
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17084460341882",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Header - Landing Page",
+                  "name": "widget_1708446034150",
+                  "params": {
+                    "add_menu": false,
+                    "adicionar_logo_do_cliente": false,
+                    "button_cta": {
+                      "link": {
+                        "href": "",
+                        "type": "EXTERNAL"
+                      },
+                      "text_field": ""
+                    },
+                    "css_class": "dnd-module",
+                    "link_field": {
+                      "href": "https://www.cortex-intelligence.com/",
+                      "type": "EXTERNAL"
+                    },
+                    "link_logo_do_cliente": {
+                      "href": "",
+                      "type": "EXTERNAL"
+                    },
+                    "logo_cliente": {
+                      "alt": "vendasb2bweek white default logo",
+                      "height": 42,
+                      "max_height": 42,
+                      "max_width": 56,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/vendasb2bweek%20white%20default%20logo.png",
+                      "width": 56
+                    },
+                    "logo_cortex": {
+                      "alt": "logo-Cortex_colorido-2",
+                      "height": 137,
+                      "loading": "disabled",
+                      "max_height": 137,
+                      "max_width": 801,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-Cortex_colorido-2.svg",
+                      "width": 801
+                    },
+                    "module_id": 149599921075,
+                    "schema_version": 2,
+                    "simplemenu_field": [
+                      {
+                        "children": [],
+                        "isPublished": false,
+                        "linkLabel": "Sobre o evento",
+                        "linkUrl": "#sobre-o-evento",
+                        "type": "URL_LINK"
+                      },
+                      {
+                        "children": [],
+                        "isPublished": false,
+                        "linkLabel": "Programação",
+                        "linkUrl": "#programacao",
+                        "type": "URL_LINK"
+                      }
+                    ],
+                    "style": {
+                      "alignment_field": {
+                        "horizontal_align": "CENTER",
+                        "vertical_align": "MIDDLE"
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1708436945067",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_17084369450674",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem de destaque",
+                        "name": "module_17084369450684",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "cortex immersion SI",
+                            "height": 90,
+                            "loading": "disabled",
+                            "max_height": 90,
+                            "max_width": 1221,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/cortex%20immersion%20SI.png",
+                            "width": 1221
+                          },
+                          "link": "",
+                          "module_id": 143175828917,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicFeaturedImage",
+                          "schema_version": 2,
+                          "style": {
+                            "alinhamento": "flex-start",
+                            "override_styles": false
+                          },
+                          "target": false
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Subtítulo",
+                        "name": "module_17084369450682",
+                        "params": {
+                          "atomic__text_group": {
+                            "choice_format": "full",
+                            "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                            "editor_default": "<p>Aprenda com especialistas a dar o próximo passo na sua área de Vendas B2B e garantir mais eficiência</p>",
+                            "editor_full": "<p style=\"font-size: 24px; line-height: 1.15;\"><span style=\"color: #ffffff;\">04 de dezembro, de 9h às 12h | Evento presencial | Vila Olímpia, SP - Alameda Vicente Pinzon, 51 - 6 andar<br>&nbsp;</span></p>"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 143175829004,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicRichText",
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__text_group": {
+                              "atomic_style__overwrite": true,
+                              "font": {
+                                "color": "#27213d",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "font_size": 24,
+                              "spacing": {
+                                "margin": {
+                                  "bottom": {},
+                                  "top": {
+                                    "units": "px",
+                                    "value": 47
+                                  }
+                                }
+                              },
+                              "text_alignment": {
+                                "text_align": "LEFT"
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Subtítulo",
+                        "name": "module_1720795078384",
+                        "params": {
+                          "atomic__text_group": {
+                            "choice_format": "full",
+                            "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                            "editor_default": "<p>Aprenda com especialistas a dar o próximo passo na sua área de Vendas B2B e garantir mais eficiência</p>",
+                            "editor_full": "<p style=\"font-size: 40px; line-height: 1.15;\"><span style=\"background-color: rgba(0, 0, 0, 0); color: #ffffff;\"><strong>Como a AI Generativa está transformando o engajamento e a prospecção estratégica de clientes</strong></span></p>"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 143175829004,
+                          "overrideable": true,
+                          "path": "/cortex-intelligence/components/AtomicRichText",
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__text_group": {
+                              "atomic_style__overwrite": true,
+                              "font": {
+                                "color": "#27213d",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "font_size": 24,
+                              "spacing": {
+                                "margin": {
+                                  "bottom": {},
+                                  "top": {
+                                    "units": "px",
+                                    "value": 17
+                                  }
+                                }
+                              },
+                              "text_alignment": {
+                                "text_align": "LEFT"
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto comum",
+                        "name": "widget_1708437571708",
+                        "params": {
+                          "atomic__text_group": {
+                            "choice_format": "full",
+                            "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                            "editor_default": "<p><span style=\"color: #ffffff;\"><strong>Realização</strong></span></p>",
+                            "editor_full": "<p style=\"font-size: 16px;\"><span style=\"color: #ffffff;\"><strong>Realização</strong></span></p>"
+                          },
+                          "css_class": "dnd-module",
+                          "module_id": 143175829004,
+                          "schema_version": 2,
+                          "style": {
+                            "atomic_style__text_group": {
+                              "atomic_style__overwrite": false,
+                              "font": {
+                                "color": "#27213d",
+                                "styles": {
+                                  "font-style": "normal",
+                                  "font-weight": "normal",
+                                  "text-decoration": "none"
+                                }
+                              },
+                              "spacing": {},
+                              "text_alignment": {
+                                "text_align": "LEFT"
+                              }
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem de destaque",
+                        "name": "widget_1708437640325",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "logo-cortex",
+                            "height": 27,
+                            "loading": "disabled",
+                            "max_height": 15,
+                            "max_width": 89,
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cortex-2.svg",
+                            "width": 160
+                          },
+                          "link": "",
+                          "module_id": 143175828917,
+                          "schema_version": 2,
+                          "style": {
+                            "alinhamento": "flex-start",
+                            "override_styles": false
+                          },
+                          "target": false
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1708445003388",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17084378971953",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Subtítulo",
+                  "name": "module_17084378971966",
+                  "params": {
+                    "atomic__text_group": {
+                      "choice_format": "default",
+                      "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_default": "<p><span style=\"color: #000000;\">Tema desta edição:</span></p>",
+                      "editor_full": "<p>Ao contrário dos departamentos de marketing, que já se deram conta há anos da importância de ser data driven, as áreas de comunicação e relações públicas iniciaram a transformação digital com mais intensidade somente nos últimos anos.</p><p>Agora, esse movimento foi ainda mais intensificado com a pandemia da Covid-19, que forçou as empresas a se adaptarem ao digital do dia para a noite e enxugou os orçamentos das áreas. <strong>Ou seja, não há espaço para erros.</strong> É preciso ser assertivo nas decisões.</p>"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143175829004,
+                    "overrideable": true,
+                    "path": "/cortex-intelligence/components/AtomicRichText",
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__text_group": {
+                        "atomic_style__overwrite": true,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "font_size": 18,
+                        "spacing": {},
+                        "text_alignment": {
+                          "text_align": "LEFT"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Subtítulo",
+                  "name": "module_17084389933263",
+                  "params": {
+                    "atomic__text_group": {
+                      "choice_format": "full",
+                      "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_default": "<p>Criando uma Máquina de Prospecção eficiente em 2024</p>",
+                      "editor_full": "<h2 style=\"font-size: 36px; line-height: 1.15; font-weight: 600;\"><span style=\"color: #2185ec;\">Como a AI Generativa está transformando o engajamento e a prospecção estratégica de clientes</span></h2>"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143175829004,
+                    "overrideable": true,
+                    "path": "/cortex-intelligence/components/AtomicRichText",
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__text_group": {
+                        "atomic_style__overwrite": true,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "font_size": 18,
+                        "spacing": {},
+                        "text_alignment": {
+                          "text_align": "LEFT"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17084378971954",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Subtítulo",
+                  "name": "module_1708439527396",
+                  "params": {
+                    "atomic__text_group": {
+                      "choice_format": "default",
+                      "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_default": "<p><span style=\"color: #27213d;\">Vivencie na prática como o novo Leads Explorer conecta planejamento estratégico de Go-to-Market com ações táticas otimizadas, utilizando AI Generativa para entregar insights dinâmicos e recomendações personalizadas que aumentam a eficiência e o sucesso na prospecção.</span></p>",
+                      "editor_full": "<p>Ao contrário dos departamentos de marketing, que já se deram conta há anos da importância de ser data driven, as áreas de comunicação e relações públicas iniciaram a transformação digital com mais intensidade somente nos últimos anos.</p><p>Agora, esse movimento foi ainda mais intensificado com a pandemia da Covid-19, que forçou as empresas a se adaptarem ao digital do dia para a noite e enxugou os orçamentos das áreas. <strong>Ou seja, não há espaço para erros.</strong> É preciso ser assertivo nas decisões.</p>"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143175829004,
+                    "overrideable": true,
+                    "path": "/cortex-intelligence/components/AtomicRichText",
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__text_group": {
+                        "atomic_style__overwrite": true,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "font_size": 18,
+                        "spacing": {
+                          "margin": {
+                            "bottom": {},
+                            "top": {}
+                          }
+                        },
+                        "text_alignment": {
+                          "text_align": "LEFT"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17322245669672",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Subtítulo",
+                  "name": "module_17322244615887",
+                  "params": {
+                    "atomic__text_group": {
+                      "choice_format": "full",
+                      "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_default": "<p>Criando uma Máquina de Prospecção eficiente em 2024</p>",
+                      "editor_full": "<h2 style=\"font-size: 36px; line-height: 1.15; font-weight: 600;\"><span style=\"color: #2185ec;\">POR QUE PARTICIPAR?</span></h2>"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143175829004,
+                    "overrideable": true,
+                    "path": "/cortex-intelligence/components/AtomicRichText",
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__text_group": {
+                        "atomic_style__overwrite": true,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "font_size": 18,
+                        "spacing": {
+                          "margin": {
+                            "bottom": {},
+                            "top": {
+                              "units": "px",
+                              "value": 50
+                            }
+                          }
+                        },
+                        "text_alignment": {
+                          "text_align": "CENTER"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17322244615883",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Subtítulo",
+                  "name": "module_17322244615889",
+                  "params": {
+                    "atomic__text_group": {
+                      "choice_format": "default",
+                      "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_default": "<p><span style=\"color: #27213d;\">🚀&nbsp;Vivencie na prática como o novo Leads Explorer conecta planejamento estratégico de Go-to-Market com ações táticas otimizadas, utilizando AI Generativa para entregar insights dinâmicos e recomendações personalizadas que aumentam a eficiência e o sucesso na prospecção.<br><br>🤝 Inovação que gera resultados: Descubra como a combinação de dados e AI está mudando o mercado de B2B.<br><br>🎯 Networking exclusivo: Conecte-se com especialistas em GTM e outros líderes do mercado.<br></span></p>",
+                      "editor_full": "<p>Ao contrário dos departamentos de marketing, que já se deram conta há anos da importância de ser data driven, as áreas de comunicação e relações públicas iniciaram a transformação digital com mais intensidade somente nos últimos anos.</p><p>Agora, esse movimento foi ainda mais intensificado com a pandemia da Covid-19, que forçou as empresas a se adaptarem ao digital do dia para a noite e enxugou os orçamentos das áreas. <strong>Ou seja, não há espaço para erros.</strong> É preciso ser assertivo nas decisões.</p>"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143175829004,
+                    "overrideable": true,
+                    "path": "/cortex-intelligence/components/AtomicRichText",
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__text_group": {
+                        "atomic_style__overwrite": true,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "font_size": 18,
+                        "spacing": {
+                          "margin": {
+                            "bottom": {},
+                            "top": {}
+                          }
+                        },
+                        "text_alignment": {
+                          "text_align": "LEFT"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1708439710906",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "margin": {
+                        "bottom": {
+                          "units": "px",
+                          "value": 40
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1708439712514",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "🆕 Título",
+                        "name": "widget_1708439737772",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "module_id": 149768458122,
+                          "schema_version": 2,
+                          "style": {
+                            "backgrounds": {
+                              "background_type": "none",
+                              "backgroundimage_field": {
+                                "background_position": "MIDDLE_CENTER",
+                                "background_size": "cover",
+                                "src": ""
+                              },
+                              "color_field": {},
+                              "gradient_field": {}
+                            },
+                            "border": {
+                              "border": {
+                                "bottom": {
+                                  "style": "none"
+                                },
+                                "left": {
+                                  "style": "none"
+                                },
+                                "right": {
+                                  "style": "none"
+                                },
+                                "top": {
+                                  "style": "none"
+                                }
+                              },
+                              "edit_radius": false
+                            },
+                            "mobile": {
+                              "spacing": {
+                                "spacing_mobile": {}
+                              },
+                              "typography": {
+                                "font_field": {
+                                  "color": "#27213D",
+                                  "fallback": "sans-serif",
+                                  "font": "REM",
+                                  "font_set": "GOOGLE",
+                                  "styles": {},
+                                  "variant": "600"
+                                }
+                              }
+                            },
+                            "spacing": {
+                              "spacing_desktop": {}
+                            },
+                            "typography": {
+                              "advanced": {
+                                "text_shadow": {
+                                  "color": {
+                                    "opacity": 100
+                                  }
+                                },
+                                "text_stroke": {
+                                  "color": {
+                                    "opacity": 100
+                                  }
+                                },
+                                "text_transform": "none",
+                                "wrap": "initial"
+                              },
+                              "decoration": "",
+                              "font": {
+                                "color": "#27213D",
+                                "fallback": "sans-serif",
+                                "font": "Anek Latin",
+                                "font_set": "GOOGLE",
+                                "size": 32,
+                                "styles": {},
+                                "variant": "600"
+                              },
+                              "text_align": {
+                                "text_align": "CENTER"
+                              }
+                            }
+                          },
+                          "tag_html": "h2",
+                          "title": "Uma trilha pensada para gestores de vendas"
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "module_17084397109066",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 143181369487,
+                    "overrideable": true,
+                    "path": "/cortex-intelligence/components/StageCard",
+                    "schema_version": 2,
+                    "slides_settings": {
+                      "autoplay": true,
+                      "loop": true,
+                      "navigation": true,
+                      "navigation_style": {
+                        "navigation_color": {
+                          "color": "#27213D",
+                          "opacity": 100
+                        }
+                      },
+                      "pagination": true,
+                      "pagination_styles": {
+                        "bullet_active_color": {
+                          "color": "#6A667C",
+                          "opacity": 100
+                        },
+                        "bullet_inative_color": {
+                          "color": "#B4B6C8",
+                          "opacity": 100
+                        }
+                      }
+                    },
+                    "stage_card": [
+                      {
+                        "date_group": {
+                          "date_field": 1710730800000
+                        },
+                        "featured_image_group": {
+                          "image_field": {
+                            "alt": "Dia - 1",
+                            "height": 210,
+                            "loading": "lazy",
+                            "size_type": "exact",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Dia%20-%201.svg",
+                            "width": 210
+                          }
+                        },
+                        "settings": {
+                          "show_date": false,
+                          "show_image": true,
+                          "show_text": true,
+                          "show_title": true
+                        },
+                        "text_group": {
+                          "choice_format": "full",
+                          "editor_basic": "<p>Para se adaptar às atuais condições macroeconômicas, 93% das empresas estão focando em eficiência nas suas estratégias de crescimento em 2023.</p>",
+                          "editor_default": "<p>Aprenda a estruturar sua estratégia de ida ao mercado.</p>",
+                          "editor_full": "<p><span style=\"color: #27213d;\">Descubra como identificar o Ideal Customer Profile (ICP) e definir TAM, TRM e territórios estratégicos para garantir que seus esforços estejam direcionados às melhores oportunidades.</span></p>"
+                        },
+                        "title_group": {
+                          "choice_format": "full",
+                          "title_rich_text": "<p><span style=\"color: #27213d;\"><strong>Planejamento Estratégico com AI Preditiva</strong></span></p>",
+                          "title_simple": "Planejamento estratégico"
+                        }
+                      },
+                      {
+                        "featured_image_group": {
+                          "image_field": {
+                            "alt": "Dia - 2",
+                            "height": 210,
+                            "loading": "lazy",
+                            "size_type": "exact",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Dia%20-%202.svg",
+                            "width": 210
+                          }
+                        },
+                        "settings": {
+                          "show_date": false,
+                          "show_image": true,
+                          "show_text": true,
+                          "show_title": true
+                        },
+                        "text_group": {
+                          "choice_format": "default",
+                          "editor_basic": "<p>Para se adaptar às atuais condições macroeconômicas, 93% das empresas estão focando em eficiência nas suas estratégias de crescimento em 2023.</p>",
+                          "editor_default": "<p><span style=\"color: #27213d;\">Combinamos dados exclusivos da Cortex e inteligência de mercado para identificar as pessoas-chave dentro das contas-alvo.</span></p>",
+                          "editor_full": "<p>Para se adaptar às atuais condições macroeconômicas, 93% das empresas estão focando em eficiência nas suas estratégias de crescimento em 2023.</p>"
+                        },
+                        "title_group": {
+                          "choice_format": "full",
+                          "title_rich_text": "<p><span style=\"color: #27213d;\"><strong>Mapeamento Completo do Buying Committee</strong></span></p>",
+                          "title_simple": "Planejamento estratégico"
+                        }
+                      },
+                      {
+                        "featured_image_group": {
+                          "image_field": {
+                            "alt": "Dia - 3",
+                            "height": 210,
+                            "loading": "lazy",
+                            "size_type": "exact",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Dia%20-%203.svg",
+                            "width": 210
+                          }
+                        },
+                        "settings": {
+                          "show_date": false,
+                          "show_image": true,
+                          "show_text": true,
+                          "show_title": true
+                        },
+                        "text_group": {
+                          "choice_format": "default",
+                          "editor_basic": "<p>Para se adaptar às atuais condições macroeconômicas, 93% das empresas estão focando em eficiência nas suas estratégias de crescimento em 2023.</p>",
+                          "editor_default": "<p>Leve sua estratégia ao próximo nível com o Leads Explorer, que utiliza insights dinâmicos e recomendações baseadas em AI para criar ciclos de engajamento altamente eficientes.</p>",
+                          "editor_full": "<p>Para se adaptar às atuais condições macroeconômicas, 93% das empresas estão focando em eficiência nas suas estratégias de crescimento em 2023.</p>"
+                        },
+                        "title_group": {
+                          "choice_format": "full",
+                          "title_rich_text": "<p><span style=\"color: #27213d;\"><strong>Engajamento Personalizado com AI Generativa</strong></span></p>",
+                          "title_simple": "Estruturação de Processos"
+                        }
+                      }
+                    ],
+                    "styles": {
+                      "card": {
+                        "align_and_spacing": {
+                          "alignment_field": {},
+                          "spacing_field": {}
+                        },
+                        "background": {
+                          "background_type": "none",
+                          "color": {},
+                          "gradient": {},
+                          "image": {
+                            "background_position": "MIDDLE_CENTER",
+                            "background_size": "cover",
+                            "src": ""
+                          }
+                        },
+                        "border": {
+                          "border": {
+                            "bottom": {
+                              "color": "#27213D",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            },
+                            "left": {
+                              "color": "#27213D",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            },
+                            "right": {
+                              "color": "#27213D",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            },
+                            "top": {
+                              "color": "#27213D",
+                              "opacity": 100,
+                              "style": "solid",
+                              "width": {
+                                "units": "px",
+                                "value": 1
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "overwirte_styles": true,
+                      "text": {
+                        "font": {
+                          "color": "#FFFFFF"
+                        }
+                      },
+                      "title": {
+                        "font": {}
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17084408396222",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "🆕 Título",
+                  "name": "widget_1708440965101",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 149768458122,
+                    "schema_version": 2,
+                    "style": {
+                      "backgrounds": {
+                        "background_type": "none",
+                        "backgroundimage_field": {
+                          "background_position": "MIDDLE_CENTER",
+                          "background_size": "cover",
+                          "src": ""
+                        },
+                        "color_field": {},
+                        "gradient_field": {}
+                      },
+                      "border": {
+                        "border": {
+                          "bottom": {
+                            "style": "none"
+                          },
+                          "left": {
+                            "style": "none"
+                          },
+                          "right": {
+                            "style": "none"
+                          },
+                          "top": {
+                            "style": "none"
+                          }
+                        },
+                        "edit_radius": false
+                      },
+                      "mobile": {
+                        "spacing": {
+                          "spacing_mobile": {}
+                        },
+                        "typography": {
+                          "font_field": {
+                            "color": "#27213D",
+                            "fallback": "sans-serif",
+                            "font": "REM",
+                            "font_set": "GOOGLE",
+                            "styles": {},
+                            "variant": "600"
+                          }
+                        }
+                      },
+                      "spacing": {
+                        "spacing_desktop": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 49
+                            },
+                            "top": {}
+                          }
+                        }
+                      },
+                      "typography": {
+                        "advanced": {
+                          "text_shadow": {
+                            "color": {
+                              "opacity": 100
+                            }
+                          },
+                          "text_stroke": {
+                            "color": {
+                              "opacity": 100
+                            }
+                          },
+                          "text_transform": "none",
+                          "wrap": "initial"
+                        },
+                        "decoration": "",
+                        "font": {
+                          "color": "#FAFAFA",
+                          "fallback": "sans-serif",
+                          "font": "Anek Latin",
+                          "font_set": "GOOGLE",
+                          "size": 32,
+                          "styles": {},
+                          "variant": "600"
+                        },
+                        "text_align": {
+                          "text_align": "CENTER"
+                        }
+                      }
+                    },
+                    "tag_html": "h2",
+                    "title": "Confira a agenda completa abaixo:"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17322158764202",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Cartão de convidados",
+                  "name": "widget_1732215876406",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "guest_card_fields": [
+                      {
+                        "bio": "Com mais de 10 anos de experiência em empresas de tecnologia SaaS, Big Data, Analytics e Inteligência de Mercado, sou especialista em criar estratégias que integram dados, tecnologia e inteligência para transformar resultados de vendas. Minha atuação é focada em Go-to-Market (GTM) Intelligence e Inteligência Artificial (IA), especialmente no contexto B2B, ajudando empresas a acelerar suas metas comerciais com soluções inovadoras.<br><br><br>",
+                        "company_fields": {
+                          "logo_field": {
+                            "alt": "logo-Cortex_colorido-2",
+                            "height": 137,
+                            "loading": "lazy",
+                            "max_height": 137,
+                            "max_width": 801,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-Cortex_colorido-2.svg",
+                            "width": 801
+                          }
+                        },
+                        "image_field": {
+                          "alt": "PEDRO",
+                          "height": 512,
+                          "loading": "lazy",
+                          "max_height": 512,
+                          "max_width": 511,
+                          "size_type": "auto_custom_max",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/PEDRO.jpg",
+                          "width": 511
+                        },
+                        "job_title_field": "Offer Lead de GTM Intelligence",
+                        "name_field": "Pedro Escarabelin",
+                        "url_linkedin_field": {
+                          "href": "",
+                          "type": "EXTERNAL"
+                        }
+                      },
+                      {
+                        "bio": "Vitor Hugo Vila Verde é Diretor de Operações de Receita da Cortex, líder em IA aplicada a negócios e inteligência de Go-To-Market. Formou-se em Administração pela PUC-Rio e possui MBA Executivo em Finanças pelo IBMEC-R. Com mais de 17 anos de experiência na área de vendas em setores variados, como Payments, Saas, Alimentos e Bebidas e Telecom, &nbsp;participou da construção da máquina de vendas e prospecção da Cortex, onde atua por mais de &nbsp;10 anos.&nbsp;",
+                        "company_fields": {
+                          "logo_field": {
+                            "alt": "logo-Cortex_colorido-2",
+                            "height": 137,
+                            "loading": "lazy",
+                            "max_height": 137,
+                            "max_width": 801,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-Cortex_colorido-2.svg",
+                            "width": 801
+                          }
+                        },
+                        "image_field": {
+                          "alt": "Marvin",
+                          "height": 715,
+                          "loading": "lazy",
+                          "max_height": 715,
+                          "max_width": 670,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Marvin.png",
+                          "width": 670
+                        },
+                        "job_title_field": "Innovation Director",
+                        "name_field": "Marvin Fiori",
+                        "url_linkedin_field": {
+                          "href": "",
+                          "type": "EXTERNAL"
+                        }
+                      },
+                      {
+                        "company_fields": {
+                          "logo_field": {
+                            "alt": "Intelipost_RGB_Fundo_branco_(1)-35a69a90-84e5-4533-ad19-35093227b68c",
+                            "height": 420,
+                            "loading": "lazy",
+                            "max_height": 420,
+                            "max_width": 1259,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Intelipost_RGB_Fundo_branco_(1)-35a69a90-84e5-4533-ad19-35093227b68c.png",
+                            "width": 1259
+                          }
+                        },
+                        "image_field": {
+                          "alt": "T0A4LNGF6-U051JUJ2CF8-407b18346380-512 (3)",
+                          "height": 512,
+                          "loading": "lazy",
+                          "max_height": 512,
+                          "max_width": 512,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/T0A4LNGF6-U051JUJ2CF8-407b18346380-512%20(3).jpg",
+                          "width": 512
+                        },
+                        "job_title_field": "Diretora de Marketing e Growth",
+                        "name_field": "Anita Bataglin",
+                        "url_linkedin_field": {
+                          "href": "",
+                          "type": "EXTERNAL"
+                        }
+                      },
+                      {
+                        "company_fields": {
+                          "logo_field": {
+                            "alt": "logo-Cortex_colorido-2",
+                            "height": 137,
+                            "loading": "lazy",
+                            "max_height": 137,
+                            "max_width": 801,
+                            "size_type": "auto",
+                            "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-Cortex_colorido-2.svg",
+                            "width": 801
+                          }
+                        },
+                        "image_field": {
+                          "alt": "MI-palestrante-cortex-heitor-almeida-1",
+                          "height": 200,
+                          "loading": "lazy",
+                          "max_height": 200,
+                          "max_width": 200,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/MI-palestrante-cortex-heitor-almeida-1.jpg",
+                          "width": 200
+                        },
+                        "job_title_field": "Diretor de Vendas",
+                        "name_field": "Heitor Almeida",
+                        "url_linkedin_field": {
+                          "href": "",
+                          "type": "EXTERNAL"
+                        }
+                      }
+                    ],
+                    "module_id": 157059115881,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "label": "Agenda de Evento",
+            "name": "widget_1723490334114",
+            "params": {
+              "css_class": "dnd-module",
+              "module_id": 157094116924,
+              "schedule_day_fields": [
+                {
+                  "datetime_event": 1733281200000,
+                  "palestra": [
+                    {
+                      "convidados": [
+                        {
+                          "image_field": {
+                            "src": ""
+                          },
+                          "nome": ""
+                        }
+                      ],
+                      "datetime_field": 1733311800000,
+                      "description_field": "<span data-sheets-root=\"1\">Chegada + Welcome Coffee</span>",
+                      "tipo": "Ao Vivo"
+                    },
+                    {
+                      "convidados": [
+                        {
+                          "image_field": {
+                            "src": ""
+                          },
+                          "nome": ""
+                        }
+                      ],
+                      "datetime_field": 1733313600000,
+                      "description_field": "<p>Abertura do evento + Palestra \"Da Estratégia à Execução: Como o GTM Intelligence com AI está impulsionando eficiência em toda a jornada de Go-to-Market\"</p>",
+                      "tipo": "Ao Vivo"
+                    },
+                    {
+                      "convidados": [
+                        {
+                          "image_field": {
+                            "src": ""
+                          },
+                          "nome": ""
+                        }
+                      ],
+                      "datetime_field": 1733317200000,
+                      "description_field": "Palestra \"Innovation Cortex - Generative AI nas soluções GTM Cortex\" + Coffee Break",
+                      "tipo": "Ao Vivo"
+                    },
+                    {
+                      "convidados": [
+                        {
+                          "image_field": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          }
+                        }
+                      ],
+                      "datetime_field": 1733319000000,
+                      "description_field": "Anita Bataglin (Intelipost) - Palestra \"Desafios da Prospecção B2B: Insights para Marketing e Vendas Alcançarem Mais Eficiência\"",
+                      "tipo": "Ao Vivo"
+                    },
+                    {
+                      "convidados": [
+                        {
+                          "image_field": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          }
+                        }
+                      ],
+                      "datetime_field": 1733320800000,
+                      "description_field": "<p>Mesa redonda</p>",
+                      "tipo": "Ao Vivo"
+                    },
+                    {
+                      "convidados": [
+                        {
+                          "image_field": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          }
+                        }
+                      ],
+                      "datetime_field": 1733324400000,
+                      "description_field": "Encerramento",
+                      "tipo": "Ao Vivo"
+                    }
+                  ],
+                  "title_field": ""
+                }
+              ],
+              "schema_version": 2
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17084536776723",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto comum",
+                  "name": "module_1708541771414",
+                  "params": {
+                    "atomic__text_group": {
+                      "choice_format": "full",
+                      "editor_basic": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_default": "<p><strong>Crescer</strong> pode ser mais <strong>simples</strong> com <strong>inteligência</strong></p>",
+                      "editor_full": "<h2 style=\"text-align: center; font-size: 30px;\"><strong><span style=\"color: #ffffff;\">Realização:</span></strong></h2>"
+                    },
+                    "css_class": "dnd-module",
+                    "module_id": 143175829004,
+                    "schema_version": 2,
+                    "style": {
+                      "atomic_style__text_group": {
+                        "atomic_style__overwrite": true,
+                        "font": {
+                          "color": "#27213d",
+                          "styles": {
+                            "font-style": "normal",
+                            "font-weight": "normal",
+                            "text-decoration": "none"
+                          }
+                        },
+                        "spacing": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 20
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 20
+                            }
+                          }
+                        },
+                        "text_alignment": {
+                          "text_align": "LEFT"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Grid de clientes",
+                  "name": "widget_1708453925093",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "logo": [
+                      {
+                        "0": {
+                          "loading": "lazy",
+                          "size_type": "auto",
+                          "src": ""
+                        },
+                        "alt": "logotipo-cortex",
+                        "height": 80,
+                        "max_height": 80,
+                        "max_width": 108,
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logotipo-cortex.svg",
+                        "width": 108
+                      }
+                    ],
+                    "module_id": 144358243635,
+                    "schema_version": 2,
+                    "slides_config": {
+                      "autoplay": false,
+                      "loop": false,
+                      "navigation": false,
+                      "navigation_styles": {
+                        "color": {
+                          "color": "#b4b6c8",
+                          "opacity": 100
+                        },
+                        "size": 20
+                      },
+                      "slides_per_view_desktop": 7,
+                      "slides_per_view_mobile": 1
+                    },
+                    "slides_mode": false,
+                    "style": {
+                      "grid": {
+                        "column_responsive": false
+                      },
+                      "images": {
+                        "aspect_ratio": "4/3",
+                        "background": {
+                          "auto_color": false,
+                          "color": {
+                            "opacity": 100
+                          }
+                        },
+                        "border_radius": 0,
+                        "max_width": 100
+                      },
+                      "spacing": {
+                        "margin": {
+                          "bottom": {},
+                          "top": {}
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "name": "[SI] Cortex Immersion - Q4'24",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2024-11-21T21:17:12Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "cortex-immersion-ia-generativa",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/b2b-week.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T22:39:58.001Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/cortex-immersion-ia-generativa",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_16415250535541": {
+      "body": {
+        "add_menu": true,
+        "adicionar_logo_do_cliente": true,
+        "logo_cliente": {
+          "alt": "vendasb2bweek white default logo",
+          "height": 42,
+          "max_height": 42,
+          "max_width": 56,
+          "size_type": "auto",
+          "src": "https://pages.cortex-intelligence.com/hubfs/vendasb2bweek%20white%20default%20logo.png",
+          "width": 56
+        },
+        "logo_cortex": {
+          "alt": "cortex white",
+          "height": 31,
+          "loading": "disabled",
+          "max_height": 31,
+          "max_width": 176,
+          "size_type": "auto",
+          "src": "https://pages.cortex-intelligence.com/hubfs/cortex%20white.png",
+          "width": 176
+        },
+        "module_id": 101084289897,
+        "style": {}
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1708446654005,
+      "id": "module_16415250535541",
+      "label": "Header",
+      "module_id": 101084289897,
+      "name": "module_16415250535541",
+      "order": 2,
+      "styles": {},
+      "type": "module"
+    }
+  }
+}

@@ -1,0 +1,1390 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 4,
+  "createdAt": "2026-02-12T16:44:14.636Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "",
+  "featuredImageAltText": "",
+  "htmlTitle": "GTM Intelligence: Go-to-Market Intelligence",
+  "id": "228742468890",
+  "language": "en",
+  "layoutSections": {
+    "dnd_area": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section"
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 50
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1280
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 244,
+              "g": 241,
+              "r": 244
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 50
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1280
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 30
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1280
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 145,
+              "g": 30,
+              "r": 116
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              },
+              "mobile": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 0
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 0
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1280
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 244,
+              "g": 241,
+              "r": 244
+            },
+            "breakpointStyles": {
+              "default": {}
+            }
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17651449224323",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Title",
+                  "name": "widget_1765144934393",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 199210534583,
+                    "schema_version": 2,
+                    "style": {
+                      "title_align": {
+                        "text_align": "CENTER"
+                      },
+                      "title_spacing": {
+                        "margin": {
+                          "bottom": {
+                            "units": "px",
+                            "value": 40
+                          },
+                          "top": {}
+                        }
+                      },
+                      "title_style": {
+                        "font_weight": "bold",
+                        "title_color": {
+                          "color": "#FFFFFF",
+                          "opacity": 100
+                        },
+                        "title_font_size": 32,
+                        "title_font_size_mobile": 32,
+                        "title_tag": "h1"
+                      }
+                    },
+                    "title_config": {
+                      "title": "What is<br />Go-to-Market Intelligence?"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Conteúdo (Texto)",
+                  "name": "widget_1765144957792",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div><span>Go-to-Market (GTM) Intelligence is a continuous and iterative process that analyzes market, brand and competition data to guide and optimize commercial strategies in the most promising territories.</span></div>",
+                    "module_id": 182687749687,
+                    "schema_version": 2,
+                    "style": {
+                      "override_styles": true,
+                      "responsive": {
+                        "text_align": {}
+                      },
+                      "spacing": {
+                        "margin_bottom": "mb-0",
+                        "margin_top": "mt-0"
+                      },
+                      "typography": {
+                        "font_color": {
+                          "color": "#FFFFFF",
+                          "opacity": 100
+                        },
+                        "font_weight": "font-normal",
+                        "text_align": {
+                          "text_align": "CENTER"
+                        }
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17651451579653",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Personalizar Colunas",
+                  "name": "widget_1765145333498",
+                  "params": {
+                    "ativo": true,
+                    "css_class": "dnd-module",
+                    "module_id": 182692402027,
+                    "schema_version": 2,
+                    "style": {
+                      "background": {
+                        "background_type": "none",
+                        "color": {},
+                        "gradient": {},
+                        "image": {
+                          "background_position": "MIDDLE_CENTER",
+                          "background_size": "cover",
+                          "src": ""
+                        }
+                      },
+                      "border": {
+                        "border": {}
+                      },
+                      "box_shadow": {
+                        "blur_radius": 0,
+                        "cor": {
+                          "color": "#27213D",
+                          "opacity": 100
+                        },
+                        "horizontal_length": 0,
+                        "opacity": 0,
+                        "spread_radius": 0,
+                        "type": "outline",
+                        "vertical_length": 0
+                      },
+                      "corner": {
+                        "radius": 20
+                      },
+                      "responsivo_mobile": {
+                        "background": {
+                          "background_type": "none",
+                          "color": {},
+                          "gradient": {},
+                          "image": {
+                            "background_position": "MIDDLE_CENTER",
+                            "background_size": "cover",
+                            "src": ""
+                          }
+                        },
+                        "border": {
+                          "border": {}
+                        },
+                        "box_shadow": {
+                          "blur_radius": 0,
+                          "cor": {
+                            "color": "#27213D",
+                            "opacity": 100
+                          },
+                          "horizontal_length": 0,
+                          "opacity": 0,
+                          "spread_radius": 0,
+                          "type": "outline",
+                          "vertical_length": 0
+                        },
+                        "spacing": {
+                          "spacing": {}
+                        }
+                      },
+                      "spacing": {
+                        "spacing": {}
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Title",
+                  "name": "widget_1765145187231",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 199210534583,
+                    "schema_version": 2,
+                    "style": {
+                      "title_align": {},
+                      "title_spacing": {
+                        "margin": {
+                          "bottom": {
+                            "units": "px",
+                            "value": 30
+                          },
+                          "top": {}
+                        }
+                      },
+                      "title_style": {
+                        "font_weight": "bold",
+                        "title_color": {
+                          "color": "#FFFFFF",
+                          "opacity": 100
+                        },
+                        "title_font_size": 32,
+                        "title_font_size_mobile": 32,
+                        "title_tag": "h2"
+                      }
+                    },
+                    "title_config": {
+                      "title": "A method that combines intelligence and execution"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Conteúdo (Texto)",
+                  "name": "widget_1765145204290",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div><span>More than a tool, GTM Intelligence is a working method that connects analysis and action. It integrates market data, such as companies, regions, brands and competitors, with internal company data, such as customers, performance and channels, to support strategic decisions throughout the Go-to-Market journey.</span></div>",
+                    "module_id": 182687749687,
+                    "schema_version": 2,
+                    "style": {
+                      "override_styles": true,
+                      "responsive": {
+                        "text_align": {}
+                      },
+                      "spacing": {
+                        "margin_bottom": "mb-0",
+                        "margin_top": "mt-0"
+                      },
+                      "typography": {
+                        "font_color": {
+                          "color": "#FFFFFF",
+                          "opacity": 100
+                        },
+                        "font_weight": "font-normal",
+                        "text_align": {}
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17651451579654",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "widget_1765145237370",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "cta_field": {
+                      "href": "",
+                      "type": "CALL_TO_ACTION"
+                    },
+                    "fetch_priority": false,
+                    "img": {
+                      "alt": "Group 3985-4",
+                      "height": 489,
+                      "loading": "disabled",
+                      "max_height": 489,
+                      "max_width": 600,
+                      "size_type": "auto",
+                      "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%203985-4.png",
+                      "width": 600
+                    },
+                    "link_to": "url",
+                    "module_id": 182687749681,
+                    "schema_version": 2,
+                    "style": {
+                      "alignment": {
+                        "horizontal_align": "LEFT"
+                      },
+                      "border_radius": "rounded-none",
+                      "spacing": {
+                        "margin_bottom": "mb-0",
+                        "margin_top": "mt-0"
+                      }
+                    },
+                    "target": false,
+                    "tel": "+5500000000000"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17651454715873",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Title",
+                  "name": "widget_1765145498263",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 199210534583,
+                    "schema_version": 2,
+                    "style": {
+                      "title_align": {},
+                      "title_spacing": {
+                        "margin": {
+                          "bottom": {
+                            "units": "px",
+                            "value": 20
+                          },
+                          "top": {}
+                        }
+                      },
+                      "title_style": {
+                        "font_weight": "bold",
+                        "title_color": {
+                          "color": "#000",
+                          "opacity": 100
+                        },
+                        "title_font_size": 32,
+                        "title_font_size_mobile": 32,
+                        "title_tag": "h2"
+                      }
+                    },
+                    "title_config": {
+                      "title": "The pillars of the GTM Intelligence method"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Conteúdo (Texto)",
+                  "name": "widget_1765145509969",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<div><span>The GTM Intelligence process developed by Cortex is made up of seven integrated stages that connect strategy, positioning and action:</span></div>",
+                    "module_id": 182687749687,
+                    "schema_version": 2,
+                    "style": {
+                      "override_styles": false,
+                      "responsive": {
+                        "text_align": {}
+                      },
+                      "spacing": {
+                        "margin_bottom": "mb-0",
+                        "margin_top": "mt-0"
+                      },
+                      "typography": {
+                        "font_color": {
+                          "color": "#27213D",
+                          "opacity": 100
+                        },
+                        "font_weight": "font-bold",
+                        "text_align": {}
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17651454715874",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Accordion",
+                  "name": "widget_1765146321997",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "items": [
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          }
+                        },
+                        "text_config": {
+                          "text": "<ul>\n<li>Understanding the business, its offerings and current positioning.</li>\n<li>Integration between functional areas around a clear vision of the ICP and the addressable market.</li>\n</ul>",
+                          "title": "Strategy and Alignment"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          }
+                        },
+                        "text_config": {
+                          "text": "<ul>\n<li aria-level=\"2\">Total and addressable market mapping (TAM/SAM/SOM).</li>\n<li aria-level=\"2\">Assessment of the competitive landscape and sector trends.</li>\n<li aria-level=\"2\">Identifying opportunities in white areas and unexplored territories.</li>\n</ul>",
+                          "title": "Market Analysis"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          }
+                        },
+                        "text_config": {
+                          "text": "<ul>\n<li>Diagnosis and continuous monitoring of the reputation and strength of the company's brand and that of its competitors, which can be organized by region and target segment.</li>\n<li>Identification of entry barriers and opportunities based on your brand's reputation.</li>\n<li>Support in building campaigns to strengthen the brand before or during entry into new markets.</li>\n</ul>",
+                          "title": "Competition and Brand"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          }
+                        },
+                        "text_config": {
+                          "text": "<ul>\n<li>Definition of the territories, clusters or groups of accounts most suited to the strategy.</li>\n<li>Cross-analysis of market potential, presence of competition and brand strength.</li>\n</ul>",
+                          "title": "Segmentation"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          }
+                        },
+                        "text_config": {
+                          "text": "<ul>\n<li>Selection of priority targets based on conversion potential and competitiveness.</li>\n<li>Identifying the best channels and entry strategies by type of market.</li>\n</ul>",
+                          "title": "Prioritization"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          }
+                        },
+                        "text_config": {
+                          "text": "<ul>\n<li>Generating lists, routes and points of interest.</li>\n<li>Planning specific campaigns by segment:</li>\n</ul>\n<ul>\n<li style=\"list-style-type: none;\">\n<ul>\n<li><strong>Cortex Growth </strong>- prospecting and sales for companies.</li>\n<li><strong>Cortex Reach</strong> - activation of points of sale, trade and distributors.</li>\n<li><strong>Cortex Geofusion</strong> (Retail) - expansion by opening new stores based on geographical intelligence.</li>\n</ul>\n</li>\n</ul>",
+                          "title": "Orchestration and Execution"
+                        }
+                      },
+                      {
+                        "button_config": {
+                          "button_enable": false,
+                          "button_link": {
+                            "href": "",
+                            "type": "EXTERNAL"
+                          }
+                        },
+                        "image_config": {
+                          "icon": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          },
+                          "image": {
+                            "loading": "lazy",
+                            "size_type": "auto",
+                            "src": ""
+                          }
+                        },
+                        "text_config": {
+                          "text": "<ul>\n<li>Real-time monitoring of campaign results.</li>\n<li>Comparative analysis with competitors.</li>\n<li>Dynamic adjustments to approach, channels and segmentation.</li>\n</ul>",
+                          "title": "Performance Analysis and Continuous Improvement"
+                        }
+                      }
+                    ],
+                    "module_id": 201957679901,
+                    "schema_version": 2,
+                    "style": {
+                      "bg_style": {
+                        "bg_color": {},
+                        "bg_color_enable": false
+                      },
+                      "columns_config": {
+                        "row_gap": 50
+                      },
+                      "content_orientation": "content_orientation_image_first",
+                      "content_position": "content_on_the_left",
+                      "content_visibility": {
+                        "show_image_in_content": true,
+                        "show_subtitle_in_content": true,
+                        "show_text_in_content": true,
+                        "show_title_in_content": true,
+                        "show_top_title_in_content": true
+                      },
+                      "image_style": {
+                        "image_position": "top"
+                      },
+                      "padding_radius_and_shadow": {
+                        "shadow": false
+                      },
+                      "subtitle_style": {
+                        "subtitle_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "subtitle_font_size": 18,
+                        "subtitle_tag": "div"
+                      },
+                      "tabs_content_field": "title",
+                      "tabs_position": "on_the_side",
+                      "tabs_type": "accordion",
+                      "text_style": {
+                        "text_font_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "text_font_size": 16
+                      },
+                      "title_style": {
+                        "title_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "title_font_size": 24,
+                        "title_tag": "h2"
+                      },
+                      "top_title_style": {
+                        "top_title_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "top_title_font_size": 18,
+                        "top_title_tag": "div"
+                      },
+                      "wrapper_style": {
+                        "bg_color": {},
+                        "spacing_field": {}
+                      }
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 6
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17651455908213",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Hero Icon List",
+                  "name": "widget_1765145634685",
+                  "params": {
+                    "button_config": {
+                      "button_enable": false,
+                      "button_link": {
+                        "href": "",
+                        "type": "EXTERNAL"
+                      }
+                    },
+                    "css_class": "dnd-module",
+                    "image_config": {
+                      "image": {
+                        "alt": "Group 3985-2",
+                        "height": 489,
+                        "loading": "lazy",
+                        "max_height": 489,
+                        "max_width": 570,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%203985-2.png",
+                        "width": 570
+                      }
+                    },
+                    "list": [
+                      {
+                        "icon": {
+                          "alt": "pot-1",
+                          "height": 120,
+                          "loading": "lazy",
+                          "max_height": 120,
+                          "max_width": 120,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/pote-1.png",
+                          "width": 120
+                        },
+                        "text": "Context and positioning diagnosis."
+                      },
+                      {
+                        "icon": {
+                          "alt": "influence@2x",
+                          "height": 60,
+                          "loading": "lazy",
+                          "max_height": 60,
+                          "max_width": 60,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/influencia@2x.svg",
+                          "width": 60
+                        },
+                        "text": "Choosing the right targets."
+                      },
+                      {
+                        "icon": {
+                          "alt": "panel-3",
+                          "height": 120,
+                          "loading": "lazy",
+                          "max_height": 120,
+                          "max_width": 120,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/painel-3.png",
+                          "width": 120
+                        },
+                        "text": "Precise and measurable execution."
+                      },
+                      {
+                        "icon": {
+                          "alt": "arrows-cycle",
+                          "height": 61,
+                          "loading": "lazy",
+                          "max_height": 61,
+                          "max_width": 61,
+                          "size_type": "auto",
+                          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/setas-ciclo.svg",
+                          "width": 61
+                        },
+                        "text": "Continuous learning."
+                      }
+                    ],
+                    "module_id": 201659931164,
+                    "schema_version": 2,
+                    "style": {
+                      "bg_style": {
+                        "bg_color": {},
+                        "bg_color_enable": false
+                      },
+                      "button_style": {
+                        "button_color": "button-light",
+                        "button_size": "button-size-regular",
+                        "button_type": "button-type-outline"
+                      },
+                      "columns_config": {
+                        "number_of_columns": "1",
+                        "row_gap": 50
+                      },
+                      "content_orientation": "content_orientation_text_first",
+                      "content_orientation_mobile": "content_orientation_image_first",
+                      "content_visibility": {
+                        "show_image_in_content": true,
+                        "show_image_in_content_mobile": true,
+                        "show_subtitle_in_content": true,
+                        "show_text_in_content": true,
+                        "show_title_in_content": true,
+                        "show_top_title_in_content": true
+                      },
+                      "image_style": {
+                        "image_size": "large"
+                      },
+                      "padding_radius_and_shadow": {
+                        "shadow": false
+                      },
+                      "subtitle_style": {
+                        "subtitle_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "subtitle_font_size": 18,
+                        "subtitle_tag": "div"
+                      },
+                      "text_style": {
+                        "text_font_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "text_font_size": 16
+                      },
+                      "title_style": {
+                        "title_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "title_font_size": 24,
+                        "title_tag": "h2"
+                      },
+                      "top_title_style": {
+                        "top_title_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "top_title_font_size": 18,
+                        "top_title_tag": "div"
+                      },
+                      "wrapper_style": {
+                        "bg_color": {},
+                        "spacing_field": {}
+                      }
+                    },
+                    "text_config": {
+                      "subtitle": "Because it aligns strategy and operation based on concrete data, avoiding decisions based solely on feeling or departmental siloes. It turns go-to-market into an intelligent, iterative system, with:",
+                      "title": "Why is GTM Intelligence strategic?"
+                    }
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17651444761423",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Flex Hero",
+                  "name": "module_17651444761425",
+                  "params": {
+                    "button_config": {
+                      "button_enable": false,
+                      "button_link": {
+                        "href": "http://google.com",
+                        "type": "EXTERNAL"
+                      },
+                      "button_text": "Ask for a demo"
+                    },
+                    "css_class": "dnd-module",
+                    "field_types": {
+                      "button_config": "group",
+                      "image_config": "group",
+                      "style": "group",
+                      "text_config": "group"
+                    },
+                    "image_config": {
+                      "image": {
+                        "alt": "Group 3985-3",
+                        "height": 450,
+                        "loading": "lazy",
+                        "max_height": 450,
+                        "max_width": 570,
+                        "size_type": "auto",
+                        "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Group%203985-3.png",
+                        "width": 570
+                      }
+                    },
+                    "module_id": 198103768884,
+                    "overrideable": true,
+                    "path": "/cortex/modules/flex-hero",
+                    "schema_version": 2,
+                    "smart_type": "NOT_SMART",
+                    "style": {
+                      "bg_style": {
+                        "bg_color": {},
+                        "bg_color_enable": false
+                      },
+                      "button_style": {
+                        "button_color": "button-secondary",
+                        "button_size": "button-size-regular",
+                        "button_type": "button-type-outline"
+                      },
+                      "columns_config": {
+                        "row_gap": 50
+                      },
+                      "content_orientation": "content_orientation_image_first",
+                      "content_orientation_mobile": "content_orientation_text_first",
+                      "content_visibility": {
+                        "show_image_in_content": true,
+                        "show_image_in_content_mobile": true,
+                        "show_subtitle_in_content": true,
+                        "show_text_in_content": true,
+                        "show_title_in_content": true,
+                        "show_top_title_in_content": true
+                      },
+                      "image_style": {
+                        "image_size": "large"
+                      },
+                      "padding_radius_and_shadow": {
+                        "shadow": false
+                      },
+                      "subtitle_style": {
+                        "subtitle_color": {
+                          "color": "#FFFFFF",
+                          "opacity": 100
+                        },
+                        "subtitle_font_size": 18,
+                        "subtitle_tag": "div"
+                      },
+                      "text_style": {
+                        "text_font_color": {
+                          "color": "#000000",
+                          "opacity": 100
+                        },
+                        "text_font_size": 16
+                      },
+                      "title_style": {
+                        "title_color": {
+                          "color": "#FFFFFF",
+                          "opacity": 100
+                        },
+                        "title_font_size": 32,
+                        "title_tag": "h2"
+                      },
+                      "top_title_style": {
+                        "top_title_color": {
+                          "color": "#78154B",
+                          "opacity": 100
+                        },
+                        "top_title_font_size": 16,
+                        "top_title_tag": "div"
+                      },
+                      "wrapper_style": {
+                        "bg_color": {},
+                        "spacing_field": {
+                          "margin": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 30
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 30
+                            }
+                          },
+                          "padding": {
+                            "bottom": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "left": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "right": {
+                              "units": "px",
+                              "value": 0
+                            },
+                            "top": {
+                              "units": "px",
+                              "value": 0
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "tag": "module",
+                    "text_config": {
+                      "subtitle": "It is the structure that ties together all of an organization's offers and solutions, ensuring that commercial and expansion decisions are based on data, aligned between areas and directed towards the best results.",
+                      "text": "",
+                      "title": "GTM Intelligence is the intelligence that connects planning, positioning and action.",
+                      "top_title": ""
+                    },
+                    "type": "module",
+                    "wrap_field_tag": "div"
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_17677928059143",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Soluções GTM",
+                  "name": "module_17677928059145",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "module_id": 195381300636,
+                    "overrideable": true,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "linkRelCanonicalUrl": "",
+  "metaDescription": "Integrate Sales, Marketing and Competitive Intelligence data to define where to play and how to win in the B2B and B2B2C market.",
+  "name": "GTM Intelligence",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2026-02-25T20:03:14Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "en/gtm-intelligence",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "site_page",
+  "templatePath": "cortex/templates/regular-page.html",
+  "translatedFromId": "228742504327",
+  "translations": {
+    "pt-br": {
+      "archivedInDashboard": false,
+      "createdAt": "2025-12-07T21:53:42.133Z",
+      "id": 228742504327,
+      "name": "GTM Intelligence",
+      "publicAccessRules": [],
+      "publicAccessRulesEnabled": false,
+      "publishDate": "2025-12-15T12:41:23Z",
+      "slug": "gtm-intelligence",
+      "state": "PUBLISHED_OR_SCHEDULED",
+      "updatedAt": "2026-11-26T22:38:39.722Z"
+    }
+  },
+  "updatedAt": "2026-11-26T21:14:54.185Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/en/gtm-intelligence",
+  "useFeaturedImage": false,
+  "widgetContainers": {},
+  "widgets": {
+    "module_17302238521304": {
+      "body": {
+        "column_hidden": false
+      },
+      "module_id": 182687749665,
+      "type": "module"
+    }
+  }
+}

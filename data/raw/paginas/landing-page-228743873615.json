@@ -1,0 +1,1321 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": false,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2022-05-18T19:02:25.116Z",
+  "createdById": "26184664",
+  "currentState": "PUBLISHED",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/img%20int%20do%20blogpost%20-%201000px.png",
+  "featuredImageAltText": "",
+  "htmlTitle": "eBook - Descubra os segredos para se tornar líder de reputação no Ranking Merco",
+  "id": "228743873615",
+  "language": "pt-br",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://pages.cortex-intelligence.com/hubfs/Header_landing-page-pr.png"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 20
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1140
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1030
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1030
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 98,
+              "g": 27,
+              "r": 63
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 50
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1000
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "widget_1638469637776",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "60px",
+                      "padding-top": "30px"
+                    },
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "logo negativo",
+                      "height": 20,
+                      "loading": "eager",
+                      "max_height": 147,
+                      "max_width": 867,
+                      "size_type": "exact",
+                      "src": "https://pages.cortex-intelligence.com/hubfs/Cortex/Logos%20Cortex/logo%20negativo.png",
+                      "width": 120
+                    },
+                    "img_link": {
+                      "no_follow": false,
+                      "url": {
+                        "href": "https://cortex-intelligence.com/",
+                        "type": "EXTERNAL"
+                      }
+                    },
+                    "link": "https://cortex-intelligence.com/",
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "widget_1638469205112",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "30px",
+                      "padding-left": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "EBOOK PR",
+                      "height": 29,
+                      "loading": "eager",
+                      "max_height": 53,
+                      "max_width": 220,
+                      "size_type": "exact",
+                      "src": "https://pages.cortex-intelligence.com/hubfs/EBOOK%20PR.png",
+                      "width": 120
+                    },
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-6",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row",
+                      "styles": {
+                        "breakpointStyles": {
+                          "default": {
+                            "margin": {
+                              "top": {
+                                "units": "px",
+                                "value": 20
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-7",
+                        "params": {
+                          "css": {
+                            "padding-left": "0px"
+                          },
+                          "css_class": "dnd-module",
+                          "html": "<h1 style=\"font-size: 28px;\"><span style=\"color: #ffffff;\">Descubra como utilizar a inteligência de dados na construção de KPI's </span><br><span style=\"color: #ffffff; font-weight: normal;\">para a mensuração dos resultados de comunicação em 2022</span></h1>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto formatado",
+                        "name": "widget_1639601223571",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 20px;\"><span style=\"color: #ffffff;\">Identifique métricas que vão gerar impacto </span><br><span style=\"color: #ffffff;\">nos resultados de comunicação!</span></p>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-8",
+                        "params": {
+                          "button_text": "Baixar eBook",
+                          "css": {
+                            "background-color": "#FFA028",
+                            "border-color": "#FFA028",
+                            "border-radius": "28px",
+                            "border-style": "solid",
+                            "border-width": "2px",
+                            "padding-bottom": "11px",
+                            "padding-left": "35px",
+                            "padding-right": "35px",
+                            "padding-top": "12px"
+                          },
+                          "css_class": "dnd-module",
+                          "link": {
+                            "no_follow": false,
+                            "open_in_new_tab": false,
+                            "url": {
+                              "href": "#form",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          "path": "@hubspot/button",
+                          "schema_version": 2,
+                          "style": {
+                            "button_color": {
+                              "color": "#FFA028",
+                              "css": "#FFA028",
+                              "opacity": 100
+                            },
+                            "button_font": {
+                              "color": "#FFFFFF",
+                              "fallback": "sans-serif",
+                              "font": "Montserrat",
+                              "font_set": "GOOGLE",
+                              "size": {
+                                "units": "18px",
+                                "value": 3
+                              },
+                              "size_unit": "18px",
+                              "styles": {},
+                              "variant": "700"
+                            },
+                            "button_hover_color": {
+                              "color": "#FFA028",
+                              "css": "#FFA028",
+                              "opacity": 100
+                            },
+                            "override_default_style": true,
+                            "text_hover_color": {
+                              "color": "#FFFFFF",
+                              "css": "#FFFFFF",
+                              "opacity": 100
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 7,
+            "x": 0
+          },
+          "7": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1638469013518",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Texto formatado",
+                  "name": "widget_1639601188182",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<p>&nbsp;&nbsp;</p>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 5,
+            "x": 7
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1638469879140",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_16384698791403",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<h2 style=\"text-align: center; font-weight: normal;\">Entenda por que o uso dos dados é tão importante para mensurar e comprovar as ações de comunicação e quais ferramentas auxiliam nesse processo.</h2>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-9",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "top": {
+                          "units": "px",
+                          "value": 60
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "top": {
+                          "units": "px",
+                          "value": 60
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "top": {
+                          "units": "px",
+                          "value": 60
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1623767243614",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "widget_1623767243209",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h2 style=\"text-align: center; font-size: 30px;\"><strong>Por que você deve baixar esse conteúdo?</strong></h2>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1638470652318",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem",
+                        "name": "widget_1638469958537",
+                        "params": {
+                          "css": {
+                            "padding-right": "0px"
+                          },
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "data intelligence",
+                            "height": 93,
+                            "loading": "disabled",
+                            "max_height": 112,
+                            "max_width": 120,
+                            "size_type": "exact",
+                            "src": "https://pages.cortex-intelligence.com/hubfs/data%20intelligence.png",
+                            "width": 100
+                          },
+                          "module_id": 1155231,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 3,
+                  "x": 0
+                },
+                "3": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16384699767012",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto formatado",
+                        "name": "widget_1638469976509",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h3 style=\"font-size: 24px;\"><strong>Inteligência de dados para área da Comunicação</strong></h3>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto formatado",
+                        "name": "widget_1638469989436",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 18px;\">Você irá compreender quais são os desafios da área hoje e como o uso da tecnologia é essencial para um planejamento integrado de comunicação em 2022.</p>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 9,
+                  "x": 3
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1638471105069",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem",
+                        "name": "module_16384704893015",
+                        "params": {
+                          "css": {
+                            "padding-right": "0px",
+                            "padding-top": "0px"
+                          },
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "indicadores",
+                            "height": 88,
+                            "loading": "disabled",
+                            "max_height": 88,
+                            "max_width": 100,
+                            "size_type": "exact",
+                            "src": "https://pages.cortex-intelligence.com/hubfs/indicadores.png",
+                            "width": 100
+                          },
+                          "module_id": 1155231,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 3,
+                  "x": 0
+                },
+                "3": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16384704893013",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto formatado",
+                        "name": "module_16384704893018",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h3 style=\"font-size: 24px;\"><strong>Cuidados na hora de definir métricas e indicadores</strong></h3>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto formatado",
+                        "name": "module_16384704893019",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 18px;\">Saiba diferenciar métricas genéricas de indicadores estratégicos sem perder de vista os objetivos macros e micros do seu negócio!</p>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 9,
+                  "x": 3
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1638470942717",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem",
+                        "name": "module_16384704878585",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "tendencias",
+                            "height": 105,
+                            "loading": "lazy",
+                            "max_height": 324,
+                            "max_width": 216,
+                            "size_type": "exact",
+                            "src": "https://pages.cortex-intelligence.com/hubfs/tendencias.png",
+                            "width": 70
+                          },
+                          "module_id": 1155231,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 3,
+                  "x": 0
+                },
+                "3": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16384704878583",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto formatado",
+                        "name": "module_16384704878588",
+                        "params": {
+                          "css": {
+                            "margin-top": "0px"
+                          },
+                          "css_class": "dnd-module",
+                          "html": "<h3 style=\"font-size: 24px; text-align: left;\"><strong>Tendências de métricas e indicadores para a Comunicação em 2022</strong></h3>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto formatado",
+                        "name": "module_16384704878589",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 18px; text-align: left;\">Confira quais tipos de dados e tecnologia sua empresa precisa para ser líder em reputação do seu segmento. Quer alguns spoilers? Confira!</p>\n<p style=\"font-size: 16px; text-align: left;\">✔ Reputação da marca e dos concorrentes;<br>✔ Mensuração do relacionamento com formadores de opinião;<br>✔ Media trends;<br>✔ Bolhas de informações;<br>✔ E muito mais!</p>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 9,
+                  "x": 3
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1638475527226",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-37",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<a id=\"formulario\" data-hs-anchor=\"true\"></a>\n<h2 style=\"font-size: 30px;\">&nbsp;</h2>\n<h2 style=\"font-size: 30px;\"><span style=\"color: #ffffff;\">Baixe já o eBook!</span></h2>\n<a id=\"form\" data-hs-anchor=\"true\"></a>\n<p style=\"font-size: 20px;\"><span style=\"color: #ffffff;\">Tenha atenção ao digitar seu e-mail, pois é nele que você receberá o material!</span></p>\n<p style=\"font-size: 20px;\">&nbsp;</p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "widget_1638475526811",
+                  "params": {
+                    "css": {
+                      "background-color": "#642d96",
+                      "border-color": "#642d96",
+                      "border-radius": "26px",
+                      "border-style": "solid",
+                      "border-width": "8px",
+                      "padding-right": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "b-ebook_banner-email",
+                      "height": 310,
+                      "loading": "disabled",
+                      "max_height": 310,
+                      "max_width": 600,
+                      "size_type": "auto",
+                      "src": "https://pages.cortex-intelligence.com/hubfs/b-ebook_banner-email.png",
+                      "width": 600
+                    },
+                    "img_link": {
+                      "no_follow": false,
+                      "url": {
+                        "href": "https://pages.cortex-intelligence.com/planejamento-abm-2022-11?utm_campaign=%5Bpr%5D%20abm%20-%20direcionamento%20lp%20tend%C3%AAncias-%20planejamento%20de%20comunica%C3%A7%C3%A3o%202022&utm_source=direcionamento%20lp&utm_medium=lp&utm_content=abm1-few",
+                        "type": "EXTERNAL"
+                      }
+                    },
+                    "link": "https://pages.cortex-intelligence.com/planejamento-abm-2022-11?utm_campaign=%5Bpr%5D%20abm%20-%20direcionamento%20lp%20tend%C3%AAncias-%20planejamento%20de%20comunica%C3%A7%C3%A3o%202022&utm_source=direcionamento%20lp&utm_medium=lp&utm_content=abm1-few",
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-module-38",
+            "params": {
+              "child_css": {
+                "button": {
+                  "border-radius": "18px",
+                  "padding-left": "36px",
+                  "padding-right": "29px"
+                },
+                "input": {
+                  "border-radius": "11px"
+                }
+              },
+              "css": {
+                "background-color": "#642D96",
+                "border-radius": "16px"
+              },
+              "css_class": "dnd-module",
+              "follow_up_type_automation": true,
+              "form": {
+                "form_id": "63e1f4df-51ec-4e37-be5c-9b5c24960c23",
+                "form_type": "HUBSPOT",
+                "message": "Obrigado por enviar o formulário.",
+                "redirect_id": 62010130539,
+                "response_type": "redirect"
+              },
+              "path": "@hubspot/form",
+              "schema_version": 2
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 6,
+            "x": 6
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Entenda como funciona o Ranking Merco de Reputação e como a Cortex pode ajudar uma empresa a se tornar uma das campeãs!\n",
+  "name": "[PR] eBook - LP - ABM - Descubra os segredos para se tornar líder de reputação no Ranking Merco",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2022-05-19T19:36:29Z",
+  "publishImmediately": true,
+  "published": true,
+  "slug": "como-se-tornar-lider-de-reputacao-ranking-merco",
+  "state": "PUBLISHED_OR_SCHEDULED",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/ebook.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:46:36.954Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/como-se-tornar-lider-de-reputacao-ranking-merco",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_pr"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1646844173682,
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16407979092019": {
+      "body": {
+        "button_cta": {
+          "text_field": "Baixar eBook"
+        },
+        "escolha_o_tipo_de_imagem": "ebook",
+        "image_field": {
+          "alt": "EBOOK_TY_TEMPLATE-Apr-18-2023-05-18-49-6282-PM",
+          "height": 1330,
+          "loading": "lazy",
+          "max_height": 1330,
+          "max_width": 1701,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/EBOOK_TY_TEMPLATE-Apr-18-2023-05-18-49-6282-PM.png",
+          "width": 1701
+        },
+        "module_id": 62820439703,
+        "tag": "eBook",
+        "title_h1": "<h1><span style=\"font-family: Verdana, Geneva, sans-serif;\"><strong>Descubra os segredos <span style=\"font-family: Tahoma, Arial, Helvetica, sans-serif;\">para</span> se tornar líder</strong> de reputação no Ranking Merco</span></h1>\n<p>&nbsp;</p>"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16407979092019",
+      "label": "Main Landing Page",
+      "module_id": 62820439703,
+      "name": "module_16407979092019",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408033469389": {
+      "body": {
+        "item": [
+          {
+            "image_field": {
+              "alt": "Ranking Merco 2023_ como se destacar o seu setor de Comunicação neste ano-1",
+              "height": 548,
+              "max_height": 548,
+              "max_width": 1000,
+              "size_type": "exact",
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Ranking%20Merco%202023_%20como%20se%20destacar%20o%20seu%20setor%20de%20Comunica%C3%A7%C3%A3o%20neste%20ano-1.png",
+              "width": 1000
+            },
+            "text_field": "",
+            "title": "Ranking Merco: o que é, como funciona e qual a sua importância"
+          },
+          {
+            "image_field": {
+              "alt": "Como melhorar a gestão de reputação de uma marca_-2",
+              "height": 548,
+              "max_height": 548,
+              "max_width": 1000,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Como%20melhorar%20a%20gest%C3%A3o%20de%20reputa%C3%A7%C3%A3o%20de%20uma%20marca_-2.png",
+              "width": 1000
+            },
+            "text_field": "",
+            "title": "O que as empresas fazem para garantir uma boa reputação da marca"
+          },
+          {
+            "image_field": {
+              "alt": "Quais são os maiores desafios para trabalhar a reputação da sua marca",
+              "height": 548,
+              "max_height": 548,
+              "max_width": 1000,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Quais%20s%C3%A3o%20os%20maiores%20desafios%20para%20trabalhar%20a%20reputa%C3%A7%C3%A3o%20da%20sua%20marca.png",
+              "width": 1000
+            },
+            "text_field": "",
+            "title": "Como a Cortex pode ajudar uma empresa a se tornar líder de reputação"
+          }
+        ],
+        "module_id": 62827009652,
+        "title_h2": "O que você vai encontrar nesse material"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408033469389",
+      "label": "Slide de conteúdo do material",
+      "module_id": 62827009652,
+      "name": "module_16408033469389",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408200462891": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": true,
+          "form": {
+            "form_id": "2f634c8a-098c-421f-8b4b-cf8f84504389",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_id": 73915397674,
+            "response_type": "redirect"
+          },
+          "notifications_are_overridden": false,
+          "simple_email_for_live_id": 111391943790,
+          "title": "Preencha para baixar gratuitamente o eBook"
+        },
+        "module_id": 62838101512,
+        "richtext_field": "<p>Afinal, não importa o tamanho nem a natureza do negócio. <strong>Se existe uma empresa, há a necessidade de gerenciar reputação</strong>. Pois qualquer informação desencontrada ou mal-entendida acerca de uma marca pode se tornar uma crise institucional em poucos minutos.</p>\n<p>Não por acaso, <strong>para 56% dos CCOs (Chief Communications Officer), a imagem corporativa tem impacto nos resultados financeiros da companhia, </strong>aponta a Reputation Institute.</p>\n<p>É sob esse cenário que rankings como a Merco têm ganhado destaque como balizadores do valor reputacional de marcas e lideranças. E mais: esses valores também impactam diretamente empresas listadas na Bolsa de Valores ou em fase de IPO.</p>\n<p>Pensando na complexidade desse tema, o nosso eBook irá abordar alguns pontos essenciais para a <strong>criação de uma estratégia de gestão de reputação efetiva</strong>, além de mostrar o funcionamento do Ranking Merco e <strong>como a Cortex pode ajudar sua empresa a se tornar uma das campeãs</strong>.</p>\n<p>Preencha o formulário ao lado para baixar esse material imperdível! 👉</p>",
+        "style": {
+          "change_section_custom_form": false,
+          "cor_da_fonte": "black",
+          "form_color": "black",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {}
+          }
+        },
+        "title": "“Leva-se 20 anos para construir uma boa reputação e cinco minutos para arruiná-la”, afirmou Warren Buffett, um dos investidores mais importantes do mundo."
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408200462891",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16408200462891",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_color_2",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415189198955",
+      "label": "Configurar tema de cores",
+      "module_id": 63321694364,
+      "name": "module_16415189198955",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    }
+  }
+}

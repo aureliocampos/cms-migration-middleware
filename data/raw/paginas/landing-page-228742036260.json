@@ -1,0 +1,1300 @@
+{
+  "archivedAt": "1970-01-01T00:00:00Z",
+  "archivedInDashboard": true,
+  "attachedStylesheets": [],
+  "authorName": "Sistema HubSpot",
+  "categoryId": 1,
+  "contentTypeCategory": 1,
+  "createdAt": "2021-12-02T18:14:34.912Z",
+  "createdById": "26184664",
+  "currentState": "DRAFT",
+  "domain": "",
+  "featuredImage": "https://pages.cortex-intelligence.com/hubfs/ebook_banner-email-4.png",
+  "featuredImageAltText": "",
+  "htmlTitle": "Ebook - Tendências de inteligência de vendas para seguradoras",
+  "id": "228742036260",
+  "layoutSections": {
+    "dnd_area-main": {
+      "cells": [],
+      "cssClass": "",
+      "cssId": "",
+      "cssStyle": "",
+      "label": "Main section",
+      "name": "dnd_area-main",
+      "params": {},
+      "rowMetaData": [
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundImage": {
+              "backgroundPosition": "MIDDLE_CENTER",
+              "backgroundSize": "cover",
+              "imageUrl": "https://pages.cortex-intelligence.com/hubfs/Header_landing-page1.png"
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 30
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1030
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "maxWidthSectionCentering": 1030
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 60
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 60
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1030
+          }
+        },
+        {
+          "cssClass": "dnd-section",
+          "styles": {
+            "backgroundColor": {
+              "a": 1,
+              "b": 149,
+              "g": 53,
+              "r": 0
+            },
+            "breakpointStyles": {
+              "default": {
+                "padding": {
+                  "bottom": {
+                    "units": "px",
+                    "value": 50
+                  },
+                  "left": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "right": {
+                    "units": "px",
+                    "value": 25
+                  },
+                  "top": {
+                    "units": "px",
+                    "value": 50
+                  }
+                }
+              }
+            },
+            "forceFullWidthSection": false,
+            "maxWidthSectionCentering": 1000
+          }
+        }
+      ],
+      "rows": [
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-1",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "widget_1638469637776",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "60px",
+                      "padding-top": "30px"
+                    },
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "logo negativo",
+                      "height": 20,
+                      "loading": "eager",
+                      "max_height": 147,
+                      "max_width": 867,
+                      "size_type": "exact",
+                      "src": "https://pages.cortex-intelligence.com/hubfs/Cortex/Logos%20Cortex/logo%20negativo.png",
+                      "width": 120
+                    },
+                    "img_link": {
+                      "no_follow": false,
+                      "url": {
+                        "href": "https://cortex-intelligence.com/",
+                        "type": "EXTERNAL"
+                      }
+                    },
+                    "link": "https://cortex-intelligence.com/",
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "widget_1638469205112",
+                  "params": {
+                    "css": {
+                      "padding-bottom": "30px",
+                      "padding-left": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "ebook",
+                      "height": 24,
+                      "loading": "eager",
+                      "max_height": 36,
+                      "max_width": 152,
+                      "size_type": "exact",
+                      "src": "https://pages.cortex-intelligence.com/hubfs/Group%20175.png",
+                      "width": 100
+                    },
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-column-6",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row",
+                      "styles": {
+                        "breakpointStyles": {
+                          "default": {
+                            "margin": {
+                              "top": {
+                                "units": "px",
+                                "value": 20
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-7",
+                        "params": {
+                          "css": {
+                            "padding-left": "0px"
+                          },
+                          "css_class": "dnd-module",
+                          "html": "<h1 style=\"font-size: 36px; font-weight: bold; text-align: left;\"><span style=\"color: #ffffff;\">Tendências de inteligência </span><br><span style=\"color: #ffffff;\">de vendas para seguradoras </span><br><span style=\"color: #ffffff;\">em 2022</span></h1>\n<p style=\"font-size: 20px; text-align: left; font-weight: normal;\"><span style=\"color: #ffffff;\">Descubra as informações que serão essenciais </span><br><span style=\"color: #ffffff;\">para prospectar clientes B2B e fechar mais negócios</span></p>",
+                          "path": "@hubspot/rich_text",
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "name": "dnd_area-main-module-8",
+                        "params": {
+                          "button_text": "Baixar eBook",
+                          "css": {
+                            "background-color": "#FFA028",
+                            "border-color": "#FFA028",
+                            "border-radius": "28px",
+                            "border-style": "solid",
+                            "border-width": "2px",
+                            "padding-bottom": "11px",
+                            "padding-left": "35px",
+                            "padding-right": "35px",
+                            "padding-top": "12px"
+                          },
+                          "css_class": "dnd-module",
+                          "link": {
+                            "no_follow": false,
+                            "open_in_new_tab": false,
+                            "url": {
+                              "href": "#form",
+                              "type": "EXTERNAL"
+                            }
+                          },
+                          "path": "@hubspot/button",
+                          "schema_version": 2,
+                          "style": {
+                            "button_color": {
+                              "color": "#FFA028",
+                              "css": "#FFA028",
+                              "opacity": 100
+                            },
+                            "button_font": {
+                              "color": "#FFFFFF",
+                              "fallback": "sans-serif",
+                              "font": "Montserrat",
+                              "font_set": "GOOGLE",
+                              "size": {
+                                "units": "18px",
+                                "value": 3
+                              },
+                              "size_unit": "18px",
+                              "styles": {},
+                              "variant": "700"
+                            },
+                            "button_hover_color": {
+                              "color": "#FFA028",
+                              "css": "#FFA028",
+                              "opacity": 100
+                            },
+                            "override_default_style": true,
+                            "text_hover_color": {
+                              "color": "#FFFFFF",
+                              "css": "#FFFFFF",
+                              "opacity": 100
+                            }
+                          }
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 7,
+            "x": 0
+          },
+          "7": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1638469013518",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "widget_1638469013271",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "img": {
+                      "src": ""
+                    },
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 5,
+            "x": 7
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1638469879140",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Rich text",
+                  "name": "module_16384698791403",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<h2 style=\"text-align: center; font-weight: normal;\">Entenda por que a inteligência de vendas é tão importante e como, ao usá-la, sua seguradora atinge um patamar estratégico muito mais elevado</h2>",
+                    "module_id": 1155639,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-column-9",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "top": {
+                          "units": "px",
+                          "value": 60
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "top": {
+                          "units": "px",
+                          "value": 60
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "cssClass": "dnd-row",
+                "styles": {
+                  "breakpointStyles": {
+                    "default": {
+                      "padding": {
+                        "top": {
+                          "units": "px",
+                          "value": 60
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1623767243614",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Rich text",
+                        "name": "widget_1623767243209",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h1 style=\"text-align: center;\"><span>Por que você deve baixar esse conteúdo</span></h1>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1638470652318",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem",
+                        "name": "widget_1638469958537",
+                        "params": {
+                          "css": {
+                            "padding-right": "30px"
+                          },
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "inteligencia de vendas",
+                            "height": 93,
+                            "loading": "disabled",
+                            "max_height": 112,
+                            "max_width": 120,
+                            "size_type": "exact",
+                            "src": "https://pages.cortex-intelligence.com/hubfs/Group-3.png",
+                            "width": 100
+                          },
+                          "module_id": 1155231,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 3,
+                  "x": 0
+                },
+                "3": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16384699767012",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto formatado",
+                        "name": "widget_1638469976509",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h3 style=\"font-size: 24px;\"><span>Inteligência de vendas para seguradoras</span></h3>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto formatado",
+                        "name": "widget_1638469989436",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 18px;\"><span>Você vai entender como criar uma estratégia eficiente de vendas para seguradoras em 2022</span></p>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 9,
+                  "x": 3
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1638471105069",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem",
+                        "name": "module_16384704893015",
+                        "params": {
+                          "css": {
+                            "padding-right": "27px",
+                            "padding-top": "0px"
+                          },
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "retrospectiva",
+                            "height": 98,
+                            "loading": "disabled",
+                            "max_height": 80,
+                            "max_width": 100,
+                            "size_type": "auto_custom_max",
+                            "src": "https://pages.cortex-intelligence.com/hubfs/Group%20200.png",
+                            "width": 122
+                          },
+                          "module_id": 1155231,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 3,
+                  "x": 0
+                },
+                "3": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16384704893013",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto formatado",
+                        "name": "module_16384704893018",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<h3 style=\"font-size: 24px;\"><span>Retrospectiva 2021</span></h3>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto formatado",
+                        "name": "module_16384704893019",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 18px;\"><span>Com base nos acontecimentos do segmento em 2021, entenda como a inteligência de vendas pode ajudar a sua seguradora a crescer no ano que vem</span></p>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 9,
+                  "x": 3
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_1638470942717",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Imagem",
+                        "name": "module_16384704878585",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "img": {
+                            "alt": "tendencias 2022",
+                            "height": 119,
+                            "loading": "lazy",
+                            "max_height": 148,
+                            "max_width": 150,
+                            "size_type": "exact",
+                            "src": "https://pages.cortex-intelligence.com/hubfs/Group%20202.png",
+                            "width": 120
+                          },
+                          "module_id": 1155231,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 3,
+                  "x": 0
+                },
+                "3": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "cell_16384704878583",
+                  "params": {
+                    "css_class": "dnd-column"
+                  },
+                  "rowMetaData": [
+                    {
+                      "cssClass": "dnd-row"
+                    },
+                    {
+                      "cssClass": "dnd-row"
+                    }
+                  ],
+                  "rows": [
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto formatado",
+                        "name": "module_16384704878588",
+                        "params": {
+                          "css": {
+                            "margin-top": "0px"
+                          },
+                          "css_class": "dnd-module",
+                          "html": "<h3 style=\"font-size: 24px; text-align: left;\"><span>Tendências de inteligência de vendas para seguradoras em 2022</span></h3>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    },
+                    {
+                      "0": {
+                        "cells": [],
+                        "cssClass": "",
+                        "cssId": "",
+                        "cssStyle": "",
+                        "label": "Texto formatado",
+                        "name": "module_16384704878589",
+                        "params": {
+                          "css_class": "dnd-module",
+                          "html": "<p style=\"font-size: 18px; text-align: left;\"><span>Saiba desde já quais tipos de dados e tecnologia sua empresa precisa ter para liderar o mercado. Vamos te dar um spoiler!</span></p>\n<p style=\"font-size: 16px; text-align: left;\"><span>✔ Construa uma estratégia para identificar decisores nas empresas-alvo<br>✔ Descubra a perspectiva de crescimento das empresas<br>✔ Identifique um maior potencial de penetração de mercado<br>✔ E muito mais!</span></p>",
+                          "module_id": 1155639,
+                          "schema_version": 2
+                        },
+                        "rowMetaData": [],
+                        "rows": [],
+                        "type": "custom_widget",
+                        "w": 12,
+                        "x": 0
+                      }
+                    }
+                  ],
+                  "type": "cell",
+                  "w": 9,
+                  "x": 3
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 12,
+            "x": 0
+          }
+        },
+        {
+          "0": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "cell_1638475527226",
+            "params": {
+              "css_class": "dnd-column"
+            },
+            "rowMetaData": [
+              {
+                "cssClass": "dnd-row"
+              },
+              {
+                "cssClass": "dnd-row"
+              }
+            ],
+            "rows": [
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "name": "dnd_area-main-module-37",
+                  "params": {
+                    "css_class": "dnd-module",
+                    "html": "<a id=\"formulario\" data-hs-anchor=\"true\"></a>\n<h2 style=\"font-size: 30px;\">&nbsp;</h2>\n<h2 style=\"font-size: 30px;\"><span style=\"color: #ffffff;\">Baixe já o eBook!</span></h2>\n<a id=\"form\" data-hs-anchor=\"true\"></a>\n<p style=\"font-size: 20px;\"><span style=\"color: #ffffff;\">Tenha atenção ao digitar seu e-mail, pois é nele que você receberá o material!</span></p>\n<p style=\"font-size: 20px;\">&nbsp;</p>",
+                    "path": "@hubspot/rich_text",
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              },
+              {
+                "0": {
+                  "cells": [],
+                  "cssClass": "",
+                  "cssId": "",
+                  "cssStyle": "",
+                  "label": "Imagem",
+                  "name": "widget_1638475526811",
+                  "params": {
+                    "css": {
+                      "background-color": "#275fc3",
+                      "border-color": "#275fc3",
+                      "border-radius": "26px",
+                      "border-style": "solid",
+                      "border-width": "8px",
+                      "padding-right": "0px"
+                    },
+                    "css_class": "dnd-module",
+                    "img": {
+                      "alt": "Banner-levantada-de-mao-lp2",
+                      "height": 310,
+                      "loading": "disabled",
+                      "max_height": 310,
+                      "max_width": 600,
+                      "size_type": "auto",
+                      "src": "https://pages.cortex-intelligence.com/hubfs/Banner-levantada-de-mao-lp2.jpg",
+                      "width": 600
+                    },
+                    "img_link": {
+                      "no_follow": false,
+                      "url": {
+                        "href": "https://pages.cortex-intelligence.com/abm-seguradoras-sales-intelligence",
+                        "type": "EXTERNAL"
+                      }
+                    },
+                    "link": "https://pages.cortex-intelligence.com/abm-seguradoras-sales-intelligence",
+                    "module_id": 1155231,
+                    "schema_version": 2
+                  },
+                  "rowMetaData": [],
+                  "rows": [],
+                  "type": "custom_widget",
+                  "w": 12,
+                  "x": 0
+                }
+              }
+            ],
+            "type": "cell",
+            "w": 6,
+            "x": 0
+          },
+          "6": {
+            "cells": [],
+            "cssClass": "",
+            "cssId": "",
+            "cssStyle": "",
+            "name": "dnd_area-main-module-38",
+            "params": {
+              "child_css": {
+                "button": {
+                  "border-radius": "18px",
+                  "padding-left": "36px",
+                  "padding-right": "29px"
+                },
+                "input": {
+                  "border-radius": "11px"
+                }
+              },
+              "css": {
+                "border-radius": "16px"
+              },
+              "css_class": "dnd-module",
+              "follow_up_type_automation": true,
+              "form": {
+                "form_id": "63e1f4df-51ec-4e37-be5c-9b5c24960c23",
+                "form_type": "HUBSPOT",
+                "message": "Obrigado por enviar o formulário.",
+                "redirect_id": 61075657906,
+                "response_type": "redirect"
+              },
+              "path": "@hubspot/form",
+              "schema_version": 2
+            },
+            "rowMetaData": [],
+            "rows": [],
+            "type": "custom_widget",
+            "w": 6,
+            "x": 6
+          }
+        }
+      ],
+      "type": "cell",
+      "w": 12,
+      "x": 0
+    }
+  },
+  "metaDescription": "Descubra as informações que serão essenciais para prospectar clientes B2B\n",
+  "name": "[SI] eBook - LP - ABM - Tendências de inteligência de vendas para seguradoras",
+  "pageExpiryEnabled": false,
+  "pageRedirected": false,
+  "publicAccessRules": [],
+  "publicAccessRulesEnabled": false,
+  "publishDate": "2021-12-02T22:02:39Z",
+  "publishImmediately": true,
+  "published": false,
+  "slug": "inteligencia-de-vendas-para-seguradoras",
+  "state": "DRAFT",
+  "subcategory": "landing_page",
+  "templatePath": "cortex-intelligence/templates/landing-pages/ebook.html",
+  "translations": {},
+  "updatedAt": "2026-11-26T21:07:31.179Z",
+  "updatedById": "100",
+  "url": "https://52375546.hs-sites.com/inteligencia-de-vendas-para-seguradoras",
+  "useFeaturedImage": true,
+  "widgetContainers": {},
+  "widgets": {
+    "module_161377331827811": {
+      "body": {
+        "module_id": 41756615692,
+        "theme_choice_field": "theme_mi"
+      },
+      "child_css": {},
+      "css": {},
+      "deleted_at": 1647023834201,
+      "id": "module_161377331827811",
+      "label": "theme-style",
+      "module_id": 41756615692,
+      "name": "module_161377331827811",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16407979092019": {
+      "body": {
+        "button_cta": {
+          "text_field": "Baixar Ebook"
+        },
+        "escolha_o_tipo_de_imagem": "ebook",
+        "image_field": {
+          "alt": "Header_landing-page-3",
+          "height": 780,
+          "loading": "lazy",
+          "max_height": 780,
+          "max_width": 1056,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Header_landing-page-3.png",
+          "width": 1056
+        },
+        "module_id": 62820439703,
+        "tag": "eBook",
+        "title_h1": "Tendências de inteligência<br>de vendas para seguradoras"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16407979092019",
+      "label": "Main Landing Page",
+      "module_id": 62820439703,
+      "name": "module_16407979092019",
+      "order": 3,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408033469389": {
+      "body": {
+        "item": [
+          {
+            "image_field": {
+              "alt": "plataforma-si-mockup",
+              "height": 1283,
+              "max_height": 1283,
+              "max_width": 1921,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/plataforma-si-mockup.png",
+              "width": 1921
+            },
+            "text_field": "Você vai entender como criar uma estratégia eficiente de vendas para seguradoras",
+            "title": "Inteligência de vendas para seguradoras"
+          },
+          {
+            "image_field": {
+              "alt": "lead propensity",
+              "height": 1279,
+              "max_height": 1279,
+              "max_width": 1920,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/lead%20propensity.png",
+              "width": 1920
+            },
+            "text_field": "Com base nos acontecimentos do segmento em 2021, entenda como a inteligência de vendas pode ajudar a sua seguradora a crescer",
+            "title": "Retrospectiva 2021"
+          },
+          {
+            "image_field": {
+              "alt": "dashboard marketing sizing cortex",
+              "height": 1279,
+              "max_height": 1279,
+              "max_width": 1920,
+              "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/dashboard%20marketing%20sizing%20cortex.png",
+              "width": 1920
+            },
+            "text_field": "Saiba desde já quais tipos de dados e tecnologia sua empresa precisa ter para liderar o mercado. ",
+            "title": "Tendências de inteligência de vendas para seguradoras"
+          }
+        ],
+        "module_id": 62827009652,
+        "title_h2": "Por que você deve baixar esse conteúdo"
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408033469389",
+      "label": "Slide de conteúdo do material",
+      "module_id": 62827009652,
+      "name": "module_16408033469389",
+      "order": 4,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16408200462891": {
+      "body": {
+        "form": {
+          "follow_up_type_automation": false,
+          "follow_up_type_simple": false,
+          "form": {
+            "form_id": "89fdc313-280f-4a22-8020-f5a0c8447e55",
+            "form_type": "HUBSPOT",
+            "message": "Obrigado por enviar o formulário.",
+            "redirect_id": 61075657906,
+            "response_type": "redirect"
+          },
+          "notifications_are_overridden": false,
+          "notifications_override_email_addresses": "",
+          "sfdc_campaign": "",
+          "simple_email_for_live_id": "",
+          "title": "Preencha o formulário para baixar gratuitamente o eBook"
+        },
+        "module_id": 62838101512,
+        "richtext_field": "<p>Tal função requer uma alta confiança dos cliente em relação à empresa e também a personalização dos serviços para que o cliente sinta que pode contar com a empresa. Por isso é fundamental compreender seu mercado e as dores de sua persona, ainda na fase de prospecção.</p>\n<p>Como fazer isso? Um bom caminho começa pela inteligência de vendas. Com esse tipo de estratégia é possível ter uma visão ampla do mercado, descobrir novas oportunidades, gerar mais leads qualificados, entre uma enorme variedade de vantagens que vamos apresentar neste eBook.</p>",
+        "style": {
+          "change_section_custom_form": false,
+          "cor_da_fonte": "black",
+          "form_color": "black",
+          "plano_de_fundo": {
+            "background_color": {},
+            "gradient": {},
+            "types": ""
+          }
+        },
+        "title": "Seguradoras fazem parte do setor financeiro, e sua principal função é assumir determinados riscos no lugar do cliente. "
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16408200462891",
+      "label": "Formulário",
+      "module_id": 62838101512,
+      "name": "module_16408200462891",
+      "order": 6,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415189198955": {
+      "body": {
+        "color_theming": "brand_color_3",
+        "module_id": 63321694364
+      },
+      "child_css": {},
+      "css": {},
+      "id": "module_16415189198955",
+      "label": "Configurar tema de cores",
+      "module_id": 63321694364,
+      "name": "module_16415189198955",
+      "order": 0,
+      "styles": {},
+      "type": "module"
+    },
+    "module_16415250535541": {
+      "body": {
+        "add_menu": false,
+        "adicionar_logo_do_cliente": false,
+        "button_cta": {
+          "link": {
+            "href": "",
+            "type": "EXTERNAL"
+          }
+        },
+        "logo_cliente": {
+          "alt": "logo-cliente-ploomes",
+          "height": 39,
+          "max_height": 39,
+          "max_width": 220,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/logo-cliente-ploomes.png",
+          "width": 220
+        },
+        "logo_cortex": {
+          "alt": "Logo cortex principal",
+          "height": 23,
+          "loading": "disabled",
+          "max_height": 23,
+          "max_width": 134,
+          "size_type": "auto",
+          "src": "https://52375546.fs1.hubspotusercontent-na1.net/hubfs/52375546/Logo%20cortex%20principal.png",
+          "width": 134
+        },
+        "simplemenu_field": [
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Sobre o evento",
+            "linkUrl": "#sobre-o-evento",
+            "type": "URL_LINK"
+          },
+          {
+            "children": [],
+            "isPublished": false,
+            "linkLabel": "Programação",
+            "linkUrl": "#programacao",
+            "type": "URL_LINK"
+          }
+        ],
+        "style": {
+          "alignment_field": {
+            "horizontal_align": "CENTER",
+            "vertical_align": "MIDDLE"
+          }
+        }
+      },
+      "module_id": 101084289897,
+      "type": "module"
+    }
+  }
+}

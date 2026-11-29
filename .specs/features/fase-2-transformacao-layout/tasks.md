@@ -708,11 +708,11 @@ T21 → T22 → T23
 - **Requisitos:** AGT-05, SEG-02, SEG-03, ADR-011
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`, `security-best-practices`, `claude-api` (referência dos headers, erros e corpo)
 - **Pronto quando:**
-  - [ ] O corpo e os headers enviados batem com o design
-  - [ ] Cada status (200, 400, 401, 403, 429 com e sem `retry-after`, 500 e 529) tem um caso
-  - [ ] A 6ª falha não é tentada
-  - [ ] A chave não aparece em nenhuma mensagem de erro nem no log
-  - [ ] A auditoria reprova um `'POST'` em qualquer outro arquivo de `src/`, e uma outra URL dentro do `claude-client.js`
+  - [x] O corpo e os headers enviados batem com o design
+  - [x] Cada status (200, 400, 401, 403, 429 com e sem `retry-after`, 500 e 529) tem um caso
+  - [x] A 6ª falha não é tentada
+  - [x] A chave não aparece em nenhuma mensagem de erro nem no log
+  - [x] A auditoria reprova um `'POST'` em qualquer outro arquivo de `src/`, e uma outra URL dentro do `claude-client.js`
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(agent): adiciona cliente da Claude API com fetch e retry`
 

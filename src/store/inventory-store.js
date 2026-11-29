@@ -1,5 +1,6 @@
 // Repositório do inventário em SQLite (EST-03, EST-04, ADR-008). Todo o uso de node:sqlite fica
 // em src/store/. Segurança: os valores entram só como parâmetros (?), nunca concatenados no SQL.
+import { createHash } from 'node:crypto';
 import { mkdirSync } from 'node:fs';
 import { basename, dirname } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
@@ -18,8 +19,20 @@ const CAMPOS_HUBSPOT = [
 const COLUNAS_META = [...CAMPOS_HUBSPOT.map(([coluna]) => coluna), 'tema', 'tema_legado', 'publicada', 'arquivada'];
 
 // Colunas que mudarEstado aceita em extras. Nomes de coluna não podem ir como parâmetro (?),
-// então só entram os desta lista fixa.
-const EXTRAS_PERMITIDOS = new Set(['arquivo_md', 'erro']);
+// então só entram os desta lista fixa. Fase 2: as colunas do layout (schema v3).
+const EXTRAS_PERMITIDOS = new Set(['arquivo_md', 'erro', 'origem_layout', 'arquivo_layout', 'hash_entrada_layout', 'strings_descartadas']);
+
+// Fase 2: as colunas do layout voltam a vazio quando o layout é reprovado.
+const LAYOUT_VAZIO = { origem_layout: null, arquivo_layout: null, hash_entrada_layout: null, strings_descartadas: null };
+
+// JSON com as chaves ordenadas: o mesmo conteúdo dá sempre o mesmo texto e o mesmo hash (EST-02).
+const ordenarChaves = (valor) => {
+  if (Array.isArray(valor)) return valor.map(ordenarChaves);
+  if (valor === null || typeof valor !== 'object') return valor;
+  return Object.fromEntries(Object.keys(valor).sort().map((chave) => [chave, ordenarChaves(valor[chave])]));
+};
+const jsonCanonico = (valor) => JSON.stringify(ordenarChaves(valor));
+const sha256 = (texto) => createHash('sha256').update(texto).digest('hex');
 
 // gravarChecagem: tipo do ativo → tabela. Nome de tabela não vai como parâmetro, então só estes.
 const TABELAS_CHECAGEM = { template: 'templates', modulo: 'modulos' };
@@ -139,6 +152,26 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
     templatesInexistentes: db.prepare(`SELECT t.caminho, t.tema, COUNT(*) AS paginas
       FROM paginas p JOIN templates t ON t.caminho = p.template_path WHERE t.existe = 'nao'
       GROUP BY t.caminho, t.tema ORDER BY t.caminho`),
+    // Fase 2. A2: o escopo são as páginas não arquivadas, vistas na listagem e que dependem de legado.
+    // LAY-01: só as em md_gerado ou layout_validado, em ordem de tipo e de id numérico.
+    paginasDoEscopo: db.prepare(`SELECT * FROM paginas WHERE arquivada = 0 AND ausente_na_listagem = 0
+      AND depende_de_legado = 1 AND estado_migracao IN ('md_gerado', 'layout_validado')
+      ORDER BY tipo, length(id), id`),
+    limparCatalogoModulos: db.prepare('DELETE FROM catalogo_modulos'),
+    limparCatalogoTemplates: db.prepare('DELETE FROM catalogo_templates'),
+    inserirCatalogoModulo: db.prepare('INSERT INTO catalogo_modulos (caminho, module_id, campos, hash) VALUES (?, ?, ?, ?)'),
+    inserirCatalogoTemplate: db.prepare('INSERT INTO catalogo_templates (caminho, areas, hash) VALUES (?, ?, ?)'),
+    catalogoModulos: db.prepare('SELECT caminho, module_id, campos, hash FROM catalogo_modulos ORDER BY caminho'),
+    catalogoTemplates: db.prepare('SELECT caminho, areas, hash FROM catalogo_templates ORDER BY caminho'),
+    inserirChamadaAgente: db.prepare(`INSERT INTO agente_chamadas (execucao_id, tipo, pagina_id, tentativa, hash_requisicao,
+      reaproveitada, input_tokens, output_tokens, cache_read_tokens, resultado) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`),
+    // OBS-01: os tokens somados são só os das chamadas feitas; a resposta reaproveitada não gasta nada.
+    totaisAgente: db.prepare(`SELECT COALESCE(SUM(reaproveitada = 0), 0) AS chamadas,
+      COALESCE(SUM(reaproveitada = 1), 0) AS reaproveitadas,
+      COALESCE(SUM(CASE WHEN reaproveitada = 0 THEN input_tokens END), 0) AS input_tokens,
+      COALESCE(SUM(CASE WHEN reaproveitada = 0 THEN output_tokens END), 0) AS output_tokens,
+      COALESCE(SUM(CASE WHEN reaproveitada = 0 THEN cache_read_tokens END), 0) AS cache_read_tokens
+      FROM agente_chamadas WHERE execucao_id = ?`),
   };
 
   const gravarEvento = (tipo, id, de, para, detalhe) => sql.evento.run(tipo, id, de, para, agora(), detalhe ?? null);
@@ -342,6 +375,81 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
     }));
   }
 
+  // A2 e LAY-01: as páginas que o layout processa, em ordem de tipo e de id.
+  function paginasDoEscopo() {
+    return sql.paginasDoEscopo.all().map((linha) => ({ ...linha }));
+  }
+
+  // MAP-01: troca o catálogo inteiro de uma vez. modulos[] = { caminho, moduleId, campos }, templates[] =
+  // { caminho, areas }. campos e areas vão em JSON canônico, e o hash é o sha256 desse texto (EST-02).
+  function substituirCatalogo({ modulos, templates }) {
+    transacao(() => {
+      sql.limparCatalogoModulos.run();
+      sql.limparCatalogoTemplates.run();
+      for (const { caminho, moduleId, campos } of modulos) {
+        const json = jsonCanonico(campos);
+        sql.inserirCatalogoModulo.run(caminho, texto(moduleId), json, sha256(json));
+      }
+      for (const { caminho, areas } of templates) {
+        const json = jsonCanonico(areas);
+        sql.inserirCatalogoTemplate.run(caminho, json, sha256(json));
+      }
+    });
+  }
+
+  function lerCatalogo() {
+    return {
+      modulos: sql.catalogoModulos.all().map(({ caminho, module_id: moduleId, campos, hash }) => ({
+        caminho, moduleId, campos: JSON.parse(campos), hash,
+      })),
+      templates: sql.catalogoTemplates.all().map(({ caminho, areas, hash }) => ({ caminho, areas: JSON.parse(areas), hash })),
+    };
+  }
+
+  // VAL-06: o layout passou. A página vai de md_gerado para layout_validado, com a origem (mapa ou agente),
+  // o arquivo, o hash das entradas e as strings descartadas (E1), e o erro é limpo. Uma página que já está
+  // em layout_validado precisa voltar antes para md_gerado (EST-01 não permite layout_validado → layout_validado).
+  function registrarLayout(tipo, id, { origem, arquivo, hash, stringsDescartadas }) {
+    mudarEstado(tipo, id, ESTADOS.LAYOUT_VALIDADO, `layout: ${origem}`, {
+      origem_layout: origem, arquivo_layout: arquivo, hash_entrada_layout: hash, strings_descartadas: stringsDescartadas, erro: null,
+    });
+  }
+
+  // VAL-06: o layout não passou. A página fica (ou volta, com evento) em md_gerado, com erro = 'layout: <motivo>'
+  // e sem os dados do layout anterior.
+  function reprovarLayout(tipo, id, motivo) {
+    const erro = `layout: ${motivo}`;
+    transacao(() => {
+      const atual = sql.pagina.get(tipo, id);
+      if (!atual) throw new Error(`Página não encontrada no inventário: ${tipo} ${id}`);
+      if (atual.estado_migracao === ESTADOS.LAYOUT_VALIDADO) {
+        mudarEstado(tipo, id, ESTADOS.MD_GERADO, 'layout reprovado', { ...LAYOUT_VAZIO, erro });
+        return;
+      }
+      if (atual.estado_migracao !== ESTADOS.MD_GERADO) {
+        throw new Error(`Página fora da etapa de layout: ${tipo} ${id} está em ${atual.estado_migracao}`);
+      }
+      registrarErro(tipo, id, erro);
+    });
+  }
+
+  // OBS-01: uma linha por chamada ao agente (ou resposta reaproveitada do cache, AGT-04).
+  function registrarChamadaAgente({
+    execucaoId, tipo, paginaId, tentativa, hashRequisicao, reaproveitada, inputTokens = 0, outputTokens = 0,
+    cacheReadTokens = 0, resultado,
+  }) {
+    sql.inserirChamadaAgente.run(execucaoId, tipo, paginaId, tentativa, hashRequisicao, Number(reaproveitada === true),
+      inputTokens, outputTokens, cacheReadTokens, texto(resultado));
+  }
+
+  function totaisAgente(execucaoId) {
+    const linha = sql.totaisAgente.get(execucaoId);
+    return {
+      chamadas: linha.chamadas, reaproveitadas: linha.reaproveitadas,
+      inputTokens: linha.input_tokens, outputTokens: linha.output_tokens, cacheReadTokens: linha.cache_read_tokens,
+    };
+  }
+
   return {
     db,
     transacao,
@@ -363,6 +471,13 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
     usoPorTema,
     candidatosExclusao,
     templatesComMesmoNomeBase,
+    paginasDoEscopo,
+    substituirCatalogo,
+    lerCatalogo,
+    registrarLayout,
+    reprovarLayout,
+    registrarChamadaAgente,
+    totaisAgente,
     fechar: () => db.close(),
   };
 }

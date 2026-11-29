@@ -153,10 +153,10 @@ T21 → T22 → T23
 - **Requisitos:** LAY-01, VAL-06, EST-02, EST-03, OBS-01 e E1
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] O escopo exclui a página arquivada, a ausente, a sem legado e a que não está em `md_gerado` nem em `layout_validado`
-  - [ ] `registrarLayout` muda o estado e grava um evento. `reprovarLayout` numa página em `layout_validado` a leva de volta para `md_gerado` com o erro
-  - [ ] Uma exceção dentro da transação de uma página não altera nem ela nem as outras
-  - [ ] `totaisAgente` soma as chamadas, as reaproveitadas e os tokens
+  - [x] O escopo exclui a página arquivada, a ausente, a sem legado e a que não está em `md_gerado` nem em `layout_validado`
+  - [x] `registrarLayout` muda o estado e grava um evento. `reprovarLayout` numa página em `layout_validado` a leva de volta para `md_gerado` com o erro
+  - [x] Uma exceção dentro da transação de uma página não altera nem ela nem as outras
+  - [x] `totaisAgente` soma as chamadas, as reaproveitadas e os tokens
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(store): adiciona repositório de catálogo, layout e agente`
 

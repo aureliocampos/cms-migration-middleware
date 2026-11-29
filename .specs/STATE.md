@@ -111,12 +111,12 @@ As decisões de nível de projeto estão detalhadas nos ADRs em [docs/adr/](../d
 ## Handoff
 
 - **Feature**: `.specs/features/fase-2-transformacao-layout`
-- **Phase / Task**: Design escrito em 2026-11-29 e aguardando aprovação (parada 2); spec aprovada com A4 a A13
+- **Phase / Task**: Tasks escrito em 2026-11-29 e aguardando aprovação (parada 3); spec e design aprovados
 - **Completed**:
   - Fase 1 mergeada na `main` (PR #3, `e8fc447`), incluindo a E9 e a AD-011;
   - decisões da Fase 2 com o usuário: só transformar; 1.381 páginas; mapas propostos por script e revisados por CSV; agente pela Claude API; regra estrita de conteúdo; nativos mantidos.
 - **In-progress** (file:line): nenhum
-- **Next step**: o usuário revisa o design, a emenda E1 e os ADRs 011 e 012; depois vem o Tasks
+- **Next step**: o usuário aprova as 23 tarefas (fases A a E); depois o Execute, com um sub-agente por fase e a validação de borda
 - **Blockers**: nenhum
 - **Uncommitted files**: nenhum
 - **Branch**: `fase-2/transformacao-layout`

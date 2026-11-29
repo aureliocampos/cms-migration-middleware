@@ -1,7 +1,7 @@
 # Fase 2 — Transformação para o tema `cortex`: design
 
 **Spec:** [spec.md](spec.md) (com a emenda E1 deste design) · **Contexto:** [context.md](context.md)
-**Status:** Rascunho, aguardando aprovação (parada 2)
+**Status:** Aprovado em 2026-11-29
 **ADRs novos:** [ADR-011](../../../docs/adr/011-agente-de-layout-pela-claude-api.md) e [ADR-012](../../../docs/adr/012-mapas-revisados-por-pessoa-em-csv.md)
 
 As decisões de arquitetura foram tomadas com o usuário em 2026-11-29:

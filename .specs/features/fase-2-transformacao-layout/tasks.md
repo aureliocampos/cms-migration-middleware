@@ -289,10 +289,10 @@ T21 → T22 → T23
 - **Requisitos:** MAP-07, MAP-08, OBS-01, SEG-01
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] O caminho feliz grava os 2 JSONs
-  - [ ] Com uma linha com erro, sai com 1 e nenhum JSON é criado nem alterado, inclusive quando já existiam
-  - [ ] Sem CSV, mostra a mensagem dizendo para rodar `mapear`
-  - [ ] O `ctx` não tem cliente e o teste confere que nada foi chamado
+  - [x] O caminho feliz grava os 2 JSONs
+  - [x] Com uma linha com erro, sai com 1 e nenhum JSON é criado nem alterado, inclusive quando já existiam
+  - [x] Sem CSV, mostra a mensagem dizendo para rodar `mapear`
+  - [x] O `ctx` não tem cliente e o teste confere que nada foi chamado
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(commands): adiciona o comando aprovar-mapas`
 

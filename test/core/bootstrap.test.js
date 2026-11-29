@@ -139,3 +139,11 @@ test('SEG-02: com requireAnthropicKey, o ctx traz a chave e o logger mascara a c
   assert.equal(recebido.config.anthropicKey, CHAVE);
   assert.equal(recebido.logger.mask(`chave ${CHAVE} token ${TOKEN}`), 'chave *** token ***');
 });
+
+test('MAP-07: sem token, o ctx traz o configDir da raiz, onde o aprovar-mapas grava os mapas', async (t) => {
+  t.mock.method(process.stderr, 'write', () => true);
+  let recebido;
+  await runCommand(async (_argv, ctx) => { recebido = ctx; return 0; }, { argv: [], root, requireToken: false });
+  assert.equal(recebido.configDir, join(root, 'config'));
+  assert.equal(recebido.dataDir, join(root, 'data'));
+});

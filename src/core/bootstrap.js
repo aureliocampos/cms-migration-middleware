@@ -26,7 +26,7 @@ export async function createContext({ root, requireToken = true, requireAnthropi
   // Reason: os comandos da Fase 0 não usam migracao.json, e o teste da Fase 0 monta uma raiz sem esse arquivo.
   // Um ConfigError na leitura acontece dentro do run, e o runCommand o trata igual (mensagem e código 1).
   return {
-    ...stdio, config, logger, client, contentTypes, dataDir: join(root, 'data'),
+    ...stdio, config, logger, client, contentTypes, configDir, dataDir: join(root, 'data'),
     get migracao() {
       migracao ??= loadMigracao({ configDir });
       return migracao;

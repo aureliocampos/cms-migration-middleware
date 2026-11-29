@@ -162,3 +162,45 @@ export function proporCampos(observados, linhasModulos, catalogo) {
   }
   return linhas;
 }
+
+export const COLUNAS_TEMPLATES = ['template_legado', 'tema', 'existe', 'paginas', 'tipo_pagina', 'destino', 'area', 'motivo', 'aprovado'];
+export const JA_NO_TEMA_NOVO = 'já no tema novo';
+const TIPO_LANDING = 'landing-page';
+const TOKENS_DE_LANDING = ['lp', 'landing'];
+
+// O nome-base do template: o nome do arquivo sem a extensão (como o nome-base da R6 na Fase 1).
+const tokensDoTemplate = (caminho) => tokens(caminho.split('/').at(-1).replace(/\.[^.]*$/, ''), SEPARADORES);
+const comparar = (a, b) => (a < b ? -1 : a > b ? 1 : 0);
+
+// Design: o maior Jaccard de nome-base; no empate, o de uma área só, depois (para landing) o de nome com lp
+// ou landing (cx_lp vira os tokens cx e lp), depois a ordem alfabética. Sem nenhum token em comum, não há
+// candidato.
+function destinoDoTemplate(caminho, landing, catalogo) {
+  const nome = tokensDoTemplate(caminho);
+  const ehLp = (candidato) => TOKENS_DE_LANDING.some((token) => tokensDoTemplate(candidato.caminho).has(token));
+  const [melhor] = catalogo.templates
+    .map((candidato) => ({ ...candidato, semelhanca: jaccard(nome, tokensDoTemplate(candidato.caminho)) }))
+    .sort((a, b) => b.semelhanca - a.semelhanca
+      || Number(b.areas.length === 1) - Number(a.areas.length === 1)
+      || (landing ? Number(ehLp(b)) - Number(ehLp(a)) : 0)
+      || comparar(a.caminho, b.caminho));
+  if (!melhor || melhor.semelhanca === 0) return { destino: '', area: '', motivo: MOTIVOS.SEM_CANDIDATO };
+  return { destino: melhor.caminho, area: melhor.areas[0], motivo: `nome ${formatar(melhor.semelhanca)}` };
+}
+
+// MAP-05. templatesUsados = [{ caminho, existe, paginas, tiposPagina }] (um por templatePath do escopo,
+// inclusive os que não existem mais). Um template de temaNovo com existe = sim é o próprio destino.
+// Linhas do mapa-templates.csv, por páginas e depois pelo template.
+export function proporTemplates(templatesUsados, catalogo, { temaNovo }) {
+  return templatesUsados.map(({ caminho, existe, paginas, tiposPagina }) => {
+    const tipos = [...tiposPagina].sort();
+    const noCatalogo = catalogo.templates.find((template) => template.caminho === caminho);
+    const proposta = temaDe(caminho) === temaNovo && existe === 'sim'
+      ? { destino: caminho, area: noCatalogo?.areas[0] ?? '', motivo: JA_NO_TEMA_NOVO }
+      : destinoDoTemplate(caminho, tipos.includes(TIPO_LANDING), catalogo);
+    return {
+      template_legado: caminho, tema: temaDe(caminho), existe: existe ?? '', paginas: String(paginas),
+      tipo_pagina: tipos.join(', '), ...proposta, aprovado: '',
+    };
+  }).sort((a, b) => Number(b.paginas) - Number(a.paginas) || comparar(a.template_legado, b.template_legado));
+}

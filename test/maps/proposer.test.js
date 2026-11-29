@@ -2,7 +2,7 @@
 // pela fórmula do design: 0,4 × Jaccard do nome + 0,6 × fração de campos compatíveis, com limite 0,35.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { proporCampos, proporModulos } from '../../src/maps/proposer.js';
+import { proporCampos, proporModulos, proporTemplates } from '../../src/maps/proposer.js';
 
 const campo = (nome, tipo, extra = {}) => ({
   nome, tipo, obrigatorio: false, multiplo: false, repetidor: null, opcoes: null, filhos: [], ...extra,
@@ -132,4 +132,52 @@ test('MAP-04: tipos incompatíveis nunca são propostos; o empate fica com o pri
     // Nome parecido com titulo e com cards, mas nenhum campo number no módulo.
     ['cards_titulo', '', '', 'sem campo compatível'],
   ]);
+});
+
+// MAP-05. Templates do catálogo com uma ou várias áreas; o nome-base é o nome do arquivo sem extensão.
+const CATALOGO_TEMPLATES = {
+  modulos: [],
+  templates: [
+    { caminho: 'cortex/templates/home.html', areas: ['cs_area_1', 'cs_area_2'] },
+    { caminho: 'cortex/templates/oferta-base.html', areas: ['dnd_area'] },
+    { caminho: 'cortex/templates/oferta-lp.html', areas: ['cx_lp'] },
+    { caminho: 'cortex/templates/sub/home.html', areas: ['main'] },
+  ],
+};
+const usado = (caminho, existe, paginas, tiposPagina) => ({ caminho, existe, paginas, tiposPagina });
+const OPCOES_TEMPLATES = { temaNovo: 'cortex' };
+
+test('MAP-05: um template inexistente entra com existe = nao; um template cortex existente vem com ele mesmo como destino', () => {
+  const linhas = proporTemplates([
+    usado('antigo/templates/sumiu.html', 'nao', 52, ['site-page']),
+    usado('cortex/templates/home.html', 'sim', 10, new Set(['site-page', 'landing-page'])),
+  ], CATALOGO_TEMPLATES, OPCOES_TEMPLATES);
+  assert.deepEqual(linhas, [
+    // Nenhum template do catálogo tem token em comum com "sumiu".
+    {
+      template_legado: 'antigo/templates/sumiu.html', tema: 'antigo', existe: 'nao', paginas: '52', tipo_pagina: 'site-page',
+      destino: '', area: '', motivo: 'sem candidato', aprovado: '',
+    },
+    {
+      template_legado: 'cortex/templates/home.html', tema: 'cortex', existe: 'sim', paginas: '10',
+      tipo_pagina: 'landing-page, site-page', destino: 'cortex/templates/home.html', area: 'cs_area_1',
+      motivo: 'já no tema novo', aprovado: '',
+    },
+  ]);
+});
+
+test('MAP-05: desempate 1, no mesmo Jaccard vence o template de uma área só (antes da ordem alfabética)', () => {
+  const [linha] = proporTemplates([usado('antigo/templates/home.html', 'sim', 3, ['site-page'])], CATALOGO_TEMPLATES, OPCOES_TEMPLATES);
+  // home.html e sub/home.html têm Jaccard 1; home.html viria antes na ordem alfabética, mas tem 2 áreas.
+  assert.deepEqual([linha.destino, linha.area, linha.motivo], ['cortex/templates/sub/home.html', 'main', 'nome 1.00']);
+});
+
+test('MAP-05: desempate 2, uma landing prefere o nome com lp; desempate 3, sem isso vale a ordem alfabética', () => {
+  // {promo, oferta} × {oferta, base} e × {oferta, lp}: Jaccard 1/3 nos dois, e os dois têm uma área só.
+  const [landing] = proporTemplates([usado('antigo/templates/promo-oferta.html', 'sim', 1, ['landing-page'])],
+    CATALOGO_TEMPLATES, OPCOES_TEMPLATES);
+  assert.deepEqual([landing.destino, landing.area, landing.motivo], ['cortex/templates/oferta-lp.html', 'cx_lp', 'nome 0.33']);
+  const [site] = proporTemplates([usado('antigo/templates/promo-oferta.html', 'sim', 1, ['site-page'])],
+    CATALOGO_TEMPLATES, OPCOES_TEMPLATES);
+  assert.deepEqual([site.destino, site.area], ['cortex/templates/oferta-base.html', 'dnd_area']);
 });

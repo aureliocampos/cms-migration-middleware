@@ -236,9 +236,9 @@ T21 → T22 → T23
 - **Requisitos:** MAP-05
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] Um template inexistente entra com `existe = nao`
-  - [ ] Um template `cortex` existente vem com ele mesmo como destino
-  - [ ] Os desempates (uma área só, depois `lp` para landing, depois a ordem alfabética) têm um caso de teste cada
+  - [x] Um template inexistente entra com `existe = nao`
+  - [x] Um template `cortex` existente vem com ele mesmo como destino
+  - [x] Os desempates (uma área só, depois `lp` para landing, depois a ordem alfabética) têm um caso de teste cada
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(maps): propõe destino de templates`
 

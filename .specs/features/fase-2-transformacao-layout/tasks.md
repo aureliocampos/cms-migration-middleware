@@ -251,11 +251,11 @@ T21 → T22 → T23
 - **Requisitos:** MAP-07, MAP-08, E1
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] Só as linhas com `sim` entram, com `Sim` e ` SIM ` aceitos
-  - [ ] Um campo aprovado com o módulo não aprovado vira aviso
-  - [ ] Cada erro da MAP-08 tem um caso de teste com arquivo, linha e motivo: destino fora do catálogo, campo inexistente, tipo incompatível e `aprovado` inválido
-  - [ ] Com qualquer erro, o resultado não traz mapa nenhum
-  - [ ] A mesma entrada dá o mesmo `versao`
+  - [x] Só as linhas com `sim` entram, com `Sim` e ` SIM ` aceitos
+  - [x] Um campo aprovado com o módulo não aprovado vira aviso
+  - [x] Cada erro da MAP-08 tem um caso de teste com arquivo, linha e motivo: destino fora do catálogo, campo inexistente, tipo incompatível e `aprovado` inválido
+  - [x] Com qualquer erro, o resultado não traz mapa nenhum
+  - [x] A mesma entrada dá o mesmo `versao`
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(maps): converte as linhas aprovadas em module-map e template-map`
 

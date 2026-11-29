@@ -3,7 +3,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { identificarBlocos } from '../../src/maps/identidade.js';
-import { planoPorMapa } from '../../src/layout/plan.js';
+import { planoParcial, planoPorMapa } from '../../src/layout/plan.js';
 
 const OPCOES = { temaNovo: 'cortex', temasNativos: ['@hubspot', '@marketplace'] };
 
@@ -114,4 +114,40 @@ test('LAY-04: um [] desigual dos dois lados dá erro de plano', () => {
 
 test('Caso de borda: uma página sem blocos dá um plano vazio', () => {
   assert.deepEqual(planoPorMapa({ blocos: [], moduleMap: MODULE_MAP }), { plano: { blocos: [] } });
+});
+
+test('Fase D: o plano parcial guarda o plano do mapa e lista os blocos pendentes com os motivos, na ordem do MD', () => {
+  const blocos = identificar([
+    ['widgets.nativo', { html: '<p>Oi</p>' }, dep('', { moduloCaminho: '@hubspot/rich_text', tema: '@hubspot' })],
+    ['widgets.semMapa', { nome: 'Fulano' }, dep('', { moduloCaminho: 'antigo/modules/sem-mapa', tema: 'antigo' })],
+    ['widgets.hero', { titulo: 'Olá' }, dep('', { moduloCaminho: 'antigo/modules/hero', tema: 'antigo' })],
+    ['widgets.cores', { primaria: '#fff' }, dep('', { moduloCaminho: 'antigo/modules/cores', tema: 'antigo' })],
+    ['widgets.vazio', { espaco: '' }, null],
+    ['widgetContainers.solto', { html: '<p>Solto</p>' }, null],
+    ['widgets.campoSemMapa', { titulo: 'A', rodape: 'B' }, dep('', { moduloCaminho: 'antigo/modules/hero', tema: 'antigo' })],
+  ]);
+  assert.deepEqual(planoParcial({ blocos, moduleMap: MODULE_MAP }), {
+    plano: { blocos: [
+      { origem: 'widgets.nativo', modulos: 'copiar' },
+      { origem: 'widgets.hero', modulos: [{ modulo: 'cortex/modules/hero', campos: [{ destino: 'titulo', origem: 'titulo' }], valores: [] }] },
+      { origem: 'widgets.cores', modulos: 'descartar' },
+      { origem: 'widgets.vazio', modulos: 'omitir' },
+    ] },
+    pendentes: [
+      { origem: 'widgets.semMapa', motivo: 'antigo/modules/sem-mapa nome' },
+      { origem: 'widgetContainers.solto', motivo: 'bloco sem módulo widgetContainers.solto' },
+      { origem: 'widgets.campoSemMapa', motivo: 'antigo/modules/hero rodape' },
+    ],
+  });
+});
+
+test('Fase D: o plano parcial devolve o erro de um [] desigual no mapa, que o agente não corrige', () => {
+  const moduleMap = { modulos: { 'antigo/modules/lista': { destino: 'cortex/modules/cards', campos: { 'itens[].titulo': 'titulo' } } } };
+  const blocos = identificar([
+    ['widgets.semMapa', { nome: 'Fulano' }, dep('', { moduloCaminho: 'antigo/modules/sem-mapa', tema: 'antigo' })],
+    ['widgets.lista', { itens: [{ titulo: 'Um' }] }, dep('', { moduloCaminho: 'antigo/modules/lista', tema: 'antigo' })],
+  ]);
+  assert.deepEqual(planoParcial({ blocos, moduleMap }), {
+    erro: 'plano inválido: antigo/modules/lista itens[].titulo → titulo (número de [] diferente)',
+  });
 });

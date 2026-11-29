@@ -93,3 +93,21 @@ export function planoPorMapa({ blocos, moduleMap }) {
   }
   return { plano: { blocos: saida } };
 }
+
+// Fase D (decisão do orquestrador): o agente só planeja os blocos que o mapa não resolveu. Devolve
+// { plano, pendentes } com o plano dos blocos que o mapa resolve (copiar, descartar, omitir ou módulos
+// mapeados) e os pendentes [{ origem, motivo }], na ordem do MD, com o motivo do requerAgente de cada um
+// (um bloco sem_modulo com conteúdo, da emenda E2, também é pendente). Um mapa com "[]" desigual dá { erro }:
+// o agente não corrige o mapa.
+export function planoParcial({ blocos, moduleMap }) {
+  const saida = [];
+  const pendentes = [];
+  for (const identificado of blocos) {
+    const origem = identificado.bloco.caminho_no_json;
+    const resultado = planoDoBloco(identificado, moduleMap);
+    if (resultado.erro) return resultado;
+    if (resultado.requerAgente) pendentes.push({ origem, motivo: resultado.requerAgente });
+    else saida.push({ origem, modulos: resultado.modulos });
+  }
+  return { plano: { blocos: saida }, pendentes };
+}

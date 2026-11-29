@@ -728,10 +728,10 @@ T21 → T22 → T23
 - **Requisitos:** AGT-01, AGT-02, AGT-04, E1, SEG-03
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`, `claude-api` (saída estruturada e cache de prompt)
 - **Pronto quando:**
-  - [ ] O esquema não tem recursão e todo objeto tem `additionalProperties: false`, conferido por um teste que percorre o esquema
-  - [ ] O `system` é idêntico, byte a byte, para duas páginas diferentes (o prefixo do cache)
-  - [ ] `refusal`, `max_tokens`, um JSON inválido, uma origem inexistente e um literal num campo `text` reprovam a tentativa com o motivo
-  - [ ] A mesma requisição na segunda vez não chama o cliente e devolve `reaproveitado: true`
+  - [x] O esquema não tem recursão e todo objeto tem `additionalProperties: false`, conferido por um teste que percorre o esquema
+  - [x] O `system` é idêntico, byte a byte, para duas páginas diferentes (o prefixo do cache)
+  - [x] `refusal`, `max_tokens`, um JSON inválido, uma origem inexistente e um literal num campo `text` reprovam a tentativa com o motivo
+  - [x] A mesma requisição na segunda vez não chama o cliente e devolve `reaproveitado: true`
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(agent): pede ao agente o plano por referência, com cache`
 

@@ -204,10 +204,10 @@ T21 → T22 → T23
 - **Requisitos:** MAP-02, A3, A4
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] Cada uma das 10 regras de tipo tem um caso de teste
-  - [ ] Os blocos nativos, os só por `module_id` sem caminho e os de `temaNovo` ficam fora
-  - [ ] Um campo com tipos diferentes fica com o mais frequente
-  - [ ] As contagens de blocos estão certas
+  - [x] Cada uma das 10 regras de tipo tem um caso de teste
+  - [x] Os blocos nativos, os só por `module_id` sem caminho e os de `temaNovo` ficam fora
+  - [x] Um campo com tipos diferentes fica com o mais frequente
+  - [x] As contagens de blocos estão certas
 - **Testes:** unit · **Gate:** quick
 - **Commit:** `feat(maps): levanta os campos observados dos módulos legados`
 

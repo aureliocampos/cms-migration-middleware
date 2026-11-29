@@ -19,8 +19,8 @@ const CAMPOS_OPCIONAIS = ['htmlTitle', 'metaDescription', 'featuredImage', 'feat
 // Existe, mas não existe mais: módulos "ausentes". indeterminado não entra (a existência é desconhecida).
 const EXISTE_AUSENTE = new Set(['nao', 'nao_encontrado']);
 
-// Parte legível: chaves técnicas que não viram texto (design, to-markdown).
-const CHAVES_TECNICAS = new Set([
+// Parte legível: chaves técnicas que não viram texto (design, to-markdown). Exportada para a Fase 2 (A4).
+export const CHAVES_TECNICAS = new Set([
   'css', 'css_class', 'schema_version', 'path', 'module_id', 'id', 'type', 'styles', 'child_css', 'order', 'id_secao',
 ]);
 const TEM_TAG = /<[a-z][\s\S]*>/i;

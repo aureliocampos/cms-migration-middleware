@@ -45,17 +45,23 @@ function dentroDe(pasta, caminho) {
   return rel !== '' && !rel.startsWith('..') && !isAbsolute(rel);
 }
 
-// CLI-01: --agente e --limite <n>. --limite só com --agente, e só inteiro positivo. Devolve as opções ou null.
+// CLI-01 com a E4: --agente e --limite <n>. --limite só com --agente, e só inteiro positivo; com --agente, o
+// --limite é obrigatório (A7: o agente é pago). Devolve as opções ou null.
 function lerOpcoes(argv, err) {
   const lidos = lerArgumentos(argv, { options: { agente: { type: 'boolean' }, limite: { type: 'string' } }, uso: USO }, err);
   if (!lidos) return null;
   const { agente = false, limite } = lidos.values;
+  if (agente && limite === undefined) {
+    err('--agente exige --limite <n>');
+    err(`Uso: ${USO}`);
+    return null;
+  }
   if (limite !== undefined && (!agente || !INTEIRO_POSITIVO.test(limite))) {
     err(agente ? `--limite precisa ser um inteiro positivo: ${limite}` : '--limite só vale com --agente');
     err(`Uso: ${USO}`);
     return null;
   }
-  return { agente, limite: limite === undefined ? null : Number(limite) };
+  return { agente, limite: agente ? Number(limite) : null };
 }
 
 // Caso de borda (MD inválido, decisão do orquestrador): o MD não existe ou os blocos não podem ser lidos.
@@ -287,14 +293,14 @@ async function gerarLayouts(ctx, store, mapas, agente) {
 // AGT-06 e SEG-02: só com --agente lê config/agente.json e a chave da Claude API. Como o ctx.client da
 // HubSpot, o cliente pode vir pronto no ctx (ctx.claude, nos testes); senão é criado com a chave de
 // ctx.config.anthropicKey (bootstrap com requireAnthropicKey) ou do .env, e com ctx.fetch quando há um.
-// Sem --limite, não há teto de páginas no agente.
+// O teto de páginas no agente é o --limite, obrigatório com --agente (E4).
 function criarAgente(ctx, limite) {
   const config = loadAgente({ configDir: ctx.configDir });
   const chave = () => ctx.config?.anthropicKey ?? loadConfig({
     envPath: join(dirname(ctx.dataDir), '.env'), configDir: ctx.configDir, requireToken: false, requireAnthropicKey: true,
   }).anthropicKey;
   const claude = ctx.claude ?? createClaudeClient({ apiKey: chave(), config, logger: ctx.logger, fetch: ctx.fetch });
-  return { config, claude, restantes: limite ?? Infinity };
+  return { config, claude, restantes: limite };
 }
 
 // SEG-01: não usa ctx.client. ctx.configDir vem do bootstrap (config/); ctx.store é opcional (testes); sem

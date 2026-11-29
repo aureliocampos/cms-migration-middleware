@@ -236,6 +236,19 @@ test('CLI-01: --limite sem --agente, --limite 0, --limite que não é inteiro e 
   assert.equal(estado(store, '1').estado_migracao, 'md_gerado');
 });
 
+test('CLI-01 com a E4: --agente sem --limite mostra o uso e sai com 1, sem processar páginas, sem rede e sem pedir a chave', async () => {
+  const store = inventario([MAPEADA, CAMPO_SEM_MAPA]);
+  escreverMapas();
+  const eventosAntes = ['1', '3'].map((id) => eventos(store, id));
+  const { codigo, erros, saida, chamadasDeRede } = await executar(store, ['--agente']);
+  assert.equal(codigo, 1);
+  assert.deepEqual(erros, ['--agente exige --limite <n>', 'Uso: npm run layout [-- --agente] [--limite <n>]']);
+  assert.deepEqual(saida, []);
+  assert.deepEqual(chamadasDeRede, []);
+  assert.deepEqual(['1', '3'].map((id) => eventos(store, id)), eventosAntes);
+  assert.deepEqual(['1', '3'].map((id) => [estado(store, id).estado_migracao, estado(store, id).erro]), [['md_gerado', null], ['md_gerado', null]]);
+});
+
 // T20: com --agente o agente passa a ser chamado; o caso da A7 e da AGT-06 é a execução sem --agente (a raiz do
 // teste não tem .env nem config/agente.json, então a chave e a config do agente não são exigidas).
 test('A7 e AGT-06: sem --agente, a página que precisaria do agente fica pendente com requer agente, sem rede e sem a chave', async () => {
@@ -418,7 +431,7 @@ test('AGT-03, AGT-04 e SEG-02: reprovada nas duas, a página fica pendente com o
   const store = inventarioComAgente([GALERIA]);
   const { fetch, calls } = createFakeFetch([() => fakeResponse(200, respostaDoAgente(PLANO_SEM_ALT))]);
   const extra = { fetch, config: { anthropicKey: CHAVE } };
-  const primeira = await executar(store, ['--agente'], extra);
+  const primeira = await executar(store, ['--agente', '--limite', '5'], extra);
   assert.equal(primeira.codigo, 0, primeira.erros.join('\n'));
   assert.equal(calls.length, 2);
   assert.ok(calls.every(({ url, options }) => url === 'https://api.anthropic.com/v1/messages' && options.headers['x-api-key'] === CHAVE));
@@ -440,7 +453,7 @@ test('AGT-03, AGT-04 e SEG-02: reprovada nas duas, a página fica pendente com o
   ]);
 
   // AGT-04: a mesma entrada na segunda execução não chama a API.
-  const segunda = await executar(store, ['--agente'], extra);
+  const segunda = await executar(store, ['--agente', '--limite', '5'], extra);
   assert.equal(segunda.codigo, 0);
   assert.equal(calls.length, 2);
   assert.equal(segunda.saida.at(-1), 'agente: 0 chamadas, 2 respostas reaproveitadas, 0 tokens de entrada, 0 tokens de saída');
@@ -470,7 +483,7 @@ test('AGT-05 e SEG-02: um 401 para a execução com código 1, sem a chave na me
   const store = inventarioComAgente([MAPEADA, CAMPO_SEM_MAPA, GALERIA]);
   const eventosAntes = ['3', '6'].map((id) => eventos(store, id));
   const { fetch, calls } = createFakeFetch([() => fakeResponse(401, { type: 'error', error: { type: 'authentication_error', message: `chave ${CHAVE}` } })]);
-  const { codigo, saida, erros } = await executar(store, ['--agente'], { fetch, config: { anthropicKey: CHAVE } });
+  const { codigo, saida, erros } = await executar(store, ['--agente', '--limite', '5'], { fetch, config: { anthropicKey: CHAVE } });
   assert.equal(codigo, 1);
   assert.equal(calls.length, 1);
   assert.deepEqual(erros, ['layout: Claude API recusou a chave (401: authentication_error). Confira ANTHROPIC_API_KEY no .env.']);
@@ -485,6 +498,6 @@ test('AGT-05 e SEG-02: um 401 para a execução com código 1, sem a chave na me
 test('AGT-06 e SEG-02: com --agente e sem a chave, o comando para com ConfigError antes de processar páginas', async () => {
   const store = inventarioComAgente([CAMPO_SEM_MAPA]);
   writeFileSync(join(configDir, 'hubspot.json'), JSON.stringify({ baseUrl: 'https://api.hubapi.com' }));
-  await assert.rejects(executar(store, ['--agente']), (e) => e instanceof ConfigError && e.message.startsWith('ANTHROPIC_API_KEY não definida'));
+  await assert.rejects(executar(store, ['--agente', '--limite', '5']), (e) => e instanceof ConfigError && e.message.startsWith('ANTHROPIC_API_KEY não definida'));
   assert.deepEqual([estado(store, '3').estado_migracao, estado(store, '3').erro], ['md_gerado', null]);
 });

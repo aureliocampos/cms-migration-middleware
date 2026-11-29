@@ -514,9 +514,9 @@ T24 → T21 → T22 → T23
 - **Requisitos:** CLI-01, CLI-02, SEG-01, SEG-02, AGT-06, E4
 - **Ferramentas:** MCP nenhum. Skills: `coding-guidelines`
 - **Pronto quando:**
-  - [ ] Pelo `spawn` do `cli.js` numa pasta temporária sem `.env`, o `aprovar-mapas` e o `layout` não cobram o token. O `layout` sem mapas sai com 1 e a mensagem da CLI-02, e o `layout --limite 2` sai com 1 e o uso
-  - [ ] `layout --agente` sem `--limite` sai com 1 e o uso (E4)
-  - [ ] Com `--agente` e uma chave sintética no `.env` da pasta temporária, uma mensagem de log que contenha a chave sai mascarada (E4)
+  - [x] Pelo `spawn` do `cli.js` numa pasta temporária sem `.env`, o `aprovar-mapas` e o `layout` não cobram o token. O `layout` sem mapas sai com 1 e a mensagem da CLI-02, e o `layout --limite 2` sai com 1 e o uso
+  - [x] `layout --agente` sem `--limite` sai com 1 e o uso (E4)
+  - [x] Com `--agente` e uma chave sintética no `.env` da pasta temporária, uma mensagem de log que contenha a chave sai mascarada (E4)
 - **Testes:** unit · **Gate:** build
 - **Commit:** `feat(cli): registra os comandos mapear, aprovar-mapas e layout`
 

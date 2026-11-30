@@ -524,10 +524,11 @@
       "recurrence": 1,
       "harmful": 0,
       "evidence": [
-        "mutantes S02a, S02d, S02e, S02f e S02g, src/commands/layout.js:119 (layout)"
+        "mutantes S02a, S02d, S02e, S02f e S02g, src/commands/layout.js:119 (layout)",
+        "mutante N14 (rodada 2), src/commands/layout.js:116 (layout)"
       ],
       "created": "2026-11-30T03:00:38Z",
-      "last_seen": "2026-11-30T03:00:38Z"
+      "last_seen": "2026-11-30T03:18:52Z"
     },
     {
       "id": "L-030",
@@ -614,10 +615,11 @@
       "recurrence": 1,
       "harmful": 0,
       "evidence": [
-        "mutante E3d, src/commands/layout.js:72 (layout)"
+        "mutante E3d, src/commands/layout.js:72 (layout)",
+        "mutante N22 (rodada 2), src/commands/mapear.js:45 (layout)"
       ],
       "created": "2026-11-30T03:00:38Z",
-      "last_seen": "2026-11-30T03:00:38Z"
+      "last_seen": "2026-11-30T03:18:52Z"
     },
     {
       "id": "L-035",

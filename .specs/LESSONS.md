@@ -183,8 +183,8 @@ Seen once or not yet corroborated. Tracked, not trusted.
 ### L-029 — Para cada entrada que compõe um hash de invalidação, teste que mudar só essa entrada refaz o item e que as outras não são refeitas.
 - signal: `surviving_mutant` · recurrence: 1 feature(s) · scope: `layout` · harmful: 0
 - features: fase-2-transformacao-layout
-- evidence: mutantes S02a, S02d, S02e, S02f e S02g, src/commands/layout.js:119 (layout)
-- last seen: 2026-11-30T03:00:38Z
+- evidence: mutantes S02a, S02d, S02e, S02f e S02g, src/commands/layout.js:119 (layout) (+1 more)
+- last seen: 2026-11-30T03:18:52Z
 
 ### L-030 — Para cada componente da chave de um cache, teste que mudar só esse componente gera uma nova chamada.
 - signal: `surviving_mutant` · recurrence: 1 feature(s) · scope: `agent` · harmful: 0
@@ -213,8 +213,8 @@ Seen once or not yet corroborated. Tracked, not trusted.
 ### L-034 — Para cada guarda que impede ler fora da pasta permitida, teste com um caminho que escapa da pasta, em cada comando que tem a guarda.
 - signal: `surviving_mutant` · recurrence: 1 feature(s) · scope: `layout` · harmful: 0
 - features: fase-2-transformacao-layout
-- evidence: mutante E3d, src/commands/layout.js:72 (layout)
-- last seen: 2026-11-30T03:00:38Z
+- evidence: mutante E3d, src/commands/layout.js:72 (layout) (+1 more)
+- last seen: 2026-11-30T03:18:52Z
 
 ### L-035 — Quando a spec exige uma credencial só com uma flag e também validação de argumentos, defina qual vem primeiro e teste a ordem sem a credencial.
 - signal: `spec_precision_gap` · recurrence: 1 feature(s) · scope: `cli` · harmful: 0

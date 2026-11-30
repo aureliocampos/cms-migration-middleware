@@ -307,3 +307,149 @@ Fix tasks propostas (a executar por um implementador, depois re-verificar; máxi
 **Problemas**: ver as lacunas ranqueadas. O principal é a ligação do validador no caminho do mapa sem teste de comando (Critical), seguido pela carga do agente, pelo hash do EST-02 e pela chave do cache do AGT-04.
 
 **Próximos passos**: executar F1 a F5, decidir sobre as emendas de precisão (F6) e pedir a rodada 2 de verificação.
+
+---
+---
+
+# Rodada 2
+
+**Data**: 2026-11-30
+**Intervalo de commits**: `e2ef28c..1ee55a4` (a rodada 1 cobriu `61f0e4a..e2ef28c`). Em `5aba0cb..HEAD`: `0eb498c` (lições), `530103a` e `1ee55a4` (emenda E5), e as correções F1 a F8 em `837204f`, `d281355`, `fd4f542`, `e60ebbb`, `5f621ff`, `b4c70c8`, `58dfefc` e `2ce6981`.
+**Superfície nova**: 9 arquivos (+441 −7). Só 2 de produção: `src/store/inventory-store.js` (F5: o `UPDATE` de `atualizarPagina` limpa `origem_layout`, `arquivo_layout`, `hash_entrada_layout`, `strings_descartadas` e `erro`) e `cli.js` (F7: `layoutPedeChave` só pede a chave com `--agente` e `--limite` inteiro positivo). O resto são testes.
+**Verificador**: sub-agente independente, mesmas regras da rodada 1 (sem `.env`, sem `data/`, sem rede, árvore real intocada, mutações numa worktree nova criada do HEAD e removida ao fim)
+
+## Veredito da rodada 2: PASS ✅ (com 2 lacunas Minor abertas)
+
+| Verificação | Resultado |
+| --- | --- |
+| Gate | 567 passando, 0 falhando, 0 pulados, `exit=0` (547 na rodada 1, +20) |
+| Mutantes sobreviventes da rodada 1 | 17/17 mortos (V06a, P01, P02, S02a, S02d, S02e, S02f, S02g, C04c, C04d, C04f, A03c, V04d, V04e, E3d, O01a, O01b) |
+| Amostra dos 98 mortos (26, de VAL-04, VAL-07, E1, MAP-06, MAP-08, AGT-05, SEG-02, E3, auditoria de escrita, EST-02, AGT-04, LAY-01) | 26/26 continuam mortos: as correções não enfraqueceram nada |
+| Mutações novas nos trechos alterados (F2 a F7) | 23 injetadas: 21 mortas, 2 sobreviventes (N14 e N22, Minor) |
+| `cli.js` real | `layout --agente` sem `--limite` e com `--limite` inválido mostram o uso (exit 1), sem a mensagem da chave. `--limite 3` sem `.env` cobra a chave (exit 1) |
+| E5 e `tasks.md` | P1 a P7 cobertas pela E5. `tasks.md` coerente |
+| Lacunas | 0 Critical, 0 Major, 2 Minor novas + 3 Minor remanescentes da rodada 1 (ver abaixo) |
+
+## Gate
+
+`npm test; echo "exit=$?"` → `tests 567`, `pass 567`, `fail 0`, `cancelled 0`, `skipped 0`, `exit=0`. Nenhum teste removido (547 → 567). A suíte da worktree de mutação também saiu com `exit=0` antes da primeira mutação.
+
+## Sensor da rodada 2
+
+66 mutações em worktree nova (`git worktree add --detach … HEAD`, removida ao fim; a árvore real ficou limpa, `git status --short` vazio).
+
+### Os 17 sobreviventes da rodada 1: todos mortos
+
+| Mutante | Critério | Teste que agora mata | Resultado |
+| --- | --- | --- | --- |
+| V06a | VAL-06, LAY-06 | `test/commands/layout.test.js:268` `deepEqual(reprovada, {estado_migracao:'md_gerado', erro:'layout: campo obrigatório vazio: cortex/modules/hero subtitulo', origem_layout:null, …})` e arquivo inexistente | ✅ Morto |
+| P01 | AGT-01 | `test/agent/layout-agent.test.js:190-203` `deepEqual(JSON.parse(texto.slice(texto.indexOf('[{"caminho"'))), [{caminho:'cortex/modules/cta', campos:[…]}, …])` | ✅ Morto |
+| P02 | AGT-01 | `layout-agent.test.js:205-214` `includes('(dica): {"antigo/modules/banner":{"campos":{"foto":"imagem_fundo","titulo":"titulo"},"destino":"cortex/modules/hero"},…}\n')` | ✅ Morto |
+| S02a | EST-02 | `layout.test.js:394` muda só o MD (mesmo `hash_raw`); refaz só a página 1 e `hashes.md == sha256(novoMd)` | ✅ Morto |
+| S02d | EST-02 | `layout.test.js:413` muda só a área do `template-map`; refaz só a página 20 | ✅ Morto |
+| S02e, S02f, S02g | EST-02 | `layout.test.js:429` muda um campo do módulo do catálogo e depois as áreas do template; cada mudança refaz só a página que usa a entrada | ✅ Mortos |
+| C04c, C04d, C04f | AGT-04 | `layout-agent.test.js:221-244` varia só modelo, só catálogo do `system` e só o esforço: `hashes.size == 4`, nova chamada a cada variação, e o corpo difere só no componente | ✅ Mortos |
+| A03c | AGT-03 | `layout.test.js:645-657` motivos diferentes (`…foto.alt` e `…foto.src`); o erro da página é `'layout: agente: conteúdo perdido: widgets.galeria.foto.src'` | ✅ Morto |
+| V04d | VAL-04 | `test/layout/validator.test.js:154` string de 4 caracteres pode ser trecho; uma de 3 só por igualdade | ✅ Morto |
+| V04e | VAL-04 | `validator.test.js:170` duas strings faltando: o motivo cita `….corpo` (a primeira na ordem do MD) | ✅ Morto |
+| E3d | E3 | `layout.test.js:309` `arquivo_md` fora de `data/markdown` (`fora.md` e `data/fora.md` existentes) → `'layout: MD inválido: fora de data/markdown'` | ✅ Morto |
+| O01a, O01b | OBS-01 | `layout.test.js:332` 11 motivos: `linhas.length == 10`, as 2 primeiras `3 ×` e `2 ×` e o resto `1 ×` | ✅ Mortos |
+
+### Amostra dos mortos da rodada 1 (26/26 continuam mortos)
+
+V04a, V04b, V04c, V04f (VAL-04); V07a (VAL-07); E1b, E1c, E1f (E1); M06a, M06c (MAP-06); M08a, M08d (MAP-08); R05a, R05f, R05i (AGT-05); K02a, K02b (SEG-02); E3a, E3b (E3); W01, W02 (auditoria de escrita); S02b, S02c (EST-02); C04a, C04e (AGT-04); L01a (LAY-01).
+
+### Mutações novas
+
+| Id | Alvo | Mutação | Resultado |
+| --- | --- | --- | --- |
+| N01 | F5, `inventory-store.js` | `UPDATE` sem `origem_layout = NULL` | ✅ Morto (`paginas.test.js:197`) |
+| N02 | F5 | sem `arquivo_layout = NULL` | ✅ Morto (`paginas.test.js:197`) |
+| N03 | F5 | sem `hash_entrada_layout = NULL` | ✅ Morto (`paginas.test.js:197`) |
+| N04 | F5 | sem `strings_descartadas = NULL` | ✅ Morto (`paginas.test.js:197`) |
+| N05 | F5 | sem `erro = NULL` | ✅ Morto (`paginas.test.js:215`) |
+| N06 | F5 | sem nenhuma limpeza (estado da rodada 1) | ✅ Morto (`paginas.test.js:197` e `:215`) |
+| N07 | F7, `cli.js` | `layoutPedeChave` sempre verdadeiro | ✅ Morto (`cli.test.js` CLI-01, SEG-01/CLI-02, E5) |
+| N08 | F7 | sempre falso | ✅ Morto (`cli.test.js:122`, `:144`, E5) |
+| N09 | F7 | sem a regex do inteiro positivo | ✅ Morto (`cli.test.js:158`) |
+| N10 | F7 | sem exigir `--agente` | ✅ Morto (`cli.test.js:106`) |
+| N11 | F7 | regex `/^\d+$/` (aceita 0) | ✅ Morto (`cli.test.js:158`) |
+| N12 | F7 | `parseArgs` estrito no `cli.js` | ✅ Morto (`cli.test.js:158`) |
+| N13 | F7 | CLI nunca pede a chave ao bootstrap | ✅ Morto (`cli.test.js:122`, `:144`, E5) |
+| N14 | F3, `layout.js:116` | hash do catálogo do módulo de `temaNovo` copiado ignorado (`usados[modulo] = null`) | ❌ **Sobreviveu** |
+| N15 | F2, `layout-agent.js` | dicas sempre `{}` | ✅ Morto (`layout-agent.test.js:205`) |
+| N16 | F6, `proposer.js:205` | ordem dos templates por texto (9 antes de 10) | ✅ Morto (`proposer.test.js:187`) |
+| N17 | F6, `mapear.js:29` | templates fora do escopo não zeram `paginas` | ✅ Morto (`mapear.test.js:212`) |
+| N18 | F6, `mapear.js:28` | campos fora do escopo não zeram `blocos` | ✅ Morto (`mapear.test.js:212`) |
+| N19 | F6, `validator.js:13` | `TAMANHO_CURTO` 3 → 2 | ✅ Morto (`validator.test.js:154` e o teste antigo de 3 caracteres) |
+| N20 | F6, `layout.js:33` | resumo com 9 motivos | ✅ Morto (`layout.test.js:347`) |
+| N21 | F6 | resumo com 11 motivos | ✅ Morto (`layout.test.js:347`) |
+| N22 | F6, `mapear.js:45` | guarda `MD fora de data/markdown` do **`mapear`** desligada | ❌ **Sobreviveu** |
+| N23 | F6, `layout.js:125` | layout sempre na pasta `pt-br` | ✅ Morto (`layout.test.js:354`) |
+
+**Resultado**: 17/17 + 26/26 + 21/23 = **64/66 mortas, 2 sobreviventes** (N14 e N22). Os dois são Minor (abaixo).
+
+## `cli.js` real (CLI-01, CLI-02, E4, E5/P4)
+
+Pasta temporária no scratchpad com cópia de `config/`, sem `.env`, sem `data/`, com `ANTHROPIC_API_KEY` e `HUBSPOT_TOKEN` fora do ambiente. Nenhuma pasta `data/` foi criada.
+
+| Comando | Saída (stderr) | Código |
+| --- | --- | --- |
+| `layout --agente` | `--agente exige --limite <n>` + `Uso: npm run layout [-- --agente] [--limite <n>]` | 1 ✅ (sem a mensagem da chave) |
+| `layout --agente --limite 0` | `--limite precisa ser um inteiro positivo: 0` + uso | 1 ✅ |
+| `layout --agente --limite abc` | `--limite precisa ser um inteiro positivo: abc` + uso | 1 ✅ |
+| `layout --agente --limite 1.5` | `--limite precisa ser um inteiro positivo: 1.5` + uso | 1 ✅ |
+| `layout --agente --limite -3` | mensagem do `parseArgs` do Node (`Option '--limite' argument is ambiguous. …`) + uso | 1 ✅ (sem a chave) |
+| **`layout --agente --limite 3`** (sem `.env`) | `ANTHROPIC_API_KEY não definida. Copie .env.example para .env e preencha a chave da Claude API.` | 1 ✅ |
+| `layout --limite 3` | `--limite só vale com --agente` + uso | 1 ✅ |
+| `layout --foo` | `Unknown option '--foo'` + uso | 1 ✅ |
+| `layout` (CLI-02) | `layout: não encontrado: config/module-map.json, config/template-map.json. Rode npm run aprovar-mapas antes.` | 1 ✅ |
+| `layout --agente --limite 3` (com `.env` de chave falsa, CLI-02) | a mesma mensagem de CLI-02 | 1 ✅ |
+| `layout --agente` (com `.env` de chave falsa) | `--agente exige --limite <n>` + uso | 1 ✅ |
+
+A divergência da rodada 1 (a chave era cobrada antes do uso) foi corrigida e está presa pelos testes `cli.test.js:158` (6 casos sem `.env`, mais o do `--limite -3`) e `cli.test.js:183` (a chave só é cobrada com `--limite` correto, nas formas `--limite 3` e `--limite=3`).
+
+## E5, `tasks.md` e releitura por amostragem
+
+**P1 a P7 cobertas pela E5** (`spec.md:243-252`): P1 (MAP-01: só templates de página, o "tipo de página" é esse), P2 (LAY-04: `requer agente: <módulo>` sem campo com conteúdo), P3 (LAY-06: o arquivo traz `pagina`, `templatePath`, `layoutSections`, `origens`, `origem`, `hashes`), P4 (argumentos antes da chave, e o `cli.js` confere), P5 (MAP-06: `usos`, `blocos`, `paginas` zerados, e `mapear.test.js:212` confere nos 3 CSVs), P6 (MAP-05: ordem decrescente de `paginas` e, no empate, pelo template legado, e `proposer.test.js:187` confere), P7 (caso de borda riscado em `spec.md:191`). Mais a regra de EST-01, EST-02 e REP-01 (limpeza na reextração), que o código e os testes de F5 confirmam. O cabeçalho da spec ganhou "E1 a E5".
+
+**`tasks.md`**: um só `## Tarefas` (linha 84), 24 tarefas T1 a T24, 102 `[x]` e 0 `[ ]`. Coerente. As tarefas F1 a F8 não aparecem no `tasks.md`; os commits delas estão no log.
+
+**Releitura por amostragem dos critérios mexidos**:
+
+| Critério | Evidência da rodada 2 | Resultado |
+| --- | --- | --- |
+| EST-01 | `test/store/paginas.test.js:197` e `:215` `deepEqual(colunasDoLayout(store), {estado:'extraida', origem_layout:null, arquivo_layout:null, hash_entrada_layout:null, strings_descartadas:null, erro:null})`, partindo de `layout_validado` e de `md_gerado` com erro; evento `de:'layout_validado', para:'extraida', detalhe:'conteudo_alterado'` | ✅ (a lacuna Major da rodada 1 fechou) |
+| EST-02 | `layout.test.js:394`, `:413`, `:429` (MD, `template-map`, módulo e template do catálogo); `:215-224` e `:312-314` da rodada 1 | ✅ (ressalva N14) |
+| AGT-01 | `layout-agent.test.js:190`, `:205` (catálogo e dicas por valor); `layout.test.js:668` `claude.corpos.length == 0` para o template sem mapa com `--agente` (LAY-02) | ✅ |
+| AGT-03 | `layout.test.js:645` o erro da página é o motivo da última tentativa; `_reprovados` com `[1, '…alt'], [2, '…src']` | ✅ |
+| AGT-04 | `layout-agent.test.js:221` variação isolada de modelo, `system` e esforço | ✅ |
+| OBS-01 | `layout.test.js:332` 10 de 11 motivos, em ordem decrescente de contagem | ✅ |
+| CLI-01 | `cli.test.js:158` e `:183`, e a execução real acima | ✅ |
+| VAL-04 | `validator.test.js:154`, `:170` (fronteira 3 e 4; primeira string perdida na ordem do MD) | ✅ |
+| VAL-06 | `layout.test.js:268` o validador do caminho do mapa reprova e nada é gravado; a página 5 continua validada | ✅ (a lacuna Critical fechou) |
+| LAY-06 | `layout.test.js:354` `arquivo_layout == 'data/layouts/en/site-page-30.json'` e a pasta `pt-br` não existe | ✅ |
+| MAP-05, MAP-06 | `proposer.test.js:187`, `mapear.test.js:212` | ✅ |
+
+## Lacunas restantes, ranqueadas
+
+**Critical**: nenhuma.
+**Major**: nenhuma.
+
+**Minor**:
+1. **N14: hash de entrada ignora o catálogo do módulo de `temaNovo` copiado** — EST-02. `src/commands/layout.js:116` (`else if (classe === CLASSES.TEMA_NOVO) usados[modulo] = …`). Mudar só os campos de um módulo `cortex` copiado sem mudança não refaz a página, e o `validarLayout` confere esses campos no catálogo (VAL-03). A spec manda refazer pela mudança das "entradas do catálogo que ela usa". O teste de `layout.test.js:429` cobre o módulo mapeado e o template, não o copiado. Fix: um caso com um bloco `cortex` copiado e a mudança de um campo dele.
+2. **N22: guarda de caminho do MD no `mapear` sem teste** — `src/commands/mapear.js:45`. A guarda do `layout` ganhou teste (`layout.test.js:309`), a do `mapear` não. Fix: teste de `arquivo_md` fora de `data/markdown` no `mapear` (a página fica fora da proposta, com `MD fora de data/markdown` no resumo).
+3. **O arquivo de layout antigo fica em disco** depois da reextração (F5 limpa só as colunas do banco). `data/layouts/<idioma>/<tipo>-<id>.json` obsoleto continua lá até a página ser refeita. O CSV já não aponta para ele (coluna limpa), então a fase de carga, que lê o CSV, não o usa. Não é defeito da spec (a E5 fala só das colunas). Registrar na carga: ignorar arquivos sem página em `layout_validado`.
+4. **Sem teste para `--limite -3` por espaço no `layout.run`**: o `parseArgs` do Node recusa o valor com traço e a mensagem é a dele (`Option '--limite' argument is ambiguous…`), não a do `layout.js`. `cli.test.js:158` cobre o resultado (uso e exit 1). Aceitável, só o texto da mensagem difere.
+5. **Duplicação** de `dentroDe` (`mapear.js` e `layout.js`) e de `ordenarChaves`/`jsonCanonico` (`approve.js` e `inventory-store.js`): dívida baixa, sem efeito no comportamento.
+
+## Lições (rodada 2)
+
+Os mutantes N14 e N22 repetem lições já registradas (mesma regra de "cada entrada do hash" e "cada guarda de caminho, em cada comando"), na mesma feature. O `lessons.py` conta recorrência por features distintas, então nada a promover. Nenhuma lição nova (nenhuma falha de critério, nem lacuna de precisão, nem SPEC_DEVIATION nova na rodada 2).
+
+## Resumo da rodada 2
+
+**Overall**: ✅ Ready, com 2 lacunas Minor abertas (N14 e N22) que não bloqueiam
+**Checagem ancorada na spec**: 39/39 critérios e 4/4 emendas (E1 a E4) com evidência, mais a E5. As 7 lacunas de precisão da rodada 1 estão cobertas pela E5. Os 13 critérios com ressalva da rodada 1 foram refeitos nos pontos mexidos e passam, salvo a ressalva N14 em EST-02.
+**Sensor**: 64/66 mutações mortas (17/17 sobreviventes da rodada 1, 26/26 da amostra, 21/23 das novas)
+**Gate**: 567 passando, 0 falhando, `exit=0`

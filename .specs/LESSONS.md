@@ -8,17 +8,15 @@
 
 Corroborated across multiple features. Safe to apply as guidance.
 
-_none_
+### L-001 — Teste o valor exato de cada fronteira numérica da spec (o último aceito e o primeiro rejeitado), não só valores bem acima ou abaixo.
+- signal: `surviving_mutant` · recurrence: 2 feature(s) · scope: `core/hubspot-client` · harmful: 0
+- features: fase-0-validacao-api, fase-2-transformacao-layout
+- evidence: M14 src/core/hubspot-client.js:87 (HSC-08) (core/hubspot-client) (+1 more)
+- last seen: 2026-11-30T03:00:38Z
 
 ## Candidates (under observation — do NOT load as guidance yet)
 
 Seen once or not yet corroborated. Tracked, not trusted.
-
-### L-001 — Teste o valor exato de cada fronteira numérica da spec (o último aceito e o primeiro rejeitado), não só valores bem acima ou abaixo.
-- signal: `surviving_mutant` · recurrence: 1 feature(s) · scope: `core/hubspot-client` · harmful: 0
-- features: fase-0-validacao-api
-- evidence: M14 src/core/hubspot-client.js:87 (HSC-08) (core/hubspot-client)
-- last seen: 2026-11-27T20:35:26Z
 
 ### L-002 — Quando a spec abre uma exceção de status para um único alvo, teste que os demais alvos não herdam a exceção.
 - signal: `surviving_mutant` · recurrence: 1 feature(s) · scope: `scripts` · harmful: 0
@@ -169,6 +167,96 @@ Seen once or not yet corroborated. Tracked, not trusted.
 - features: fase-1-inventario-extracao
 - evidence: OLD-h src/transform/md-verify.js:35 (VER-01, rodada 3) (transform)
 - last seen: 2026-11-28T19:19:48Z
+
+### L-027 — Teste no comando, para cada origem do resultado (mapa e agente), que um resultado reprovado pelo validador não é gravado nem avança o estado.
+- signal: `surviving_mutant` · recurrence: 1 feature(s) · scope: `layout` · harmful: 0
+- features: fase-2-transformacao-layout
+- evidence: mutante V06a, src/commands/layout.js:215 (layout)
+- last seen: 2026-11-30T03:00:38Z
+
+### L-028 — Afirme por valor cada parte do contexto que a spec manda enviar a um serviço externo, não só a forma do corpo da requisição.
+- signal: `surviving_mutant` · recurrence: 1 feature(s) · scope: `agent` · harmful: 0
+- features: fase-2-transformacao-layout
+- evidence: mutantes P01 e P02, src/agent/layout-agent.js:58 e :87 (agent)
+- last seen: 2026-11-30T03:00:38Z
+
+### L-029 — Para cada entrada que compõe um hash de invalidação, teste que mudar só essa entrada refaz o item e que as outras não são refeitas.
+- signal: `surviving_mutant` · recurrence: 1 feature(s) · scope: `layout` · harmful: 0
+- features: fase-2-transformacao-layout
+- evidence: mutantes S02a, S02d, S02e, S02f e S02g, src/commands/layout.js:119 (layout)
+- last seen: 2026-11-30T03:00:38Z
+
+### L-030 — Para cada componente da chave de um cache, teste que mudar só esse componente gera uma nova chamada.
+- signal: `surviving_mutant` · recurrence: 1 feature(s) · scope: `agent` · harmful: 0
+- features: fase-2-transformacao-layout
+- evidence: mutantes C04c, C04d e C04f, src/agent/layout-agent.js:204 (agent)
+- last seen: 2026-11-30T03:00:38Z
+
+### L-031 — Quando várias tentativas podem falhar, use motivos diferentes em cada uma e afirme qual deles é gravado.
+- signal: `surviving_mutant` · recurrence: 1 feature(s) · scope: `layout` · harmful: 0
+- features: fase-2-transformacao-layout
+- evidence: mutante A03c, src/commands/layout.js:178 (layout)
+- last seen: 2026-11-30T03:00:38Z
+
+### L-032 — Quando a spec manda reportar o primeiro item de uma ordem, teste com dois itens falhando e afirme que o reportado é o primeiro.
+- signal: `surviving_mutant` · recurrence: 1 feature(s) · scope: `layout` · harmful: 0
+- features: fase-2-transformacao-layout
+- evidence: mutante V04e, src/layout/validator.js:160 (layout)
+- last seen: 2026-11-30T03:00:38Z
+
+### L-033 — Quando a spec limita um resumo aos N mais frequentes ou fixa a ordem dele, teste com mais de N itens de contagens diferentes.
+- signal: `surviving_mutant` · recurrence: 1 feature(s) · scope: `layout` · harmful: 0
+- features: fase-2-transformacao-layout
+- evidence: mutantes O01a e O01b, src/commands/layout.js:281 (layout)
+- last seen: 2026-11-30T03:00:38Z
+
+### L-034 — Para cada guarda que impede ler fora da pasta permitida, teste com um caminho que escapa da pasta, em cada comando que tem a guarda.
+- signal: `surviving_mutant` · recurrence: 1 feature(s) · scope: `layout` · harmful: 0
+- features: fase-2-transformacao-layout
+- evidence: mutante E3d, src/commands/layout.js:72 (layout)
+- last seen: 2026-11-30T03:00:38Z
+
+### L-035 — Quando a spec exige uma credencial só com uma flag e também validação de argumentos, defina qual vem primeiro e teste a ordem sem a credencial.
+- signal: `spec_precision_gap` · recurrence: 1 feature(s) · scope: `cli` · harmful: 0
+- features: fase-2-transformacao-layout
+- evidence: E4 e CLI-01, cli.js:25-31, execução real de layout --agente sem .env (cli)
+- last seen: 2026-11-30T03:00:38Z
+
+### L-036 — Quando a spec define um motivo com partes variáveis, defina o formato para o caso em que uma das partes não existe.
+- signal: `spec_precision_gap` · recurrence: 1 feature(s) · scope: `layout` · harmful: 0
+- features: fase-2-transformacao-layout
+- evidence: LAY-04, test/layout/plan.test.js:71 (layout)
+- last seen: 2026-11-30T03:00:38Z
+
+### L-037 — Quando a spec lista os atributos que um catálogo deve guardar, defina os valores possíveis de cada um, para o design não os reduzir a um filtro.
+- signal: `spec_precision_gap` · recurrence: 1 feature(s) · scope: `catalog` · harmful: 0
+- features: fase-2-transformacao-layout
+- evidence: MAP-01, src/catalog/catalog.js (templates guardam só caminho e áreas) (catalog)
+- last seen: 2026-11-30T03:00:38Z
+
+### L-038 — Quando uma emenda muda o contrato de uma etapa, revise na spec os casos de borda que dependiam do contrato antigo.
+- signal: `spec_precision_gap` · recurrence: 1 feature(s) · scope: `spec` · harmful: 0
+- features: fase-2-transformacao-layout
+- evidence: caso de borda template trocado pelo agente, spec.md (obsoleto depois da E1) (spec)
+- last seen: 2026-11-30T03:00:38Z
+
+### L-039 — Ao voltar um item a um estado anterior por mudança de conteúdo, limpe os campos derivados das etapas seguintes e teste o relatório desse item.
+- signal: `ac_gap` · recurrence: 1 feature(s) · scope: `store` · harmful: 0
+- features: fase-2-transformacao-layout
+- evidence: EST-01 e REP-01, sonda do verificador, src/store/inventory-store.js:232 (store)
+- last seen: 2026-11-30T03:00:39Z
+
+### L-040 — Em validação de forma, aceite a referência por identificador quando a spec manda copiar o bloco com a mesma referência e ele não tem caminho.
+- signal: `spec_deviation` · recurrence: 1 feature(s) · scope: `layout` · harmful: 0
+- features: fase-2-transformacao-layout
+- evidence: SPEC_DEVIATION src/layout/validator.js:177 (layout)
+- last seen: 2026-11-30T03:00:39Z
+
+### L-041 — Ao listar no design o que se envia a um modelo, inclua tudo de que ele precisa para escrever referências válidas, como quais campos são listas.
+- signal: `spec_deviation` · recurrence: 1 feature(s) · scope: `agent` · harmful: 0
+- features: fase-2-transformacao-layout
+- evidence: SPEC_DEVIATION src/agent/layout-agent.js:45 (agent)
+- last seen: 2026-11-30T03:00:39Z
 
 ## Quarantined (failed when applied — ignore)
 

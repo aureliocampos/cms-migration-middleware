@@ -3,7 +3,7 @@
   "promote_threshold": 2,
   "window_days": 45,
   "quarantine_threshold": 2,
-  "next_id": 27,
+  "next_id": 42,
   "lessons": [
     {
       "id": "L-001",
@@ -11,17 +11,19 @@
       "text": "Teste o valor exato de cada fronteira numérica da spec (o último aceito e o primeiro rejeitado), não só valores bem acima ou abaixo.",
       "signal": "surviving_mutant",
       "scope": "core/hubspot-client",
-      "status": "candidate",
+      "status": "confirmed",
       "features": [
-        "fase-0-validacao-api"
+        "fase-0-validacao-api",
+        "fase-2-transformacao-layout"
       ],
-      "recurrence": 1,
+      "recurrence": 2,
       "harmful": 0,
       "evidence": [
-        "M14 src/core/hubspot-client.js:87 (HSC-08) (core/hubspot-client)"
+        "M14 src/core/hubspot-client.js:87 (HSC-08) (core/hubspot-client)",
+        "mutante V04d, src/layout/validator.js:13 (layout)"
       ],
       "created": "2026-11-27T20:35:26Z",
-      "last_seen": "2026-11-27T20:35:26Z"
+      "last_seen": "2026-11-30T03:00:38Z"
     },
     {
       "id": "L-002",
@@ -472,6 +474,276 @@
       ],
       "created": "2026-11-28T19:19:48Z",
       "last_seen": "2026-11-28T19:19:48Z"
+    },
+    {
+      "id": "L-027",
+      "key": "surviving_mutant::teste no comando para cada origem do resultado mapa e agente que um resultado reprovado pelo validador n o gravado nem avan a o estado",
+      "text": "Teste no comando, para cada origem do resultado (mapa e agente), que um resultado reprovado pelo validador não é gravado nem avança o estado.",
+      "signal": "surviving_mutant",
+      "scope": "layout",
+      "status": "candidate",
+      "features": [
+        "fase-2-transformacao-layout"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "mutante V06a, src/commands/layout.js:215 (layout)"
+      ],
+      "created": "2026-11-30T03:00:38Z",
+      "last_seen": "2026-11-30T03:00:38Z"
+    },
+    {
+      "id": "L-028",
+      "key": "surviving_mutant::afirme por valor cada parte do contexto que a spec manda enviar a um servi o externo n o s a forma do corpo da requisi o",
+      "text": "Afirme por valor cada parte do contexto que a spec manda enviar a um serviço externo, não só a forma do corpo da requisição.",
+      "signal": "surviving_mutant",
+      "scope": "agent",
+      "status": "candidate",
+      "features": [
+        "fase-2-transformacao-layout"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "mutantes P01 e P02, src/agent/layout-agent.js:58 e :87 (agent)"
+      ],
+      "created": "2026-11-30T03:00:38Z",
+      "last_seen": "2026-11-30T03:00:38Z"
+    },
+    {
+      "id": "L-029",
+      "key": "surviving_mutant::para cada entrada que comp e um hash de invalida o teste que mudar s essa entrada refaz o item e que as outras n o s o refeitas",
+      "text": "Para cada entrada que compõe um hash de invalidação, teste que mudar só essa entrada refaz o item e que as outras não são refeitas.",
+      "signal": "surviving_mutant",
+      "scope": "layout",
+      "status": "candidate",
+      "features": [
+        "fase-2-transformacao-layout"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "mutantes S02a, S02d, S02e, S02f e S02g, src/commands/layout.js:119 (layout)"
+      ],
+      "created": "2026-11-30T03:00:38Z",
+      "last_seen": "2026-11-30T03:00:38Z"
+    },
+    {
+      "id": "L-030",
+      "key": "surviving_mutant::para cada componente da chave de um cache teste que mudar s esse componente gera uma nova chamada",
+      "text": "Para cada componente da chave de um cache, teste que mudar só esse componente gera uma nova chamada.",
+      "signal": "surviving_mutant",
+      "scope": "agent",
+      "status": "candidate",
+      "features": [
+        "fase-2-transformacao-layout"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "mutantes C04c, C04d e C04f, src/agent/layout-agent.js:204 (agent)"
+      ],
+      "created": "2026-11-30T03:00:38Z",
+      "last_seen": "2026-11-30T03:00:38Z"
+    },
+    {
+      "id": "L-031",
+      "key": "surviving_mutant::quando v rias tentativas podem falhar use motivos diferentes em cada uma e afirme qual deles gravado",
+      "text": "Quando várias tentativas podem falhar, use motivos diferentes em cada uma e afirme qual deles é gravado.",
+      "signal": "surviving_mutant",
+      "scope": "layout",
+      "status": "candidate",
+      "features": [
+        "fase-2-transformacao-layout"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "mutante A03c, src/commands/layout.js:178 (layout)"
+      ],
+      "created": "2026-11-30T03:00:38Z",
+      "last_seen": "2026-11-30T03:00:38Z"
+    },
+    {
+      "id": "L-032",
+      "key": "surviving_mutant::quando a spec manda reportar o primeiro item de uma ordem teste com dois itens falhando e afirme que o reportado o primeiro",
+      "text": "Quando a spec manda reportar o primeiro item de uma ordem, teste com dois itens falhando e afirme que o reportado é o primeiro.",
+      "signal": "surviving_mutant",
+      "scope": "layout",
+      "status": "candidate",
+      "features": [
+        "fase-2-transformacao-layout"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "mutante V04e, src/layout/validator.js:160 (layout)"
+      ],
+      "created": "2026-11-30T03:00:38Z",
+      "last_seen": "2026-11-30T03:00:38Z"
+    },
+    {
+      "id": "L-033",
+      "key": "surviving_mutant::quando a spec limita um resumo aos n mais frequentes ou fixa a ordem dele teste com mais de n itens de contagens diferentes",
+      "text": "Quando a spec limita um resumo aos N mais frequentes ou fixa a ordem dele, teste com mais de N itens de contagens diferentes.",
+      "signal": "surviving_mutant",
+      "scope": "layout",
+      "status": "candidate",
+      "features": [
+        "fase-2-transformacao-layout"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "mutantes O01a e O01b, src/commands/layout.js:281 (layout)"
+      ],
+      "created": "2026-11-30T03:00:38Z",
+      "last_seen": "2026-11-30T03:00:38Z"
+    },
+    {
+      "id": "L-034",
+      "key": "surviving_mutant::para cada guarda que impede ler fora da pasta permitida teste com um caminho que escapa da pasta em cada comando que tem a guarda",
+      "text": "Para cada guarda que impede ler fora da pasta permitida, teste com um caminho que escapa da pasta, em cada comando que tem a guarda.",
+      "signal": "surviving_mutant",
+      "scope": "layout",
+      "status": "candidate",
+      "features": [
+        "fase-2-transformacao-layout"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "mutante E3d, src/commands/layout.js:72 (layout)"
+      ],
+      "created": "2026-11-30T03:00:38Z",
+      "last_seen": "2026-11-30T03:00:38Z"
+    },
+    {
+      "id": "L-035",
+      "key": "spec_precision_gap::quando a spec exige uma credencial s com uma flag e tamb m valida o de argumentos defina qual vem primeiro e teste a ordem sem a credencial",
+      "text": "Quando a spec exige uma credencial só com uma flag e também validação de argumentos, defina qual vem primeiro e teste a ordem sem a credencial.",
+      "signal": "spec_precision_gap",
+      "scope": "cli",
+      "status": "candidate",
+      "features": [
+        "fase-2-transformacao-layout"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "E4 e CLI-01, cli.js:25-31, execução real de layout --agente sem .env (cli)"
+      ],
+      "created": "2026-11-30T03:00:38Z",
+      "last_seen": "2026-11-30T03:00:38Z"
+    },
+    {
+      "id": "L-036",
+      "key": "spec_precision_gap::quando a spec define um motivo com partes vari veis defina o formato para o caso em que uma das partes n o existe",
+      "text": "Quando a spec define um motivo com partes variáveis, defina o formato para o caso em que uma das partes não existe.",
+      "signal": "spec_precision_gap",
+      "scope": "layout",
+      "status": "candidate",
+      "features": [
+        "fase-2-transformacao-layout"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "LAY-04, test/layout/plan.test.js:71 (layout)"
+      ],
+      "created": "2026-11-30T03:00:38Z",
+      "last_seen": "2026-11-30T03:00:38Z"
+    },
+    {
+      "id": "L-037",
+      "key": "spec_precision_gap::quando a spec lista os atributos que um cat logo deve guardar defina os valores poss veis de cada um para o design n o os reduzir a um filtro",
+      "text": "Quando a spec lista os atributos que um catálogo deve guardar, defina os valores possíveis de cada um, para o design não os reduzir a um filtro.",
+      "signal": "spec_precision_gap",
+      "scope": "catalog",
+      "status": "candidate",
+      "features": [
+        "fase-2-transformacao-layout"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "MAP-01, src/catalog/catalog.js (templates guardam só caminho e áreas) (catalog)"
+      ],
+      "created": "2026-11-30T03:00:38Z",
+      "last_seen": "2026-11-30T03:00:38Z"
+    },
+    {
+      "id": "L-038",
+      "key": "spec_precision_gap::quando uma emenda muda o contrato de uma etapa revise na spec os casos de borda que dependiam do contrato antigo",
+      "text": "Quando uma emenda muda o contrato de uma etapa, revise na spec os casos de borda que dependiam do contrato antigo.",
+      "signal": "spec_precision_gap",
+      "scope": "spec",
+      "status": "candidate",
+      "features": [
+        "fase-2-transformacao-layout"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "caso de borda template trocado pelo agente, spec.md (obsoleto depois da E1) (spec)"
+      ],
+      "created": "2026-11-30T03:00:38Z",
+      "last_seen": "2026-11-30T03:00:38Z"
+    },
+    {
+      "id": "L-039",
+      "key": "ac_gap::ao voltar um item a um estado anterior por mudan a de conte do limpe os campos derivados das etapas seguintes e teste o relat rio desse item",
+      "text": "Ao voltar um item a um estado anterior por mudança de conteúdo, limpe os campos derivados das etapas seguintes e teste o relatório desse item.",
+      "signal": "ac_gap",
+      "scope": "store",
+      "status": "candidate",
+      "features": [
+        "fase-2-transformacao-layout"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "EST-01 e REP-01, sonda do verificador, src/store/inventory-store.js:232 (store)"
+      ],
+      "created": "2026-11-30T03:00:39Z",
+      "last_seen": "2026-11-30T03:00:39Z"
+    },
+    {
+      "id": "L-040",
+      "key": "spec_deviation::em valida o de forma aceite a refer ncia por identificador quando a spec manda copiar o bloco com a mesma refer ncia e ele n o tem caminho",
+      "text": "Em validação de forma, aceite a referência por identificador quando a spec manda copiar o bloco com a mesma referência e ele não tem caminho.",
+      "signal": "spec_deviation",
+      "scope": "layout",
+      "status": "candidate",
+      "features": [
+        "fase-2-transformacao-layout"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "SPEC_DEVIATION src/layout/validator.js:177 (layout)"
+      ],
+      "created": "2026-11-30T03:00:39Z",
+      "last_seen": "2026-11-30T03:00:39Z"
+    },
+    {
+      "id": "L-041",
+      "key": "spec_deviation::ao listar no design o que se envia a um modelo inclua tudo de que ele precisa para escrever refer ncias v lidas como quais campos s o listas",
+      "text": "Ao listar no design o que se envia a um modelo, inclua tudo de que ele precisa para escrever referências válidas, como quais campos são listas.",
+      "signal": "spec_deviation",
+      "scope": "agent",
+      "status": "candidate",
+      "features": [
+        "fase-2-transformacao-layout"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "SPEC_DEVIATION src/agent/layout-agent.js:45 (agent)"
+      ],
+      "created": "2026-11-30T03:00:39Z",
+      "last_seen": "2026-11-30T03:00:39Z"
     }
   ]
 }

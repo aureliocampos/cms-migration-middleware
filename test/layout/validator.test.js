@@ -149,6 +149,33 @@ test('VAL-04: uma string de até 3 caracteres só é coberta pelo valor inteiro 
   assert.deepEqual(validar(inteiro, { blocos }), { ok: true });
 });
 
+// VAL-04 (V04d): a fronteira da string curta. Com 4 caracteres, a string já pode ser só um trecho de outra do layout;
+// com 3, só o valor inteiro cobre. Uma de 4 que falta no layout reprova.
+test('VAL-04: uma string de 4 caracteres pode ser trecho de outra, uma de 4 ausente reprova e uma de 3 só passa por igualdade', () => {
+  const comTitulo = (titulo) => [legado('layoutSections.dnd_area.rows[0].0', { titulo, imagem: { src: 'https://cdn/a.png', alt: 'Foto' } }), BLOCOS[1]];
+  const noLayout = (titulo) => {
+    const layout = layoutValido();
+    hero(layout).params.titulo = titulo;
+    return layout;
+  };
+  assert.deepEqual(validar(noLayout('Título: Olá!'), { blocos: comTitulo('Olá!') }), { ok: true });
+  assert.deepEqual(validar(noLayout('Título: Oi!'), { blocos: comTitulo('Olá!') }),
+    { ok: false, motivo: 'conteúdo perdido: layoutSections.dnd_area.rows[0].0.titulo' });
+  assert.deepEqual(validar(noLayout('Título: Olá'), { blocos: comTitulo('Olá') }),
+    { ok: false, motivo: 'conteúdo perdido: layoutSections.dnd_area.rows[0].0.titulo' });
+  assert.deepEqual(validar(noLayout('Olá'), { blocos: comTitulo('Olá') }), { ok: true });
+});
+
+// VAL-04 (V04e): com duas strings faltando, o motivo cita a primeira na ordem do MD (o corpo vem antes do alt).
+test('VAL-04: com duas strings faltando, o motivo cita a primeira na ordem do MD', () => {
+  const blocos = [legado('layoutSections.dnd_area.rows[0].0', {
+    titulo: 'Olá mundo', corpo: 'Um texto que se perde', imagem: { src: 'https://cdn/a.png', alt: 'Foto' },
+  }), BLOCOS[1]];
+  const layout = layoutValido();
+  delete hero(layout).params.imagem.alt;
+  assert.deepEqual(validar(layout, { blocos }), { ok: false, motivo: 'conteúdo perdido: layoutSections.dnd_area.rows[0].0.corpo' });
+});
+
 test('Caso de borda: a página em branco passa só com o template e a área vazia', () => {
   const layout = { templatePath: 'cortex/templates/home.html', layoutSections: { main: { type: 'cell', name: 'main', params: {}, rows: [], w: 12, x: 0 } }, origens: {} };
   assert.deepEqual(validarLayout({ layout, blocos: [], catalogo: CATALOGO, moduleMap: MODULE_MAP, origem: 'mapa' }), { ok: true });

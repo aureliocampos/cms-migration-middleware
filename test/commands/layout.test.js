@@ -84,7 +84,8 @@ function inventario(paginas) {
     store.gravarChecagem('modulo', caminho, { existe: 'sim', tema });
   }
   for (const p of paginas) {
-    const pagina = { id: p.id, name: `Página ${p.id}`, language: 'pt-br', templatePath: p.templatePath, widgets: p.widgets,
+    const idioma = p.idioma ?? 'pt-br';
+    const pagina = { id: p.id, name: `Página ${p.id}`, language: idioma, templatePath: p.templatePath, widgets: p.widgets,
       ...(p.layoutSections && { layoutSections: p.layoutSections }) };
     const bruto = JSON.stringify(p.bruto ?? pagina);
     if (!p.semBruto) {
@@ -102,8 +103,8 @@ function inventario(paginas) {
     const linha = store.db.prepare('SELECT * FROM paginas WHERE tipo = ? AND id = ?').get('site-page', p.id);
     let md = renderMarkdown({ pagina, linha, dependencias: {}, blocos });
     if (p.adulterar) md = md.replace('```json bloco\n{', '```json bloco\n{{');
-    const arquivoMd = `data/markdown/pt-br/site-page-${p.id}.md`;
-    mkdirSync(join(dataDir, 'markdown', 'pt-br'), { recursive: true });
+    const arquivoMd = `data/markdown/${idioma}/site-page-${p.id}.md`;
+    mkdirSync(join(dataDir, 'markdown', idioma), { recursive: true });
     writeFileSync(join(root, arquivoMd), md);
     store.mudarEstado('site-page', p.id, 'md_gerado', 'md verificado', { arquivo_md: arquivoMd });
   }
@@ -301,6 +302,63 @@ test('CLI-02: sem os JSONs de mapa, sai com 1, diz para rodar aprovar-mapas e n�
   });
   assert.deepEqual(eventos(store, '1'), eventosAntes);
   assert.equal(existsSync(join(dataDir, 'layouts')), false);
+});
+
+// E3 (E3d): o arquivo_md vem do banco e só é lido dentro de data/markdown. O arquivo existe fora (na raiz e em data/),
+// então sem a guarda a página seria validada em vez de ficar pendente.
+test('E3: arquivo_md fora de data/markdown deixa a página pendente com o motivo exato, mesmo que o arquivo exista', async () => {
+  const pagina = (id) => ({ ...MAPEADA, id });
+  const store = inventario([pagina('40'), pagina('41'), pagina('42')]);
+  escreverMapas();
+  const md = readFileSync(join(dataDir, 'markdown', 'pt-br', 'site-page-40.md'), 'utf8');
+  writeFileSync(join(root, 'fora.md'), md);
+  writeFileSync(join(dataDir, 'fora.md'), md);
+  const mudarMd = (id, arquivo) => store.db.prepare("UPDATE paginas SET arquivo_md = ? WHERE tipo = 'site-page' AND id = ?").run(arquivo, id);
+  mudarMd('40', 'fora.md');
+  mudarMd('41', 'data/fora.md');
+  const { codigo, erros } = await executar(store);
+  assert.equal(codigo, 0, erros.join('\n'));
+  assert.deepEqual(['40', '41', '42'].map((id) => [estado(store, id).estado_migracao, estado(store, id).erro]), [
+    ['md_gerado', 'layout: MD inválido: fora de data/markdown'],
+    ['md_gerado', 'layout: MD inválido: fora de data/markdown'],
+    ['layout_validado', null],
+  ]);
+  for (const id of ['40', '41']) assert.equal(existsSync(arquivoLayout(id)), false);
+});
+
+// OBS-01 (O01a e O01b): o resumo mostra só os 10 motivos mais frequentes, do mais para o menos frequente. 11 motivos
+// distintos (um template sem mapa por motivo): um com 3 páginas, um com 2 e nove com 1. Os empates ficam de fora da
+// asserção (a ordem entre eles não é da spec): só a contagem de cada linha.
+test('OBS-01: com 11 motivos, o resumo lista só os 10 mais frequentes, do mais para o menos frequente', async () => {
+  const contagens = [3, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1];
+  const paginas = [];
+  contagens.forEach((n, modelo) => {
+    for (let i = 0; i < n; i++) {
+      paginas.push({ ...TEMPLATE_SEM_MAPA, id: String(100 + paginas.length), templatePath: `antigo/templates/t${String(modelo).padStart(2, '0')}.html` });
+    }
+  });
+  const store = inventario(paginas);
+  escreverMapas();
+  const { codigo, saida } = await executar(store);
+  assert.equal(codigo, 0);
+  assert.equal(saida[0], 'layout: 14 páginas no escopo, 0 validadas pelo mapa, 0 validadas pelo agente, 14 pendentes (0 sem mudança desde a última execução)');
+  assert.equal(saida[1], 'motivos de pendência mais frequentes:');
+  const linhas = saida.slice(2);
+  assert.equal(linhas.length, 10);
+  assert.deepEqual(linhas.slice(0, 2), ['  3 × template sem mapa: antigo/templates/t00.html', '  2 × template sem mapa: antigo/templates/t01.html']);
+  assert.deepEqual(linhas.slice(2).map((linha) => linha.replace(/ ×.*/, '')), Array(8).fill('  1'));
+  assert.ok(linhas.slice(2).every((linha) => /^ {2}1 × template sem mapa: antigo\/templates\/t(0[2-9]|10)\.html$/.test(linha)));
+});
+
+// LAY-06 e MD-01: o layout vai para data/layouts/<idioma>/, com o idioma da página.
+test('LAY-06: o layout de uma página em en vai para data/layouts/en/ e o arquivo_layout aponta para lá', async () => {
+  const store = inventario([{ ...MAPEADA, id: '30', idioma: 'en' }]);
+  escreverMapas();
+  const { codigo, erros } = await executar(store);
+  assert.equal(codigo, 0, erros.join('\n'));
+  assert.deepEqual([estado(store, '30').estado_migracao, estado(store, '30').arquivo_layout], ['layout_validado', 'data/layouts/en/site-page-30.json']);
+  assert.equal(existsSync(join(dataDir, 'layouts', 'en', 'site-page-30.json')), true);
+  assert.equal(existsSync(join(dataDir, 'layouts', 'pt-br')), false);
 });
 
 // --- EST-02 (S02a, S02d, S02e, S02f, S02g): cada entrada do hash de entrada refaz a página -----------------
@@ -581,6 +639,45 @@ test('AGT-03, AGT-04 e SEG-02: reprovada nas duas, a página fica pendente com o
   const gravados = [...readdirSync(respostas).map((arquivo) => readFileSync(join(respostas, arquivo), 'utf8')),
     readFileSync(arquivoReprovado('6'), 'utf8'), JSON.stringify(chamadasDoAgente(store))];
   for (const texto of gravados) assert.equal(texto.includes(CHAVE), false);
+});
+
+// AGT-03 (A03c): as duas tentativas reprovam com motivos diferentes; o erro da página é o da última.
+test('AGT-03: reprovada nas duas tentativas com motivos diferentes, o erro da página é o motivo da segunda', async () => {
+  const store = inventarioComAgente([GALERIA]);
+  // 1ª: o alt se perde; 2ª: a foto inteira (src e alt) fica de fora.
+  const SO_LEGENDA = planoDe('widgets.galeria', 'cortex/modules/galeria', [{ destino: 'legenda', origem: 'legenda' }]);
+  const claude = claudeFalso({ 'widgets.galeria': [PLANO_SEM_ALT, SO_LEGENDA] });
+  const { codigo, saida, erros } = await executar(store, ['--agente', '--limite', '5'], { claude });
+  assert.equal(codigo, 0, erros.join('\n'));
+  assert.equal(claude.corpos.length, 2);
+  assert.ok(claude.corpos[1].messages[0].content.includes('- conteúdo perdido: widgets.galeria.foto.alt'));
+
+  assert.deepEqual([estado(store, '6').estado_migracao, estado(store, '6').erro],
+    ['md_gerado', 'layout: agente: conteúdo perdido: widgets.galeria.foto.src']);
+  assert.deepEqual(JSON.parse(readFileSync(arquivoReprovado('6'), 'utf8')).tentativas.map(({ tentativa, motivo }) => [tentativa, motivo]), [
+    [1, 'conteúdo perdido: widgets.galeria.foto.alt'], [2, 'conteúdo perdido: widgets.galeria.foto.src'],
+  ]);
+  assert.deepEqual(chamadasDoAgente(store).map(({ tentativa, resultado }) => [tentativa, resultado]), [
+    [1, 'conteúdo perdido: widgets.galeria.foto.alt'], [2, 'conteúdo perdido: widgets.galeria.foto.src'],
+  ]);
+  assert.equal(saida[2], '  1 × agente: conteúdo perdido: widgets.galeria.foto.src');
+});
+
+// LAY-02 (com --agente): o template sem mapa deixa a página pendente antes de qualquer chamada, mesmo que o mapa não
+// resolvesse os blocos dela e o agente pudesse ser chamado.
+test('LAY-02 com --agente: a página com template sem mapa não chama o agente e fica pendente com template sem mapa', async () => {
+  const semMapa = { id: '21', templatePath: 'antigo/templates/sem-mapa.html', widgets: {
+    hero: widget(1, { path: '/antigo/modules/hero-banner', titulo: 'Oi', subtitulo: 'Sem linha no mapa' }),
+  } };
+  const store = inventarioComAgente([semMapa]);
+  const claude = claudeFalso({ 'widgets.hero': [PLANO_HERO] });
+  const { codigo, saida, erros } = await executar(store, ['--agente', '--limite', '5'], { claude });
+  assert.equal(codigo, 0, erros.join('\n'));
+  assert.equal(claude.corpos.length, 0);
+  assert.deepEqual(chamadasDoAgente(store), []);
+  assert.deepEqual([estado(store, '21').estado_migracao, estado(store, '21').erro],
+    ['md_gerado', 'layout: template sem mapa: antigo/templates/sem-mapa.html']);
+  assert.equal(saida.at(-1), 'agente: 0 chamadas, 0 respostas reaproveitadas, 0 tokens de entrada, 0 tokens de saída');
 });
 
 test('AGT-01 e A7: --limite 1 com 2 páginas candidatas chama o agente para uma só', async () => {

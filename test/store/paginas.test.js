@@ -185,3 +185,41 @@ test('VER-02: registrarErro grava e limpa o erro sem mudar o estado e sem evento
   assert.deepEqual(eventos(store), antes);
   assert.throws(() => store.registrarErro('site-page', '999', 'x'), /Página não encontrada/);
 });
+
+// EST-01, EST-02 e REP-01 (E5): uma página que sai de layout_validado por conteudo_alterado volta para extraida sem
+// as colunas do layout anterior (o CSV de inventário não pode mostrar um layout que já não vale).
+const SEM_LAYOUT = { origem_layout: null, arquivo_layout: null, hash_entrada_layout: null, strings_descartadas: null, erro: null };
+const colunasDoLayout = (store) => {
+  const { origem_layout: origem, arquivo_layout: arquivo, hash_entrada_layout: hash, strings_descartadas: descartadas, erro, estado_migracao: estado } = linha(store);
+  return { estado, origem_layout: origem, arquivo_layout: arquivo, hash_entrada_layout: hash, strings_descartadas: descartadas, erro };
+};
+
+test('EST-01 e REP-01: layout_validado com hash novo → extraida, com origem, arquivo, hash de entrada e strings descartadas limpos', () => {
+  const store = abrir();
+  registrar(store, store.iniciarExecucao('extract'));
+  store.mudarEstado('site-page', '101', 'md_gerado', 'md verificado', { arquivo_md: 'data/markdown/pt-br/site-page-101.md' });
+  store.registrarLayout('site-page', '101', {
+    origem: 'mapa', arquivo: 'data/layouts/pt-br/site-page-101.json', hash: 'hh', stringsDescartadas: 2,
+  });
+  assert.deepEqual(colunasDoLayout(store), {
+    estado: 'layout_validado', origem_layout: 'mapa', arquivo_layout: 'data/layouts/pt-br/site-page-101.json',
+    hash_entrada_layout: 'hh', strings_descartadas: 2, erro: null,
+  });
+
+  assert.equal(registrar(store, store.iniciarExecucao('extract'), { hash: 'h2' }), 'alterada');
+
+  assert.deepEqual(colunasDoLayout(store), { estado: 'extraida', ...SEM_LAYOUT });
+  assert.deepEqual(eventos(store).at(-1), { tipo: 'site-page', pagina_id: '101', de: 'layout_validado', para: 'extraida', quando: AGORA, detalhe: 'conteudo_alterado' });
+});
+
+test('EST-01 e REP-01: md_gerado com erro de layout e hash novo → extraida, sem o erro do layout anterior', () => {
+  const store = abrir();
+  registrar(store, store.iniciarExecucao('extract'));
+  store.mudarEstado('site-page', '101', 'md_gerado', 'md verificado', { arquivo_md: 'data/markdown/pt-br/site-page-101.md' });
+  store.reprovarLayout('site-page', '101', 'requer agente: antigo/modules/hero-banner subtitulo');
+  assert.equal(linha(store).erro, 'layout: requer agente: antigo/modules/hero-banner subtitulo');
+
+  assert.equal(registrar(store, store.iniciarExecucao('extract'), { hash: 'h2' }), 'alterada');
+
+  assert.deepEqual(colunasDoLayout(store), { estado: 'extraida', ...SEM_LAYOUT });
+});

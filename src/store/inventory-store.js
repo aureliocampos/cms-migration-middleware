@@ -104,7 +104,8 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
       estado_migracao, hash_raw, arquivo_raw, vista_em_execucao)
       VALUES (?, ?, ${COLUNAS_META.map(() => '?').join(', ')}, ?, ?, ?, ?)`),
     atualizarPagina: db.prepare(`UPDATE paginas SET ${COLUNAS_META.map((c) => `${c} = ?`).join(', ')},
-      estado_migracao = ?, hash_raw = ?, arquivo_raw = ?, vista_em_execucao = ?, ausente_na_listagem = 0
+      estado_migracao = ?, hash_raw = ?, arquivo_raw = ?, vista_em_execucao = ?, ausente_na_listagem = 0,
+      origem_layout = NULL, arquivo_layout = NULL, hash_entrada_layout = NULL, strings_descartadas = NULL, erro = NULL
       WHERE tipo = ? AND id = ?`),
     paginaVista: db.prepare('UPDATE paginas SET vista_em_execucao = ?, ausente_na_listagem = 0 WHERE tipo = ? AND id = ?'),
     evento: db.prepare('INSERT INTO eventos (tipo, pagina_id, de, para, quando, detalhe) VALUES (?, ?, ?, ?, ?, ?)'),
@@ -227,7 +228,8 @@ export function openStore(caminho, { agora = () => new Date().toISOString() } = 
         sql.paginaVista.run(execucaoId, tipo, id);
         return 'inalterada';
       }
-      // Em extraida, a página já está no destino: não há transição, só o registro da alteração.
+      // Em extraida, a página já está no destino: não há transição, só o registro da alteração. O conteúdo mudou:
+      // o layout, as strings descartadas e o erro da etapa anterior já não valem (E5), e o UPDATE os limpa.
       if (atual.estado_migracao !== ESTADOS.EXTRAIDA) assertTransicao(atual.estado_migracao, ESTADOS.EXTRAIDA);
       sql.atualizarPagina.run(...colunasDaPagina(meta), ESTADOS.EXTRAIDA, hash, arquivoRaw, execucaoId, tipo, id);
       gravarEvento(tipo, id, atual.estado_migracao, ESTADOS.EXTRAIDA, 'conteudo_alterado');

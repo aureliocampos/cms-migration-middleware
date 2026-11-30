@@ -1,7 +1,7 @@
 # Fase 2 — Transformação para o tema `cortex`: especificação
 
 **Tamanho:** Complex. A fase traz três peças novas: o mapa revisado por pessoas (CSV de ida e volta), uma API externa paga (o agente de IA na Claude API) e um validador que precisa garantir que nenhum conteúdo se perde.
-**Status:** Aprovada em 2026-11-29, com as suposições A4 a A13 e as emendas E1 a E4 (ver [Emendas](#emendas)) · **Contexto:** [context.md](context.md) · **Diretrizes:** [docs/diretrizes-iniciais.md](../../../docs/diretrizes-iniciais.md) · **Fase anterior:** [Fase 1](../fase-1-inventario-extracao/spec.md)
+**Status:** Aprovada em 2026-11-29, com as suposições A4 a A13 e as emendas E1 a E5 (ver [Emendas](#emendas)) · **Contexto:** [context.md](context.md) · **Diretrizes:** [docs/diretrizes-iniciais.md](../../../docs/diretrizes-iniciais.md) · **Fase anterior:** [Fase 1](../fase-1-inventario-extracao/spec.md)
 
 ## Problema
 
@@ -188,7 +188,7 @@ Para isso, cada página precisa de um layout novo: um template `cortex` e módul
 - WHEN o MD de uma página não existe ou não passa mais na verificação de leitura da Fase 1 THEN a página SHALL ficar pendente com `layout: MD inválido: <motivo>`, sem gerar layout.
 - WHEN o CSV foi aberto e salvo no Excel (separador `;`, BOM e CRLF) THEN `aprovar-mapas` SHALL ler igual (MAP-09).
 - WHEN uma tradução e a página original estão no escopo THEN cada uma tem o seu layout, na pasta do seu idioma. O vínculo (`id_original`) continua no SQLite.
-- WHEN o agente devolve um layout com template diferente do escolhido na LAY-02 THEN a tentativa SHALL ser reprovada com `template trocado pelo agente`.
+- ~~WHEN o agente devolve um layout com template diferente do escolhido na LAY-02~~ *(Emenda E5, P7)* Obsoleto depois da E1: o plano por referência não tem campo de template, então o agente não consegue trocá-lo.
 
 ---
 
@@ -240,3 +240,12 @@ Para isso, cada página precisa de um layout novo: um template `cortex` e módul
 - **E2 (Execute, Fase C, 2026-11-29, decidida pelo orquestrador pelo lado conservador):** um bloco sem caminho e sem `module_id` (classe `sem_modulo`), que nem é nativo pela A3 nem tem mapa, segue esta regra. Com alguma string de conteúdo (A4), a página vai para o agente, com o motivo `requer agente: bloco sem módulo <caminho_no_json>`. Sem conteúdo, ele fica fora do layout, sem contar como descarte. Nada se perde, porque a VAL-04 continua cobrando o conteúdo.
 - **E3 (Execute, Fase C, 2026-11-29, decisão do usuário):** altera A1 e A6. O MD da Fase 1 não guarda a geometria (`w`, `x`, linhas e colunas), então o script do `layout` lê do JSON bruto da página **só essa geometria**. O conteúdo continua vindo exclusivamente do MD verificado, e o assistente continua sem ler o JSON bruto (ADR-006). O hash de entrada (EST-02) inclui o `hash_raw`. Um JSON bruto ausente ou ilegível deixa a página pendente com `layout: JSON bruto inválido: <motivo>`.
 - **E4 (Execute, Fase D, 2026-11-29):** altera CLI-01 e SEG-02, alinhando-os com o design. Com `--agente`, o `--limite` é obrigatório, e `layout --agente` sem `--limite` mostra o uso e sai com 1. Com `--agente`, o bootstrap recebe a chave da Claude API para o logger mascará-la desde o início.
+- **E5 (rodada 1 do Verifier, 2026-11-30, decidida pelo orquestrador pelo lado conservador, a partir das lacunas de precisão P1 a P7 do [validation.md](validation.md)):**
+  - **P1, MAP-01:** o catálogo guarda só os templates de página (`templateType: page`) com área drag and drop. O "tipo de página" é esse. Ele não distingue site page de landing page, porque os templates do `cortex` servem aos dois.
+  - **P2, LAY-04:** um módulo legado sem mapa e sem nenhum campo com conteúdo dá `requer agente: <módulo>`. Com um campo com conteúdo sem destino, dá `requer agente: <módulo> <campo>`.
+  - **P3, LAY-06:** o arquivo de layout traz `pagina`, `templatePath`, `layoutSections`, `origens`, `origem` e `hashes`. A chave `origens` liga cada bloco do MD aos nós que vieram dele, e a VAL-02 e a VAL-04 dependem dela.
+  - **P4, E4 e CLI-01:** os argumentos são validados antes da chave da Claude API. Com `--agente` sem `--limite`, ou com `--limite` inválido, o comando mostra o uso e sai com 1, mesmo sem `.env`. A chave só é cobrada quando os argumentos estão corretos.
+  - **P5, MAP-06:** a linha que saiu do escopo fica com a coluna de uso zerada: `usos` no CSV de módulos, `blocos` no de campos e `paginas` no de templates.
+  - **P6, MAP-05:** as linhas do `mapa-templates.csv` vêm em ordem decrescente de `paginas` e, em empate, pelo template legado.
+  - **P7:** o caso de borda "template trocado pelo agente" é obsoleto (ver Casos de borda).
+  - **EST-01, EST-02 e REP-01 (defeito achado pelo Verifier):** quando uma página sai de `layout_validado` por `conteudo_alterado` (volta para `extraida`), a origem, o arquivo, o hash de entrada e as strings descartadas do layout SHALL ser limpos, para o CSV não mostrar um layout que já não vale.

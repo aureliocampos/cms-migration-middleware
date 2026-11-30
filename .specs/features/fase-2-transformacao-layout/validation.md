@@ -453,3 +453,22 @@ Os mutantes N14 e N22 repetem lições já registradas (mesma regra de "cada ent
 **Checagem ancorada na spec**: 39/39 critérios e 4/4 emendas (E1 a E4) com evidência, mais a E5. As 7 lacunas de precisão da rodada 1 estão cobertas pela E5. Os 13 critérios com ressalva da rodada 1 foram refeitos nos pontos mexidos e passam, salvo a ressalva N14 em EST-02.
 **Sensor**: 64/66 mutações mortas (17/17 sobreviventes da rodada 1, 26/26 da amostra, 21/23 das novas)
 **Gate**: 567 passando, 0 falhando, `exit=0`
+
+---
+
+## Fechamento depois da rodada 2 (orquestrador, sem nova verificação independente)
+
+A rodada 2 deu PASS, com 2 mutantes Minor sobreviventes (N14 e N22). Fechei os dois com testes novos, sem mudar código de produção, e confirmei numa worktree descartável que cada teste mata o seu mutante. Nenhum Verifier independente conferiu esse fechamento, como na Fase 1.
+
+| Mutante | Teste novo | Resultado |
+| --- | --- | --- |
+| N14: hash de entrada sem o módulo do tema novo copiado (`layout.js`, `usados[modulo] = null`) | `test/commands/layout.test.js`: "EST-02: mudar um campo do módulo do tema novo copiado sem mudança refaz só a página que o copia" | morto |
+| N22: guarda "MD fora de data/markdown" do `mapear` desligada | `test/commands/mapear.test.js`: "E3: arquivo_md fora de data/markdown deixa a página fora da proposta, mesmo que o arquivo exista" | morto |
+
+Gate depois do fechamento: 569 testes, 0 falhando, exit=0.
+
+As 3 lacunas Minor restantes da rodada 2 não bloqueiam e ficam registradas:
+- o arquivo de layout antigo continua em disco depois da reextração (a fase de carga deve ignorar arquivos sem página em `layout_validado`);
+- o texto de `--limite -3` (com espaço) vem do `parseArgs` do Node;
+- `dentroDe`, `ordenarChaves` e `jsonCanonico` estão duplicadas.
+

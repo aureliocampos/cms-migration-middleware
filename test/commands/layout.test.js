@@ -449,6 +449,27 @@ test('EST-02: mudar um campo do módulo do catálogo usado, ou as áreas do temp
   assertIntacta(store, '1', antes[1]);
 });
 
+// EST-02 (N14): um módulo do tema novo copiado sem mudança também entra no hash pelo hash dele no catálogo, porque a
+// VAL-02 e a VAL-03 conferem os campos dele. Mudar só os campos dele refaz a página que o copia e nenhuma outra.
+test('EST-02: mudar um campo do módulo do tema novo copiado sem mudança refaz só a página que o copia', async () => {
+  const copia = { id: '60', templatePath: HOME, widgets: { novo: widget(1, { path: '/cortex/modules/hero', titulo: 'Já no tema novo' }) } };
+  const store = inventario([copia, COM_CTA]);
+  store.substituirCatalogo(CATALOGO);
+  escreverMapas();
+  const primeira = await executar(store);
+  assert.equal(primeira.codigo, 0, primeira.erros.join('\n'));
+  assert.equal(estado(store, '60').estado_migracao, 'layout_validado', estado(store, '60').erro);
+  assert.equal(estado(store, '5').estado_migracao, 'layout_validado', estado(store, '5').erro);
+  const antes = { 60: fotografia(store, '60'), 5: fotografia(store, '5') };
+
+  store.substituirCatalogo({ ...CATALOGO, modulos: CATALOGO.modulos.map((m) => (m.caminho === 'cortex/modules/hero'
+    ? { ...m, campos: [...m.campos, campo('legenda_nova', 'text')] } : m)) });
+  const { codigo, erros } = await executar(store);
+  assert.equal(codigo, 0, erros.join('\n'));
+  assertRefeita(store, '60', antes[60]);
+  assertIntacta(store, '5', antes[5]);
+});
+
 // --- T24: a grade original lida do JSON bruto (A6, LAY-05 e LAY-06 com a E3, EST-02) -----------------------
 const coluna = (w, x, path, campos) => ({ type: 'custom_widget', w, x, params: { path, ...campos } });
 const GRADE = { id: '7', templatePath: HOME, widgets: {}, layoutSections: { dnd_area: { name: 'dnd_area', type: 'cell', w: 12, x: 0, rows: [{

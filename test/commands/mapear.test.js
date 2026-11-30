@@ -185,6 +185,20 @@ test('MAP-06 e MAP-09: a segunda execução preserva o destino e o aprovado edit
   assert.equal(saida[2], 'data/mapas/mapa-modulos.csv: 2 linhas propostas, 0 novas, 0 fora do escopo');
 });
 
+// E3 (N22): o arquivo_md vem do banco e só é lido dentro de data/markdown. O arquivo existe fora dele, então sem a
+// guarda a página 1 entraria na proposta (usos 2) em vez de ficar fora dela, contada como sem MD.
+test('E3: arquivo_md fora de data/markdown deixa a página fora da proposta, mesmo que o arquivo exista', async () => {
+  const store = inventario();
+  const md = readFileSync(join(root, 'data/markdown/pt-br/site-page-1.md'), 'utf8');
+  writeFileSync(join(root, 'fora.md'), md);
+  store.db.prepare("UPDATE paginas SET arquivo_md = 'fora.md' WHERE tipo = 'site-page' AND id = '1'").run();
+  const { codigo, saida, erros } = await executar(store);
+  assert.equal(codigo, 0, erros.join('\n'));
+  assert.ok(saida.includes('escopo: 2 páginas, 1 com MD lido, 1 sem MD'), saida.join('\n'));
+  const hero = lerMapa('mapa-modulos.csv').linhas.find((l) => l.modulo_legado === 'antigo/modules/hero-banner');
+  assert.deepEqual([hero.usos, hero.paginas], ['1', '1']);
+});
+
 test('MAP-01 e tratamento de erros: uma falha da listagem v4 sai com 1 e não cria CSV nem catálogo', async () => {
   const store = inventario();
   const client = clienteFalso({ erro: new HubSpotError(`HubSpot respondeu 500 em ${MODULOS}`, { status: 500, path: MODULOS }) });

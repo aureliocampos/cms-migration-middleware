@@ -9,7 +9,7 @@ Implemente estas tarefas com a skill `tlc-spec-driven`: **ative-a pelo nome e si
 ---
 
 **Spec:** [spec.md](spec.md) (com a E1) · **Design:** [design.md](design.md) · **Contexto:** [context.md](context.md)
-**Status:** Aprovadas em 2026-11-29. Fases A a E concluídas (T1 a T24, 547 testes), com as cinco bordas validadas. A Fase E ganhou a T24 (emenda E3, decisão do usuário) e a T22 foi ampliada (E4). Os checkboxes da T17 foram marcados pelo orquestrador depois de conferir os testes (o worker da T17 não os marcou por causa da duplicação corrigida em 45daae0). Verifier: em andamento.
+**Status:** Aprovadas em 2026-11-29. Fases A a E concluídas (T1 a T24, 547 testes), com as cinco bordas validadas. A Fase E ganhou a T24 (emenda E3, decisão do usuário) e a T22 foi ampliada (E4). Os checkboxes da T17 foram marcados pelo orquestrador depois de conferir os testes (o worker da T17 não os marcou por causa da duplicação corrigida em 45daae0). Verifier: rodada 1 FAIL (17 mutantes sobreviventes e 1 defeito), correções F1 a F8 e a emenda E5; rodada 2 PASS com 2 lacunas Minor, fechadas pelo orquestrador (ver validation.md). 569 testes.
 
 ---
 

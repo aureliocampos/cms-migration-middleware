@@ -111,12 +111,16 @@ As decisões de nível de projeto estão detalhadas nos ADRs em [docs/adr/](../d
 ## Handoff
 
 - **Feature**: `.specs/features/fase-2-transformacao-layout`
-- **Phase / Task**: Tasks escrito em 2026-11-29 e aguardando aprovação (parada 3); spec e design aprovados
+- **Phase / Task**: Execute concluído (T1 a T24) e Verifier concluído (rodada 2: PASS). Falta a execução real na sandbox, que tem paradas para o usuário.
 - **Completed**:
-  - Fase 1 mergeada na `main` (PR #3, `e8fc447`), incluindo a E9 e a AD-011;
-  - decisões da Fase 2 com o usuário: só transformar; 1.381 páginas; mapas propostos por script e revisados por CSV; agente pela Claude API; regra estrita de conteúdo; nativos mantidos.
+  - 24 tarefas em 5 fases, com as bordas validadas e as emendas E1 a E5;
+  - Verifier: rodada 1 FAIL (17 mutantes e 1 defeito, corrigidos em F1 a F8), rodada 2 PASS com 2 lacunas Minor, fechadas pelo orquestrador;
+  - 569 testes.
 - **In-progress** (file:line): nenhum
-- **Next step**: o usuário aprova as 23 tarefas (fases A a E); depois o Execute, com um sub-agente por fase e a validação de borda
+- **Next step**: execução real, com as paradas do `tasks.md`:
+  1. `npm run mapear` (só GET, umas 8 chamadas) e **parada para o usuário revisar os CSVs** em `data/mapas/`;
+  2. depois `aprovar-mapas`, `layout` sem agente e `report`;
+  3. o agente só com o OK do usuário, a `ANTHROPIC_API_KEY` no `.env` e um piloto com `--limite 5`.
 - **Blockers**: nenhum
 - **Uncommitted files**: nenhum
-- **Branch**: `fase-2/transformacao-layout`
+- **Branch**: `fase-2/transformacao-layout` (commits depois do último push do usuário ainda locais)

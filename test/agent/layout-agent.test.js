@@ -213,3 +213,36 @@ test('AGT-01: a mensagem leva o JSON das linhas aprovadas dos mapas (dicas) dos 
     + '"antigo/modules/sem-linha":null}';
   assert.ok(claude.corpos[0].messages[0].content.includes(`(dica): ${esperada}\n`), claude.corpos[0].messages[0].content);
 });
+
+// AGT-04 (C04c, C04d, C04f): a chave do cache distingue o modelo, o system (o catálogo, parte das instruções + catálogo)
+// e o output_config (o esforço). Cada variação muda só um componente do corpo, dá um hash diferente e uma nova chamada.
+// O esquema do output_config só muda com os pendentes e com os módulos, que entram também na mensagem e no system; por
+// isso a variação isolada do output_config é o esforço.
+test('AGT-04: mudar só o modelo, só o catálogo do system ou só o esforço troca o hash e chama o cliente de novo', async () => {
+  const claude = clienteFalso([respostaCom(JSON.stringify(PLANO_OK))]);
+  const base = await pedir(claude);
+  const outroCatalogo = { ...CATALOGO, modulos: CATALOGO.modulos.map((modulo) => (modulo.caminho === 'cortex/modules/cta'
+    ? { ...modulo, campos: [...modulo.campos, campo('legenda', 'text')] } : modulo)) };
+  const variacoes = [
+    ['modelo', { agenteConfig: { ...AGENTE, modelo: 'claude-sonnet-5-5' } }, (corpo, outro) => ({ ...corpo, model: outro.model })],
+    ['system', { catalogo: outroCatalogo }, (corpo, outro) => ({ ...corpo, system: outro.system })],
+    ['effort', { agenteConfig: { ...AGENTE, effort: 'high' } },
+      (corpo, outro) => ({ ...corpo, output_config: { ...corpo.output_config, effort: outro.output_config.effort } })],
+  ];
+  const hashes = new Set([base.hash]);
+  for (const [nome, extra, semAVariacao] of variacoes) {
+    const chamadasAntes = claude.corpos.length;
+    const resultado = await pedir(claude, extra);
+    assert.equal(claude.corpos.length, chamadasAntes + 1, `${nome}: devia chamar o cliente de novo`);
+    assert.equal(resultado.reaproveitado, false, nome);
+    assert.notEqual(resultado.hash, base.hash, nome);
+    // Só o componente da variação mudou no corpo.
+    assert.notDeepEqual(claude.corpos.at(-1), claude.corpos[0], nome);
+    assert.deepEqual(semAVariacao(claude.corpos.at(-1), claude.corpos[0]), claude.corpos[0], nome);
+    hashes.add(resultado.hash);
+  }
+  assert.equal(hashes.size, 4);
+  // Controle: a requisição original continua no cache.
+  const repetida = await pedir(claude);
+  assert.deepEqual([repetida.reaproveitado, repetida.hash, claude.corpos.length], [true, base.hash, 4]);
+});

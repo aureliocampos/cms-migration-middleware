@@ -303,6 +303,94 @@ test('CLI-02: sem os JSONs de mapa, sai com 1, diz para rodar aprovar-mapas e n�
   assert.equal(existsSync(join(dataDir, 'layouts')), false);
 });
 
+// --- EST-02 (S02a, S02d, S02e, S02f, S02g): cada entrada do hash de entrada refaz a página -----------------
+// Duas páginas em templates diferentes (a MAPEADA usa o hero e o home; a OUTRA_PAGINA usa o cta e o outro), para
+// que mudar uma entrada refaça só a página que a usa. O hash_raw não muda em nenhum dos casos.
+const OUTRO = 'antigo/templates/outro.html';
+const OUTRA_PAGINA = { id: '20', templatePath: OUTRO, widgets: {
+  cta: widget(1, { path: 'antigo/modules/cta', link: { url: { href: 'https://site/c' } }, texto_extra: 'Clique' }),
+} };
+const TEMPLATE_OUTRO = { caminho: 'cortex/templates/outro.html', areas: ['dnd_area', 'dnd_alt'] };
+const catalogoDois = (alterar = (c) => c) => alterar({ ...CATALOGO, templates: [...CATALOGO.templates, TEMPLATE_OUTRO] });
+const TEMPLATE_MAP_DOIS = { versao: 'v1', templates: { ...TEMPLATE_MAP.templates,
+  [OUTRO]: { area: 'dnd_area', destino: 'cortex/templates/outro.html' } } };
+
+function inventarioDeDois() {
+  const store = inventario([MAPEADA, OUTRA_PAGINA]);
+  store.substituirCatalogo(catalogoDois());
+  escreverMapas(MODULE_MAP, TEMPLATE_MAP_DOIS);
+  return store;
+}
+const fotografia = (store, id) => ({ mtime: instante(arquivoLayout(id)), eventos: eventos(store, id), hash: estado(store, id).hash_entrada_layout });
+function assertRefeita(store, id, antes) {
+  const depois = estado(store, id);
+  assert.equal(depois.estado_migracao, 'layout_validado', depois.erro);
+  assert.notEqual(depois.hash_entrada_layout, antes.hash, `a página ${id} devia ter um hash novo`);
+  assert.deepEqual(eventos(store, id).slice(antes.eventos.length).map(({ de, para }) => [de, para]),
+    [['layout_validado', 'md_gerado'], ['md_gerado', 'layout_validado']], `a página ${id} devia ser refeita`);
+}
+function assertIntacta(store, id, antes) {
+  assert.deepEqual(fotografia(store, id), antes, `a página ${id} não devia ser refeita`);
+}
+
+test('EST-02: mudar só o texto do MD (o mesmo hash_raw) refaz só a página dele', async () => {
+  const store = inventarioDeDois();
+  await executar(store);
+  const antes = { 1: fotografia(store, '1'), 20: fotografia(store, '20') };
+  const hashRaw = store.db.prepare("SELECT hash_raw FROM paginas WHERE id = '1'").get().hash_raw;
+
+  const arquivoMd = join(dataDir, 'markdown', 'pt-br', 'site-page-1.md');
+  const novoMd = `${readFileSync(arquivoMd, 'utf8')}\nNota editorial nova.\n`;
+  writeFileSync(arquivoMd, novoMd);
+  const { codigo, saida, erros } = await executar(store);
+  assert.equal(codigo, 0, erros.join('\n'));
+
+  assert.equal(store.db.prepare("SELECT hash_raw FROM paginas WHERE id = '1'").get().hash_raw, hashRaw);
+  assertRefeita(store, '1', antes[1]);
+  assertIntacta(store, '20', antes[20]);
+  assert.equal(JSON.parse(readFileSync(arquivoLayout('1'), 'utf8')).hashes.md, sha256(novoMd));
+  assert.equal(saida[0], 'layout: 2 páginas no escopo, 2 validadas pelo mapa, 0 validadas pelo agente, 0 pendentes (1 sem mudança desde a última execução)');
+});
+
+test('EST-02: mudar só a linha do template-map (a área, o mesmo destino) refaz só a página do template', async () => {
+  const store = inventarioDeDois();
+  await executar(store);
+  const antes = { 1: fotografia(store, '1'), 20: fotografia(store, '20') };
+
+  const templateMap = structuredClone(TEMPLATE_MAP_DOIS);
+  templateMap.templates[OUTRO].area = 'dnd_alt';
+  escreverMapas(MODULE_MAP, templateMap);
+  const { codigo, erros } = await executar(store);
+  assert.equal(codigo, 0, erros.join('\n'));
+
+  assertRefeita(store, '20', antes[20]);
+  assertIntacta(store, '1', antes[1]);
+  assert.deepEqual(Object.keys(JSON.parse(readFileSync(arquivoLayout('20'), 'utf8')).layoutSections), ['dnd_alt']);
+});
+
+test('EST-02: mudar um campo do módulo do catálogo usado, ou as áreas do template do catálogo, refaz só a página que os usa', async () => {
+  const store = inventarioDeDois();
+  await executar(store);
+
+  // O hero ganha um campo (o hash do módulo muda): só a MAPEADA, que o usa pelo mapa, é refeita.
+  let antes = { 1: fotografia(store, '1'), 20: fotografia(store, '20') };
+  store.substituirCatalogo(catalogoDois((c) => ({ ...c, modulos: c.modulos.map((m) => (m.caminho === 'cortex/modules/hero'
+    ? { ...m, campos: [...m.campos, campo('legenda_nova', 'text')] } : m)) })));
+  assert.equal((await executar(store)).codigo, 0);
+  assertRefeita(store, '1', antes[1]);
+  assertIntacta(store, '20', antes[20]);
+
+  // O template outro ganha uma área (o hash do template muda, a linha do template-map não): só a página dele é refeita.
+  antes = { 1: fotografia(store, '1'), 20: fotografia(store, '20') };
+  store.substituirCatalogo(catalogoDois((c) => ({
+    modulos: c.modulos.map((m) => (m.caminho === 'cortex/modules/hero' ? { ...m, campos: [...m.campos, campo('legenda_nova', 'text')] } : m)),
+    templates: [c.templates[0], { ...TEMPLATE_OUTRO, areas: [...TEMPLATE_OUTRO.areas, 'dnd_extra'] }],
+  })));
+  assert.equal((await executar(store)).codigo, 0);
+  assertRefeita(store, '20', antes[20]);
+  assertIntacta(store, '1', antes[1]);
+});
+
 // --- T24: a grade original lida do JSON bruto (A6, LAY-05 e LAY-06 com a E3, EST-02) -----------------------
 const coluna = (w, x, path, campos) => ({ type: 'custom_widget', w, x, params: { path, ...campos } });
 const GRADE = { id: '7', templatePath: HOME, widgets: {}, layoutSections: { dnd_area: { name: 'dnd_area', type: 'cell', w: 12, x: 0, rows: [{

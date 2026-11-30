@@ -261,6 +261,34 @@ test('A7 e AGT-06: sem --agente, a página que precisaria do agente fica pendent
   assert.equal(estado(store, '3').erro, 'layout: requer agente: antigo/modules/hero-banner subtitulo');
 });
 
+// VAL-06 e LAY-06 (V06a): o plano do mapa resolve, mas o layout montado reprova na validação (VAL-03: o catálogo
+// marca o subtitulo do hero como obrigatório e o mapa não o preenche). O validador do caminho do mapa é a garantia
+// de nunca gravar um layout inválido.
+test('VAL-06 e LAY-06: o plano do mapa resolve, mas o layout montado reprova no validador; a página fica pendente e nada é gravado', async () => {
+  const store = inventario([MAPEADA, COM_CTA]);
+  const hero = CATALOGO.modulos[0];
+  store.substituirCatalogo({ ...CATALOGO, modulos: [
+    { ...hero, campos: hero.campos.map((c) => (c.nome === 'subtitulo' ? { ...c, obrigatorio: true } : c)) }, CATALOGO.modulos[1],
+  ] });
+  escreverMapas();
+  const { codigo, saida, erros } = await executar(store);
+  assert.equal(codigo, 0, erros.join('\n'));
+
+  const reprovada = estado(store, '1');
+  assert.deepEqual(reprovada, {
+    estado_migracao: 'md_gerado', erro: 'layout: campo obrigatório vazio: cortex/modules/hero subtitulo',
+    origem_layout: null, arquivo_layout: null, hash_entrada_layout: null, strings_descartadas: null,
+  });
+  assert.equal(existsSync(arquivoLayout('1')), false);
+  assert.equal(estado(store, '5').estado_migracao, 'layout_validado');
+  assert.equal(existsSync(arquivoLayout('5')), true);
+  assert.deepEqual(saida, [
+    'layout: 2 páginas no escopo, 1 validadas pelo mapa, 0 validadas pelo agente, 1 pendentes (0 sem mudança desde a última execução)',
+    'motivos de pendência mais frequentes:',
+    '  1 × campo obrigatório vazio: cortex/modules/hero subtitulo',
+  ]);
+});
+
 test('CLI-02: sem os JSONs de mapa, sai com 1, diz para rodar aprovar-mapas e não processa nenhuma página', async () => {
   const store = inventario([MAPEADA]);
   const eventosAntes = eventos(store, '1');

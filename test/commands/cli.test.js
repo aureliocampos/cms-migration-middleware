@@ -152,3 +152,38 @@ test('SEG-02 e E4: com --agente e uma chave sintética no .env, a mensagem de lo
   assert.equal(semAgente.status, 0, semAgente.stderr);
   assert.equal(semAgente.stderr, '[error] chave no log: undefined\n');
 });
+
+// E5 (P4): os argumentos são validados antes da chave da Claude API. Sem .env, o uso aparece e o código é 1; só com
+// os argumentos corretos o bootstrap cobra a chave.
+test('E5 (P4): sem .env, layout --agente sem --limite, ou com --limite inválido, mostra o uso e sai com 1, sem cobrar a chave', () => {
+  const casos = [
+    [['--agente'], '--agente exige --limite <n>'],
+    [['--agente', '--limite', '0'], '--limite precisa ser um inteiro positivo: 0'],
+    [['--agente', '--limite', 'abc'], '--limite precisa ser um inteiro positivo: abc'],
+    [['--agente', '--limite=-3'], '--limite precisa ser um inteiro positivo: -3'],
+    [['--agente', '--limite', '1.5'], '--limite precisa ser um inteiro positivo: 1.5'],
+    [['--agente', '--limite=0'], '--limite precisa ser um inteiro positivo: 0'],
+  ];
+  assert.equal(existsSync(join(pasta, '.env')), false);
+  for (const [args, mensagem] of casos) {
+    const resultado = npmRun('layout', args);
+    assert.equal(resultado.status, 1, args.join(' '));
+    assert.equal(resultado.stdout, '', args.join(' '));
+    assert.equal(resultado.stderr, `${mensagem}\n${USO_LAYOUT}`, args.join(' '));
+  }
+  // --limite -3 (com espaço): o parseArgs do Node recusa o valor com um traço; a mensagem é dele, o uso e o código 1 são nossos.
+  const negativo = npmRun('layout', ['--agente', '--limite', '-3']);
+  assert.equal(negativo.status, 1);
+  assert.equal(negativo.stdout, '');
+  assert.ok(negativo.stderr.endsWith(`\n${USO_LAYOUT}`), negativo.stderr);
+  assert.ok(!negativo.stderr.includes('ANTHROPIC_API_KEY'), negativo.stderr);
+  assert.equal(existsSync(join(pasta, 'data')), false);
+});
+
+test('E5 (P4): sem .env, layout --agente com um --limite inteiro positivo (também como --limite=n) cobra a ANTHROPIC_API_KEY', () => {
+  for (const args of [['--agente', '--limite', '3'], ['--agente', '--limite=3']]) {
+    const resultado = npmRun('layout', args);
+    assert.equal(resultado.status, 1, args.join(' '));
+    assert.equal(resultado.stderr, 'ANTHROPIC_API_KEY não definida. Copie .env.example para .env e preencha a chave da Claude API.\n', args.join(' '));
+  }
+});

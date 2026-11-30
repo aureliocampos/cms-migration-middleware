@@ -184,3 +184,32 @@ test('AGT-03 e AGT-04: os erros da tentativa anterior mudam a requisição, que 
   assert.ok(claude.corpos[1].messages[0].content.includes('- conteúdo perdido: widgets.banner.foto.alt'));
   assert.equal(existsSync(join(cacheDir, `${segunda.hash}.json`)), true);
 });
+
+// AGT-01 (P01): o catálogo do tema novo vai no system, por valor: os caminhos dos módulos e, de cada um, os campos
+// (nome, tipo, obrigatório, repetidor, opções e filhos), em ordem de caminho.
+test('AGT-01: o system leva o catálogo compacto, com os caminhos e os campos de cada módulo', async () => {
+  const claude = clienteFalso([respostaCom(JSON.stringify(PLANO_OK))]);
+  await pedir(claude);
+  const texto = claude.corpos[0].system[0].text;
+  const noCatalogo = (nome, tipo, extra = {}) => ({ nome, tipo, obrigatorio: false, repetidor: false, opcoes: null, filhos: [], ...extra });
+  assert.deepEqual(JSON.parse(texto.slice(texto.indexOf('[{"caminho"'))), [
+    { caminho: 'cortex/modules/cta', campos: [noCatalogo('botao', 'link'), noCatalogo('rotulo', 'text')] },
+    { caminho: 'cortex/modules/hero', campos: [
+      noCatalogo('titulo', 'text'), noCatalogo('imagem_fundo', 'image'), noCatalogo('alinhamento', 'choice', { opcoes: ['left', 'center'] }),
+      noCatalogo('cards', 'group', { repetidor: true, filhos: [noCatalogo('titulo', 'text')] }),
+    ] },
+  ]);
+});
+
+// AGT-01 (P02): as linhas aprovadas dos mapas dos módulos da página (dica) vão na mensagem, em JSON canônico.
+test('AGT-01: a mensagem leva o JSON das linhas aprovadas dos mapas (dicas) dos módulos da página', async () => {
+  const claude = clienteFalso([respostaCom(JSON.stringify(PLANO_OK))]);
+  const dicas = {
+    'antigo/modules/banner': { destino: 'cortex/modules/hero', campos: { titulo: 'titulo', foto: 'imagem_fundo' } },
+    'antigo/modules/sem-linha': null,
+  };
+  await pedir(claude, { dicas });
+  const esperada = '{"antigo/modules/banner":{"campos":{"foto":"imagem_fundo","titulo":"titulo"},"destino":"cortex/modules/hero"},'
+    + '"antigo/modules/sem-linha":null}';
+  assert.ok(claude.corpos[0].messages[0].content.includes(`(dica): ${esperada}\n`), claude.corpos[0].messages[0].content);
+});

@@ -206,3 +206,37 @@ test('CLI-01: um argumento desconhecido mostra o uso, sai com 1 e não chama a H
   assert.equal(erros.at(-1), 'Uso: npm run mapear');
   assert.deepEqual(client.chamadas, []);
 });
+
+// MAP-06 com a E5 (P5): a linha que saiu do escopo fica no CSV, com a coluna de uso zerada nos 3 mapas: usos (e paginas)
+// no de módulos, blocos no de campos e paginas no de templates. As outras colunas ficam como estavam.
+test('MAP-06 (E5, P5): a linha que saiu do escopo fica com o uso zerado nos 3 CSVs', async () => {
+  const store = inventario();
+  await executar(store);
+  // A landing-page 2 sai do escopo (arquivada): o color-theme-config, o subtitulo do hero-banner e o template promo-oferta
+  // só existiam nela.
+  store.db.prepare("UPDATE paginas SET arquivada = 1 WHERE tipo = 'landing-page' AND id = '2'").run();
+
+  const { codigo, saida } = await executar(store);
+  assert.equal(codigo, 0);
+
+  assert.deepEqual(lerMapa('mapa-modulos.csv').linhas.map((l) => [l.modulo_legado, l.usos, l.paginas, l.destino]), [
+    ['antigo/modules/hero-banner', '1', '1', 'cortex/modules/hero'],
+    ['antigo/modules/color-theme-config', '0', '0', 'descartar'],
+  ]);
+  assert.deepEqual(lerMapa('mapa-campos.csv').linhas.map((l) => [l.modulo_legado.split('/').at(-1), l.campo_legado, l.blocos]), [
+    ['hero-banner', 'titulo', '1'],
+    ['hero-banner', 'subtitulo', '0'],
+    ['hero-banner', 'imagem', '1'],
+    ['color-theme-config', 'cor_primaria', '0'],
+    ['color-theme-config', 'modo', '0'],
+  ]);
+  assert.deepEqual(lerMapa('mapa-templates.csv').linhas.map((l) => [l.template_legado, l.paginas, l.destino]), [
+    ['antigo/templates/home.html', '1', 'cortex/templates/home.html'],
+    ['antigo/templates/promo-oferta.html', '0', 'cortex/templates/oferta-lp.html'],
+  ]);
+  assert.deepEqual(saida.slice(2, 5), [
+    'data/mapas/mapa-modulos.csv: 1 linhas propostas, 0 novas, 1 fora do escopo',
+    'data/mapas/mapa-campos.csv: 2 linhas propostas, 0 novas, 3 fora do escopo',
+    'data/mapas/mapa-templates.csv: 1 linhas propostas, 0 novas, 1 fora do escopo',
+  ]);
+});

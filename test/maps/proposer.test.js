@@ -181,3 +181,17 @@ test('MAP-05: desempate 2, uma landing prefere o nome com lp; desempate 3, sem i
     CATALOGO_TEMPLATES, OPCOES_TEMPLATES);
   assert.deepEqual([site.destino, site.area], ['cortex/templates/oferta-base.html', 'dnd_area']);
 });
+
+// MAP-05 com a E5 (P6): as linhas do mapa-templates.csv vêm em ordem decrescente de páginas (numérica: 10 vem antes de 9)
+// e, em empate, pelo template legado.
+test('MAP-05 (E5, P6): as linhas dos templates saem por páginas decrescentes e, no empate, pelo template legado', () => {
+  const linhas = proporTemplates([
+    usado('antigo/templates/a.html', 'sim', 2, ['site-page']),
+    usado('antigo/templates/z.html', 'sim', 10, ['site-page']),
+    usado('antigo/templates/m.html', 'sim', 9, ['site-page']),
+    usado('antigo/templates/b.html', 'sim', 10, ['site-page']),
+  ], CATALOGO_TEMPLATES, OPCOES_TEMPLATES);
+  assert.deepEqual(linhas.map((l) => [l.template_legado, l.paginas]), [
+    ['antigo/templates/b.html', '10'], ['antigo/templates/z.html', '10'], ['antigo/templates/m.html', '9'], ['antigo/templates/a.html', '2'],
+  ]);
+});

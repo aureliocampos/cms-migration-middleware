@@ -248,4 +248,4 @@ Para isso, cada página precisa de um layout novo: um template `cortex` e módul
   - **P5, MAP-06:** a linha que saiu do escopo fica com a coluna de uso zerada: `usos` no CSV de módulos, `blocos` no de campos e `paginas` no de templates.
   - **P6, MAP-05:** as linhas do `mapa-templates.csv` vêm em ordem decrescente de `paginas` e, em empate, pelo template legado.
   - **P7:** o caso de borda "template trocado pelo agente" é obsoleto (ver Casos de borda).
-  - **EST-01, EST-02 e REP-01 (defeito achado pelo Verifier):** quando uma página sai de `layout_validado` por `conteudo_alterado` (volta para `extraida`), a origem, o arquivo, o hash de entrada e as strings descartadas do layout SHALL ser limpos, para o CSV não mostrar um layout que já não vale.
+  - **EST-01, EST-02 e REP-01 (defeito achado pelo Verifier):** quando a extração registra `conteudo_alterado` e a página volta para `extraida`, qualquer que fosse o estado anterior, a origem, o arquivo, o hash de entrada e as strings descartadas do layout, e também o `erro`, SHALL ser limpos, para o CSV não mostrar um layout nem um erro que já não valem.
